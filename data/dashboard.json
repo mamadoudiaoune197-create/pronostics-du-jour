@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T13:21:15.207Z",
- "dataUpdatedAt": "2026-12-13T13:21:14.743Z",
+ "generatedAt": "2026-12-13T13:27:44.263Z",
+ "dataUpdatedAt": "2026-12-13T13:27:43.948Z",
  "timezone": "UTC",
  "date": "2026-12-13",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,20 +17,20 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-13",
-  "races": 54,
-  "racesWithOddsH30": 54,
+  "races": 55,
+  "racesWithOddsH30": 55,
   "firstChoice": {
-   "races": 54,
+   "races": 55,
    "modelWins": 19,
-   "modelRate": 0.3519,
+   "modelRate": 0.3455,
    "favouriteWins": 13,
-   "favouriteRate": 0.2407
+   "favouriteRate": 0.2364
   },
   "likelihood": {
-   "meanLogRatio": 0.0752,
-   "z": 2.1083
+   "meanLogRatio": 0.0787,
+   "z": 2.2363
   },
-  "podiumInTop5": 1.8889,
+  "podiumInTop5": 1.8909,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
@@ -2089,7 +2089,7 @@
    "distance": 3300,
    "quinte": false,
    "startTime": "2026-12-13T13:15:00.000Z",
-   "status": "a_venir",
+   "status": "provisoire",
    "publishedAt": "2026-12-13T06:49:33.683Z",
    "publishedBeforeStart": true,
    "passStatus": "matin",
@@ -2232,7 +2232,12 @@
      ]
     }
    ],
-   "arrival": null
+   "arrival": [
+    1,
+    5,
+    2,
+    4
+   ]
   },
   {
    "id": "R1C3",
