@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T16:47:24.066Z",
- "dataUpdatedAt": "2026-12-13T16:47:23.968Z",
+ "generatedAt": "2026-12-13T17:07:25.162Z",
+ "dataUpdatedAt": "2026-12-13T17:07:25.023Z",
  "timezone": "UTC",
  "date": "2026-12-13",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-13",
-  "races": 70,
-  "racesWithOddsH30": 70,
+  "races": 71,
+  "racesWithOddsH30": 71,
   "firstChoice": {
-   "races": 70,
+   "races": 71,
    "modelWins": 26,
-   "modelRate": 0.3714,
+   "modelRate": 0.3662,
    "favouriteWins": 20,
-   "favouriteRate": 0.2857
+   "favouriteRate": 0.2817
   },
   "likelihood": {
-   "meanLogRatio": 0.0847,
-   "z": 2.9393
+   "meanLogRatio": 0.0816,
+   "z": 2.8531
   },
-  "podiumInTop5": 1.9286,
+  "podiumInTop5": 1.9155,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 59,
+   "badges": 60,
    "winners": 12,
-   "placed": 29,
-   "expectedWinnersModel": 11,
-   "expectedWinnersOdds": 8.8,
-   "stakes": 59,
+   "placed": 30,
+   "expectedWinnersModel": 11.08,
+   "expectedWinnersOdds": 8.87,
+   "stakes": 60,
    "returned": 52.3,
-   "yield": -0.1136
+   "yield": -0.1283
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -5640,7 +5640,7 @@
    "distance": 2700,
    "quinte": false,
    "startTime": "2026-12-13T16:40:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-13T16:27:35.056Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -5860,7 +5860,13 @@
      ]
     }
    ],
-   "arrival": null
+   "arrival": [
+    13,
+    11,
+    10,
+    2,
+    5
+   ]
   },
   {
    "id": "R5C4",
@@ -6028,9 +6034,9 @@
    "name": "PRIX DE LAMBERSART",
    "distance": 2175,
    "quinte": false,
-   "startTime": "2026-12-13T17:10:00.000Z",
+   "startTime": "2026-12-13T17:13:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-13T16:47:21.910Z",
+   "publishedAt": "2026-12-13T17:07:20.856Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
    "oddsSource": "H-30",
@@ -6260,23 +6266,25 @@
    "name": "PRIX DU HARAS DE CHALAMONT",
    "distance": 1800,
    "quinte": false,
-   "startTime": "2026-12-13T17:27:00.000Z",
+   "startTime": "2026-12-13T17:29:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-13T06:50:11.535Z",
+   "publishedAt": "2026-12-13T17:07:23.025Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-13T16:57:00.000Z",
    "runners": [
     {
      "number": 1,
      "name": "LAETIBEY",
      "rank": 1,
-     "pWin": 0.4275,
-     "pPlace": 0.6762,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.3663,
+     "pPlace": 0.6079,
+     "pOdds": 0.2647,
+     "odds": 3.2,
+     "value": {
+      "ratio": 1.3838
+     },
      "reasons": [
       "+ valeur au handicap",
       "+ gains par course",
@@ -6287,10 +6295,10 @@
      "number": 2,
      "name": "HEILIGENSTEIN",
      "rank": 2,
-     "pWin": 0.1439,
-     "pPlace": 0.3194,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1574,
+     "pPlace": 0.3319,
+     "pOdds": 0.1629,
+     "odds": 5.2,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -6299,28 +6307,13 @@
      ]
     },
     {
-     "number": 4,
-     "name": "ROCKET LEAGUE",
-     "rank": 3,
-     "pWin": 0.1367,
-     "pPlace": 0.3059,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ réussite du driver ou du jockey",
-      "− classements récents",
-      "+ mâle"
-     ]
-    },
-    {
      "number": 3,
      "name": "PICCOLO ANGELO",
-     "rank": 4,
-     "pWin": 0.1308,
-     "pPlace": 0.2949,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.1562,
+     "pPlace": 0.3298,
+     "pOdds": 0.1694,
+     "odds": 5,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -6331,11 +6324,11 @@
     {
      "number": 5,
      "name": "ASAKI",
-     "rank": 5,
-     "pWin": 0.083,
-     "pPlace": 0.1997,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.1409,
+     "pPlace": 0.3028,
+     "pOdds": 0.1882,
+     "odds": 4.5,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -6344,13 +6337,28 @@
      ]
     },
     {
+     "number": 4,
+     "name": "ROCKET LEAGUE",
+     "rank": 5,
+     "pWin": 0.0915,
+     "pPlace": 0.2097,
+     "pOdds": 0.0856,
+     "odds": 9.9,
+     "value": null,
+     "reasons": [
+      "+ réussite du driver ou du jockey",
+      "− classements récents",
+      "+ mâle"
+     ]
+    },
+    {
      "number": 7,
      "name": "SOL INDIGES",
      "rank": 6,
-     "pWin": 0.0504,
-     "pPlace": 0.1288,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.06,
+     "pPlace": 0.1449,
+     "pOdds": 0.0847,
+     "odds": 10,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -6362,10 +6370,10 @@
      "number": 6,
      "name": "OTONA BLUE",
      "rank": 7,
-     "pWin": 0.0276,
-     "pPlace": 0.0751,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0278,
+     "pPlace": 0.0729,
+     "pOdds": 0.0446,
+     "odds": 19,
      "value": null,
      "reasons": [
       "− gains par course",
