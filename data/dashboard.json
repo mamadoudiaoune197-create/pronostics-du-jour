@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T15:47:33.983Z",
- "dataUpdatedAt": "2026-12-13T15:47:33.844Z",
+ "generatedAt": "2026-12-13T16:07:27.842Z",
+ "dataUpdatedAt": "2026-12-13T16:07:27.733Z",
  "timezone": "UTC",
  "date": "2026-12-13",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-13",
-  "races": 66,
-  "racesWithOddsH30": 66,
+  "races": 68,
+  "racesWithOddsH30": 68,
   "firstChoice": {
-   "races": 66,
-   "modelWins": 25,
-   "modelRate": 0.3788,
-   "favouriteWins": 19,
-   "favouriteRate": 0.2879
+   "races": 68,
+   "modelWins": 26,
+   "modelRate": 0.3824,
+   "favouriteWins": 20,
+   "favouriteRate": 0.2941
   },
   "likelihood": {
-   "meanLogRatio": 0.0834,
-   "z": 2.7759
+   "meanLogRatio": 0.0887,
+   "z": 3.0144
   },
-  "podiumInTop5": 1.9545,
+  "podiumInTop5": 1.9265,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 54,
-   "winners": 10,
-   "placed": 26,
-   "expectedWinnersModel": 10.11,
-   "expectedWinnersOdds": 8.09,
-   "stakes": 54,
-   "returned": 39.6,
-   "yield": -0.2667
+   "badges": 57,
+   "winners": 12,
+   "placed": 28,
+   "expectedWinnersModel": 10.53,
+   "expectedWinnersOdds": 8.43,
+   "stakes": 57,
+   "returned": 52.3,
+   "yield": -0.0825
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -4716,7 +4716,7 @@
    "distance": 2825,
    "quinte": false,
    "startTime": "2026-12-13T15:40:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-13T15:25:39.033Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -4923,7 +4923,13 @@
      ]
     }
    ],
-   "arrival": null
+   "arrival": [
+    8,
+    3,
+    5,
+    11,
+    13
+   ]
   },
   {
    "id": "R5C2",
@@ -4935,7 +4941,7 @@
    "distance": 2150,
    "quinte": false,
    "startTime": "2026-12-13T15:46:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-13T15:25:40.870Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -5155,7 +5161,13 @@
      ]
     }
    ],
-   "arrival": null
+   "arrival": [
+    2,
+    7,
+    8,
+    13,
+    3
+   ]
   },
   {
    "id": "R1C7",
@@ -5398,11 +5410,11 @@
    "name": "PRIX DE CHAMPAGNE-AU-MONT D'OR",
    "distance": 2150,
    "quinte": false,
-   "startTime": "2026-12-13T16:17:00.000Z",
+   "startTime": "2026-12-13T16:22:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-13T15:47:31.842Z",
+   "publishedAt": "2026-12-13T16:07:21.733Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
+   "passStatus": "nominal",
    "oddsSource": "H-30",
    "oddsAt": "2026-12-13T15:47:00.000Z",
    "runners": [
@@ -5617,80 +5629,20 @@
    "quinte": false,
    "startTime": "2026-12-13T16:35:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-13T06:50:05.531Z",
+   "publishedAt": "2026-12-13T16:07:23.733Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-13T16:05:00.000Z",
    "runners": [
-    {
-     "number": 3,
-     "name": "MOON DU VIVIER",
-     "rank": 1,
-     "pWin": 0.2667,
-     "pPlace": 0.5494,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ taux de victoire en carrière",
-      "+ réussite de l'entraîneur",
-      "+ réussite du driver ou du jockey"
-     ]
-    },
-    {
-     "number": 11,
-     "name": "MOON NORMANDY",
-     "rank": 2,
-     "pWin": 0.1133,
-     "pPlace": 0.3207,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ réussite du driver ou du jockey",
-      "+ activité du driver ou du jockey",
-      "+ déferré des quatre pieds"
-     ]
-    },
-    {
-     "number": 10,
-     "name": "MELVIANA",
-     "rank": 3,
-     "pWin": 0.1024,
-     "pPlace": 0.2992,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ taux de victoire en carrière",
-      "+ activité du driver ou du jockey"
-     ]
-    },
-    {
-     "number": 8,
-     "name": "MALVINA MADRIK",
-     "rank": 4,
-     "pWin": 0.0948,
-     "pPlace": 0.2837,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− classements récents",
-      "+ réussite de l'entraîneur",
-      "+ déferré des quatre pieds"
-     ]
-    },
     {
      "number": 14,
      "name": "MAGIQUE HAUFOR",
-     "rank": 5,
-     "pWin": 0.0849,
-     "pPlace": 0.263,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.3692,
+     "pPlace": 0.684,
+     "pOdds": 0.3838,
+     "odds": 2.2,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -5701,11 +5653,11 @@
     {
      "number": 5,
      "name": "MA AM CHENU",
-     "rank": 6,
-     "pWin": 0.0767,
-     "pPlace": 0.245,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.1557,
+     "pPlace": 0.4269,
+     "pOdds": 0.1564,
+     "odds": 5.4,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -5714,13 +5666,135 @@
      ]
     },
     {
+     "number": 6,
+     "name": "MARIE CHARLOTTE",
+     "rank": 3,
+     "pWin": 0.1034,
+     "pPlace": 0.3273,
+     "pOdds": 0.1206,
+     "odds": 7,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "+ classements récents",
+      "+ déferré des quatre pieds"
+     ]
+    },
+    {
+     "number": 11,
+     "name": "MOON NORMANDY",
+     "rank": 4,
+     "pWin": 0.0818,
+     "pPlace": 0.2794,
+     "pOdds": 0.0704,
+     "odds": 12,
+     "value": {
+      "ratio": 1.1619
+     },
+     "reasons": [
+      "+ réussite du driver ou du jockey",
+      "+ activité du driver ou du jockey",
+      "+ déferré des quatre pieds"
+     ]
+    },
+    {
+     "number": 3,
+     "name": "MOON DU VIVIER",
+     "rank": 5,
+     "pWin": 0.0634,
+     "pPlace": 0.2344,
+     "pOdds": 0.0422,
+     "odds": 20,
+     "value": null,
+     "reasons": [
+      "+ taux de victoire en carrière",
+      "+ réussite de l'entraîneur",
+      "+ réussite du driver ou du jockey"
+     ]
+    },
+    {
+     "number": 10,
+     "name": "MELVIANA",
+     "rank": 6,
+     "pWin": 0.0453,
+     "pPlace": 0.1853,
+     "pOdds": 0.0384,
+     "odds": 22,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "+ taux de victoire en carrière",
+      "+ activité du driver ou du jockey"
+     ]
+    },
+    {
+     "number": 8,
+     "name": "MALVINA MADRIK",
+     "rank": 7,
+     "pWin": 0.0444,
+     "pPlace": 0.1827,
+     "pOdds": 0.0384,
+     "odds": 22,
+     "value": null,
+     "reasons": [
+      "− classements récents",
+      "+ réussite de l'entraîneur",
+      "+ déferré des quatre pieds"
+     ]
+    },
+    {
+     "number": 2,
+     "name": "MALINE DES ARRIS",
+     "rank": 8,
+     "pWin": 0.044,
+     "pPlace": 0.1817,
+     "pOdds": 0.0469,
+     "odds": 18,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "+ activité du driver ou du jockey",
+      "− taux de victoire en carrière"
+     ]
+    },
+    {
+     "number": 13,
+     "name": "MAYA DE MAHEY",
+     "rank": 9,
+     "pWin": 0.0334,
+     "pPlace": 0.1495,
+     "pOdds": 0.0384,
+     "odds": 22,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "+ classements récents"
+     ]
+    },
+    {
+     "number": 12,
+     "name": "MAGIC GIRL",
+     "rank": 10,
+     "pWin": 0.0224,
+     "pPlace": 0.1129,
+     "pOdds": 0.0248,
+     "odds": 34,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "+ classements récents"
+     ]
+    },
+    {
      "number": 4,
      "name": "MELLYNGA",
-     "rank": 7,
-     "pWin": 0.0492,
-     "pPlace": 0.179,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.0154,
+     "pPlace": 0.0867,
+     "pOdds": 0.0148,
+     "odds": 57,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -5731,11 +5805,11 @@
     {
      "number": 1,
      "name": "MALINE DU PLESSIS",
-     "rank": 8,
-     "pWin": 0.045,
-     "pPlace": 0.1679,
-     "pOdds": null,
-     "odds": null,
+     "rank": 12,
+     "pWin": 0.0133,
+     "pPlace": 0.0783,
+     "pOdds": 0.013,
+     "odds": 65,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -5744,93 +5818,33 @@
      ]
     },
     {
-     "number": 2,
-     "name": "MALINE DES ARRIS",
-     "rank": 9,
-     "pWin": 0.0445,
-     "pPlace": 0.1667,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ activité du driver ou du jockey",
-      "− taux de victoire en carrière"
-     ]
-    },
-    {
-     "number": 6,
-     "name": "MARIE CHARLOTTE",
-     "rank": 10,
-     "pWin": 0.0402,
-     "pPlace": 0.1548,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "+ classements récents",
-      "+ déferré des quatre pieds"
-     ]
-    },
-    {
-     "number": 12,
-     "name": "MAGIC GIRL",
-     "rank": 11,
-     "pWin": 0.0325,
-     "pPlace": 0.1329,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "+ classements récents"
-     ]
-    },
-    {
-     "number": 13,
-     "name": "MAYA DE MAHEY",
-     "rank": 12,
-     "pWin": 0.0314,
-     "pPlace": 0.1299,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "+ classements récents"
-     ]
-    },
-    {
-     "number": 7,
-     "name": "MONA D'AVRIL",
-     "rank": 13,
-     "pWin": 0.0105,
-     "pPlace": 0.0593,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "− activité du driver ou du jockey",
-      "− repos depuis la dernière course"
-     ]
-    },
-    {
      "number": 9,
      "name": "MUSE DE MONTCEAU",
-     "rank": 14,
-     "pWin": 0.0079,
-     "pPlace": 0.0486,
-     "pOdds": null,
-     "odds": null,
+     "rank": 13,
+     "pWin": 0.0044,
+     "pPlace": 0.0364,
+     "pOdds": 0.0064,
+     "odds": 131,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
       "− réussite du driver ou du jockey",
       "− taux de victoire en carrière"
+     ]
+    },
+    {
+     "number": 7,
+     "name": "MONA D'AVRIL",
+     "rank": 14,
+     "pWin": 0.0041,
+     "pPlace": 0.0344,
+     "pOdds": 0.0054,
+     "odds": 155,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "− activité du driver ou du jockey",
+      "− repos depuis la dernière course"
      ]
     }
    ],
