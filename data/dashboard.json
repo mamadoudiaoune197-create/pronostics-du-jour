@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T15:27:35.307Z",
- "dataUpdatedAt": "2026-12-13T15:25:47.039Z",
+ "generatedAt": "2026-12-13T15:47:33.983Z",
+ "dataUpdatedAt": "2026-12-13T15:47:33.844Z",
  "timezone": "UTC",
  "date": "2026-12-13",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-13",
-  "races": 65,
-  "racesWithOddsH30": 65,
+  "races": 66,
+  "racesWithOddsH30": 66,
   "firstChoice": {
-   "races": 65,
-   "modelWins": 24,
-   "modelRate": 0.3692,
-   "favouriteWins": 18,
-   "favouriteRate": 0.2769
+   "races": 66,
+   "modelWins": 25,
+   "modelRate": 0.3788,
+   "favouriteWins": 19,
+   "favouriteRate": 0.2879
   },
   "likelihood": {
-   "meanLogRatio": 0.0833,
-   "z": 2.7291
+   "meanLogRatio": 0.0834,
+   "z": 2.7759
   },
-  "podiumInTop5": 1.9538,
+  "podiumInTop5": 1.9545,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 53,
+   "badges": 54,
    "winners": 10,
    "placed": 26,
-   "expectedWinnersModel": 9.96,
-   "expectedWinnersOdds": 7.98,
-   "stakes": 53,
+   "expectedWinnersModel": 10.11,
+   "expectedWinnersOdds": 8.09,
+   "stakes": 54,
    "returned": 39.6,
-   "yield": -0.2528
+   "yield": -0.2667
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -4538,7 +4538,7 @@
    "distance": 2850,
    "quinte": false,
    "startTime": "2026-12-13T15:30:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-13T15:25:37.035Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -4698,7 +4698,13 @@
      ]
     }
    ],
-   "arrival": null
+   "arrival": [
+    4,
+    7,
+    9,
+    3,
+    6
+   ]
   },
   {
    "id": "R6C9",
@@ -5160,23 +5166,25 @@
    "name": "PRIX READY CASH",
    "distance": 2100,
    "quinte": false,
-   "startTime": "2026-12-13T16:00:00.000Z",
+   "startTime": "2026-12-13T16:04:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-13T15:25:43.036Z",
+   "publishedAt": "2026-12-13T15:47:30.108Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-13T15:15:44.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-13T15:30:00.000Z",
    "runners": [
     {
      "number": 7,
      "name": "NAYA D'ERONVILLE",
      "rank": 1,
-     "pWin": 0.3376,
-     "pPlace": 0.6664,
-     "pOdds": 0.2564,
-     "odds": 3.3,
-     "value": null,
+     "pWin": 0.3534,
+     "pPlace": 0.6826,
+     "pOdds": 0.2709,
+     "odds": 3.1,
+     "value": {
+      "ratio": 1.3045
+     },
      "reasons": [
       "+ réussite du driver ou du jockey",
       "+ taux de victoire en carrière",
@@ -5187,10 +5195,10 @@
      "number": 4,
      "name": "NEO DE JOUDES",
      "rank": 2,
-     "pWin": 0.2173,
-     "pPlace": 0.5314,
-     "pOdds": 0.1968,
-     "odds": 4.3,
+     "pWin": 0.21,
+     "pPlace": 0.5237,
+     "pOdds": 0.1909,
+     "odds": 4.4,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -5202,10 +5210,10 @@
      "number": 9,
      "name": "NOBEL DU RIB",
      "rank": 3,
-     "pWin": 0.161,
-     "pPlace": 0.4451,
-     "pOdds": 0.2115,
-     "odds": 4,
+     "pWin": 0.1554,
+     "pPlace": 0.4377,
+     "pOdds": 0.2049,
+     "odds": 4.1,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -5217,9 +5225,9 @@
      "number": 2,
      "name": "NOB HILL",
      "rank": 4,
-     "pWin": 0.0578,
-     "pPlace": 0.2256,
-     "pOdds": 0.0564,
+     "pWin": 0.0571,
+     "pPlace": 0.225,
+     "pOdds": 0.056,
      "odds": 15,
      "value": null,
      "reasons": [
@@ -5232,9 +5240,9 @@
      "number": 5,
      "name": "NOCIVE DU CHOQUEL",
      "rank": 5,
-     "pWin": 0.055,
-     "pPlace": 0.2178,
-     "pOdds": 0.0651,
+     "pWin": 0.0543,
+     "pPlace": 0.2172,
+     "pOdds": 0.0646,
      "odds": 13,
      "value": null,
      "reasons": [
@@ -5247,10 +5255,10 @@
      "number": 6,
      "name": "NAT KING COLE",
      "rank": 6,
-     "pWin": 0.0292,
-     "pPlace": 0.1399,
-     "pOdds": 0.0325,
-     "odds": 26,
+     "pWin": 0.0299,
+     "pPlace": 0.1432,
+     "pOdds": 0.0336,
+     "odds": 25,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -5262,9 +5270,9 @@
      "number": 10,
      "name": "NOBEL SPEED",
      "rank": 7,
-     "pWin": 0.0289,
-     "pPlace": 0.1389,
-     "pOdds": 0.0325,
+     "pWin": 0.0285,
+     "pPlace": 0.1386,
+     "pOdds": 0.0323,
      "odds": 26,
      "value": null,
      "reasons": [
@@ -5277,9 +5285,9 @@
      "number": 8,
      "name": "NELSON EMGE",
      "rank": 8,
-     "pWin": 0.0258,
-     "pPlace": 0.1282,
-     "pOdds": 0.0292,
+     "pWin": 0.0255,
+     "pPlace": 0.128,
+     "pOdds": 0.029,
      "odds": 29,
      "value": null,
      "reasons": [
@@ -5292,10 +5300,10 @@
      "number": 12,
      "name": "NACRE DU MOUTHIEUX",
      "rank": 9,
-     "pWin": 0.0232,
-     "pPlace": 0.1189,
-     "pOdds": 0.0256,
-     "odds": 33,
+     "pWin": 0.0235,
+     "pPlace": 0.1211,
+     "pOdds": 0.0262,
+     "odds": 32,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -5307,10 +5315,10 @@
      "number": 13,
      "name": "NOT THIS TIME",
      "rank": 10,
-     "pWin": 0.0196,
-     "pPlace": 0.1056,
-     "pOdds": 0.0282,
-     "odds": 30,
+     "pWin": 0.0182,
+     "pPlace": 0.101,
+     "pOdds": 0.0262,
+     "odds": 32,
      "value": null,
      "reasons": [
       "− réussite du driver ou du jockey",
@@ -5322,10 +5330,10 @@
      "number": 3,
      "name": "ICEBERG LP",
      "rank": 11,
-     "pWin": 0.0178,
-     "pPlace": 0.0988,
-     "pOdds": 0.0249,
-     "odds": 34,
+     "pWin": 0.0181,
+     "pPlace": 0.1005,
+     "pOdds": 0.0255,
+     "odds": 33,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -5337,10 +5345,10 @@
      "number": 11,
      "name": "NYASSA DAXEL",
      "rank": 12,
-     "pWin": 0.0103,
-     "pPlace": 0.0674,
-     "pOdds": 0.0154,
-     "odds": 55,
+     "pWin": 0.01,
+     "pPlace": 0.0665,
+     "pOdds": 0.015,
+     "odds": 56,
      "value": null,
      "reasons": [
       "− mâle",
@@ -5352,10 +5360,10 @@
      "number": 14,
      "name": "ICE GIO",
      "rank": 13,
-     "pWin": 0.0089,
-     "pPlace": 0.0612,
-     "pOdds": 0.0134,
-     "odds": 63,
+     "pWin": 0.0086,
+     "pPlace": 0.0598,
+     "pOdds": 0.0129,
+     "odds": 65,
      "value": null,
      "reasons": [
       "− place à la corde",
@@ -5368,9 +5376,9 @@
      "name": "NOVECENTO",
      "rank": 14,
      "pWin": 0.0076,
-     "pPlace": 0.0546,
-     "pOdds": 0.0119,
-     "odds": 71,
+     "pPlace": 0.055,
+     "pOdds": 0.012,
+     "odds": 70,
      "value": null,
      "reasons": [
       "− réussite du driver ou du jockey",
@@ -5392,20 +5400,20 @@
    "quinte": false,
    "startTime": "2026-12-13T16:17:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-13T06:50:03.533Z",
+   "publishedAt": "2026-12-13T15:47:31.842Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-13T06:45:22.000Z",
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-13T15:47:00.000Z",
    "runners": [
     {
      "number": 8,
      "name": "VINO",
      "rank": 1,
-     "pWin": 0.3087,
-     "pPlace": 0.6612,
-     "pOdds": 0.3842,
-     "odds": 2.2,
+     "pWin": 0.1518,
+     "pPlace": 0.3986,
+     "pOdds": 0.1739,
+     "odds": 4.8,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -5414,13 +5422,90 @@
      ]
     },
     {
+     "number": 2,
+     "name": "FOLLOW YOU",
+     "rank": 2,
+     "pWin": 0.1163,
+     "pPlace": 0.3265,
+     "pOdds": 0.0959,
+     "odds": 8.7,
+     "value": {
+      "ratio": 1.2127
+     },
+     "reasons": [
+      "+ valeur au handicap",
+      "− poids porté",
+      "+ dernière course"
+     ]
+    },
+    {
+     "number": 9,
+     "name": "BERINGIA",
+     "rank": 3,
+     "pWin": 0.096,
+     "pPlace": 0.2811,
+     "pOdds": 0.1056,
+     "odds": 7.9,
+     "value": null,
+     "reasons": [
+      "− valeur au handicap",
+      "+ poids porté",
+      "+ expérience"
+     ]
+    },
+    {
+     "number": 7,
+     "name": "PROXIMA CENTAURI",
+     "rank": 4,
+     "pWin": 0.0849,
+     "pPlace": 0.2547,
+     "pOdds": 0.0759,
+     "odds": 11,
+     "value": null,
+     "reasons": [
+      "+ dernière course",
+      "− réussite du driver ou du jockey",
+      "+ hongre"
+     ]
+    },
+    {
+     "number": 3,
+     "name": "JAMAL",
+     "rank": 5,
+     "pWin": 0.0816,
+     "pPlace": 0.2467,
+     "pOdds": 0.0759,
+     "odds": 11,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "+ mâle",
+      "− poids porté"
+     ]
+    },
+    {
+     "number": 5,
+     "name": "RIDWAAN",
+     "rank": 6,
+     "pWin": 0.0779,
+     "pPlace": 0.2376,
+     "pOdds": 0.0759,
+     "odds": 11,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "− dernière course",
+      "− poids porté"
+     ]
+    },
+    {
      "number": 10,
      "name": "LISA",
-     "rank": 2,
-     "pWin": 0.1329,
-     "pPlace": 0.3904,
-     "pOdds": 0.1385,
-     "odds": 6.1,
+     "rank": 7,
+     "pWin": 0.0762,
+     "pPlace": 0.2335,
+     "pOdds": 0.0759,
+     "odds": 11,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -5431,11 +5516,11 @@
     {
      "number": 1,
      "name": "LOVELY TESS",
-     "rank": 3,
-     "pWin": 0.1092,
-     "pPlace": 0.337,
-     "pOdds": 0.096,
-     "odds": 8.8,
+     "rank": 8,
+     "pWin": 0.0736,
+     "pPlace": 0.2269,
+     "pOdds": 0.0642,
+     "odds": 13,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -5444,27 +5529,27 @@
      ]
     },
     {
-     "number": 5,
-     "name": "RIDWAAN",
-     "rank": 4,
-     "pWin": 0.0736,
-     "pPlace": 0.2467,
-     "pOdds": 0.065,
-     "odds": 13,
+     "number": 11,
+     "name": "KISS QUEEN",
+     "rank": 9,
+     "pWin": 0.0638,
+     "pPlace": 0.2015,
+     "pOdds": 0.0491,
+     "odds": 17,
      "value": null,
      "reasons": [
-      "+ valeur au handicap",
-      "− dernière course",
-      "− poids porté"
+      "− valeur au handicap",
+      "+ réussite du driver ou du jockey",
+      "+ classements récents"
      ]
     },
     {
      "number": 6,
      "name": "ESKANDANI",
-     "rank": 5,
-     "pWin": 0.0646,
-     "pPlace": 0.2217,
-     "pOdds": 0.0768,
+     "rank": 10,
+     "pWin": 0.0597,
+     "pPlace": 0.1908,
+     "pOdds": 0.0759,
      "odds": 11,
      "value": null,
      "reasons": [
@@ -5474,73 +5559,13 @@
      ]
     },
     {
-     "number": 3,
-     "name": "JAMAL",
-     "rank": 6,
-     "pWin": 0.062,
-     "pPlace": 0.2145,
-     "pOdds": 0.0497,
-     "odds": 17,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "+ mâle",
-      "− poids porté"
-     ]
-    },
-    {
-     "number": 2,
-     "name": "FOLLOW YOU",
-     "rank": 7,
-     "pWin": 0.0553,
-     "pPlace": 0.195,
-     "pOdds": 0.0352,
-     "odds": 24,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "− poids porté",
-      "+ dernière course"
-     ]
-    },
-    {
-     "number": 9,
-     "name": "BERINGIA",
-     "rank": 8,
-     "pWin": 0.0489,
-     "pPlace": 0.1761,
-     "pOdds": 0.0423,
-     "odds": 20,
-     "value": null,
-     "reasons": [
-      "− valeur au handicap",
-      "+ poids porté",
-      "+ expérience"
-     ]
-    },
-    {
-     "number": 11,
-     "name": "KISS QUEEN",
-     "rank": 9,
-     "pWin": 0.0435,
-     "pPlace": 0.1595,
-     "pOdds": 0.0282,
-     "odds": 30,
-     "value": null,
-     "reasons": [
-      "− valeur au handicap",
-      "+ réussite du driver ou du jockey",
-      "+ classements récents"
-     ]
-    },
-    {
      "number": 13,
      "name": "MIEUX QUE PAPA",
-     "rank": 10,
-     "pWin": 0.0333,
-     "pPlace": 0.1269,
-     "pOdds": 0.0282,
-     "odds": 30,
+     "rank": 11,
+     "pWin": 0.0427,
+     "pPlace": 0.1439,
+     "pOdds": 0.0417,
+     "odds": 20,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -5551,11 +5576,11 @@
     {
      "number": 12,
      "name": "CASH RULER",
-     "rank": 11,
-     "pWin": 0.0316,
-     "pPlace": 0.1214,
-     "pOdds": 0.0282,
-     "odds": 30,
+     "rank": 12,
+     "pWin": 0.0423,
+     "pPlace": 0.1425,
+     "pOdds": 0.0439,
+     "odds": 19,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -5564,28 +5589,13 @@
      ]
     },
     {
-     "number": 7,
-     "name": "PROXIMA CENTAURI",
-     "rank": 12,
-     "pWin": 0.0229,
-     "pPlace": 0.0921,
-     "pOdds": 0.0139,
-     "odds": 61,
-     "value": null,
-     "reasons": [
-      "+ dernière course",
-      "− réussite du driver ou du jockey",
-      "+ hongre"
-     ]
-    },
-    {
      "number": 4,
      "name": "KARMINA BELLA",
      "rank": 13,
-     "pWin": 0.0133,
-     "pPlace": 0.0575,
-     "pOdds": 0.0139,
-     "odds": 61,
+     "pWin": 0.0331,
+     "pPlace": 0.1157,
+     "pOdds": 0.0464,
+     "odds": 18,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
