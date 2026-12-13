@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T17:07:25.162Z",
- "dataUpdatedAt": "2026-12-13T17:07:25.023Z",
+ "generatedAt": "2026-12-13T17:27:30.639Z",
+ "dataUpdatedAt": "2026-12-13T17:27:30.504Z",
  "timezone": "UTC",
  "date": "2026-12-13",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-13",
-  "races": 71,
-  "racesWithOddsH30": 71,
+  "races": 73,
+  "racesWithOddsH30": 73,
   "firstChoice": {
-   "races": 71,
-   "modelWins": 26,
-   "modelRate": 0.3662,
-   "favouriteWins": 20,
-   "favouriteRate": 0.2817
+   "races": 73,
+   "modelWins": 27,
+   "modelRate": 0.3699,
+   "favouriteWins": 21,
+   "favouriteRate": 0.2877
   },
   "likelihood": {
-   "meanLogRatio": 0.0816,
-   "z": 2.8531
+   "meanLogRatio": 0.0873,
+   "z": 3.1026
   },
-  "podiumInTop5": 1.9155,
+  "podiumInTop5": 1.9315,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 60,
-   "winners": 12,
-   "placed": 30,
-   "expectedWinnersModel": 11.08,
-   "expectedWinnersOdds": 8.87,
-   "stakes": 60,
-   "returned": 52.3,
-   "yield": -0.1283
+   "badges": 62,
+   "winners": 14,
+   "placed": 32,
+   "expectedWinnersModel": 11.89,
+   "expectedWinnersOdds": 9.45,
+   "stakes": 62,
+   "returned": 58.1,
+   "yield": -0.0629
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -5878,7 +5878,7 @@
    "distance": 2400,
    "quinte": false,
    "startTime": "2026-12-13T16:56:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-13T16:47:19.910Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -6023,7 +6023,13 @@
      ]
     }
    ],
-   "arrival": null
+   "arrival": [
+    3,
+    2,
+    10,
+    8,
+    9
+   ]
   },
   {
    "id": "R1C9",
@@ -6035,7 +6041,7 @@
    "distance": 2175,
    "quinte": false,
    "startTime": "2026-12-13T17:13:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-13T17:07:20.856Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -6255,7 +6261,13 @@
      ]
     }
    ],
-   "arrival": null
+   "arrival": [
+    8,
+    3,
+    12,
+    13,
+    11
+   ]
   },
   {
    "id": "R5C5",
@@ -6395,35 +6407,20 @@
    "quinte": false,
    "startTime": "2026-12-13T18:02:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-13T06:50:13.540Z",
+   "publishedAt": "2026-12-13T17:27:26.819Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "latest_available",
+   "oddsAt": "2026-12-13T17:15:30.000Z",
    "runners": [
-    {
-     "number": 3,
-     "name": "MISS MOSS",
-     "rank": 1,
-     "pWin": 0.2311,
-     "pPlace": 0.597,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ gains par course",
-      "+ réussite du driver ou du jockey",
-      "+ classements récents"
-     ]
-    },
     {
      "number": 7,
      "name": "L'APPARITION",
-     "rank": 2,
-     "pWin": 0.1982,
-     "pPlace": 0.5451,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.4701,
+     "pPlace": 0.8731,
+     "pOdds": 0.5174,
+     "odds": 1.6,
      "value": null,
      "reasons": [
       "+ réussite de l'entraîneur",
@@ -6432,13 +6429,28 @@
      ]
     },
     {
+     "number": 3,
+     "name": "MISS MOSS",
+     "rank": 2,
+     "pWin": 0.1929,
+     "pPlace": 0.6267,
+     "pOdds": 0.1592,
+     "odds": 5.2,
+     "value": null,
+     "reasons": [
+      "+ gains par course",
+      "+ réussite du driver ou du jockey",
+      "+ classements récents"
+     ]
+    },
+    {
      "number": 2,
      "name": "CAPITAINE CHARLIE",
      "rank": 3,
-     "pWin": 0.168,
-     "pPlace": 0.49,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1257,
+     "pPlace": 0.483,
+     "pOdds": 0.1104,
+     "odds": 7.5,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -6450,10 +6462,10 @@
      "number": 5,
      "name": "PEARL OF LIPS",
      "rank": 4,
-     "pWin": 0.1341,
-     "pPlace": 0.419,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0653,
+     "pPlace": 0.2951,
+     "pOdds": 0.0552,
+     "odds": 15,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -6465,10 +6477,10 @@
      "number": 1,
      "name": "LIZA CHOPE",
      "rank": 5,
-     "pWin": 0.1122,
-     "pPlace": 0.3673,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.048,
+     "pPlace": 0.23,
+     "pOdds": 0.0414,
+     "odds": 20,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -6477,28 +6489,13 @@
      ]
     },
     {
-     "number": 8,
-     "name": "DISTINCTION",
-     "rank": 6,
-     "pWin": 0.0863,
-     "pPlace": 0.3,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− gains par course",
-      "− réussite de l'entraîneur",
-      "+ musique absente"
-     ]
-    },
-    {
      "number": 6,
      "name": "MALU",
-     "rank": 7,
-     "pWin": 0.0488,
-     "pPlace": 0.1883,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0454,
+     "pPlace": 0.2195,
+     "pOdds": 0.0591,
+     "odds": 14,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -6507,13 +6504,28 @@
      ]
     },
     {
+     "number": 8,
+     "name": "DISTINCTION",
+     "rank": 7,
+     "pWin": 0.0385,
+     "pPlace": 0.1914,
+     "pOdds": 0.036,
+     "odds": 23,
+     "value": null,
+     "reasons": [
+      "− gains par course",
+      "− réussite de l'entraîneur",
+      "+ musique absente"
+     ]
+    },
+    {
      "number": 4,
      "name": "MATINERA",
      "rank": 8,
-     "pWin": 0.0214,
-     "pPlace": 0.0932,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0141,
+     "pPlace": 0.0811,
+     "pOdds": 0.0212,
+     "odds": 39,
      "value": null,
      "reasons": [
       "− classements récents",
