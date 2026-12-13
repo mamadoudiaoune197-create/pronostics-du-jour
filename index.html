@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b4d2c">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Pronostics statistiques des courses françaises du jour : chance de gagner et d'être placé de chaque cheval, mis à jour automatiquement.">
+<title>Pronostics du jour</title>
+<style>
+/* Page statique autonome (D108) : aucune ressource externe, données lues dans ./data/dashboard.json, heures en UTC (Bamako). */
+:root{--bg:#ffffff;--ink:#0d2117;--mute:#5a6b61;--turf:#0b4d2c;--turf-ink:#f3f7f2;--silk:#f2b705;--line:#dfe6e1;--card:#f6f8f6;--cote:#9aa8a0;--red:#c2410c;--valeur:#0b4d2c;--ok:#15803d;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1712;--ink:#e8efe9;--mute:#9db0a4;--turf:#0b3a22;--silk:#ffcc2e;--line:#25332b;--card:#15211a;--cote:#56675d;--red:#fb923c;--valeur:#ffcc2e;--ok:#4ade80;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f1712;--ink:#e8efe9;--mute:#9db0a4;--turf:#0b3a22;--silk:#ffcc2e;--line:#25332b;--card:#15211a;--cote:#56675d;--red:#fb923c;--valeur:#ffcc2e;--ok:#4ade80;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+.cond{font-family:"Roboto Condensed","Arial Narrow",sans-serif-condensed,system-ui,sans-serif;font-stretch:condensed}
+.g{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1100px;margin:0 auto}
+header{background:var(--turf);color:var(--turf-ink);padding-top:calc(env(safe-area-inset-top,0px) + 18px);padding-bottom:16px}
+h1{font-weight:700;font-size:clamp(28px,7vw,44px);line-height:1.05;margin:0}
+.sous{margin:4px 0 0;font-size:15px;opacity:.85}
+.frais{display:inline-block;margin-top:10px;font-size:14px;font-weight:600;border-radius:999px;padding:3px 12px;background:color-mix(in srgb,var(--turf-ink) 14%,transparent)}
+.frais.alerte{background:var(--red);color:#fff}
+.score{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 14px;margin-top:14px}
+.score b{display:block;font-weight:700;font-size:26px;line-height:1.1;color:var(--silk);font-variant-numeric:tabular-nums}
+.score span{font-size:12.5px;opacity:.85;line-height:1.25;display:block}
+.detail{margin:10px 0 0;font-size:13.5px}
+.detail>summary{cursor:pointer;opacity:.9;min-height:32px;display:flex;align-items:center}
+.statut{margin:4px 0 0;opacity:.9}
+.bandeau{margin:12px 0 0;border-radius:10px;padding:10px 12px;background:var(--red);color:#fff;font-size:14px;font-weight:600}
+.onglets{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-top:8px;padding-bottom:8px}
+.onglets .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.onglets button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font:600 14px/1.15 system-ui,sans-serif;min-height:50px;padding:5px 4px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.onglets button[aria-selected=true]{background:var(--turf);color:var(--turf-ink);border-color:var(--turf)}
+.onglets .n{font-size:17px;font-weight:700;font-variant-numeric:tabular-nums}
+main{padding-top:14px;padding-bottom:110px}
+.titre-jour{font-weight:700;font-size:22px;margin:0 0 2px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 12px}
+.legende{display:flex;gap:6px 16px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin:0 0 14px}
+.legende i{display:inline-block;width:22px;height:8px;border-radius:4px;background:var(--silk);margin-right:6px;vertical-align:1px}
+.legende i.c{background:var(--cote);height:5px}
+.liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:12px}
+.course{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:12px 14px;scroll-margin-top:72px}
+.course.prochaine{border:2px solid var(--turf);background:var(--bg)}
+.course.partie{opacity:.72}
+.tete{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:start}
+.tete h3{font-weight:700;font-size:19px;line-height:1.2;margin:0;overflow-wrap:anywhere}
+.heure{font-weight:700;font-size:21px;white-space:nowrap;text-align:right;line-height:1.05;font-variant-numeric:tabular-nums}
+.heure small{display:block;font-weight:400;font-size:12px;color:var(--mute);line-height:1.3}
+.badge{display:inline-block;font-size:12px;font-weight:600;border-radius:999px;padding:1px 9px;background:var(--silk);color:#1a1400;margin:0 0 0 6px;vertical-align:2px;white-space:nowrap}
+.badge.gris{background:var(--line);color:var(--ink)}
+.badge.vert{background:var(--ok);color:#fff}
+.valeur{display:inline-block;font:600 11px/1.6 system-ui,sans-serif;border:1px solid var(--valeur);color:var(--valeur);border-radius:999px;padding:0 7px;margin-left:6px;vertical-align:1px;white-space:nowrap}
+.info{margin:4px 0 0;font-size:13.5px;color:var(--mute)}
+.arrivee{margin:6px 0 0;font-size:14px}.arrivee b{font-weight:700;letter-spacing:.02em}
+.lignes{margin-top:10px;display:grid;gap:6px}
+.l{display:grid;grid-template-columns:2.2em minmax(0,1fr) 3.9em;grid-template-areas:"dos nom pct" "dos bar pct";gap:2px 10px;align-items:center}
+.dos{grid-area:dos;font-weight:700;font-size:17px;background:var(--ink);color:var(--bg);border-radius:6px;text-align:center;line-height:30px;height:30px}
+.l.r1 .dos{background:var(--silk);color:#1a1400}
+.l.gagne .dos{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--silk)}
+.nom{grid-area:nom;font-weight:600;font-size:15px;overflow-wrap:anywhere;line-height:1.3}
+.l.gagne .nom{font-weight:700}
+.barres{grid-area:bar;display:grid;gap:3px}
+.barres i{display:block;height:8px;border-radius:5px;background:var(--silk)}
+.barres i.c{height:5px;background:var(--cote)}
+.pct{grid-area:pct;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.pct small{display:block;font-weight:400;font-size:12.5px;color:var(--mute)}
+details.plus{margin-top:8px}
+details.plus>summary{cursor:pointer;color:var(--mute);font-size:14px;min-height:32px;display:flex;align-items:center}
+.raisons{margin:6px 0 0;padding-left:1.2em;font-size:14px}.raisons li{margin:3px 0}
+.vide{border:1px dashed var(--line);border-radius:12px;padding:24px;color:var(--mute);text-align:center}
+.fab{position:fixed;z-index:6;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));font:700 15px system-ui,sans-serif;min-height:48px;padding:0 18px;border-radius:999px;border:0;background:var(--turf);color:var(--turf-ink);box-shadow:0 4px 14px rgba(0,0,0,.28);cursor:pointer}
+.fab[hidden]{display:none}
+section.bloc{margin-top:26px}
+.discipline{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:0 14px}
+.discipline>summary{font-weight:700;font-size:20px;line-height:1.2;color:var(--ink);padding:14px 0;cursor:pointer}
+.discipline>summary small{display:block;font-weight:400;font-size:13.5px;color:var(--mute)}
+.discipline h3{font-weight:700;font-size:18px;margin:18px 0 4px}
+.dq{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px;margin:10px 0}
+.dq label{display:block;font-size:14px;color:var(--mute);margin-bottom:4px}
+.dq select{width:100%;min-height:44px;font:16px system-ui,sans-serif;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);padding:0 8px}
+.dlig{display:flex;gap:10px 14px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.dbtn{font:600 15px system-ui,sans-serif;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.dbtn.principal{background:var(--turf);color:var(--turf-ink);border-color:var(--turf)}
+.lecture{font-weight:600}.lecture.rouge{color:var(--red)}
+.chiffres{display:flex;gap:10px 28px;flex-wrap:wrap;margin:6px 0}
+.chiffres b{display:block;font-weight:700;font-size:24px;line-height:1;font-variant-numeric:tabular-nums}
+.chiffres span{font-size:13px;color:var(--mute)}
+.regles{margin:6px 0 16px;padding-left:1.3em}.regles li{margin:4px 0}.regles b{font-weight:600}
+.sauvegarde{margin:16px 0;border-top:1px solid var(--line);padding-top:12px}
+.sauvegarde>summary{display:inline-flex;align-items:center;font:600 15px system-ui,sans-serif;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--turf);color:var(--ink);background:var(--bg);cursor:pointer}
+.note{font-size:13.5px;color:var(--mute);margin:8px 0}
+footer{color:var(--mute);font-size:13px;margin-top:26px}
+@media (max-width:420px){.score{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header class="g">
+  <div class="wrap">
+    <h1 class="cond">Pronostics du jour</h1>
+    <p class="sous">Toutes les courses françaises : chance de gagner et d'être placé, cheval par cheval. Heures en UTC (heure de Bamako).</p>
+    <span class="frais" id="frais" role="status">Chargement…</span>
+    <div class="score">
+      <div><b id="s-n">–</b><span>courses suivies</span></div>
+      <div><b id="s-m">–</b><span>1er choix gagnant</span></div>
+      <div><b id="s-c">–</b><span>favori de la cote (H-30)</span></div>
+      <div><b id="s-v">–</b><span>« Valeur » gagnants</span></div>
+    </div>
+    <details class="detail"><summary>Détail du suivi et du test</summary><p class="statut" id="statut"></p></details>
+    <div id="bandeau"></div>
+  </div>
+</header>
+
+<nav class="onglets g" aria-label="Filtrer les courses">
+  <div class="wrap" role="tablist">
+    <button role="tab" data-onglet="toutes" aria-selected="true">Toutes<span class="n" id="n-toutes">0</span></button>
+    <button role="tab" data-onglet="avenir" aria-selected="false">À venir<span class="n" id="n-avenir">0</span></button>
+    <button role="tab" data-onglet="terminees" aria-selected="false">Terminées<span class="n" id="n-terminees">0</span></button>
+    <button role="tab" data-onglet="valeur" aria-selected="false">Valeur<span class="n" id="n-valeur">0</span></button>
+  </div>
+</nav>
+
+<main class="g">
+  <div class="wrap">
+    <p class="titre-jour cond" id="jour">…</p>
+    <p class="meta" id="meta"></p>
+    <p class="legende"><span><i></i>pronostic (chance de gagner)</span><span><i class="c"></i>cote (chance de gagner)</span><span><span class="valeur" style="margin:0 6px 0 0">Valeur +15 %</span>au moins 8 % de chance selon le pronostic et 15 % de plus que la cote de 30 min avant la course ; ce n'est pas un conseil de pari</span></p>
+    <div class="liste" id="liste"><div class="vide">Chargement des pronostics…</div></div>
+
+    <section class="bloc" aria-label="Discipline et garde-fous">
+      <details class="discipline" id="discipline">
+        <summary>Discipline et garde-fous <small>questionnaire d'état, écarts, règles après une perte</small></summary>
+        <h3>Questionnaire d'état</h3>
+        <p class="meta">Moins d'une minute, avant la première décision du jour. Vos réponses restent sur ce téléphone, dans le stockage du navigateur : personne d'autre ne les voit et rien n'est envoyé.</p>
+        <div class="dq">
+          <div><label for="d-q1">Mon état dominant</label><select id="d-q1"><option value="">—</option><option value="aucun">Calme, sans état marqué</option><option value="euphorie">Euphorie</option><option value="pessimisme">Pessimisme</option><option value="frustration">Frustration</option><option value="deprime">Déprime</option><option value="ennui">Ennui</option><option value="excitation">Excitation</option></select></div>
+          <div><label for="d-q2">Sommeil et forme</label><select id="d-q2"><option value="">—</option><option value="en_forme">En forme</option><option value="fatigue_marquee">Fatigue marquée</option><option value="nuit_blanche">Nuit blanche</option></select></div>
+          <div><label for="d-q4">Une nouvelle personnelle me perturbe</label><select id="d-q4"><option value="">—</option><option value="non">Non</option><option value="oui">Oui</option></select></div>
+          <div><label for="d-q5">Envie de me refaire ou de faire quelque chose</label><select id="d-q5"><option value="">—</option><option value="non">Non</option><option value="oui">Oui</option></select></div>
+          <div><label for="d-q6">Doutes sur mon plan, envie de le modifier</label><select id="d-q6"><option value="">—</option><option value="non">Non</option><option value="oui">Oui</option></select></div>
+          <div><label for="d-q7">Ma limite de perte du jour est déjà atteinte</label><select id="d-q7"><option value="">—</option><option value="non">Non</option><option value="oui">Oui</option></select></div>
+        </div>
+        <div class="dlig"><button class="dbtn" id="d-q3">J'ai lu les pronostics du jour</button><span class="meta" id="d-q3-msg" style="margin:0"></span></div>
+        <div class="dlig"><button class="dbtn principal" id="d-ok">Enregistrer</button><span id="d-msg" class="lecture" role="status"></span></div>
+        <h3>Discipline</h3>
+        <div class="chiffres" id="d-ind"><p class="meta" style="margin:0">Les chiffres s'affichent après le premier questionnaire enregistré.</p></div>
+        <h3>Pari hors plan</h3>
+        <p class="meta">Si vous avez joué un pari que vous n'aviez pas décidé avant la séance, déclarez-le : il est noté comme un écart et la journée est close.</p>
+        <div class="dlig"><button class="dbtn" id="d-hors">Déclarer un pari hors plan</button><span class="meta" id="d-hors-msg" role="status" style="margin:0"></span></div>
+        <h3>Après une perte</h3>
+        <ol class="regles" id="d-regles"></ol>
+        <details class="sauvegarde" id="sauvegarde">
+          <summary>Sauvegarder / Restaurer mes données (JSON)</summary>
+          <p class="note"><b>Important :</b> ces données ne vivent que dans ce navigateur. Effacer le cache ou les données de Chrome, changer de téléphone ou réinstaller le navigateur les fait disparaître. Le fichier JSON téléchargé est votre sauvegarde portable : gardez-le dans vos fichiers et restaurez-le ici au besoin.</p>
+          <div class="dlig"><button class="dbtn principal" id="d-export">Télécharger la sauvegarde (JSON)</button><button class="dbtn" id="d-import">Restaurer depuis un fichier JSON</button><input type="file" id="d-fichier" accept="application/json,.json" hidden></div>
+          <p class="meta" id="d-sauv-msg" role="status"></p>
+        </details>
+      </details>
+    </section>
+
+    <footer>La cote reste une excellente prédiction : le pronostic est mesuré contre elle, course après course. Aucun gain n'est assuré ; jouez avec modération. Données : API turfinfo du PMU (programme, partants, cotes, arrivées), modèle figé v1. Page statique, sans compte ni traceur.</footer>
+  </div>
+</main>
+
+<button class="fab" id="fab" type="button">Aller à la prochaine course</button>
+
+<script>
+// Questionnaire d'état et règles de reprise du moteur du plan (packages/engine/src/plan-questionnaire.js), recopiés à l'identique (D106).
+const DISCIPLINE = (() => {
+// __DISCIPLINE_DEBUT__
+const QUESTIONS_ETAT = Object.freeze([
+  Object.freeze({ id: 'Q1', question: 'Quel est mon état dominant ?', valeurs: Object.freeze(['aucun', 'euphorie', 'pessimisme', 'frustration', 'deprime', 'ennui', 'excitation']), rouges: Object.freeze(['euphorie', 'pessimisme', 'frustration', 'deprime', 'ennui', 'excitation']), declaree: true }),
+  Object.freeze({ id: 'Q2', question: 'Ai-je dormi, suis-je en forme ?', valeurs: Object.freeze(['en_forme', 'fatigue_marquee', 'nuit_blanche']), rouges: Object.freeze(['fatigue_marquee', 'nuit_blanche']), declaree: true }),
+  Object.freeze({ id: 'Q3', question: 'Ai-je fait ma préparation (plan du jour lu) ?', verifiee: 'Horodatage du bouton « J\'ai lu le plan du jour ».', declaree: false }),
+  Object.freeze({ id: 'Q4', question: 'Une nouvelle personnelle me perturbe-t-elle ?', valeurs: Object.freeze([true, false]), rouges: Object.freeze([true]), declaree: true }),
+  Object.freeze({ id: 'Q5', question: 'Ai-je envie de me refaire, ou de faire quelque chose ?', valeurs: Object.freeze([true, false]), rouges: Object.freeze([true]), declaree: true }),
+  Object.freeze({ id: 'Q6', question: 'Ai-je des doutes sur mon plan, ou l\'envie de le modifier en séance ?', valeurs: Object.freeze([true, false]), rouges: Object.freeze([true]), declaree: true }),
+  Object.freeze({ id: 'Q7', question: 'Le plafond de perte du jour est-il déjà atteint ?', calculee: 'Plafond de perte du jour atteint, d\'après le journal.', declaree: false }),
+]);
+
+const LECTURES_QUESTIONNAIRE = Object.freeze(['operer', 'taille_reduite', 'abstention']);
+
+const ROUGES_TAILLE_REDUITE = new Set(['Q1', 'Q2', 'Q4']);
+const QUESTIONS_DECLAREES = QUESTIONS_ETAT.filter((q) => q.declaree);
+const objet = (x) => (x && typeof x === 'object' && !Array.isArray(x) ? x : null);
+const estNombre = (x) => typeof x === 'number' && Number.isFinite(x);
+
+/**
+ * Lecture du questionnaire (§ 11.2) → `{ lecture, codes, rouges }`.
+ * Aucun rouge : `operer`. Un seul rouge, sur Q1, Q2 ou Q4 : `taille_reduite` (code d'information `taille_reduite`).
+ * Un rouge sur Q3, Q5, Q6 ou Q7, ou plusieurs rouges : `abstention` (`etat_rouge_abstention` ; Q3 ajoute
+ * `plan_du_jour_non_lu`). Questionnaire absent ou incomplet (une question déclarée sans réponse valide) :
+ * `abstention` avec `questionnaire_absent` (R7.10). Q7 est rouge si `plafondJourAtteint` n'est pas `false`.
+ */
+function lireQuestionnaire(reponses, options) {
+  const r = objet(reponses);
+  if (r === null || QUESTIONS_DECLAREES.some((q) => !q.valeurs.includes(r[q.id]))) {
+    return { lecture: 'abstention', codes: ['questionnaire_absent'], rouges: [] };
+  }
+  const { plafondJourAtteint } = objet(options) || {};
+  const rouges = [];
+  for (const q of QUESTIONS_DECLAREES) if (q.rouges.includes(r[q.id])) rouges.push(q.id);
+  if (!(estNombre(r.Q3) && r.Q3 >= 0)) rouges.push('Q3');
+  if (plafondJourAtteint !== false) rouges.push('Q7');
+  rouges.sort();
+  if (rouges.length === 0) return { lecture: 'operer', codes: [], rouges };
+  if (rouges.length === 1 && ROUGES_TAILLE_REDUITE.has(rouges[0])) return { lecture: 'taille_reduite', codes: ['taille_reduite'], rouges };
+  const codes = ['etat_rouge_abstention'];
+  if (rouges.includes('Q3')) codes.push('plan_du_jour_non_lu');
+  return { lecture: 'abstention', codes, rouges };
+}
+
+/** Facteur de taille issu de la lecture : 1, `facteurTailleReduite` (dans ]0 ; 1]) ou 0. Jamais au-dessus de 1. */
+const ETAPES_REPRISE = Object.freeze([
+  Object.freeze({ numero: 1, cle: 's_arreter', titre: 'S\'arrêter', regle: 'Fin de la journée après une perte ; arrêt après la série de pertes fixée au plan.' }),
+  Object.freeze({ numero: 2, cle: 'prendre_du_recul', titre: 'Prendre du recul', regle: 'Pause minimale ; aucun écran de résultats pendant la pause.' }),
+  Object.freeze({ numero: 3, cle: 'diagnostiquer', titre: 'Diagnostiquer', regle: 'Faute de processus ou système inadapté, d\'après les quatre cases, dans une revue écrite par l\'utilisateur.' }),
+  Object.freeze({ numero: 4, cle: 'reprendre_petit', titre: 'Reprendre petit', regle: 'Taille de reprise pour les premiers tickets conformes.' }),
+  Object.freeze({ numero: 5, cle: 'ancrer_dans_l_execution', titre: 'Ancrer dans l\'exécution', regle: 'La revue hebdomadaire ouvre sur le respect des règles, pas sur le résultat.' }),
+  Object.freeze({ numero: 6, cle: 'ne_pas_se_refaire', titre: 'Ne pas se refaire', regle: 'Aucun paramètre de rattrapage ; aucune mise n\'augmente après une perte.' }),
+]);
+// __DISCIPLINE_FIN__
+return { QUESTIONS_ETAT, lireQuestionnaire, ETAPES_REPRISE };
+})();
+</script>
+
+<script>
+// Stockage local versionné du module « Discipline et garde-fous » (D108) : remplace l'espace privé de claude.ai.
+const STOCKAGE = (() => {
+// __STOCKAGE_DEBUT__
+const CLE_STOCKAGE = 'pronostics.discipline.v1';
+const SCHEMA_DISCIPLINE = 'pronostics.discipline';
+const VERSION_DISCIPLINE = 1;
+const LECTURES = ['operer', 'taille_reduite', 'abstention'];
+const vide = () => ({ schema: SCHEMA_DISCIPLINE, version: VERSION_DISCIPLINE, docs: {} });
+/** Erreur de schéma d'une sauvegarde (null si elle est valide). */
+function erreurDiscipline(o) {
+  if (!o || typeof o !== 'object' || Array.isArray(o)) return 'fichier illisible';
+  if (o.schema !== SCHEMA_DISCIPLINE) return 'ce fichier n\'est pas une sauvegarde de ce module';
+  if (o.version !== VERSION_DISCIPLINE) return `version ${o.version} inconnue`;
+  if (!o.docs || typeof o.docs !== 'object' || Array.isArray(o.docs)) return 'entrées absentes';
+  const entrees = Object.entries(o.docs);
+  if (entrees.length > 20000) return 'trop d\'entrées';
+  for (const [k, d] of entrees) {
+    if (!d || typeof d !== 'object' || !/^\d{4}-\d{2}-\d{2}$/.test(d.jour || '') || typeof d.le !== 'string') return `entrée ${k} invalide`;
+    if (d.type === 'discipline-etat') {
+      if (k !== `etat-${d.jour}` || !LECTURES.includes(d.lecture) || !Array.isArray(d.codes) || !Array.isArray(d.rouges) || !d.reponses || typeof d.reponses !== 'object') return `entrée ${k} invalide`;
+    } else if (d.type === 'discipline-horsplan') {
+      if (k !== `horsplan-${d.jour}`) return `entrée ${k} invalide`;
+    } else return `entrée ${k} : type inconnu`;
+  }
+  return null;
+}
+function lireStockage(stockage) {
+  try { const o = JSON.parse(stockage.getItem(CLE_STOCKAGE) || 'null'); return o && !erreurDiscipline(o) ? o : vide(); } catch (e) { return vide(); }
+}
+function ecrireStockage(stockage, o) {
+  try { stockage.setItem(CLE_STOCKAGE, JSON.stringify({ schema: SCHEMA_DISCIPLINE, version: VERSION_DISCIPLINE, docs: o.docs })); return true; } catch (e) { return false; }
+}
+// __STOCKAGE_FIN__
+return { CLE_STOCKAGE, SCHEMA_DISCIPLINE, VERSION_DISCIPLINE, vide, erreurDiscipline, lireStockage, ecrireStockage };
+})();
+</script>
+
+<script>
+(() => {
+'use strict';
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const pc = (x) => (Number.isFinite(x) ? `${Math.round(x * 100)} %` : '–');
+const virg = (x, n = 1) => (Number.isFinite(x) ? x.toFixed(n).replace('.', ',') : '–');
+const deux = (n) => String(n).padStart(2, '0');
+const hUTC = (iso) => { const d = new Date(iso); return Number.isFinite(d.getTime()) ? `${deux(d.getUTCHours())}:${deux(d.getUTCMinutes())}` : '–'; };
+const hParis = (iso) => { try { return new Date(iso).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }); } catch (e) { return ''; } };
+const jourUTC = () => new Date().toISOString().slice(0, 10);
+const DISC = { TROT_ATTELE: 'Trot attelé', TROT_MONTE: 'Trot monté', PLAT: 'Plat', OBSTACLE: 'Obstacle' };
+const PASSAGE = { matin: 'passage du matin, provisoire', anticipe: 'passage anticipé', nominal: 'passage nominal', tardif: 'passage tardif' };
+const URL_DONNEES = './data/dashboard.json';
+const RAFRAICHISSEMENT = 60000, FRAICHEUR_ALERTE = 25 * 60000, DELAI_REQUETE = 20000;
+const etat = { donnees: null, erreur: null, enCours: false, onglet: 'toutes', minuteur: null };
+
+// ---------- Chargement : toutes les 60 s, onglet visible seulement, jamais deux requêtes à la fois ----------
+async function charger() {
+  if (etat.enCours || document.visibilityState !== 'visible') return;
+  etat.enCours = true;
+  const ctrl = new AbortController();
+  const limite = setTimeout(() => ctrl.abort(), DELAI_REQUETE);
+  try {
+    const r = await fetch(`${URL_DONNEES}?t=${Date.now()}`, { cache: 'no-store', signal: ctrl.signal });
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    const d = await r.json();
+    if (d?.schemaVersion !== 1 || !Array.isArray(d.courses)) throw new Error('format inattendu');
+    etat.donnees = d; etat.erreur = null;
+  } catch (e) {
+    etat.erreur = e?.name === 'AbortError' ? 'délai dépassé' : String(e?.message || e); // les données affichées sont gardées
+  } finally {
+    clearTimeout(limite); etat.enCours = false; rendre();
+  }
+}
+function planifier() {
+  clearInterval(etat.minuteur);
+  etat.minuteur = document.visibilityState === 'visible' ? setInterval(charger, RAFRAICHISSEMENT) : null;
+}
+document.addEventListener('visibilitychange', () => { planifier(); if (document.visibilityState === 'visible') charger(); });
+setInterval(() => { if (document.visibilityState === 'visible' && etat.donnees) rendre(); }, 30000); // compteurs et fraîcheur
+
+// ---------- Affichage ----------
+const partie = (c, t) => Date.parse(c.startTime) <= t;
+const aValeur = (c) => (c.runners || []).some((p) => p.value);
+const FILTRES = { toutes: () => true, avenir: (c, t) => !partie(c, t), terminees: (c, t) => partie(c, t), valeur: aValeur };
+
+function fraicheur(d, t) {
+  const el = $('frais');
+  if (!d) { el.textContent = etat.erreur ? `Données indisponibles (${etat.erreur}) : nouvel essai dans une minute` : 'Chargement…'; el.className = `frais${etat.erreur ? ' alerte' : ''}`; return; }
+  const age = t - Date.parse(d.generatedAt);
+  const min = Math.max(0, Math.floor(age / 60000));
+  const departs = d.courses.map((c) => Date.parse(c.startTime)).filter(Number.isFinite);
+  const plage = departs.length > 0 && t >= Math.min(...departs) - 35 * 60000 && t <= Math.max(...departs) + 2 * 3600000;
+  const alerte = plage && age > FRAICHEUR_ALERTE;
+  let txt = min < 1 ? 'Mis à jour à l\'instant' : min < 90 ? `Mis à jour il y a ${min} min` : `Mis à jour il y a ${Math.floor(min / 60)} h ${deux(min % 60)}`;
+  if (alerte) txt = `⚠ ${txt} : la mise à jour automatique a du retard`;
+  if (etat.erreur) txt += ' · hors connexion, dernières données affichées';
+  el.textContent = txt;
+  el.className = `frais${alerte || etat.erreur ? ' alerte' : ''}`;
+}
+
+function rendreStats(d) {
+  const s = d?.statistics, f = s?.firstChoice, v = s?.value;
+  $('s-n').textContent = s ? String(s.races) : '–';
+  $('s-m').textContent = f && Number.isFinite(f.modelRate) ? pc(f.modelRate) : '–';
+  $('s-c').textContent = f && Number.isFinite(f.favouriteRate) ? pc(f.favouriteRate) : '–';
+  $('s-v').textContent = v?.badges ? `${v.winners} / ${v.badges}` : '–';
+  const p = [];
+  if (s?.races) {
+    const l = s.likelihood || {};
+    p.push(`Suivi depuis le ${esc(s.since)} sur ${s.races} courses prédites avant leur départ : 1er choix gagnant ${pc(f.modelRate)} contre ${pc(f.favouriteRate)} pour le favori de la cote de H-30 (${f.races} courses) ; vraisemblance du gagnant ${Number.isFinite(l.meanLogRatio) ? (l.meanLogRatio > 0 ? 'meilleure' : 'moins bonne') + ` que la cote (z = ${virg(l.z)})` : 'non mesurée'}.`);
+    if (v?.badges) p.push(`« Valeur » : ${v.badges} cas, ${v.winners} gagnant${v.winners > 1 ? 's' : ''} (attendus : ${virg(v.expectedWinnersModel)} selon le modèle, ${virg(v.expectedWinnersOdds)} selon la cote), ${v.placed} placé${v.placed > 1 ? 's' : ''} ; rendement indicatif à la cote finale ${Number.isFinite(v.yield) ? `${v.yield >= 0 ? '+' : '−'}${Math.round(Math.abs(v.yield) * 100)} %` : 'en attente des cotes finales'} (avant retenue, descriptif).`);
+  } else p.push('Le suivi commence avec les premières arrivées.');
+  const tv = s?.testVerdict;
+  if (tv) p.push(`Test hors échantillon (${esc(tv.period || '2026')}, ${Number(tv.races).toLocaleString('fr-FR')} courses) : ${esc(tv.verdict)}, z = ${virg(tv.z)}.`);
+  $('statut').textContent = p.join(' ');
+  const c = d?.collection, b = [];
+  if (c?.pmu?.state === 'suspended') b.push(`Collecte PMU suspendue depuis ${c.pmu.since ? hUTC(c.pmu.since) + ' UTC le ' + esc(c.pmu.since.slice(0, 10)) : '?'} (${esc(c.pmu.reason)}) : les pronostics ne sont plus mis à jour ; reprise ${c.pmu.resume === 'on_decision' ? 'sur décision' : 'le ' + esc(String(c.pmu.resume).slice(0, 10)) + ' à ' + hUTC(c.pmu.resume) + ' UTC'}.`);
+  if (c?.malijet?.state === 'suspended') b.push(`Collecte Malijet suspendue (${esc(c.malijet.reason)}).`);
+  $('bandeau').innerHTML = b.map((x) => `<p class="bandeau">${esc(x)}</p>`).join('');
+}
+
+function ligne(p, max, gagnant) {
+  const w = (x) => (Number.isFinite(x) ? Math.max(2, Math.round((x / max) * 100)) : 0);
+  const v = p.value && Number.isFinite(p.value.ratio) ? Math.round((p.value.ratio - 1) * 100) : null;
+  return `<div class="l${p.rank === 1 ? ' r1' : ''}${p.number === gagnant ? ' gagne' : ''}"><div class="dos">${esc(p.number)}</div>
+    <div class="nom">${esc(p.name)}${v !== null ? `<span class="valeur" title="Le pronostic lui donne ${v} % de chances de plus que la cote de H-30">Valeur +${v} %</span>` : ''}${p.number === gagnant ? ' · 1er' : ''}</div>
+    <div class="barres"><i style="width:${w(p.pWin)}%"></i>${Number.isFinite(p.pOdds) ? `<i class="c" style="width:${w(p.pOdds)}%"></i>` : ''}</div>
+    <div class="pct">${pc(p.pWin)}<small>placé ${pc(p.pPlace)}</small></div></div>`;
+}
+
+function carte(c, t, prochaine) {
+  const ps = c.runners || [];
+  const max = Math.max(...ps.map((p) => Math.max(p.pWin || 0, p.pOdds || 0)), 0.01);
+  const est = partie(c, t);
+  const arr = Array.isArray(c.arrival) ? c.arrival : [];
+  const etiquette = c.status === 'definitive' ? '<span class="badge vert">arrivée définitive</span>' : c.status === 'provisoire' ? '<span class="badge gris">arrivée provisoire</span>' : est ? '<span class="badge gris">partie</span>' : prochaine ? '<span class="badge">prochaine</span>' : '';
+  const source = c.oddsSource === 'H-30' ? 'cote de H-30' : c.oddsSource === 'latest_available' ? `dernière cote disponible${c.oddsAt ? ` (${hUTC(c.oddsAt)} UTC)` : ''}` : 'sans cote, modèle seul';
+  const pub = c.publishedAt ? `pronostic de ${hUTC(c.publishedAt)} UTC (${esc(PASSAGE[c.passStatus] || c.passStatus)}, ${source})` : '';
+  const hors = c.publishedBeforeStart ? '' : ' · établi après le départ : hors suivi';
+  const attente = est && !arr.length ? ' · arrivée en attente' : '';
+  const raisons = ps.filter((p) => (p.reasons || []).length).map((p) => `<li><b>${esc(p.number)} ${esc(p.name)}</b> : ${p.reasons.map(esc).join(' · ')}</li>`).join('');
+  const tete = `<div class="tete"><h3>R${esc(c.meeting)}C${esc(c.race)} · ${esc(c.racecourse)}${c.quinte ? '<span class="badge">Quinté+</span>' : ''}${etiquette}</h3>
+    <span class="heure">${hUTC(c.startTime)}<small>UTC · Paris ${hParis(c.startTime)}</small></span></div>
+    <p class="info">${esc(c.name || '')} · ${esc(DISC[c.discipline] || c.discipline || '')}${Number.isFinite(c.distance) ? ` · ${c.distance} m` : ''} · ${ps.length} partants${pub ? ` · ${pub}` : ''}${hors}${attente}</p>
+    ${arr.length ? `<p class="arrivee">Arrivée${c.status === 'provisoire' ? ' provisoire' : ''} : <b>${arr.map(esc).join(' – ')}</b> · pronostic : <b>${ps.slice(0, 5).map((p) => esc(p.number)).join(' – ')}</b></p>` : ''}`;
+  const reste = ps.slice(5);
+  return `<article class="course${prochaine ? ' prochaine' : ''}${est ? ' partie' : ''}" id="c-${esc(c.id)}">${tete}
+    <div class="lignes">${ps.slice(0, 5).map((p) => ligne(p, max, arr[0])).join('')}</div>
+    ${reste.length ? `<details class="plus"><summary>Les ${reste.length} autres partants</summary><div class="lignes">${reste.map((p) => ligne(p, max, arr[0])).join('')}</div></details>` : ''}
+    ${raisons ? `<details class="plus"><summary>Raisons du classement</summary><ul class="raisons">${raisons}</ul></details>` : ''}</article>`;
+}
+
+function prochaineCourse(d, t) { return (d?.courses || []).find((c) => !partie(c, t)) || null; }
+
+function rendre() {
+  const d = etat.donnees, t = Date.now();
+  fraicheur(d, t);
+  rendreStats(d);
+  if (!d) { if (etat.erreur) $('liste').innerHTML = '<div class="vide">Impossible de charger les pronostics pour l\'instant (réseau). Nouvel essai dans une minute.</div>'; majFab(null, t); return; }
+  const courses = [...d.courses].sort((a, b) => String(a.startTime).localeCompare(String(b.startTime)));
+  const jour = new Date(`${d.date}T12:00:00Z`).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
+  $('jour').textContent = `Courses du ${jour}`;
+  $('meta').textContent = d.date === jourUTC() ? `${courses.length} courses · chaque pronostic garde l'heure où il a été établi ; le suivi le compare à la cote de 30 minutes avant la course.` : `Pronostics d'un jour passé (${d.date}) : ceux du jour paraissent après le passage du matin, vers 08 h 40 UTC.`;
+  for (const [k, f] of Object.entries(FILTRES)) $(`n-${k}`).textContent = String(courses.filter((c) => f(c, t)).length);
+  const prochaine = prochaineCourse({ courses }, t);
+  const vues = courses.filter((c) => FILTRES[etat.onglet](c, t));
+  $('liste').innerHTML = vues.length ? vues.map((c) => carte(c, t, c === prochaine)).join('') : `<div class="vide">${courses.length ? 'Aucune course dans cet onglet.' : 'Aucun pronostic publié pour ce jour pour l\'instant.'}</div>`;
+  majFab(prochaine, t);
+}
+
+// ---------- Onglets et bouton flottant ----------
+function choisirOnglet(o) {
+  etat.onglet = o;
+  for (const b of document.querySelectorAll('[data-onglet]')) b.setAttribute('aria-selected', String(b.dataset.onglet === o));
+  try { sessionStorage.setItem('pronostics.onglet', o); } catch (e) { /* facultatif */ }
+  rendre();
+}
+for (const b of document.querySelectorAll('[data-onglet]')) b.addEventListener('click', () => choisirOnglet(b.dataset.onglet));
+function majFab(prochaine, t) {
+  const fab = $('fab');
+  const d = etat.donnees;
+  if (!d || !d.courses.length) { fab.hidden = true; return; }
+  fab.hidden = false;
+  fab.textContent = prochaine ? 'Aller à la prochaine course' : 'Haut de page';
+  fab.dataset.cible = prochaine ? prochaine.id : '';
+}
+$('fab').addEventListener('click', () => {
+  const id = $('fab').dataset.cible;
+  if (!id) { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+  if (!document.getElementById(`c-${id}`)) choisirOnglet('avenir');
+  document.getElementById(`c-${id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+});
+try { const o = sessionStorage.getItem('pronostics.onglet'); if (o && FILTRES[o]) choisirOnglet(o); } catch (e) { /* facultatif */ }
+
+// ---------- Discipline et garde-fous : réponses dans le stockage local de ce navigateur ----------
+let stockage = null;
+try { stockage = window.localStorage; stockage.getItem(STOCKAGE.CLE_STOCKAGE); } catch (e) { stockage = null; }
+let perso = stockage ? STOCKAGE.lireStockage(stockage) : STOCKAGE.vide();
+let q3 = null;
+const ouiNon = (v) => (v === 'oui' ? true : v === 'non' ? false : null);
+const LIBELLES_Q = { Q1: 'état dominant', Q2: 'sommeil et forme', Q3: 'pronostics du jour non lus', Q4: 'nouvelle personnelle', Q5: 'envie de se refaire', Q6: 'doutes sur le plan', Q7: 'limite de perte atteinte' };
+const TEXTES_LECTURE = { operer: 'Lecture : aucun point rouge ; vous suivez votre plan, sans rien y ajouter.', taille_reduite: 'Lecture : taille réduite pour la journée.', abstention: 'Lecture : abstention pour la journée.' };
+$('d-regles').innerHTML = DISCIPLINE.ETAPES_REPRISE.map((e) => `<li><b>${esc(e.titre)}.</b> ${esc(e.regle)}</li>`).join('');
+function lectureDuJour() {
+  const reponses = { Q1: $('d-q1').value, Q2: $('d-q2').value, Q3: q3, Q4: ouiNon($('d-q4').value), Q5: ouiNon($('d-q5').value), Q6: ouiNon($('d-q6').value) };
+  const plafond = ouiNon($('d-q7').value);
+  const r = plafond === null ? { lecture: 'abstention', codes: ['questionnaire_absent'], rouges: [] } : DISCIPLINE.lireQuestionnaire(reponses, { plafondJourAtteint: plafond });
+  return { reponses: { ...reponses, Q7: plafond }, ...r };
+}
+function afficherLecture(r) {
+  const rouges = r.rouges.length ? ` Points rouges : ${r.rouges.map((q) => LIBELLES_Q[q] || q).join(', ')}.` : '';
+  $('d-msg').textContent = r.codes.includes('questionnaire_absent') ? 'Questionnaire incomplet : abstention pour la journée.' : TEXTES_LECTURE[r.lecture] + rouges;
+  $('d-msg').className = `lecture${r.lecture === 'operer' ? '' : ' rouge'}`;
+}
+const enregistrer = () => (stockage ? STOCKAGE.ecrireStockage(stockage, perso) : false);
+$('d-q3').onclick = () => { q3 = Date.now(); $('d-q3-msg').textContent = `noté à ${hUTC(new Date(q3).toISOString())} UTC`; };
+$('d-ok').onclick = () => {
+  const r = lectureDuJour();
+  afficherLecture(r);
+  const j = jourUTC();
+  perso.docs[`etat-${j}`] = { type: 'discipline-etat', jour: j, reponses: r.reponses, lecture: r.lecture, codes: r.codes, rouges: r.rouges, le: new Date().toISOString() };
+  if (!enregistrer()) $('d-msg').textContent += ' (stockage du navigateur indisponible : non enregistré)';
+  rendreDiscipline();
+};
+$('d-hors').onclick = () => {
+  const j = jourUTC();
+  perso.docs[`horsplan-${j}`] = { type: 'discipline-horsplan', jour: j, le: new Date().toISOString() };
+  $('d-hors-msg').textContent = enregistrer() ? 'Écart noté. La journée est close.' : 'Stockage du navigateur indisponible : écart non enregistré.';
+  rendreDiscipline();
+};
+function rendreDiscipline() {
+  const docs = Object.values(perso.docs);
+  const etats = docs.filter((d) => d.type === 'discipline-etat'), hors = docs.filter((d) => d.type === 'discipline-horsplan');
+  const auj = etats.find((d) => d.jour === jourUTC());
+  if (auj && !$('d-q1').value) {
+    const r = auj.reponses || {}, on = (b) => (b === true ? 'oui' : b === false ? 'non' : '');
+    $('d-q1').value = r.Q1 || ''; $('d-q2').value = r.Q2 || ''; $('d-q4').value = on(r.Q4); $('d-q5').value = on(r.Q5); $('d-q6').value = on(r.Q6); $('d-q7').value = on(r.Q7);
+    if (Number.isFinite(r.Q3)) { q3 = r.Q3; $('d-q3-msg').textContent = `noté à ${hUTC(new Date(r.Q3).toISOString())} UTC`; }
+    afficherLecture({ lecture: auj.lecture, codes: auj.codes || [], rouges: auj.rouges || [] });
+  }
+  if (hors.some((d) => d.jour === jourUTC())) $('d-hors-msg').textContent = 'Écart noté aujourd\'hui. La journée est close.';
+  if (!etats.length && !hors.length) { $('d-ind').innerHTML = '<p class="meta" style="margin:0">Les chiffres s\'affichent après le premier questionnaire enregistré.</p>'; return; }
+  const jours = new Set([...etats, ...hors].map((d) => d.jour));
+  const sansEcart = [...jours].filter((j) => !hors.some((h) => h.jour === j)).length;
+  const abst = etats.filter((d) => d.lecture === 'abstention').length;
+  $('d-ind').innerHTML = `<div><b>${sansEcart} / ${jours.size}</b><span>jours sans écart</span></div><div><b>${etats.length}</b><span>questionnaires remplis</span></div><div><b>${hors.length}</b><span>écarts déclarés</span></div><div><b>${abst}</b><span>abstentions lues</span></div>`;
+}
+if (!stockage) $('d-q3-msg').textContent = 'Stockage du navigateur indisponible (navigation privée ?) : la lecture s\'affiche, rien n\'est enregistré.';
+rendreDiscipline();
+
+// Sauvegarde portable : fichier JSON daté ; restauration avec vérification du schéma et confirmation.
+$('d-export').onclick = () => {
+  const o = { schema: STOCKAGE.SCHEMA_DISCIPLINE, version: STOCKAGE.VERSION_DISCIPLINE, exporteLe: new Date().toISOString(), docs: perso.docs };
+  const url = URL.createObjectURL(new Blob([JSON.stringify(o, null, 1)], { type: 'application/json' }));
+  const a = document.createElement('a');
+  a.href = url; a.download = `discipline-${jourUTC()}.json`;
+  document.body.appendChild(a); a.click();
+  setTimeout(() => { URL.revokeObjectURL(url); a.remove(); }, 2000);
+  $('d-sauv-msg').textContent = `Sauvegarde de ${Object.keys(perso.docs).length} entrée(s) téléchargée : gardez le fichier.`;
+};
+$('d-import').onclick = () => $('d-fichier').click();
+$('d-fichier').onchange = async (ev) => {
+  const f = ev.target.files?.[0];
+  ev.target.value = '';
+  if (!f) return;
+  let o = null;
+  try { o = JSON.parse(await f.text()); } catch (e) { $('d-sauv-msg').textContent = 'Fichier illisible : rien n\'a été changé.'; return; }
+  const err = STOCKAGE.erreurDiscipline(o);
+  if (err) { $('d-sauv-msg').textContent = `Restauration refusée (${err}) : rien n'a été changé.`; return; }
+  const n = Object.keys(o.docs).length, m = Object.keys(perso.docs).length;
+  if (!window.confirm(`Remplacer les ${m} entrée(s) de ce téléphone par les ${n} entrée(s) du fichier ${f.name} ?`)) { $('d-sauv-msg').textContent = 'Restauration annulée.'; return; }
+  perso = { schema: STOCKAGE.SCHEMA_DISCIPLINE, version: STOCKAGE.VERSION_DISCIPLINE, docs: o.docs };
+  $('d-sauv-msg').textContent = enregistrer() ? `${n} entrée(s) restaurée(s).` : 'Stockage du navigateur indisponible : restauration impossible.';
+  for (const id of ['d-q1', 'd-q2', 'd-q4', 'd-q5', 'd-q6', 'd-q7']) $(id).value = '';
+  rendreDiscipline();
+};
+
+planifier();
+charger();
+})();
+</script>
+</body>
+</html>
