@@ -63,6 +63,7 @@ main{padding-top:14px;padding-bottom:110px}
 .l.gagne .dos{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--silk)}
 .nom{grid-area:nom;font-weight:600;font-size:15px;overflow-wrap:anywhere;line-height:1.3}
 .l.gagne .nom{font-weight:700}
+.l.np{opacity:.6}
 .barres{grid-area:bar;display:grid;gap:3px}
 .barres i{display:block;height:8px;border-radius:5px;background:var(--silk)}
 .barres i.c{height:5px;background:var(--cote)}
@@ -348,11 +349,13 @@ function rendreStats(d) {
   $('bandeau').innerHTML = b.map((x) => `<p class="bandeau">${esc(x)}</p>`).join('');
 }
 
-function ligne(p, max, gagnant) {
+function ligne(p, max, gagnants) {
   const w = (x) => (Number.isFinite(x) ? Math.max(2, Math.round((x / max) * 100)) : 0);
   const v = p.value && Number.isFinite(p.value.ratio) ? Math.round((p.value.ratio - 1) * 100) : null;
-  return `<div class="l${p.rank === 1 ? ' r1' : ''}${p.number === gagnant ? ' gagne' : ''}"><div class="dos">${esc(p.number)}</div>
-    <div class="nom">${esc(p.name)}${v !== null ? `<span class="valeur" title="Le pronostic lui donne ${v} % de chances de plus que la cote de H-30">Valeur +${v} %</span>` : ''}${p.number === gagnant ? ' · 1er' : ''}</div>
+  const gagne = gagnants.includes(p.number), np = p.nonRunner === true; // D111 : dead-heat en tête, non-partant tardif
+  const mention = gagne ? (gagnants.length > 1 ? ' · 1er ex æquo' : ' · 1er') : np ? ' · non-partant' : '';
+  return `<div class="l${p.rank === 1 ? ' r1' : ''}${gagne ? ' gagne' : ''}${np ? ' np' : ''}"><div class="dos">${esc(p.number)}</div>
+    <div class="nom">${esc(p.name)}${v !== null ? `<span class="valeur" title="Le pronostic lui donne ${v} % de chances de plus que la cote de H-30">Valeur +${v} %</span>` : ''}${mention}</div>
     <div class="barres"><i style="width:${w(p.pWin)}%"></i>${Number.isFinite(p.pOdds) ? `<i class="c" style="width:${w(p.pOdds)}%"></i>` : ''}</div>
     <div class="pct">${pc(p.pWin)}<small>placé ${pc(p.pPlace)}</small></div></div>`;
 }
@@ -362,6 +365,8 @@ function carte(c, t, prochaine) {
   const max = Math.max(...ps.map((p) => Math.max(p.pWin || 0, p.pOdds || 0)), 0.01);
   const est = partie(c, t);
   const arr = Array.isArray(c.arrival) ? c.arrival : [];
+  const gagnants = Array.isArray(c.winners) && c.winners.length ? c.winners : arr.slice(0, 1); // tableaux d'avant D111 : arr[0]
+  const np = (p) => (p.nonRunner === true ? ' (NP)' : '');
   const etiquette = c.status === 'definitive' ? '<span class="badge vert">arrivée définitive</span>' : c.status === 'provisoire' ? '<span class="badge gris">arrivée provisoire</span>' : est ? '<span class="badge gris">partie</span>' : prochaine ? '<span class="badge">prochaine</span>' : '';
   const source = c.oddsSource === 'H-30' ? 'cote de H-30' : c.oddsSource === 'latest_available' ? `dernière cote disponible${c.oddsAt ? ` (${hUTC(c.oddsAt)} UTC)` : ''}` : 'sans cote, modèle seul';
   const pub = c.publishedAt ? `pronostic de ${hUTC(c.publishedAt)} UTC (${esc(PASSAGE[c.passStatus] || c.passStatus)}, ${source})` : '';
@@ -371,11 +376,11 @@ function carte(c, t, prochaine) {
   const tete = `<div class="tete"><h3>R${esc(c.meeting)}C${esc(c.race)} · ${esc(c.racecourse)}${c.quinte ? '<span class="badge">Quinté+</span>' : ''}${etiquette}</h3>
     <span class="heure">${hUTC(c.startTime)}<small>UTC · Paris ${hParis(c.startTime)}</small></span></div>
     <p class="info">${esc(c.name || '')} · ${esc(DISC[c.discipline] || c.discipline || '')}${Number.isFinite(c.distance) ? ` · ${c.distance} m` : ''} · ${ps.length} partants${pub ? ` · ${pub}` : ''}${hors}${attente}</p>
-    ${arr.length ? `<p class="arrivee">Arrivée${c.status === 'provisoire' ? ' provisoire' : ''} : <b>${arr.map(esc).join(' – ')}</b> · pronostic : <b>${ps.slice(0, 5).map((p) => esc(p.number)).join(' – ')}</b></p>` : ''}`;
+    ${arr.length ? `<p class="arrivee">Arrivée${c.status === 'provisoire' ? ' provisoire' : ''} : <b>${arr.map(esc).join(' – ')}</b>${gagnants.length > 1 ? ` (ex æquo en tête : ${gagnants.map(esc).join(' et ')})` : ''} · pronostic : <b>${ps.slice(0, 5).map((p) => esc(p.number) + np(p)).join(' – ')}</b></p>` : ''}`;
   const reste = ps.slice(5);
   return `<article class="course${prochaine ? ' prochaine' : ''}${est ? ' partie' : ''}" id="c-${esc(c.id)}">${tete}
-    <div class="lignes">${ps.slice(0, 5).map((p) => ligne(p, max, arr[0])).join('')}</div>
-    ${reste.length ? `<details class="plus"><summary>Les ${reste.length} autres partants</summary><div class="lignes">${reste.map((p) => ligne(p, max, arr[0])).join('')}</div></details>` : ''}
+    <div class="lignes">${ps.slice(0, 5).map((p) => ligne(p, max, gagnants)).join('')}</div>
+    ${reste.length ? `<details class="plus"><summary>Les ${reste.length} autres partants</summary><div class="lignes">${reste.map((p) => ligne(p, max, gagnants)).join('')}</div></details>` : ''}
     ${raisons ? `<details class="plus"><summary>Raisons du classement</summary><ul class="raisons">${raisons}</ul></details>` : ''}</article>`;
 }
 

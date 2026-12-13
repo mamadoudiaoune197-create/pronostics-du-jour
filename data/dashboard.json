@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T20:07:18.739Z",
+ "generatedAt": "2026-12-13T20:47:20.512Z",
  "dataUpdatedAt": "2026-12-13T19:07:27.981Z",
  "timezone": "UTC",
  "date": "2026-12-13",
@@ -84,7 +84,8 @@
       "− réussite du driver ou du jockey",
       "− réussite de l'entraîneur",
       "+ activité de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -99,7 +100,8 @@
       "+ places récentes",
       "+ taux de victoire en carrière",
       "+ victoires récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -114,7 +116,8 @@
       "+ réussite de l'entraîneur",
       "− activité de l'entraîneur",
       "− victoires récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -129,7 +132,8 @@
       "+ activité du driver ou du jockey",
       "+ classements récents",
       "+ réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -144,7 +148,8 @@
       "− activité du driver ou du jockey",
       "+ réussite de l'entraîneur",
       "+ cote de ses dernières courses"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -159,7 +164,8 @@
       "− réussite de l'entraîneur",
       "− places récentes",
       "− réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -174,7 +180,8 @@
       "+ réussite de l'entraîneur",
       "+ réussite du driver ou du jockey",
       "− places récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -189,7 +196,8 @@
       "− réussite de l'entraîneur",
       "+ connaît l'hippodrome",
       "− œillères"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -198,6 +206,9 @@
     8,
     2,
     4
+   ],
+   "winners": [
+    1
    ]
   },
   {
@@ -230,7 +241,8 @@
       "+ valeur au handicap",
       "+ places récentes",
       "+ classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -245,7 +257,8 @@
       "− dernière course",
       "− places récentes",
       "+ fautes récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -260,7 +273,8 @@
       "− dernière course",
       "+ activité du driver ou du jockey",
       "+ réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -275,7 +289,8 @@
       "− valeur au handicap",
       "+ activité du driver ou du jockey",
       "+ connaît l'hippodrome"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -290,7 +305,8 @@
       "− connaît l'hippodrome",
       "+ activité du driver ou du jockey",
       "− réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -305,7 +321,8 @@
       "− gains de l'an dernier",
       "− œillères",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -320,7 +337,8 @@
       "− activité du driver ou du jockey",
       "− gains de l'an dernier",
       "− connaît l'hippodrome"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -335,7 +353,8 @@
       "− activité du driver ou du jockey",
       "− réussite du driver ou du jockey",
       "− réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": true
     }
    ],
    "arrival": [
@@ -343,6 +362,9 @@
     4,
     8,
     7
+   ],
+   "winners": [
+    5
    ]
   },
   {
@@ -375,7 +397,8 @@
       "+ valeur au handicap",
       "+ places récentes",
       "+ classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -390,7 +413,8 @@
       "+ places récentes",
       "+ dernière course",
       "+ victoires récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -405,7 +429,8 @@
       "+ réussite du driver ou du jockey",
       "+ réussite de l'entraîneur",
       "− connaît l'hippodrome"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -420,7 +445,8 @@
       "− activité du driver ou du jockey",
       "+ classements récents",
       "+ places récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -435,7 +461,8 @@
       "+ gains de l'an dernier",
       "− œillères",
       "− réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -452,7 +479,8 @@
       "+ connaît l'hippodrome",
       "+ gains de l'an dernier",
       "− places récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -467,7 +495,8 @@
       "+ connaît l'hippodrome",
       "− réussite de l'entraîneur",
       "− œillères"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 9,
@@ -482,7 +511,8 @@
       "− dernière course",
       "− valeur au handicap",
       "− classements récents"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -491,6 +521,9 @@
     7,
     4,
     9
+   ],
+   "winners": [
+    1
    ]
   },
   {
@@ -523,7 +556,8 @@
       "+ gains par course",
       "− inédit",
       "− activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -538,7 +572,8 @@
       "+ inédit",
       "− gains par course",
       "+ réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 14,
@@ -553,7 +588,8 @@
       "+ gains par course",
       "− inédit",
       "− activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 11,
@@ -568,7 +604,8 @@
       "+ gains par course",
       "− inédit",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -583,7 +620,8 @@
       "+ gains par course",
       "+ activité du driver ou du jockey",
       "− inédit"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 12,
@@ -598,7 +636,8 @@
       "+ gains par course",
       "+ mâle",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 9,
@@ -613,7 +652,8 @@
       "+ gains par course",
       "− inédit",
       "− réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -628,7 +668,8 @@
       "+ inédit",
       "− gains par course",
       "− gains de l'année"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -643,7 +684,8 @@
       "− inédit",
       "+ gains par course",
       "− activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -658,7 +700,8 @@
       "+ gains par course",
       "− activité du driver ou du jockey",
       "− inédit"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 10,
@@ -673,7 +716,8 @@
       "+ gains par course",
       "+ mâle",
       "− inédit"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -688,7 +732,8 @@
       "− gains par course",
       "− gains de l'année",
       "− inédit"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -703,7 +748,8 @@
       "− gains par course",
       "− gains de l'année",
       "− inédit"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -718,7 +764,8 @@
       "− activité du driver ou du jockey",
       "− gains par course",
       "− inédit"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -727,6 +774,9 @@
     6,
     12,
     8
+   ],
+   "winners": [
+    1
    ]
   },
   {
@@ -759,7 +809,8 @@
       "+ places récentes",
       "+ dernière course",
       "+ connaît l'hippodrome"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -774,7 +825,8 @@
       "+ dernière course",
       "+ connaît l'hippodrome",
       "+ réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -789,7 +841,8 @@
       "− dernière course",
       "+ activité de l'entraîneur",
       "− connaît l'hippodrome"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -804,7 +857,8 @@
       "+ gains de l'an dernier",
       "− dernière course",
       "+ réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -819,7 +873,8 @@
       "+ connaît l'hippodrome",
       "+ gains de l'an dernier",
       "− dernière course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -834,7 +889,8 @@
       "+ réussite de l'entraîneur",
       "− gains de l'an dernier",
       "− dernière course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -849,7 +905,8 @@
       "+ dernière course",
       "− activité du driver ou du jockey",
       "+ taux de victoire en carrière"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -864,7 +921,8 @@
       "− gains par course",
       "− places récentes",
       "− réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -873,6 +931,9 @@
     3,
     2,
     7
+   ],
+   "winners": [
+    1
    ]
   },
   {
@@ -905,7 +966,8 @@
       "+ inédit",
       "− gains par course",
       "− gains de l'année"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -920,7 +982,8 @@
       "+ inédit",
       "− gains par course",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -935,7 +998,8 @@
       "+ inédit",
       "− gains par course",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 13,
@@ -950,7 +1014,8 @@
       "+ gains par course",
       "− inédit",
       "+ classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 9,
@@ -965,7 +1030,8 @@
       "+ gains par course",
       "− inédit",
       "− réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 12,
@@ -980,7 +1046,8 @@
       "+ gains par course",
       "− inédit",
       "+ réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 11,
@@ -995,7 +1062,8 @@
       "− activité du driver ou du jockey",
       "+ gains par course",
       "− inédit"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -1010,7 +1078,8 @@
       "− inédit",
       "+ gains par course",
       "− classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -1025,7 +1094,8 @@
       "− inédit",
       "+ gains par course",
       "− réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -1040,7 +1110,8 @@
       "+ gains par course",
       "− inédit",
       "− activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -1055,7 +1126,8 @@
       "− inédit",
       "− activité du driver ou du jockey",
       "+ gains par course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 10,
@@ -1070,7 +1142,8 @@
       "− activité du driver ou du jockey",
       "− inédit",
       "+ gains par course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -1085,7 +1158,8 @@
       "− gains par course",
       "+ activité du driver ou du jockey",
       "− inédit"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -1094,6 +1168,9 @@
     11,
     7,
     4
+   ],
+   "winners": [
+    1
    ]
   },
   {
@@ -1126,7 +1203,8 @@
       "+ activité du driver ou du jockey",
       "+ réussite du driver ou du jockey",
       "+ victoires récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 11,
@@ -1141,7 +1219,8 @@
       "+ victoires récentes",
       "+ taux de victoire en carrière",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -1156,7 +1235,8 @@
       "+ activité du driver ou du jockey",
       "+ déferré partiellement",
       "+ même driver ou jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -1171,7 +1251,8 @@
       "+ déferré des quatre pieds",
       "+ réussite de l'entraîneur",
       "− déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -1186,7 +1267,8 @@
       "+ activité du driver ou du jockey",
       "+ déferré partiellement",
       "+ même driver ou jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 10,
@@ -1201,7 +1283,8 @@
       "+ déferré partiellement",
       "− classements récents",
       "− même driver ou jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -1216,7 +1299,8 @@
       "− activité du driver ou du jockey",
       "+ déferré des quatre pieds",
       "− réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -1231,7 +1315,8 @@
       "− activité du driver ou du jockey",
       "+ déferré partiellement",
       "− réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -1246,7 +1331,8 @@
       "− déferré partiellement",
       "− réussite de l'entraîneur",
       "− même driver ou jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -1261,13 +1347,17 @@
       "− activité du driver ou du jockey",
       "+ déferré des quatre pieds",
       "− déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
     7,
     5,
     1
+   ],
+   "winners": [
+    7
    ]
   },
   {
@@ -1300,7 +1390,8 @@
       "+ gains par course",
       "+ activité du driver ou du jockey",
       "+ réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 11,
@@ -1315,7 +1406,8 @@
       "+ gains par course",
       "− inédit",
       "+ réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -1330,7 +1422,8 @@
       "+ inédit",
       "− gains par course",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -1345,7 +1438,8 @@
       "+ inédit",
       "− gains par course",
       "− gains de l'année"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -1360,7 +1454,8 @@
       "+ gains par course",
       "− inédit",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 10,
@@ -1375,7 +1470,8 @@
       "+ gains par course",
       "− inédit",
       "+ gains de l'année"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -1390,7 +1486,8 @@
       "+ gains par course",
       "− activité du driver ou du jockey",
       "− inédit"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -1405,7 +1502,8 @@
       "− inédit",
       "+ gains par course",
       "+ réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 12,
@@ -1420,7 +1518,8 @@
       "+ gains par course",
       "− inédit",
       "− courses au-dessus de sa cote"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 13,
@@ -1435,7 +1534,8 @@
       "+ gains par course",
       "− activité du driver ou du jockey",
       "− inédit"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -1450,7 +1550,8 @@
       "− inédit",
       "+ gains par course",
       "− expérience"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -1465,7 +1566,8 @@
       "− gains par course",
       "− gains de l'année",
       "− inédit"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -1480,7 +1582,8 @@
       "− gains par course",
       "− activité du driver ou du jockey",
       "− gains de l'année"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -1489,6 +1592,9 @@
     3,
     8,
     11
+   ],
+   "winners": [
+    7
    ]
   },
   {
@@ -1521,7 +1627,8 @@
       "+ connaît l'hippodrome",
       "+ réussite du driver ou du jockey",
       "+ valeur au handicap"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -1536,7 +1643,8 @@
       "− réussite du driver ou du jockey",
       "+ taux de victoire en carrière",
       "+ dernière course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -1551,7 +1659,8 @@
       "− connaît l'hippodrome",
       "− activité du driver ou du jockey",
       "+ activité de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -1566,7 +1675,8 @@
       "− valeur au handicap",
       "+ connaît l'hippodrome",
       "+ réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -1581,7 +1691,8 @@
       "− valeur au handicap",
       "+ connaît l'hippodrome",
       "− hongre"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -1596,7 +1707,8 @@
       "+ valeur au handicap",
       "− connaît l'hippodrome",
       "− activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -1611,7 +1723,8 @@
       "− valeur au handicap",
       "− taux de victoire en carrière",
       "− victoires récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -1626,7 +1739,8 @@
       "− gains de l'an dernier",
       "− connaît l'hippodrome",
       "− activité de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -1635,6 +1749,9 @@
     2,
     5,
     1
+   ],
+   "winners": [
+    8
    ]
   },
   {
@@ -1667,7 +1784,8 @@
       "+ déferré des quatre pieds",
       "− activité du driver ou du jockey",
       "+ réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 12,
@@ -1682,7 +1800,8 @@
       "+ taux de victoire en carrière",
       "− déferré des quatre pieds",
       "+ déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -1697,7 +1816,8 @@
       "− gains de l'année",
       "− classements récents",
       "+ déferré des quatre pieds"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -1712,7 +1832,8 @@
       "− déferré des quatre pieds",
       "+ déferré partiellement",
       "+ réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -1727,7 +1848,8 @@
       "− déferré des quatre pieds",
       "+ taux de victoire en carrière",
       "+ déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 11,
@@ -1742,7 +1864,8 @@
       "+ déferré des quatre pieds",
       "− taux de victoire en carrière",
       "− déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -1757,7 +1880,8 @@
       "+ déferré des quatre pieds",
       "− déferré partiellement",
       "− réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -1772,7 +1896,8 @@
       "+ déferré des quatre pieds",
       "+ activité du driver ou du jockey",
       "+ réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 10,
@@ -1787,7 +1912,8 @@
       "+ déferré des quatre pieds",
       "− réussite du driver ou du jockey",
       "− déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -1802,7 +1928,8 @@
       "+ déferré des quatre pieds",
       "− taux de victoire en carrière",
       "+ mâle"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -1817,7 +1944,8 @@
       "− activité du driver ou du jockey",
       "− déferré des quatre pieds",
       "+ déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -1832,7 +1960,8 @@
       "− déferré des quatre pieds",
       "− activité du driver ou du jockey",
       "− réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -1841,6 +1970,9 @@
     10,
     8,
     3
+   ],
+   "winners": [
+    11
    ]
   },
   {
@@ -1873,7 +2005,8 @@
       "+ déferré partiellement",
       "+ mâle",
       "− déferré des quatre pieds"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 14,
@@ -1888,7 +2021,8 @@
       "+ activité du driver ou du jockey",
       "+ déferré partiellement",
       "− déferré des quatre pieds"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -1903,7 +2037,8 @@
       "+ déferré des quatre pieds",
       "+ activité du driver ou du jockey",
       "− déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -1918,7 +2053,8 @@
       "+ déferré partiellement",
       "− déferré des quatre pieds",
       "+ courses au-dessus de sa cote"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 10,
@@ -1933,7 +2069,8 @@
       "+ déferré partiellement",
       "+ activité du driver ou du jockey",
       "− déferré des quatre pieds"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 12,
@@ -1948,7 +2085,8 @@
       "+ déferré des quatre pieds",
       "+ mâle",
       "− activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 11,
@@ -1963,7 +2101,8 @@
       "+ déferré des quatre pieds",
       "+ activité du driver ou du jockey",
       "− déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 9,
@@ -1978,7 +2117,8 @@
       "+ déferré des quatre pieds",
       "− activité du driver ou du jockey",
       "− déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -1993,7 +2133,8 @@
       "+ déferré partiellement",
       "− déferré des quatre pieds",
       "+ classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -2008,7 +2149,8 @@
       "− déferré des quatre pieds",
       "+ activité du driver ou du jockey",
       "− déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -2023,7 +2165,8 @@
       "− déferré des quatre pieds",
       "− déferré partiellement",
       "+ taux de victoire en carrière"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -2038,7 +2181,8 @@
       "+ déferré des quatre pieds",
       "− déferré partiellement",
       "− taux de victoire en carrière"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 13,
@@ -2053,7 +2197,8 @@
       "− activité du driver ou du jockey",
       "− déferré des quatre pieds",
       "+ repos depuis la dernière course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -2068,7 +2213,8 @@
       "− activité du driver ou du jockey",
       "− déferré des quatre pieds",
       "− déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -2077,6 +2223,9 @@
     14,
     6,
     13
+   ],
+   "winners": [
+    9
    ]
   },
   {
@@ -2109,7 +2258,8 @@
       "+ gains par course",
       "+ taux de victoire en carrière",
       "+ victoires récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -2124,7 +2274,8 @@
       "+ réussite de l'entraîneur",
       "+ gains par course",
       "+ classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -2139,7 +2290,8 @@
       "+ activité du driver ou du jockey",
       "+ gains par course",
       "+ réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -2154,7 +2306,8 @@
       "+ places récentes",
       "− gains par course",
       "+ classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 9,
@@ -2169,7 +2322,8 @@
       "− gains par course",
       "− hongre",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -2184,7 +2338,8 @@
       "− gains par course",
       "+ classements récents",
       "− hongre"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -2199,7 +2354,8 @@
       "− classements récents",
       "+ activité de l'entraîneur",
       "− places récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -2214,7 +2370,8 @@
       "− activité du driver ou du jockey",
       "− réussite du driver ou du jockey",
       "− classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -2229,7 +2386,8 @@
       "− dernière course",
       "− gains par course",
       "− réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -2238,6 +2396,9 @@
     2,
     4,
     7
+   ],
+   "winners": [
+    1
    ]
   },
   {
@@ -2270,7 +2431,8 @@
       "+ activité du driver ou du jockey",
       "+ victoires récentes",
       "+ réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -2285,7 +2447,8 @@
       "+ déferré des quatre pieds",
       "+ activité du driver ou du jockey",
       "+ même driver ou jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 10,
@@ -2300,7 +2463,8 @@
       "+ activité du driver ou du jockey",
       "+ réussite de l'entraîneur",
       "+ déferré des quatre pieds"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -2315,7 +2479,8 @@
       "+ activité du driver ou du jockey",
       "− déferré des quatre pieds",
       "+ taux de victoire en carrière"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -2330,7 +2495,8 @@
       "+ activité du driver ou du jockey",
       "+ déferré des quatre pieds",
       "− changement de distance"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -2345,7 +2511,8 @@
       "+ activité du driver ou du jockey",
       "+ déferré partiellement",
       "− déferré des quatre pieds"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 9,
@@ -2360,7 +2527,8 @@
       "− activité du driver ou du jockey",
       "− aucune course connue",
       "− activité de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 11,
@@ -2375,7 +2543,8 @@
       "− déferré des quatre pieds",
       "+ même driver ou jockey",
       "− victoires récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 12,
@@ -2390,7 +2559,8 @@
       "+ déferré partiellement",
       "− déferré des quatre pieds",
       "− taux de victoire en carrière"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -2405,7 +2575,8 @@
       "+ déferré des quatre pieds",
       "+ activité du driver ou du jockey",
       "− réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -2420,7 +2591,8 @@
       "− activité du driver ou du jockey",
       "+ déferré partiellement",
       "− poids porté"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -2435,7 +2607,8 @@
       "− activité du driver ou du jockey",
       "− poids porté",
       "+ déferré des quatre pieds"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -2444,6 +2617,9 @@
     2,
     1,
     3
+   ],
+   "winners": [
+    7
    ]
   },
   {
@@ -2478,7 +2654,8 @@
       "+ déferré des quatre pieds",
       "+ réussite de l'entraîneur",
       "+ classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -2493,7 +2670,8 @@
       "+ déferré des quatre pieds",
       "− classements récents",
       "+ courses au-dessus de sa cote"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 10,
@@ -2508,7 +2686,8 @@
       "+ activité du driver ou du jockey",
       "− déferré des quatre pieds",
       "+ taux de victoire en carrière"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 12,
@@ -2523,7 +2702,8 @@
       "+ déferré des quatre pieds",
       "+ classements récents",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -2538,7 +2718,8 @@
       "+ réussite de l'entraîneur",
       "− déferré des quatre pieds",
       "+ classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 11,
@@ -2553,7 +2734,8 @@
       "+ déferré partiellement",
       "− déferré des quatre pieds",
       "+ courses récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 14,
@@ -2568,7 +2750,8 @@
       "+ déferré partiellement",
       "− activité du driver ou du jockey",
       "− déferré des quatre pieds"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -2583,7 +2766,8 @@
       "+ déferré des quatre pieds",
       "− déferré partiellement",
       "− gains de l'an dernier"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 9,
@@ -2598,7 +2782,8 @@
       "+ déferré partiellement",
       "− déferré des quatre pieds",
       "+ classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -2613,7 +2798,8 @@
       "+ déferré partiellement",
       "− déferré des quatre pieds",
       "− gains par course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -2628,7 +2814,8 @@
       "+ activité du driver ou du jockey",
       "− déferré des quatre pieds",
       "− classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -2643,7 +2830,8 @@
       "− déferré des quatre pieds",
       "− gains par course",
       "− déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -2658,7 +2846,8 @@
       "− classements récents",
       "− déferré des quatre pieds",
       "− activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -2673,7 +2862,8 @@
       "− activité du driver ou du jockey",
       "− déferré des quatre pieds",
       "− réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -2682,6 +2872,9 @@
     9,
     12,
     10
+   ],
+   "winners": [
+    3
    ]
   },
   {
@@ -2714,7 +2907,8 @@
       "+ activité du driver ou du jockey",
       "+ valeur au handicap",
       "+ réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -2729,7 +2923,8 @@
       "+ classements récents",
       "+ valeur au handicap",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -2746,7 +2941,8 @@
       "+ places récentes",
       "+ victoires récentes",
       "+ taux de victoire en carrière"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -2761,7 +2957,8 @@
       "− activité du driver ou du jockey",
       "+ changement de driver ou de jockey",
       "+ réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 9,
@@ -2776,7 +2973,8 @@
       "+ activité du driver ou du jockey",
       "+ réussite de l'entraîneur",
       "− valeur au handicap"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -2791,7 +2989,8 @@
       "− activité du driver ou du jockey",
       "− valeur au handicap",
       "+ réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -2806,7 +3005,8 @@
       "+ dernière course",
       "− réussite de l'entraîneur",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -2821,7 +3021,8 @@
       "− réussite de l'entraîneur",
       "+ valeur au handicap",
       "− classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -2836,7 +3037,8 @@
       "− dernière course",
       "− réussite de l'entraîneur",
       "− réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": true
     },
     {
      "number": 10,
@@ -2851,7 +3053,8 @@
       "− valeur au handicap",
       "− classements récents",
       "− réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -2860,6 +3063,9 @@
     3,
     5,
     9
+   ],
+   "winners": [
+    4
    ]
   },
   {
@@ -2892,7 +3098,8 @@
       "+ déferré des quatre pieds",
       "− déferré partiellement",
       "− gains de l'année"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 13,
@@ -2907,7 +3114,8 @@
       "+ déferré des quatre pieds",
       "− activité du driver ou du jockey",
       "− déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -2924,7 +3132,8 @@
       "− déferré des quatre pieds",
       "+ déferré partiellement",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 12,
@@ -2939,7 +3148,8 @@
       "− déferré des quatre pieds",
       "+ déferré partiellement",
       "+ âge"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 10,
@@ -2954,7 +3164,8 @@
       "+ activité du driver ou du jockey",
       "− âge",
       "− déferré des quatre pieds"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -2969,7 +3180,8 @@
       "+ déferré des quatre pieds",
       "+ activité du driver ou du jockey",
       "− déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 11,
@@ -2984,7 +3196,8 @@
       "− déferré des quatre pieds",
       "− déferré partiellement",
       "+ gains par course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 9,
@@ -2999,7 +3212,8 @@
       "− déferré des quatre pieds",
       "+ déferré partiellement",
       "− activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -3014,7 +3228,8 @@
       "− déferré des quatre pieds",
       "+ déferré partiellement",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -3029,7 +3244,8 @@
       "+ déferré des quatre pieds",
       "− âge",
       "− activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -3044,7 +3260,8 @@
       "+ déferré des quatre pieds",
       "− déferré partiellement",
       "+ âge"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -3059,7 +3276,8 @@
       "− activité du driver ou du jockey",
       "− déferré des quatre pieds",
       "+ déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -3074,7 +3292,8 @@
       "− activité du driver ou du jockey",
       "− déferré des quatre pieds",
       "− déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -3083,6 +3302,9 @@
     13,
     6,
     9
+   ],
+   "winners": [
+    1
    ]
   },
   {
@@ -3117,7 +3339,8 @@
       "+ taux de victoire en carrière",
       "+ réussite du driver ou du jockey",
       "+ réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 14,
@@ -3132,7 +3355,8 @@
       "+ taux de victoire en carrière",
       "+ déferré des quatre pieds",
       "+ réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 10,
@@ -3147,7 +3371,8 @@
       "+ âge",
       "− déferré des quatre pieds",
       "+ déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -3162,7 +3387,8 @@
       "− déferré des quatre pieds",
       "+ activité du driver ou du jockey",
       "+ âge"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -3177,7 +3403,8 @@
       "− activité du driver ou du jockey",
       "+ déferré des quatre pieds",
       "+ classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 15,
@@ -3192,7 +3419,8 @@
       "− déferré des quatre pieds",
       "+ âge",
       "+ déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -3207,7 +3435,8 @@
       "+ déferré des quatre pieds",
       "+ activité du driver ou du jockey",
       "+ âge"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 9,
@@ -3222,7 +3451,8 @@
       "+ déferré des quatre pieds",
       "− taux de victoire en carrière",
       "− déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -3237,7 +3467,8 @@
       "− âge",
       "+ déferré des quatre pieds",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 13,
@@ -3252,7 +3483,8 @@
       "− déferré des quatre pieds",
       "− taux de victoire en carrière",
       "+ déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 12,
@@ -3267,7 +3499,8 @@
       "− déferré des quatre pieds",
       "+ déferré partiellement",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 17,
@@ -3282,7 +3515,8 @@
       "− âge",
       "+ déferré des quatre pieds",
       "− activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 11,
@@ -3297,7 +3531,8 @@
       "+ déferré des quatre pieds",
       "+ activité du driver ou du jockey",
       "+ âge"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 16,
@@ -3312,7 +3547,8 @@
       "− âge",
       "− déferré des quatre pieds",
       "− classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -3327,7 +3563,8 @@
       "+ déferré des quatre pieds",
       "− mâle",
       "− déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -3342,7 +3579,8 @@
       "− âge",
       "+ déferré des quatre pieds",
       "− mâle"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -3357,7 +3595,8 @@
       "− déferré des quatre pieds",
       "− activité du driver ou du jockey",
       "+ âge"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -3372,7 +3611,8 @@
       "− déferré des quatre pieds",
       "− réussite du driver ou du jockey",
       "+ déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -3381,6 +3621,9 @@
     3,
     7,
     2
+   ],
+   "winners": [
+    18
    ]
   },
   {
@@ -3413,7 +3656,8 @@
       "− victoires récentes",
       "+ activité du driver ou du jockey",
       "+ victoires récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 9,
@@ -3428,7 +3672,8 @@
       "+ classements récents",
       "− gains de l'an dernier",
       "− connaît l'hippodrome"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -3443,7 +3688,8 @@
       "+ réussite du driver ou du jockey",
       "+ activité du driver ou du jockey",
       "− gains de l'an dernier"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 12,
@@ -3458,7 +3704,8 @@
       "− gains de l'an dernier",
       "− connaît l'hippodrome",
       "− réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 10,
@@ -3473,7 +3720,8 @@
       "+ places récentes",
       "− connaît l'hippodrome",
       "+ gains de l'an dernier"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -3488,7 +3736,8 @@
       "+ changement de driver ou de jockey",
       "− activité du driver ou du jockey",
       "− œillères"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 11,
@@ -3503,7 +3752,8 @@
       "− connaît l'hippodrome",
       "− taux de victoire en carrière",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -3518,7 +3768,8 @@
       "+ connaît l'hippodrome",
       "− réussite du driver ou du jockey",
       "− œillères"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -3533,7 +3784,8 @@
       "+ connaît l'hippodrome",
       "+ gains de l'an dernier",
       "− taux de victoire en carrière"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -3548,7 +3800,8 @@
       "− places récentes",
       "− activité du driver ou du jockey",
       "+ gains de l'an dernier"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -3563,7 +3816,8 @@
       "− activité du driver ou du jockey",
       "− gains de l'an dernier",
       "− connaît l'hippodrome"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -3572,6 +3826,9 @@
     12,
     10,
     5
+   ],
+   "winners": [
+    1
    ]
   },
   {
@@ -3604,7 +3861,8 @@
       "+ déferré partiellement",
       "− déferré des quatre pieds",
       "+ réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 10,
@@ -3621,7 +3879,8 @@
       "+ déferré des quatre pieds",
       "+ classements récents",
       "− déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -3636,7 +3895,8 @@
       "+ activité du driver ou du jockey",
       "− déferré des quatre pieds",
       "+ réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 14,
@@ -3651,7 +3911,8 @@
       "+ déferré des quatre pieds",
       "− gains de l'an dernier",
       "+ vitesse inconnue"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -3666,7 +3927,8 @@
       "+ activité du driver ou du jockey",
       "+ déferré partiellement",
       "− déferré des quatre pieds"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 13,
@@ -3681,7 +3943,8 @@
       "+ mâle",
       "− déferré des quatre pieds",
       "− réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 9,
@@ -3696,7 +3959,8 @@
       "− activité du driver ou du jockey",
       "+ déferré partiellement",
       "− déferré des quatre pieds"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 11,
@@ -3711,7 +3975,8 @@
       "+ déferré des quatre pieds",
       "− classements récents",
       "− déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -3726,7 +3991,8 @@
       "+ déferré des quatre pieds",
       "− activité du driver ou du jockey",
       "− repos depuis la dernière course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -3741,7 +4007,8 @@
       "+ activité du driver ou du jockey",
       "+ déferré des quatre pieds",
       "− déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -3756,7 +4023,8 @@
       "+ déferré des quatre pieds",
       "− activité du driver ou du jockey",
       "− classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 12,
@@ -3771,7 +4039,8 @@
       "− déferré des quatre pieds",
       "− activité du driver ou du jockey",
       "− déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -3786,7 +4055,8 @@
       "− déferré des quatre pieds",
       "+ classements récents",
       "− courses au-dessus de sa cote"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -3801,7 +4071,8 @@
       "− activité du driver ou du jockey",
       "+ déferré partiellement",
       "− déferré des quatre pieds"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -3810,6 +4081,9 @@
     1,
     14,
     3
+   ],
+   "winners": [
+    7
    ]
   },
   {
@@ -3842,7 +4116,8 @@
       "− déferré des quatre pieds",
       "+ déferré partiellement",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 16,
@@ -3857,7 +4132,8 @@
       "+ activité du driver ou du jockey",
       "+ taux de victoire en carrière",
       "+ déferré des quatre pieds"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 13,
@@ -3872,7 +4148,8 @@
       "− déferré des quatre pieds",
       "+ déferré partiellement",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -3887,7 +4164,8 @@
       "− réussite du driver ou du jockey",
       "− activité du driver ou du jockey",
       "+ déferré des quatre pieds"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -3902,7 +4180,8 @@
       "+ courses au-dessus de sa cote",
       "+ activité du driver ou du jockey",
       "− classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -3917,7 +4196,8 @@
       "+ réussite du driver ou du jockey",
       "+ activité du driver ou du jockey",
       "+ réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 14,
@@ -3932,7 +4212,8 @@
       "+ activité du driver ou du jockey",
       "− réussite du driver ou du jockey",
       "+ déferré des quatre pieds"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -3947,7 +4228,8 @@
       "− réussite du driver ou du jockey",
       "+ déferré des quatre pieds",
       "− taux de victoire en carrière"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 11,
@@ -3962,7 +4244,8 @@
       "− activité du driver ou du jockey",
       "+ réussite de l'entraîneur",
       "+ taux de victoire en carrière"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 15,
@@ -3977,7 +4260,8 @@
       "− réussite du driver ou du jockey",
       "+ déferré des quatre pieds",
       "− recul au départ"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 10,
@@ -3992,7 +4276,8 @@
       "− réussite du driver ou du jockey",
       "− taux de victoire en carrière",
       "− activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 9,
@@ -4007,7 +4292,8 @@
       "+ réussite du driver ou du jockey",
       "+ activité du driver ou du jockey",
       "− classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -4022,7 +4308,8 @@
       "+ activité du driver ou du jockey",
       "− réussite de l'entraîneur",
       "+ déferré des quatre pieds"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -4037,7 +4324,8 @@
       "+ activité du driver ou du jockey",
       "+ déferré des quatre pieds",
       "− réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -4052,7 +4340,8 @@
       "− activité du driver ou du jockey",
       "− réussite du driver ou du jockey",
       "+ déferré des quatre pieds"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -4067,7 +4356,8 @@
       "− activité du driver ou du jockey",
       "− déferré des quatre pieds",
       "− gains de l'année"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -4076,6 +4366,9 @@
     10,
     5,
     3
+   ],
+   "winners": [
+    12
    ]
   },
   {
@@ -4110,7 +4403,8 @@
       "+ déferré des quatre pieds",
       "+ réussite du driver ou du jockey",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 13,
@@ -4125,7 +4419,8 @@
       "− âge",
       "+ déferré partiellement",
       "− déferré des quatre pieds"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -4140,7 +4435,8 @@
       "+ déferré des quatre pieds",
       "+ âge",
       "− déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -4155,7 +4451,8 @@
       "+ âge",
       "− déferré des quatre pieds",
       "− classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -4170,7 +4467,8 @@
       "− activité du driver ou du jockey",
       "+ âge",
       "− déferré des quatre pieds"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 16,
@@ -4185,7 +4483,8 @@
       "+ activité du driver ou du jockey",
       "− déferré des quatre pieds",
       "+ classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -4200,7 +4499,8 @@
       "+ déferré partiellement",
       "+ âge",
       "− repos depuis la dernière course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 11,
@@ -4215,7 +4515,8 @@
       "− âge",
       "+ déferré partiellement",
       "− déferré des quatre pieds"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 10,
@@ -4230,7 +4531,8 @@
       "− âge",
       "+ déferré partiellement",
       "+ réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 9,
@@ -4245,7 +4547,8 @@
       "+ déferré des quatre pieds",
       "− déferré partiellement",
       "+ repos depuis la dernière course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -4260,7 +4563,8 @@
       "− déferré des quatre pieds",
       "− déferré partiellement",
       "− courses au-dessus de sa cote"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -4275,7 +4579,8 @@
       "+ déferré des quatre pieds",
       "− activité du driver ou du jockey",
       "− gains de l'an dernier"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -4290,7 +4595,8 @@
       "+ déferré des quatre pieds",
       "− activité du driver ou du jockey",
       "− repos depuis la dernière course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -4305,7 +4611,8 @@
       "+ déferré partiellement",
       "− classements récents",
       "+ âge"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 14,
@@ -4320,7 +4627,8 @@
       "− déferré des quatre pieds",
       "− déferré partiellement",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -4329,6 +4637,9 @@
     6,
     16,
     11
+   ],
+   "winners": [
+    12
    ]
   },
   {
@@ -4361,7 +4672,8 @@
       "+ valeur au handicap",
       "− poids porté",
       "+ victoires récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -4378,7 +4690,8 @@
       "+ réussite du driver ou du jockey",
       "+ classements récents",
       "+ valeur au handicap"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -4393,7 +4706,8 @@
       "− hongre",
       "− classements récents",
       "+ réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 9,
@@ -4410,7 +4724,8 @@
       "− valeur au handicap",
       "+ poids porté",
       "+ classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 10,
@@ -4427,7 +4742,8 @@
       "− valeur au handicap",
       "− classements récents",
       "+ dernière course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -4442,7 +4758,8 @@
       "− classements récents",
       "+ victoires récentes",
       "− réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 11,
@@ -4457,7 +4774,8 @@
       "− valeur au handicap",
       "+ poids porté",
       "+ places récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -4472,7 +4790,8 @@
       "+ valeur au handicap",
       "− poids porté",
       "+ dernière course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -4487,7 +4806,8 @@
       "− dernière course",
       "− valeur au handicap",
       "+ victoires récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -4502,7 +4822,8 @@
       "+ valeur au handicap",
       "− poids porté",
       "− hongre"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -4517,7 +4838,8 @@
       "− dernière course",
       "+ expérience",
       "− valeur au handicap"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -4526,6 +4848,9 @@
     5,
     3,
     7
+   ],
+   "winners": [
+    4
    ]
   },
   {
@@ -4558,7 +4883,8 @@
       "+ activité du driver ou du jockey",
       "+ réussite du driver ou du jockey",
       "+ taux de victoire en carrière"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -4575,7 +4901,8 @@
       "− déferré des quatre pieds",
       "+ déferré partiellement",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -4590,7 +4917,8 @@
       "+ classements récents",
       "− réussite de l'entraîneur",
       "+ réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -4605,7 +4933,8 @@
       "− activité du driver ou du jockey",
       "+ taux de victoire en carrière",
       "+ classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -4620,7 +4949,8 @@
       "+ mâle",
       "− taux de victoire en carrière",
       "− gains de l'année"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 10,
@@ -4635,7 +4965,8 @@
       "− âge",
       "− activité du driver ou du jockey",
       "− taux de victoire en carrière"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 9,
@@ -4650,7 +4981,8 @@
       "− activité du driver ou du jockey",
       "+ mâle",
       "− classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -4665,7 +4997,8 @@
       "− activité du driver ou du jockey",
       "+ mâle",
       "+ taux de victoire en carrière"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -4680,7 +5013,8 @@
       "+ activité du driver ou du jockey",
       "− réussite du driver ou du jockey",
       "− mâle"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -4695,7 +5029,8 @@
       "− réussite du driver ou du jockey",
       "− taux de victoire en carrière",
       "− réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -4704,6 +5039,9 @@
     9,
     3,
     6
+   ],
+   "winners": [
+    4
    ]
   },
   {
@@ -4736,7 +5074,8 @@
       "+ activité du driver ou du jockey",
       "+ déferré des quatre pieds",
       "− réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 10,
@@ -4751,7 +5090,8 @@
       "− déferré des quatre pieds",
       "+ activité du driver ou du jockey",
       "− taux de victoire en carrière"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -4768,7 +5108,8 @@
       "+ activité du driver ou du jockey",
       "+ déferré des quatre pieds",
       "+ courses au-dessus de sa cote"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -4785,7 +5126,8 @@
       "+ déferré des quatre pieds",
       "+ victoires récentes",
       "+ classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -4800,7 +5142,8 @@
       "+ activité du driver ou du jockey",
       "+ déferré des quatre pieds",
       "− taux de victoire en carrière"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 13,
@@ -4815,7 +5158,8 @@
       "+ déferré des quatre pieds",
       "+ réussite du driver ou du jockey",
       "− activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -4830,7 +5174,8 @@
       "− déferré des quatre pieds",
       "+ même driver ou jockey",
       "− réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -4845,7 +5190,8 @@
       "+ déferré des quatre pieds",
       "+ repos depuis la dernière course",
       "− déferré partiellement"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 9,
@@ -4860,7 +5206,8 @@
       "− activité du driver ou du jockey",
       "+ déferré des quatre pieds",
       "+ réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -4875,7 +5222,8 @@
       "− déferré des quatre pieds",
       "+ déferré partiellement",
       "− activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -4890,7 +5238,8 @@
       "− déferré des quatre pieds",
       "+ déferré partiellement",
       "− gains par course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -4905,7 +5254,8 @@
       "+ déferré des quatre pieds",
       "+ taux de victoire en carrière",
       "− activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 12,
@@ -4920,7 +5270,8 @@
       "− déferré des quatre pieds",
       "− activité du driver ou du jockey",
       "+ classements récents"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -4929,6 +5280,9 @@
     5,
     11,
     13
+   ],
+   "winners": [
+    8
    ]
   },
   {
@@ -4963,7 +5317,8 @@
       "+ réussite du driver ou du jockey",
       "+ dernière course",
       "+ valeur au handicap"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 12,
@@ -4978,7 +5333,8 @@
       "+ dernière course",
       "− valeur au handicap",
       "+ poids porté"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 13,
@@ -4993,7 +5349,8 @@
       "− valeur au handicap",
       "+ poids porté",
       "− hongre"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -5008,7 +5365,8 @@
       "+ valeur au handicap",
       "− classements récents",
       "+ expérience"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 11,
@@ -5023,7 +5381,8 @@
       "− valeur au handicap",
       "+ poids porté",
       "− places récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -5038,7 +5397,8 @@
       "− activité de l'entraîneur",
       "+ hongre",
       "+ dernière course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -5053,7 +5413,8 @@
       "+ réussite du driver ou du jockey",
       "+ valeur au handicap",
       "− poids porté"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -5068,7 +5429,8 @@
       "+ réussite de l'entraîneur",
       "− activité du driver ou du jockey",
       "− victoires récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 14,
@@ -5083,7 +5445,8 @@
       "+ mâle",
       "− valeur au handicap",
       "+ poids porté"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 9,
@@ -5098,7 +5461,8 @@
       "− hongre",
       "− victoires récentes",
       "+ connaît l'hippodrome"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 10,
@@ -5113,7 +5477,8 @@
       "− victoires récentes",
       "− expérience",
       "− dernière course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -5128,7 +5493,8 @@
       "+ expérience",
       "− repos depuis la dernière course",
       "+ valeur au handicap"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -5143,7 +5509,8 @@
       "− réussite du driver ou du jockey",
       "+ valeur au handicap",
       "− dernière course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -5158,7 +5525,8 @@
       "− dernière course",
       "− classements récents",
       "− réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -5167,6 +5535,9 @@
     8,
     13,
     3
+   ],
+   "winners": [
+    2
    ]
   },
   {
@@ -5201,7 +5572,8 @@
       "+ réussite du driver ou du jockey",
       "+ taux de victoire en carrière",
       "+ réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -5216,7 +5588,8 @@
       "+ réussite du driver ou du jockey",
       "+ activité du driver ou du jockey",
       "+ taux de victoire en carrière"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 9,
@@ -5231,7 +5604,8 @@
       "− activité du driver ou du jockey",
       "+ classements récents",
       "− gains de l'an dernier"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -5246,7 +5620,8 @@
       "+ place à la corde",
       "+ activité du driver ou du jockey",
       "+ réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -5261,7 +5636,8 @@
       "− mâle",
       "− réussite du driver ou du jockey",
       "− réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -5276,7 +5652,8 @@
       "+ activité du driver ou du jockey",
       "+ mâle",
       "+ gains de l'an dernier"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 10,
@@ -5291,7 +5668,8 @@
       "− gains de l'an dernier",
       "+ taux de victoire en carrière",
       "+ mâle"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -5306,7 +5684,8 @@
       "− taux de victoire en carrière",
       "+ activité du driver ou du jockey",
       "+ réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 12,
@@ -5321,7 +5700,8 @@
       "+ réussite du driver ou du jockey",
       "+ réussite de l'entraîneur",
       "− mâle"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 13,
@@ -5336,7 +5716,8 @@
       "− réussite du driver ou du jockey",
       "− place à la corde",
       "− gains par course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -5351,7 +5732,8 @@
       "− activité du driver ou du jockey",
       "+ gains par course",
       "− courses récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 11,
@@ -5366,7 +5748,8 @@
       "− mâle",
       "− réussite de l'entraîneur",
       "− taux de victoire en carrière"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 14,
@@ -5381,7 +5764,8 @@
       "− place à la corde",
       "− gains par course",
       "− taux de victoire en carrière"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -5396,7 +5780,8 @@
       "− réussite du driver ou du jockey",
       "− taux de victoire en carrière",
       "− réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -5405,6 +5790,9 @@
     7,
     9,
     4
+   ],
+   "winners": [
+    5
    ]
   },
   {
@@ -5437,7 +5825,8 @@
       "+ classements récents",
       "− valeur au handicap",
       "+ cote de ses dernières courses"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -5454,7 +5843,8 @@
       "+ valeur au handicap",
       "− poids porté",
       "+ dernière course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 9,
@@ -5469,7 +5859,8 @@
       "− valeur au handicap",
       "+ poids porté",
       "+ expérience"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -5484,7 +5875,8 @@
       "+ dernière course",
       "− réussite du driver ou du jockey",
       "+ hongre"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -5499,7 +5891,8 @@
       "+ valeur au handicap",
       "+ mâle",
       "− poids porté"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -5514,7 +5907,8 @@
       "+ valeur au handicap",
       "− dernière course",
       "− poids porté"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 10,
@@ -5529,7 +5923,8 @@
       "− valeur au handicap",
       "+ poids porté",
       "+ dernière course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -5544,7 +5939,8 @@
       "+ valeur au handicap",
       "− poids porté",
       "+ dernière course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 11,
@@ -5559,7 +5955,8 @@
       "− valeur au handicap",
       "+ réussite du driver ou du jockey",
       "+ classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -5574,7 +5971,8 @@
       "− classements récents",
       "+ valeur au handicap",
       "− dernière course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 13,
@@ -5589,7 +5987,8 @@
       "− valeur au handicap",
       "+ poids porté",
       "− classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 12,
@@ -5604,7 +6003,8 @@
       "− valeur au handicap",
       "+ poids porté",
       "− dernière course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -5619,7 +6019,8 @@
       "+ valeur au handicap",
       "− poids porté",
       "− classements récents"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -5628,6 +6029,9 @@
     10,
     6,
     1
+   ],
+   "winners": [
+    3
    ]
   },
   {
@@ -5660,7 +6064,8 @@
       "+ déferré des quatre pieds",
       "+ taux de victoire en carrière",
       "+ réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -5675,7 +6080,8 @@
       "+ réussite du driver ou du jockey",
       "+ déferré des quatre pieds",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -5690,7 +6096,8 @@
       "− activité du driver ou du jockey",
       "+ classements récents",
       "+ déferré des quatre pieds"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 11,
@@ -5707,7 +6114,8 @@
       "+ réussite du driver ou du jockey",
       "+ activité du driver ou du jockey",
       "+ déferré des quatre pieds"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -5722,7 +6130,8 @@
       "+ taux de victoire en carrière",
       "+ réussite de l'entraîneur",
       "+ réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 10,
@@ -5737,7 +6146,8 @@
       "+ déferré des quatre pieds",
       "+ taux de victoire en carrière",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -5752,7 +6162,8 @@
       "− classements récents",
       "+ réussite de l'entraîneur",
       "+ déferré des quatre pieds"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -5767,7 +6178,8 @@
       "+ déferré des quatre pieds",
       "+ activité du driver ou du jockey",
       "− taux de victoire en carrière"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 13,
@@ -5782,7 +6194,8 @@
       "− déferré des quatre pieds",
       "+ déferré partiellement",
       "+ classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 12,
@@ -5797,7 +6210,8 @@
       "− déferré des quatre pieds",
       "+ déferré partiellement",
       "+ classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -5812,7 +6226,8 @@
       "+ déferré des quatre pieds",
       "− taux de victoire en carrière",
       "− gains par course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -5827,7 +6242,8 @@
       "− déferré des quatre pieds",
       "+ activité du driver ou du jockey",
       "+ taux de victoire en carrière"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 9,
@@ -5842,7 +6258,8 @@
       "− activité du driver ou du jockey",
       "− réussite du driver ou du jockey",
       "− taux de victoire en carrière"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -5857,7 +6274,8 @@
       "− déferré des quatre pieds",
       "− activité du driver ou du jockey",
       "− repos depuis la dernière course"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -5866,6 +6284,9 @@
     10,
     2,
     5
+   ],
+   "winners": [
+    13
    ]
   },
   {
@@ -5900,7 +6321,8 @@
       "+ valeur au handicap",
       "+ classements récents",
       "+ réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -5915,7 +6337,8 @@
       "+ valeur au handicap",
       "+ gains par course",
       "− expérience"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 10,
@@ -5930,7 +6353,8 @@
       "+ gains par course",
       "+ dernière course",
       "+ courses récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 11,
@@ -5945,7 +6369,8 @@
       "− gains par course",
       "+ expérience",
       "+ musique absente"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -5960,7 +6385,8 @@
       "− classements récents",
       "+ hongre",
       "− cote de ses dernières courses"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -5975,7 +6401,8 @@
       "− gains par course",
       "− dernière course",
       "+ cinq dernières courses"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -5990,7 +6417,8 @@
       "− cote de ses dernières courses",
       "− activité du driver ou du jockey",
       "+ gains par course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 9,
@@ -6005,7 +6433,8 @@
       "− valeur au handicap",
       "− expérience",
       "− réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -6020,7 +6449,8 @@
       "− dernière course",
       "+ hongre",
       "− classements récents"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -6029,6 +6459,9 @@
     10,
     8,
     9
+   ],
+   "winners": [
+    3
    ]
   },
   {
@@ -6061,7 +6494,8 @@
       "+ mâle",
       "+ courses au-dessus de sa cote",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 13,
@@ -6076,7 +6510,8 @@
       "− activité du driver ou du jockey",
       "+ réussite du driver ou du jockey",
       "+ mâle"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -6093,7 +6528,8 @@
       "+ réussite du driver ou du jockey",
       "+ taux de victoire en carrière",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 12,
@@ -6108,7 +6544,8 @@
       "+ activité du driver ou du jockey",
       "+ réussite du driver ou du jockey",
       "− mâle"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -6123,7 +6560,8 @@
       "+ réussite de l'entraîneur",
       "+ mâle",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 11,
@@ -6138,7 +6576,8 @@
       "− classements récents",
       "+ mâle",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -6153,7 +6592,8 @@
       "− activité du driver ou du jockey",
       "+ réussite de l'entraîneur",
       "− mâle"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -6168,7 +6608,8 @@
       "+ mâle",
       "+ taux de victoire en carrière",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -6183,7 +6624,8 @@
       "− réussite du driver ou du jockey",
       "− mâle",
       "− gains de l'an dernier"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 9,
@@ -6198,7 +6640,8 @@
       "+ taux de victoire en carrière",
       "+ mâle",
       "− réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -6213,7 +6656,8 @@
       "− mâle",
       "+ classements récents",
       "+ activité du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 14,
@@ -6228,7 +6672,8 @@
       "− activité du driver ou du jockey",
       "− taux de victoire en carrière",
       "− réussite du driver ou du jockey"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -6243,7 +6688,8 @@
       "− activité du driver ou du jockey",
       "− mâle",
       "+ classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -6258,7 +6704,8 @@
       "− classements récents",
       "− taux de victoire en carrière",
       "− réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -6267,6 +6714,9 @@
     12,
     13,
     11
+   ],
+   "winners": [
+    8
    ]
   },
   {
@@ -6301,7 +6751,8 @@
       "+ valeur au handicap",
       "+ gains par course",
       "+ classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -6316,7 +6767,8 @@
       "+ gains par course",
       "− mâle",
       "+ dernière course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -6331,7 +6783,8 @@
       "+ gains par course",
       "− mâle",
       "+ valeur au handicap"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -6346,7 +6799,8 @@
       "− gains par course",
       "+ classements récents",
       "+ mâle"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -6361,7 +6815,8 @@
       "+ réussite du driver ou du jockey",
       "− classements récents",
       "+ mâle"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 7,
@@ -6376,7 +6831,8 @@
       "− valeur au handicap",
       "− réussite de l'entraîneur",
       "+ mâle"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -6391,7 +6847,8 @@
       "− gains par course",
       "− classements récents",
       "+ mâle"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -6400,6 +6857,9 @@
     4,
     3,
     1
+   ],
+   "winners": [
+    2
    ]
   },
   {
@@ -6432,7 +6892,8 @@
       "+ réussite de l'entraîneur",
       "− gains par course",
       "+ musique absente"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -6449,7 +6910,8 @@
       "+ gains par course",
       "+ réussite du driver ou du jockey",
       "+ classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -6464,7 +6926,8 @@
       "+ gains par course",
       "+ dernière course",
       "− réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 5,
@@ -6479,7 +6942,8 @@
       "+ gains par course",
       "+ classements récents",
       "− repos depuis la dernière course"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -6494,7 +6958,8 @@
       "+ gains par course",
       "− expérience",
       "+ courses récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -6509,7 +6974,8 @@
       "− gains par course",
       "− dernière course",
       "− classements récents"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 8,
@@ -6524,7 +6990,8 @@
       "− gains par course",
       "− réussite de l'entraîneur",
       "+ musique absente"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -6539,7 +7006,8 @@
       "− classements récents",
       "− gains par course",
       "− réussite de l'entraîneur"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -6548,6 +7016,9 @@
     7,
     5,
     2
+   ],
+   "winners": [
+    3
    ]
   },
   {
@@ -6582,7 +7053,8 @@
       "+ réussite du driver ou du jockey",
       "+ réussite de l'entraîneur",
       "+ poids porté"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 3,
@@ -6597,7 +7069,8 @@
       "+ mâle",
       "+ dernière course",
       "− hongre"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 4,
@@ -6612,7 +7085,8 @@
       "− réussite de l'entraîneur",
       "+ victoires récentes",
       "− hongre"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 6,
@@ -6627,7 +7101,8 @@
       "+ poids porté",
       "− repos depuis la dernière course",
       "+ victoires récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 1,
@@ -6642,7 +7117,8 @@
       "− poids porté",
       "− valeur au handicap",
       "− victoires récentes"
-     ]
+     ],
+     "nonRunner": false
     },
     {
      "number": 2,
@@ -6657,7 +7133,8 @@
       "− réussite du driver ou du jockey",
       "+ expérience",
       "− dernière course"
-     ]
+     ],
+     "nonRunner": false
     }
    ],
    "arrival": [
@@ -6666,6 +7143,9 @@
     4,
     3,
     5
+   ],
+   "winners": [
+    6
    ]
   }
  ]
