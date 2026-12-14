@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-14T15:47:28.198Z",
- "dataUpdatedAt": "2026-12-14T15:47:28.081Z",
+ "generatedAt": "2026-12-14T16:07:28.709Z",
+ "dataUpdatedAt": "2026-12-14T16:07:28.587Z",
  "timezone": "UTC",
  "date": "2026-12-14",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,20 +17,20 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-14",
-  "races": 101,
-  "racesWithOddsH30": 101,
+  "races": 102,
+  "racesWithOddsH30": 102,
   "firstChoice": {
-   "races": 101,
+   "races": 102,
    "modelWins": 31,
-   "modelRate": 0.3069,
+   "modelRate": 0.3039,
    "favouriteWins": 24,
-   "favouriteRate": 0.2376
+   "favouriteRate": 0.2353
   },
   "likelihood": {
-   "meanLogRatio": 0.0745,
-   "z": 3.2303
+   "meanLogRatio": 0.0753,
+   "z": 3.2979
   },
-  "podiumInTop5": 1.9406,
+  "podiumInTop5": 1.9412,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
@@ -6678,7 +6678,7 @@
    "distance": 2925,
    "quinte": false,
    "startTime": "2026-12-14T15:52:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-14T15:27:25.006Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -6846,8 +6846,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    2,
+    10,
+    7,
+    9,
+    1
+   ],
+   "winners": [
+    2
+   ]
   },
   {
    "id": "R3C2",
@@ -6858,9 +6866,9 @@
    "name": "PRIX DU MONT DES CATS",
    "distance": 2700,
    "quinte": false,
-   "startTime": "2026-12-14T16:09:00.000Z",
+   "startTime": "2026-12-14T16:10:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-14T15:47:24.268Z",
+   "publishedAt": "2026-12-14T16:07:22.587Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
    "oddsSource": "H-30",
@@ -7123,36 +7131,20 @@
    "quinte": false,
    "startTime": "2026-12-14T16:27:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-14T00:01:03.557Z",
+   "publishedAt": "2026-12-14T16:07:24.586Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-14T15:57:00.000Z",
    "runners": [
-    {
-     "number": 1,
-     "name": "JO DE CAZOULENE",
-     "rank": 1,
-     "pWin": 0.1795,
-     "pPlace": 0.4203,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ place à la corde",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 5,
      "name": "JOLISSIME ELDE",
-     "rank": 2,
-     "pWin": 0.1782,
-     "pPlace": 0.4183,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.2995,
+     "pPlace": 0.5846,
+     "pOdds": 0.2628,
+     "odds": 3.2,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -7162,77 +7154,13 @@
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "JET DES PRES",
-     "rank": 3,
-     "pWin": 0.1262,
-     "pPlace": 0.333,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 8,
-     "name": "JUPITER FRANCE",
-     "rank": 4,
-     "pWin": 0.0737,
-     "pPlace": 0.229,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− réussite du driver ou du jockey",
-      "− déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 12,
-     "name": "JOJO LAPIN",
-     "rank": 5,
-     "pWin": 0.0599,
-     "pPlace": 0.1974,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− repos depuis la dernière course",
-      "− réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "JOLIE SMART",
-     "rank": 6,
-     "pWin": 0.0582,
-     "pPlace": 0.1935,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ place à la corde",
-      "− activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 15,
      "name": "JOY FOR EVER",
-     "rank": 7,
-     "pWin": 0.0564,
-     "pPlace": 0.1893,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.1117,
+     "pPlace": 0.3164,
+     "pOdds": 0.1255,
+     "odds": 6.7,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -7242,29 +7170,63 @@
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "HUGO THE BOSS",
-     "rank": 8,
-     "pWin": 0.0514,
-     "pPlace": 0.1769,
-     "pOdds": null,
-     "odds": null,
+     "number": 1,
+     "name": "JO DE CAZOULENE",
+     "rank": 3,
+     "pWin": 0.1037,
+     "pPlace": 0.3007,
+     "pOdds": 0.0841,
+     "odds": 10,
+     "value": {
+      "ratio": 1.2331
+     },
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "+ place à la corde",
+      "+ classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 2,
+     "name": "JOLIE SMART",
+     "rank": 4,
+     "pWin": 0.0882,
+     "pPlace": 0.269,
+     "pOdds": 0.0966,
+     "odds": 8.7,
      "value": null,
      "reasons": [
-      "− âge",
       "+ déferré des quatre pieds",
-      "+ réussite du driver ou du jockey"
+      "+ place à la corde",
+      "− activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 7,
+     "name": "JET DES PRES",
+     "rank": 5,
+     "pWin": 0.0692,
+     "pPlace": 0.2268,
+     "pOdds": 0.0601,
+     "odds": 14,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "+ activité du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 14,
      "name": "ISLA",
-     "rank": 9,
-     "pWin": 0.0398,
-     "pPlace": 0.1473,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0592,
+     "pPlace": 0.2032,
+     "pOdds": 0.0701,
+     "odds": 12,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -7274,13 +7236,29 @@
      "nonRunner": false
     },
     {
+     "number": 12,
+     "name": "JOJO LAPIN",
+     "rank": 7,
+     "pWin": 0.0504,
+     "pPlace": 0.1809,
+     "pOdds": 0.0526,
+     "odds": 16,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "− repos depuis la dernière course",
+      "− réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 3,
      "name": "HERMES SCOTT",
-     "rank": 10,
-     "pWin": 0.0397,
-     "pPlace": 0.147,
-     "pOdds": null,
-     "odds": null,
+     "rank": 8,
+     "pWin": 0.0385,
+     "pPlace": 0.1494,
+     "pOdds": 0.0443,
+     "odds": 19,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -7290,29 +7268,29 @@
      "nonRunner": false
     },
     {
-     "number": 10,
-     "name": "JAZZY JOSSELYN",
-     "rank": 11,
-     "pWin": 0.0383,
-     "pPlace": 0.1433,
-     "pOdds": null,
-     "odds": null,
+     "number": 4,
+     "name": "HUGO THE BOSS",
+     "rank": 9,
+     "pWin": 0.0332,
+     "pPlace": 0.1342,
+     "pOdds": 0.035,
+     "odds": 24,
      "value": null,
      "reasons": [
-      "− déferré des quatre pieds",
-      "− gains de l'an dernier",
-      "+ courses au-dessus de sa cote"
+      "− âge",
+      "+ déferré des quatre pieds",
+      "+ réussite du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 6,
      "name": "JUST FOR YOU",
-     "rank": 12,
-     "pWin": 0.0367,
-     "pPlace": 0.1389,
-     "pOdds": null,
-     "odds": null,
+     "rank": 10,
+     "pWin": 0.0316,
+     "pPlace": 0.1297,
+     "pOdds": 0.0366,
+     "odds": 23,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -7322,13 +7300,45 @@
      "nonRunner": false
     },
     {
+     "number": 8,
+     "name": "JUPITER FRANCE",
+     "rank": 11,
+     "pWin": 0.0315,
+     "pPlace": 0.1294,
+     "pOdds": 0.03,
+     "odds": 28,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "− réussite du driver ou du jockey",
+      "− déferré partiellement"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 10,
+     "name": "JAZZY JOSSELYN",
+     "rank": 12,
+     "pWin": 0.0296,
+     "pPlace": 0.1236,
+     "pOdds": 0.0336,
+     "odds": 25,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "− gains de l'an dernier",
+      "+ courses au-dessus de sa cote"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 9,
      "name": "JUNIOR DU VIVIER",
      "rank": 13,
-     "pWin": 0.032,
-     "pPlace": 0.1258,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0238,
+     "pPlace": 0.1058,
+     "pOdds": 0.028,
+     "odds": 30,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -7341,10 +7351,10 @@
      "number": 13,
      "name": "JASMINE WINNER",
      "rank": 14,
-     "pWin": 0.0232,
-     "pPlace": 0.0998,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0234,
+     "pPlace": 0.1044,
+     "pOdds": 0.03,
+     "odds": 28,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -7358,9 +7368,9 @@
      "name": "IDEFIX DES LANDES",
      "rank": 15,
      "pWin": 0.0065,
-     "pPlace": 0.0404,
-     "pOdds": null,
-     "odds": null,
+     "pPlace": 0.042,
+     "pOdds": 0.0108,
+     "odds": 78,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
