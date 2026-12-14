@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-14T19:27:29.597Z",
- "dataUpdatedAt": "2026-12-14T19:27:29.464Z",
+ "generatedAt": "2026-12-14T19:47:24.275Z",
+ "dataUpdatedAt": "2026-12-14T19:47:24.152Z",
  "timezone": "UTC",
  "date": "2026-12-14",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-14",
-  "races": 113,
-  "racesWithOddsH30": 113,
+  "races": 115,
+  "racesWithOddsH30": 115,
   "firstChoice": {
-   "races": 113,
-   "modelWins": 33,
-   "modelRate": 0.292,
-   "favouriteWins": 26,
-   "favouriteRate": 0.2301
+   "races": 115,
+   "modelWins": 34,
+   "modelRate": 0.2957,
+   "favouriteWins": 27,
+   "favouriteRate": 0.2348
   },
   "likelihood": {
-   "meanLogRatio": 0.0655,
-   "z": 3.0544
+   "meanLogRatio": 0.0645,
+   "z": 3.0575
   },
-  "podiumInTop5": 1.9292,
+  "podiumInTop5": 1.9391,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 100,
+   "badges": 102,
    "winners": 25,
    "placed": 51,
-   "expectedWinnersModel": 19.63,
-   "expectedWinnersOdds": 15.73,
-   "stakes": 100,
+   "expectedWinnersModel": 20.1,
+   "expectedWinnersOdds": 16.08,
+   "stakes": 102,
    "returned": 118.3,
-   "yield": 0.183
+   "yield": 0.1598
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -9704,7 +9704,7 @@
    "distance": 2700,
    "quinte": false,
    "startTime": "2026-12-14T19:16:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-14T19:07:20.618Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -9874,8 +9874,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    1,
+    4,
+    5,
+    9,
+    7
+   ],
+   "winners": [
+    1
+   ]
   },
   {
    "id": "R3C8",
@@ -9887,7 +9895,7 @@
    "distance": 2700,
    "quinte": false,
    "startTime": "2026-12-14T19:33:00.000Z",
-   "status": "a_venir",
+   "status": "provisoire",
    "publishedAt": "2026-12-14T19:27:25.732Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -10105,8 +10113,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    6,
+    10,
+    7,
+    1,
+    8
+   ],
+   "winners": [
+    6
+   ]
   },
   {
    "id": "R4C8",
@@ -10117,11 +10133,11 @@
    "name": "PRIX KING BLACK",
    "distance": 2925,
    "quinte": false,
-   "startTime": "2026-12-14T19:47:00.000Z",
+   "startTime": "2026-12-14T19:48:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-14T19:27:27.465Z",
+   "publishedAt": "2026-12-14T19:47:20.313Z",
    "publishedBeforeStart": true,
-   "passStatus": "nominal",
+   "passStatus": "tardif",
    "oddsSource": "H-30",
    "oddsAt": "2026-12-14T19:17:00.000Z",
    "runners": [
