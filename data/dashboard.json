@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-14T17:07:27.005Z",
- "dataUpdatedAt": "2026-12-14T17:07:26.871Z",
+ "generatedAt": "2026-12-14T17:27:28.551Z",
+ "dataUpdatedAt": "2026-12-14T17:27:28.415Z",
  "timezone": "UTC",
  "date": "2026-12-14",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,20 +17,20 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-14",
-  "races": 105,
-  "racesWithOddsH30": 105,
+  "races": 106,
+  "racesWithOddsH30": 106,
   "firstChoice": {
-   "races": 105,
+   "races": 106,
    "modelWins": 32,
-   "modelRate": 0.3048,
+   "modelRate": 0.3019,
    "favouriteWins": 25,
-   "favouriteRate": 0.2381
+   "favouriteRate": 0.2358
   },
   "likelihood": {
-   "meanLogRatio": 0.0733,
-   "z": 3.2779
+   "meanLogRatio": 0.0693,
+   "z": 3.0759
   },
-  "podiumInTop5": 1.9333,
+  "podiumInTop5": 1.934,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
@@ -7696,7 +7696,7 @@
    "distance": 2925,
    "quinte": false,
    "startTime": "2026-12-14T17:02:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-14T16:47:22.848Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -7896,8 +7896,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    8,
+    7,
+    10,
+    6,
+    4
+   ],
+   "winners": [
+    8
+   ]
   },
   {
    "id": "R3C4",
@@ -8422,52 +8430,20 @@
    "quinte": false,
    "startTime": "2026-12-14T17:54:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-14T00:01:13.555Z",
+   "publishedAt": "2026-12-14T17:27:26.384Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-14T17:24:00.000Z",
    "runners": [
-    {
-     "number": 9,
-     "name": "KADOLE JULOUROZO",
-     "rank": 1,
-     "pWin": 0.2153,
-     "pPlace": 0.4906,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ déferré partiellement",
-      "− déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 5,
-     "name": "KORONA DU CHIFFRES",
-     "rank": 2,
-     "pWin": 0.204,
-     "pPlace": 0.475,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "+ déferré des quatre pieds",
-      "+ taux de victoire en carrière"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 13,
      "name": "JUST A DOLLAR",
-     "rank": 3,
-     "pWin": 0.1012,
-     "pPlace": 0.3011,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.2636,
+     "pPlace": 0.5832,
+     "pOdds": 0.2563,
+     "odds": 3.3,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -8477,45 +8453,13 @@
      "nonRunner": false
     },
     {
-     "number": 12,
-     "name": "KING MOKO",
-     "rank": 4,
-     "pWin": 0.0889,
-     "pPlace": 0.2754,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré partiellement",
-      "+ activité du driver ou du jockey",
-      "− déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 14,
-     "name": "KRAKEN CASTELETS",
-     "rank": 5,
-     "pWin": 0.0856,
-     "pPlace": 0.2684,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ mâle",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 4,
      "name": "KUROKO LAUAR",
-     "rank": 6,
-     "pWin": 0.0802,
-     "pPlace": 0.2565,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.235,
+     "pPlace": 0.5481,
+     "pOdds": 0.2417,
+     "odds": 3.5,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -8525,45 +8469,13 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "KENACHA",
-     "rank": 7,
-     "pWin": 0.079,
-     "pPlace": 0.2538,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ activité du driver ou du jockey",
-      "+ âge"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 15,
-     "name": "JEUNE AMI",
-     "rank": 8,
-     "pWin": 0.0435,
-     "pPlace": 0.1667,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré partiellement",
-      "− déferré des quatre pieds",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 6,
      "name": "KAABA RINGEAT",
-     "rank": 9,
-     "pWin": 0.0322,
-     "pPlace": 0.1344,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.1306,
+     "pPlace": 0.3848,
+     "pOdds": 0.1658,
+     "odds": 5.1,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -8573,45 +8485,127 @@
      "nonRunner": false
     },
     {
-     "number": 3,
-     "name": "JUNO DAY",
-     "rank": 10,
-     "pWin": 0.0233,
-     "pPlace": 0.1066,
-     "pOdds": null,
-     "odds": null,
+     "number": 9,
+     "name": "KADOLE JULOUROZO",
+     "rank": 4,
+     "pWin": 0.1172,
+     "pPlace": 0.3585,
+     "pOdds": 0.0872,
+     "odds": 9.7,
+     "value": {
+      "ratio": 1.344
+     },
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ déferré partiellement",
+      "− déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 12,
+     "name": "KING MOKO",
+     "rank": 5,
+     "pWin": 0.0909,
+     "pPlace": 0.3029,
+     "pOdds": 0.0846,
+     "odds": 10,
      "value": null,
      "reasons": [
-      "+ taux de victoire en carrière",
+      "+ déferré partiellement",
+      "+ activité du driver ou du jockey",
+      "− déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 15,
+     "name": "JEUNE AMI",
+     "rank": 6,
+     "pWin": 0.0516,
+     "pPlace": 0.2055,
+     "pOdds": 0.0564,
+     "odds": 15,
+     "value": null,
+     "reasons": [
+      "+ déferré partiellement",
       "− déferré des quatre pieds",
-      "− repos depuis la dernière course"
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 5,
+     "name": "KORONA DU CHIFFRES",
+     "rank": 7,
+     "pWin": 0.0324,
+     "pPlace": 0.1482,
+     "pOdds": 0.0223,
+     "odds": 38,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "+ taux de victoire en carrière"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 14,
+     "name": "KRAKEN CASTELETS",
+     "rank": 8,
+     "pWin": 0.0252,
+     "pPlace": 0.1244,
+     "pOdds": 0.0217,
+     "odds": 39,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "+ mâle",
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 8,
+     "name": "KENACHA",
+     "rank": 9,
+     "pWin": 0.0212,
+     "pPlace": 0.11,
+     "pOdds": 0.0184,
+     "odds": 46,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "+ activité du driver ou du jockey",
+      "− déferré partiellement"
      ],
      "nonRunner": false
     },
     {
      "number": 11,
      "name": "KEN FERFAY",
-     "rank": 11,
-     "pWin": 0.0174,
-     "pPlace": 0.0868,
-     "pOdds": null,
-     "odds": null,
+     "rank": 10,
+     "pWin": 0.0107,
+     "pPlace": 0.0682,
+     "pOdds": 0.0134,
+     "odds": 63,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
       "− activité du driver ou du jockey",
-      "+ âge"
+      "− déferré partiellement"
      ],
      "nonRunner": false
     },
     {
      "number": 7,
      "name": "HAVANA MOST",
-     "rank": 12,
-     "pWin": 0.0119,
-     "pPlace": 0.0664,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.0094,
+     "pPlace": 0.0624,
+     "pOdds": 0.013,
+     "odds": 65,
      "value": null,
      "reasons": [
       "− âge",
@@ -8623,11 +8617,11 @@
     {
      "number": 10,
      "name": "KAJAGOOGOO",
-     "rank": 13,
-     "pWin": 0.0077,
-     "pPlace": 0.0487,
-     "pOdds": null,
-     "odds": null,
+     "rank": 12,
+     "pWin": 0.0058,
+     "pPlace": 0.0446,
+     "pOdds": 0.0087,
+     "odds": 97,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -8639,11 +8633,11 @@
     {
      "number": 2,
      "name": "INVINCIBLE MAUZUN",
-     "rank": 14,
-     "pWin": 0.0059,
-     "pPlace": 0.0403,
-     "pOdds": null,
-     "odds": null,
+     "rank": 13,
+     "pWin": 0.0038,
+     "pPlace": 0.0333,
+     "pOdds": 0.006,
+     "odds": 142,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -8655,11 +8649,11 @@
     {
      "number": 1,
      "name": "ISCO DE WATOU",
-     "rank": 15,
-     "pWin": 0.0037,
-     "pPlace": 0.0294,
-     "pOdds": null,
-     "odds": null,
+     "rank": 14,
+     "pWin": 0.0026,
+     "pPlace": 0.0261,
+     "pOdds": 0.0046,
+     "odds": 184,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
