@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-14T19:07:24.725Z",
- "dataUpdatedAt": "2026-12-14T19:07:24.613Z",
+ "generatedAt": "2026-12-14T19:27:29.597Z",
+ "dataUpdatedAt": "2026-12-14T19:27:29.464Z",
  "timezone": "UTC",
  "date": "2026-12-14",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,20 +17,20 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-14",
-  "races": 112,
-  "racesWithOddsH30": 112,
+  "races": 113,
+  "racesWithOddsH30": 113,
   "firstChoice": {
-   "races": 112,
+   "races": 113,
    "modelWins": 33,
-   "modelRate": 0.2946,
+   "modelRate": 0.292,
    "favouriteWins": 26,
-   "favouriteRate": 0.2321
+   "favouriteRate": 0.2301
   },
   "likelihood": {
-   "meanLogRatio": 0.0662,
-   "z": 3.0615
+   "meanLogRatio": 0.0655,
+   "z": 3.0544
   },
-  "podiumInTop5": 1.9286,
+  "podiumInTop5": 1.9292,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
@@ -9451,7 +9451,7 @@
    "distance": 2700,
    "quinte": false,
    "startTime": "2026-12-14T18:59:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-14T18:47:19.507Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -9683,8 +9683,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    4,
+    7,
+    3,
+    6,
+    9
+   ],
+   "winners": [
+    4
+   ]
   },
   {
    "id": "R4C7",
@@ -9878,9 +9886,9 @@
    "name": "PRIX DU MONT DES RECOLLETS",
    "distance": 2700,
    "quinte": false,
-   "startTime": "2026-12-14T19:31:00.000Z",
+   "startTime": "2026-12-14T19:33:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-14T19:07:22.615Z",
+   "publishedAt": "2026-12-14T19:27:25.732Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
    "oddsSource": "H-30",
@@ -10111,25 +10119,25 @@
    "quinte": false,
    "startTime": "2026-12-14T19:47:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-14T00:01:27.373Z",
+   "publishedAt": "2026-12-14T19:27:27.465Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-14T19:17:00.000Z",
    "runners": [
     {
-     "number": 6,
-     "name": "NOTRE DOMPIERRE",
+     "number": 8,
+     "name": "NARCISSE BUROIS",
      "rank": 1,
-     "pWin": 0.2258,
-     "pPlace": 0.5332,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.2704,
+     "pPlace": 0.6007,
+     "pOdds": 0.3023,
+     "odds": 2.8,
      "value": null,
      "reasons": [
-      "+ activité du driver ou du jockey",
       "+ gains par course",
-      "+ réussite du driver ou du jockey"
+      "− classements récents",
+      "+ gains de l'an dernier"
      ],
      "nonRunner": false
     },
@@ -10137,10 +10145,10 @@
      "number": 5,
      "name": "NIDILLERO",
      "rank": 2,
-     "pWin": 0.1757,
-     "pPlace": 0.4606,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.2226,
+     "pPlace": 0.5419,
+     "pOdds": 0.2016,
+     "odds": 4.2,
      "value": null,
      "reasons": [
       "+ réussite de l'entraîneur",
@@ -10153,10 +10161,10 @@
      "number": 4,
      "name": "NALENCIO FLAC",
      "rank": 3,
-     "pWin": 0.1706,
-     "pPlace": 0.4526,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1307,
+     "pPlace": 0.3942,
+     "pOdds": 0.1144,
+     "odds": 7.4,
      "value": null,
      "reasons": [
       "+ courses au-dessus de sa cote",
@@ -10166,13 +10174,31 @@
      "nonRunner": false
     },
     {
+     "number": 6,
+     "name": "NOTRE DOMPIERRE",
+     "rank": 4,
+     "pWin": 0.1183,
+     "pPlace": 0.3699,
+     "pOdds": 0.0951,
+     "odds": 8.9,
+     "value": {
+      "ratio": 1.244
+     },
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ gains par course",
+      "+ réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 3,
      "name": "NEW JACK AMERICA",
-     "rank": 4,
-     "pWin": 0.0965,
-     "pPlace": 0.3141,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0851,
+     "pPlace": 0.2979,
+     "pOdds": 0.0847,
+     "odds": 10,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -10182,61 +10208,13 @@
      "nonRunner": false
     },
     {
-     "number": 10,
-     "name": "NARUTO WILLIAMS",
-     "rank": 5,
-     "pWin": 0.0936,
-     "pPlace": 0.3077,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ gains par course",
-      "− réussite du driver ou du jockey",
-      "+ repos depuis la dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 8,
-     "name": "NARCISSE BUROIS",
-     "rank": 6,
-     "pWin": 0.0854,
-     "pPlace": 0.2894,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ gains par course",
-      "− classements récents",
-      "+ gains de l'an dernier"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 1,
-     "name": "NAVIGO GARENNES",
-     "rank": 7,
-     "pWin": 0.0556,
-     "pPlace": 0.2157,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ inédit",
-      "− gains par course",
-      "− gains de l'année"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 9,
      "name": "NOTHING GEKA",
-     "rank": 8,
-     "pWin": 0.0485,
-     "pPlace": 0.1962,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.046,
+     "pPlace": 0.1956,
+     "pOdds": 0.0529,
+     "odds": 16,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -10246,13 +10224,45 @@
      "nonRunner": false
     },
     {
+     "number": 1,
+     "name": "NAVIGO GARENNES",
+     "rank": 7,
+     "pWin": 0.0427,
+     "pPlace": 0.1857,
+     "pOdds": 0.047,
+     "odds": 18,
+     "value": null,
+     "reasons": [
+      "+ inédit",
+      "− gains par course",
+      "− gains de l'année"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 10,
+     "name": "NARUTO WILLIAMS",
+     "rank": 8,
+     "pWin": 0.0335,
+     "pPlace": 0.1568,
+     "pOdds": 0.0314,
+     "odds": 27,
+     "value": null,
+     "reasons": [
+      "+ gains par course",
+      "− réussite du driver ou du jockey",
+      "+ repos depuis la dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 7,
      "name": "NET DU MOUCHEL",
      "rank": 9,
-     "pWin": 0.0386,
-     "pPlace": 0.1673,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0309,
+     "pPlace": 0.1483,
+     "pOdds": 0.0368,
+     "odds": 23,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -10265,10 +10275,10 @@
      "number": 2,
      "name": "NUMBER ONE BOND",
      "rank": 10,
-     "pWin": 0.0096,
-     "pPlace": 0.0631,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0199,
+     "pPlace": 0.1092,
+     "pOdds": 0.0339,
+     "odds": 25,
      "value": null,
      "reasons": [
       "− gains par course",
