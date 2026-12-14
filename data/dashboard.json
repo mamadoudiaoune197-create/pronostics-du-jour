@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-14T16:27:26.580Z",
- "dataUpdatedAt": "2026-12-14T16:27:26.460Z",
+ "generatedAt": "2026-12-14T16:47:27.195Z",
+ "dataUpdatedAt": "2026-12-14T16:47:27.094Z",
  "timezone": "UTC",
  "date": "2026-12-14",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-14",
-  "races": 103,
-  "racesWithOddsH30": 103,
+  "races": 104,
+  "racesWithOddsH30": 104,
   "firstChoice": {
-   "races": 103,
+   "races": 104,
    "modelWins": 31,
-   "modelRate": 0.301,
+   "modelRate": 0.2981,
    "favouriteWins": 25,
-   "favouriteRate": 0.2427
+   "favouriteRate": 0.2404
   },
   "likelihood": {
-   "meanLogRatio": 0.0731,
-   "z": 3.2185
+   "meanLogRatio": 0.0719,
+   "z": 3.191
   },
-  "podiumInTop5": 1.9417,
+  "podiumInTop5": 1.9327,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 90,
+   "badges": 91,
    "winners": 23,
    "placed": 45,
-   "expectedWinnersModel": 18.21,
-   "expectedWinnersOdds": 14.62,
-   "stakes": 90,
+   "expectedWinnersModel": 18.31,
+   "expectedWinnersOdds": 14.71,
+   "stakes": 91,
    "returned": 110.3,
-   "yield": 0.2256
+   "yield": 0.2121
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -7138,7 +7138,7 @@
    "distance": 2150,
    "quinte": false,
    "startTime": "2026-12-14T16:27:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-14T16:07:24.586Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -7388,8 +7388,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    4,
+    5,
+    3,
+    8,
+    12
+   ],
+   "winners": [
+    4
+   ]
   },
   {
    "id": "R3C3",
@@ -7681,19 +7689,19 @@
    "quinte": false,
    "startTime": "2026-12-14T17:02:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-14T16:27:22.379Z",
+   "publishedAt": "2026-12-14T16:47:22.848Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-14T16:15:53.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-14T16:32:00.000Z",
    "runners": [
     {
      "number": 7,
      "name": "KROONER D'HERIPRE",
      "rank": 1,
-     "pWin": 0.439,
-     "pPlace": 0.7983,
-     "pOdds": 0.3991,
+     "pWin": 0.4424,
+     "pPlace": 0.8022,
+     "pOdds": 0.4033,
      "odds": 2.1,
      "value": null,
      "reasons": [
@@ -7704,29 +7712,13 @@
      "nonRunner": false
     },
     {
-     "number": 12,
-     "name": "JITANE VALLEE",
-     "rank": 2,
-     "pWin": 0.1923,
-     "pPlace": 0.5616,
-     "pOdds": 0.1822,
-     "odds": 4.6,
-     "value": null,
-     "reasons": [
-      "+ réussite du driver ou du jockey",
-      "+ activité du driver ou du jockey",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 6,
      "name": "KOMPANY VINCENT",
-     "rank": 3,
-     "pWin": 0.1753,
-     "pPlace": 0.534,
-     "pOdds": 0.1676,
-     "odds": 5,
+     "rank": 2,
+     "pWin": 0.1871,
+     "pPlace": 0.556,
+     "pOdds": 0.1802,
+     "odds": 4.7,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -7736,13 +7728,29 @@
      "nonRunner": false
     },
     {
+     "number": 12,
+     "name": "JITANE VALLEE",
+     "rank": 3,
+     "pWin": 0.1828,
+     "pPlace": 0.5489,
+     "pOdds": 0.1728,
+     "odds": 4.9,
+     "value": null,
+     "reasons": [
+      "+ réussite du driver ou du jockey",
+      "+ activité du driver ou du jockey",
+      "+ classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 10,
      "name": "KINGSLAND DE SIMM",
      "rank": 4,
-     "pWin": 0.0879,
-     "pPlace": 0.3518,
-     "pOdds": 0.1061,
-     "odds": 7.9,
+     "pWin": 0.0846,
+     "pPlace": 0.3452,
+     "pOdds": 0.102,
+     "odds": 8.3,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -7755,10 +7763,10 @@
      "number": 4,
      "name": "KENO PETTEVINIERE",
      "rank": 5,
-     "pWin": 0.035,
-     "pPlace": 0.1902,
-     "pOdds": 0.0399,
-     "odds": 21,
+     "pWin": 0.0337,
+     "pPlace": 0.1869,
+     "pOdds": 0.0385,
+     "odds": 22,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -7771,10 +7779,10 @@
      "number": 3,
      "name": "KALENCIO FLAC",
      "rank": 6,
-     "pWin": 0.0165,
-     "pPlace": 0.1138,
-     "pOdds": 0.0233,
-     "odds": 36,
+     "pWin": 0.0171,
+     "pPlace": 0.1173,
+     "pOdds": 0.0242,
+     "odds": 35,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -7784,29 +7792,13 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "ICARE DE PHYT'S",
-     "rank": 7,
-     "pWin": 0.0117,
-     "pPlace": 0.0901,
-     "pOdds": 0.0168,
-     "odds": 50,
-     "value": null,
-     "reasons": [
-      "− réussite du driver ou du jockey",
-      "− âge",
-      "+ déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 11,
      "name": "JOIE DE LA COTE",
-     "rank": 8,
-     "pWin": 0.0114,
-     "pPlace": 0.0883,
-     "pOdds": 0.014,
-     "odds": 60,
+     "rank": 7,
+     "pWin": 0.0113,
+     "pPlace": 0.0885,
+     "pOdds": 0.0139,
+     "odds": 61,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -7816,13 +7808,29 @@
      "nonRunner": false
     },
     {
+     "number": 8,
+     "name": "ICARE DE PHYT'S",
+     "rank": 8,
+     "pWin": 0.0106,
+     "pPlace": 0.0849,
+     "pOdds": 0.0151,
+     "odds": 56,
+     "value": null,
+     "reasons": [
+      "− réussite du driver ou du jockey",
+      "− âge",
+      "+ déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 9,
      "name": "INVISIBLE SAM",
      "rank": 9,
-     "pWin": 0.0088,
-     "pPlace": 0.0745,
-     "pOdds": 0.0127,
-     "odds": 66,
+     "pWin": 0.0096,
+     "pPlace": 0.0793,
+     "pOdds": 0.0139,
+     "odds": 61,
      "value": null,
      "reasons": [
       "− réussite du driver ou du jockey",
@@ -7835,10 +7843,10 @@
      "number": 1,
      "name": "JERICHO",
      "rank": 10,
-     "pWin": 0.0081,
-     "pPlace": 0.0699,
-     "pOdds": 0.0133,
-     "odds": 63,
+     "pWin": 0.0075,
+     "pPlace": 0.0669,
+     "pOdds": 0.0123,
+     "odds": 69,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -7851,10 +7859,10 @@
      "number": 5,
      "name": "HERMES D'ECROVILLE",
      "rank": 11,
-     "pWin": 0.0073,
-     "pPlace": 0.0653,
-     "pOdds": 0.0155,
-     "odds": 54,
+     "pWin": 0.007,
+     "pPlace": 0.0639,
+     "pOdds": 0.0149,
+     "odds": 57,
      "value": null,
      "reasons": [
       "− âge",
@@ -7867,10 +7875,10 @@
      "number": 2,
      "name": "KAPORAL VISAIS",
      "rank": 12,
-     "pWin": 0.0068,
-     "pPlace": 0.0622,
-     "pOdds": 0.0096,
-     "odds": 87,
+     "pWin": 0.0063,
+     "pPlace": 0.06,
+     "pOdds": 0.009,
+     "odds": 94,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -7894,52 +7902,20 @@
    "quinte": false,
    "startTime": "2026-12-14T17:19:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-14T00:01:09.555Z",
+   "publishedAt": "2026-12-14T16:47:25.091Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "latest_available",
+   "oddsAt": "2026-12-14T16:45:57.000Z",
    "runners": [
-    {
-     "number": 6,
-     "name": "JEYMIXE",
-     "rank": 1,
-     "pWin": 0.1696,
-     "pPlace": 0.3976,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "+ taux de victoire en carrière"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 5,
-     "name": "ILLICO DE VAU",
-     "rank": 2,
-     "pWin": 0.1316,
-     "pPlace": 0.3356,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ déferré des quatre pieds",
-      "+ réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 9,
      "name": "IDEAL DU BRIEU",
-     "rank": 3,
-     "pWin": 0.1052,
-     "pPlace": 0.2876,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.2173,
+     "pPlace": 0.4817,
+     "pOdds": 0.2064,
+     "odds": 4.1,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -7951,43 +7927,43 @@
     {
      "number": 4,
      "name": "JAWAX DE KERYANN",
-     "rank": 4,
-     "pWin": 0.0804,
-     "pPlace": 0.2381,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.1323,
+     "pPlace": 0.3507,
+     "pOdds": 0.1302,
+     "odds": 6.5,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
       "+ place à la corde",
-      "− déferré partiellement"
+      "+ taux de victoire en carrière"
      ],
      "nonRunner": false
     },
     {
-     "number": 12,
-     "name": "JEKILL ROCQ",
-     "rank": 5,
-     "pWin": 0.0745,
-     "pPlace": 0.2255,
-     "pOdds": null,
-     "odds": null,
+     "number": 5,
+     "name": "ILLICO DE VAU",
+     "rank": 3,
+     "pWin": 0.1156,
+     "pPlace": 0.3202,
+     "pOdds": 0.0984,
+     "odds": 8.6,
      "value": null,
      "reasons": [
+      "+ activité du driver ou du jockey",
       "+ déferré des quatre pieds",
-      "+ réussite du driver ou du jockey",
-      "− déferré partiellement"
+      "+ réussite du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 1,
      "name": "JUST BUILT",
-     "rank": 6,
-     "pWin": 0.0724,
-     "pPlace": 0.2208,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.1076,
+     "pPlace": 0.3048,
+     "pOdds": 0.1071,
+     "odds": 7.9,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -7999,11 +7975,11 @@
     {
      "number": 7,
      "name": "IBIS D'AUVRECY",
-     "rank": 7,
-     "pWin": 0.07,
-     "pPlace": 0.2157,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.086,
+     "pPlace": 0.2611,
+     "pOdds": 0.0855,
+     "odds": 9.9,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -8013,45 +7989,13 @@
      "nonRunner": false
     },
     {
-     "number": 10,
-     "name": "JEEN LOVER",
-     "rank": 8,
-     "pWin": 0.0687,
-     "pPlace": 0.2128,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ activité du driver ou du jockey",
-      "− déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "IVES DES GLENAN",
-     "rank": 9,
-     "pWin": 0.0519,
-     "pPlace": 0.1739,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "+ place à la corde"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 8,
      "name": "JUVAMINE RENARDIER",
-     "rank": 10,
-     "pWin": 0.0497,
-     "pPlace": 0.1686,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0779,
+     "pPlace": 0.2437,
+     "pOdds": 0.0846,
+     "odds": 10,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -8063,11 +8007,11 @@
     {
      "number": 13,
      "name": "JACKPOT D'ORGUEIL",
-     "rank": 11,
-     "pWin": 0.0479,
-     "pPlace": 0.1642,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0603,
+     "pPlace": 0.2032,
+     "pOdds": 0.0651,
+     "odds": 13,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -8077,13 +8021,45 @@
      "nonRunner": false
     },
     {
+     "number": 12,
+     "name": "JEKILL ROCQ",
+     "rank": 8,
+     "pWin": 0.0475,
+     "pPlace": 0.1713,
+     "pOdds": 0.0445,
+     "odds": 19,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "+ réussite du driver ou du jockey",
+      "− place à la corde"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 10,
+     "name": "JEEN LOVER",
+     "rank": 9,
+     "pWin": 0.0406,
+     "pPlace": 0.1532,
+     "pOdds": 0.0385,
+     "odds": 22,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "− déferré partiellement"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 3,
      "name": "I LOVE YOU TEK",
-     "rank": 12,
-     "pWin": 0.0239,
-     "pPlace": 0.0991,
-     "pOdds": null,
-     "odds": null,
+     "rank": 10,
+     "pWin": 0.0394,
+     "pPlace": 0.1499,
+     "pOdds": 0.0498,
+     "odds": 17,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -8093,13 +8069,29 @@
      "nonRunner": false
     },
     {
+     "number": 2,
+     "name": "IVES DES GLENAN",
+     "rank": 11,
+     "pWin": 0.035,
+     "pPlace": 0.1377,
+     "pOdds": 0.0353,
+     "odds": 24,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "+ place à la corde"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 15,
      "name": "JUPITER MADRIK",
-     "rank": 13,
-     "pWin": 0.0221,
-     "pPlace": 0.0937,
-     "pOdds": null,
-     "odds": null,
+     "rank": 12,
+     "pWin": 0.0149,
+     "pPlace": 0.0745,
+     "pOdds": 0.018,
+     "odds": 47,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -8109,29 +8101,13 @@
      "nonRunner": false
     },
     {
-     "number": 16,
-     "name": "JUMBO DES PRES",
-     "rank": 14,
-     "pWin": 0.0119,
-     "pPlace": 0.0598,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "− place à la corde",
-      "− classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 11,
      "name": "IVAJALE",
-     "rank": 15,
-     "pWin": 0.011,
-     "pPlace": 0.0566,
-     "pOdds": null,
-     "odds": null,
+     "rank": 13,
+     "pWin": 0.0132,
+     "pPlace": 0.0686,
+     "pOdds": 0.0192,
+     "odds": 44,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -8143,16 +8119,32 @@
     {
      "number": 14,
      "name": "JUSTESS VIKING",
-     "rank": 16,
-     "pWin": 0.0093,
-     "pPlace": 0.0503,
-     "pOdds": null,
-     "odds": null,
+     "rank": 14,
+     "pWin": 0.0082,
+     "pPlace": 0.0489,
+     "pOdds": 0.0121,
+     "odds": 70,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
       "− déferré des quatre pieds",
       "+ réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 16,
+     "name": "JUMBO DES PRES",
+     "rank": 15,
+     "pWin": 0.0042,
+     "pPlace": 0.0304,
+     "pOdds": 0.0055,
+     "odds": 155,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "− place à la corde",
+      "− classements récents"
      ],
      "nonRunner": false
     }
