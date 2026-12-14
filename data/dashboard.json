@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-14T11:07:31.727Z",
- "dataUpdatedAt": "2026-12-14T11:07:31.587Z",
+ "generatedAt": "2026-12-14T11:27:30.948Z",
+ "dataUpdatedAt": "2026-12-14T11:27:30.810Z",
  "timezone": "UTC",
  "date": "2026-12-14",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-14",
-  "races": 78,
-  "racesWithOddsH30": 78,
+  "races": 80,
+  "racesWithOddsH30": 80,
   "firstChoice": {
-   "races": 78,
+   "races": 80,
    "modelWins": 28,
-   "modelRate": 0.359,
+   "modelRate": 0.35,
    "favouriteWins": 22,
-   "favouriteRate": 0.2821
+   "favouriteRate": 0.275
   },
   "likelihood": {
-   "meanLogRatio": 0.085,
-   "z": 3.2046
+   "meanLogRatio": 0.077,
+   "z": 2.8981
   },
-  "podiumInTop5": 1.9744,
+  "podiumInTop5": 1.975,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 67,
+   "badges": 68,
    "winners": 16,
    "placed": 34,
-   "expectedWinnersModel": 13.12,
-   "expectedWinnersOdds": 10.42,
-   "stakes": 67,
+   "expectedWinnersModel": 13.23,
+   "expectedWinnersOdds": 10.51,
+   "stakes": 68,
    "returned": 73.1,
-   "yield": 0.091
+   "yield": 0.075
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -462,7 +462,7 @@
    "distance": 2275,
    "quinte": false,
    "startTime": "2026-12-14T11:00:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-14T10:47:34.630Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -662,8 +662,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    10,
+    7,
+    3,
+    8,
+    11
+   ],
+   "winners": [
+    10
+   ]
   },
   {
    "id": "R1C2",
@@ -675,7 +683,7 @@
    "distance": 1600,
    "quinte": false,
    "startTime": "2026-12-14T11:00:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-14T10:47:32.780Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -909,8 +917,17 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    12,
+    8,
+    1,
+    5,
+    4,
+    16
+   ],
+   "winners": [
+    12
+   ]
   },
   {
    "id": "R2C2",
@@ -1449,20 +1466,20 @@
    "quinte": false,
    "startTime": "2026-12-14T11:35:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-14T11:07:29.435Z",
+   "publishedAt": "2026-12-14T11:27:22.974Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
+   "passStatus": "nominal",
    "oddsSource": "H-30",
-   "oddsAt": "2026-12-14T11:05:00.000Z",
+   "oddsAt": "2026-12-14T11:13:48.000Z",
    "runners": [
     {
      "number": 1,
      "name": "MONTMORENCY",
      "rank": 1,
-     "pWin": 0.2631,
-     "pPlace": 0.6419,
-     "pOdds": 0.241,
-     "odds": 3.5,
+     "pWin": 0.2803,
+     "pPlace": 0.683,
+     "pOdds": 0.2559,
+     "odds": 3.3,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -1475,17 +1492,17 @@
      "number": 2,
      "name": "NO TIE",
      "rank": 2,
-     "pWin": 0.2084,
-     "pPlace": 0.5635,
-     "pOdds": 0.1622,
-     "odds": 5.2,
+     "pWin": 0.2221,
+     "pPlace": 0.6055,
+     "pOdds": 0.1723,
+     "odds": 4.9,
      "value": {
-      "ratio": 1.2848
+      "ratio": 1.289
      },
      "reasons": [
       "+ gains par course",
       "+ réussite de l'entraîneur",
-      "+ dernière course"
+      "− expérience"
      ],
      "nonRunner": false
     },
@@ -1493,10 +1510,10 @@
      "number": 9,
      "name": "MR DIOP",
      "rank": 3,
-     "pWin": 0.1782,
-     "pPlace": 0.5111,
-     "pOdds": 0.2556,
-     "odds": 3.3,
+     "pWin": 0.1903,
+     "pPlace": 0.5531,
+     "pOdds": 0.2724,
+     "odds": 3.1,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -1509,10 +1526,10 @@
      "number": 5,
      "name": "SLEMEN",
      "rank": 4,
-     "pWin": 0.101,
-     "pPlace": 0.3403,
-     "pOdds": 0.0917,
-     "odds": 9.2,
+     "pWin": 0.1073,
+     "pPlace": 0.3716,
+     "pOdds": 0.097,
+     "odds": 8.7,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -1525,58 +1542,42 @@
      "number": 6,
      "name": "SAXON ICE",
      "rank": 5,
-     "pWin": 0.0934,
-     "pPlace": 0.3203,
-     "pOdds": 0.0843,
+     "pWin": 0.0949,
+     "pPlace": 0.3382,
+     "pOdds": 0.0844,
      "odds": 10,
      "value": null,
      "reasons": [
       "+ gains par course",
-      "− classements récents",
-      "+ repos depuis la dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 8,
-     "name": "FRANTZ",
-     "rank": 6,
-     "pWin": 0.0563,
-     "pPlace": 0.213,
-     "pOdds": 0.0527,
-     "odds": 16,
-     "value": null,
-     "reasons": [
-      "+ gains par course",
-      "− mâle",
-      "− réussite de l'entraîneur"
+      "+ repos depuis la dernière course",
+      "− classements récents"
      ],
      "nonRunner": false
     },
     {
      "number": 10,
      "name": "VERTIGO",
-     "rank": 7,
-     "pWin": 0.0344,
-     "pPlace": 0.1408,
-     "pOdds": 0.0337,
-     "odds": 25,
+     "rank": 6,
+     "pWin": 0.0362,
+     "pPlace": 0.1536,
+     "pOdds": 0.0352,
+     "odds": 24,
      "value": null,
      "reasons": [
       "− gains par course",
-      "+ musique absente",
-      "− inédit"
+      "− réussite de l'entraîneur",
+      "+ musique absente"
      ],
      "nonRunner": false
     },
     {
      "number": 3,
      "name": "AL BOURAQ",
-     "rank": 8,
-     "pWin": 0.0341,
-     "pPlace": 0.1397,
-     "pOdds": 0.0422,
-     "odds": 20,
+     "rank": 7,
+     "pWin": 0.0361,
+     "pPlace": 0.1535,
+     "pOdds": 0.0444,
+     "odds": 19,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -1588,11 +1589,11 @@
     {
      "number": 4,
      "name": "VATICANO",
-     "rank": 9,
-     "pWin": 0.0311,
-     "pPlace": 0.1293,
-     "pOdds": 0.0367,
-     "odds": 23,
+     "rank": 8,
+     "pWin": 0.0328,
+     "pPlace": 0.1415,
+     "pOdds": 0.0384,
+     "odds": 22,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -1616,21 +1617,23 @@
    "quinte": false,
    "startTime": "2026-12-14T11:52:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-14T00:00:21.542Z",
+   "publishedAt": "2026-12-14T11:27:24.973Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-14T11:22:00.000Z",
    "runners": [
     {
      "number": 2,
      "name": "NIDZA DE REVE D'OR",
      "rank": 1,
-     "pWin": 0.2879,
-     "pPlace": 0.5813,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.4763,
+     "pPlace": 0.7781,
+     "pOdds": 0.4044,
+     "odds": 2.1,
+     "value": {
+      "ratio": 1.1778
+     },
      "reasons": [
       "+ activité du driver ou du jockey",
       "+ réussite du driver ou du jockey",
@@ -1639,45 +1642,13 @@
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "NIGHT FOR MONEY",
-     "rank": 2,
-     "pWin": 0.1764,
-     "pPlace": 0.4361,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ réussite du driver ou du jockey",
-      "+ place à la corde"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 1,
-     "name": "NERIA JOLIE",
-     "rank": 3,
-     "pWin": 0.1495,
-     "pPlace": 0.3922,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "− classements récents",
-      "+ place à la corde"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 6,
      "name": "NUANCE KADESH",
-     "rank": 4,
-     "pWin": 0.0754,
-     "pPlace": 0.2464,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.108,
+     "pPlace": 0.3539,
+     "pOdds": 0.1196,
+     "odds": 7.1,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -1687,13 +1658,31 @@
      "nonRunner": false
     },
     {
+     "number": 4,
+     "name": "NIGHT FOR MONEY",
+     "rank": 3,
+     "pWin": 0.0896,
+     "pPlace": 0.3126,
+     "pOdds": 0.0772,
+     "odds": 11,
+     "value": {
+      "ratio": 1.1606
+     },
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ réussite du driver ou du jockey",
+      "+ place à la corde"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 13,
      "name": "NEMADA MONTVASON",
-     "rank": 5,
-     "pWin": 0.0595,
-     "pPlace": 0.2085,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.0859,
+     "pPlace": 0.3039,
+     "pOdds": 0.0999,
+     "odds": 8.5,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -1703,29 +1692,29 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "NOTRE SEVEN",
-     "rank": 6,
-     "pWin": 0.0462,
-     "pPlace": 0.1743,
-     "pOdds": null,
-     "odds": null,
+     "number": 1,
+     "name": "NERIA JOLIE",
+     "rank": 5,
+     "pWin": 0.0491,
+     "pPlace": 0.2069,
+     "pOdds": 0.0425,
+     "odds": 20,
      "value": null,
      "reasons": [
-      "− repos depuis la dernière course",
       "+ activité du driver ou du jockey",
-      "− réussite du driver ou du jockey"
+      "− classements récents",
+      "+ place à la corde"
      ],
      "nonRunner": false
     },
     {
      "number": 10,
      "name": "NAPOLEONE",
-     "rank": 7,
-     "pWin": 0.0329,
-     "pPlace": 0.1367,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0411,
+     "pPlace": 0.1828,
+     "pOdds": 0.0531,
+     "odds": 16,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -1735,45 +1724,13 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "NACRE GLAM",
-     "rank": 8,
-     "pWin": 0.0299,
-     "pPlace": 0.1278,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− classements récents",
-      "− réussite du driver ou du jockey",
-      "− gains par course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 7,
-     "name": "NEW STAR QUICK",
-     "rank": 9,
-     "pWin": 0.0283,
-     "pPlace": 0.1228,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− classements récents",
-      "− réussite du driver ou du jockey",
-      "+ courses récentes"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 12,
      "name": "NOUVELLE VAGUE",
-     "rank": 10,
-     "pWin": 0.0252,
-     "pPlace": 0.113,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0363,
+     "pPlace": 0.1674,
+     "pOdds": 0.05,
+     "odds": 17,
      "value": null,
      "reasons": [
       "− réussite du driver ou du jockey",
@@ -1783,13 +1740,45 @@
      "nonRunner": false
     },
     {
+     "number": 8,
+     "name": "NACRE GLAM",
+     "rank": 8,
+     "pWin": 0.0296,
+     "pPlace": 0.1452,
+     "pOdds": 0.0386,
+     "odds": 22,
+     "value": null,
+     "reasons": [
+      "− classements récents",
+      "− réussite du driver ou du jockey",
+      "− gains par course"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 5,
+     "name": "NOTRE SEVEN",
+     "rank": 9,
+     "pWin": 0.0174,
+     "pPlace": 0.0998,
+     "pOdds": 0.0193,
+     "odds": 44,
+     "value": null,
+     "reasons": [
+      "− repos depuis la dernière course",
+      "+ activité du driver ou du jockey",
+      "− réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 11,
      "name": "NAELLE DE MIELOUI",
-     "rank": 11,
-     "pWin": 0.0209,
-     "pPlace": 0.099,
-     "pOdds": null,
-     "odds": null,
+     "rank": 10,
+     "pWin": 0.0162,
+     "pPlace": 0.0951,
+     "pOdds": 0.0224,
+     "odds": 38,
      "value": null,
      "reasons": [
       "+ repos depuis la dernière course",
@@ -1799,29 +1788,13 @@
      "nonRunner": false
     },
     {
-     "number": 3,
-     "name": "NIGHT ERCA",
-     "rank": 12,
-     "pWin": 0.017,
-     "pPlace": 0.0852,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "− classements récents",
-      "+ place à la corde"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 14,
      "name": "NOMONEYNOHONEY",
-     "rank": 13,
-     "pWin": 0.0167,
-     "pPlace": 0.0842,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.0146,
+     "pPlace": 0.0883,
+     "pOdds": 0.0212,
+     "odds": 40,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -1831,29 +1804,45 @@
      "nonRunner": false
     },
     {
-     "number": 15,
-     "name": "NOVELINA",
-     "rank": 14,
-     "pWin": 0.0148,
-     "pPlace": 0.0772,
-     "pOdds": null,
-     "odds": null,
+     "number": 7,
+     "name": "NEW STAR QUICK",
+     "rank": 12,
+     "pWin": 0.0094,
+     "pPlace": 0.0651,
+     "pOdds": 0.0115,
+     "odds": 74,
+     "value": null,
+     "reasons": [
+      "− classements récents",
+      "− réussite du driver ou du jockey",
+      "+ courses récentes"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 3,
+     "name": "NIGHT ERCA",
+     "rank": 13,
+     "pWin": 0.0083,
+     "pPlace": 0.0594,
+     "pOdds": 0.0115,
+     "odds": 74,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
-      "− place à la corde",
-      "− courses au-dessus de sa cote"
+      "− classements récents",
+      "+ place à la corde"
      ],
      "nonRunner": false
     },
     {
      "number": 9,
      "name": "NICE GIRL BECO",
-     "rank": 15,
-     "pWin": 0.0107,
-     "pPlace": 0.0616,
-     "pOdds": null,
-     "odds": null,
+     "rank": 14,
+     "pWin": 0.0082,
+     "pPlace": 0.0589,
+     "pOdds": 0.0129,
+     "odds": 66,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -1865,16 +1854,32 @@
     {
      "number": 16,
      "name": "NABAYA MAGO",
-     "rank": 16,
-     "pWin": 0.0088,
-     "pPlace": 0.0537,
-     "pOdds": null,
-     "odds": null,
+     "rank": 15,
+     "pWin": 0.0076,
+     "pPlace": 0.0558,
+     "pOdds": 0.0125,
+     "odds": 68,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
       "− place à la corde",
       "− réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 15,
+     "name": "NOVELINA",
+     "rank": 16,
+     "pWin": 0.0026,
+     "pPlace": 0.027,
+     "pOdds": 0.0035,
+     "odds": 244,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "− place à la corde",
+      "− courses au-dessus de sa cote"
      ],
      "nonRunner": false
     }
@@ -1893,132 +1898,20 @@
    "quinte": false,
    "startTime": "2026-12-14T12:00:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-14T00:00:23.384Z",
+   "publishedAt": "2026-12-14T11:27:26.810Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "latest_available",
+   "oddsAt": "2026-12-14T11:15:09.000Z",
    "runners": [
-    {
-     "number": 4,
-     "name": "MAGIE D'ORME",
-     "rank": 1,
-     "pWin": 0.1639,
-     "pPlace": 0.4059,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ activité du driver ou du jockey",
-      "− gains de l'année"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 12,
-     "name": "MALICE DU GERS",
-     "rank": 2,
-     "pWin": 0.1614,
-     "pPlace": 0.4019,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré partiellement",
-      "+ activité du driver ou du jockey",
-      "+ gains par course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 14,
-     "name": "MA LILI GEMA",
-     "rank": 3,
-     "pWin": 0.1575,
-     "pPlace": 0.3955,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ gains par course",
-      "+ réussite de l'entraîneur",
-      "+ taux de victoire en carrière"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 8,
-     "name": "MISS EMMY RUSH",
-     "rank": 4,
-     "pWin": 0.0801,
-     "pPlace": 0.2501,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré partiellement",
-      "+ gains par course",
-      "− déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 7,
-     "name": "MAGIE DES BORDES",
-     "rank": 5,
-     "pWin": 0.0741,
-     "pPlace": 0.2369,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "− déferré des quatre pieds",
-      "+ vitesse inconnue"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 10,
-     "name": "MOUFLETTE D'ATOUT",
-     "rank": 6,
-     "pWin": 0.0732,
-     "pPlace": 0.2348,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ gains par course",
-      "+ taux de victoire en carrière"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 3,
-     "name": "MUSE DE LA COUDRE",
-     "rank": 7,
-     "pWin": 0.0728,
-     "pPlace": 0.2338,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré partiellement",
-      "− déferré des quatre pieds",
-      "+ vitesse inconnue"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 13,
      "name": "MAHANA GES",
-     "rank": 8,
-     "pWin": 0.0718,
-     "pPlace": 0.2317,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.2047,
+     "pPlace": 0.4841,
+     "pOdds": 0.2282,
+     "odds": 3.7,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -2028,29 +1921,125 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "MAMBA BERRY",
-     "rank": 9,
-     "pWin": 0.0503,
-     "pPlace": 0.1799,
-     "pOdds": null,
-     "odds": null,
+     "number": 12,
+     "name": "MALICE DU GERS",
+     "rank": 2,
+     "pWin": 0.1837,
+     "pPlace": 0.4533,
+     "pOdds": 0.1623,
+     "odds": 5.2,
+     "value": null,
+     "reasons": [
+      "+ déferré partiellement",
+      "+ activité du driver ou du jockey",
+      "+ gains par course"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 4,
+     "name": "MAGIE D'ORME",
+     "rank": 3,
+     "pWin": 0.1639,
+     "pPlace": 0.4221,
+     "pOdds": 0.1431,
+     "odds": 5.9,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
-      "− activité du driver ou du jockey",
-      "− déferré partiellement"
+      "+ activité du driver ou du jockey",
+      "− gains de l'année"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 14,
+     "name": "MA LILI GEMA",
+     "rank": 4,
+     "pWin": 0.1331,
+     "pPlace": 0.3692,
+     "pOdds": 0.1156,
+     "odds": 7.3,
+     "value": null,
+     "reasons": [
+      "+ gains par course",
+      "+ réussite de l'entraîneur",
+      "+ taux de victoire en carrière"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 10,
+     "name": "MOUFLETTE D'ATOUT",
+     "rank": 5,
+     "pWin": 0.0907,
+     "pPlace": 0.2853,
+     "pOdds": 0.0949,
+     "odds": 8.9,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ gains par course",
+      "+ taux de victoire en carrière"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 8,
+     "name": "MISS EMMY RUSH",
+     "rank": 6,
+     "pWin": 0.0762,
+     "pPlace": 0.2531,
+     "pOdds": 0.0767,
+     "odds": 11,
+     "value": null,
+     "reasons": [
+      "+ déferré partiellement",
+      "+ gains par course",
+      "− déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 3,
+     "name": "MUSE DE LA COUDRE",
+     "rank": 7,
+     "pWin": 0.0359,
+     "pPlace": 0.1489,
+     "pOdds": 0.0352,
+     "odds": 24,
+     "value": null,
+     "reasons": [
+      "+ déferré partiellement",
+      "− déferré des quatre pieds",
+      "+ vitesse inconnue"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 7,
+     "name": "MAGIE DES BORDES",
+     "rank": 8,
+     "pWin": 0.0214,
+     "pPlace": 0.1032,
+     "pOdds": 0.0201,
+     "odds": 42,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "− déferré des quatre pieds",
+      "+ vitesse inconnue"
      ],
      "nonRunner": false
     },
     {
      "number": 5,
      "name": "MISS NYJA",
-     "rank": 10,
-     "pWin": 0.0398,
-     "pPlace": 0.1522,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0205,
+     "pPlace": 0.1001,
+     "pOdds": 0.0228,
+     "odds": 37,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -2062,11 +2051,11 @@
     {
      "number": 11,
      "name": "MUSE DU LOISIR",
-     "rank": 11,
-     "pWin": 0.0243,
-     "pPlace": 0.107,
-     "pOdds": null,
-     "odds": null,
+     "rank": 10,
+     "pWin": 0.0176,
+     "pPlace": 0.0899,
+     "pOdds": 0.0222,
+     "odds": 38,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -2076,29 +2065,29 @@
      "nonRunner": false
     },
     {
-     "number": 2,
-     "name": "MUSTANGA DU NOYER",
-     "rank": 12,
-     "pWin": 0.0137,
-     "pPlace": 0.0709,
-     "pOdds": null,
-     "odds": null,
+     "number": 1,
+     "name": "MERVEILLE DU FRENE",
+     "rank": 11,
+     "pWin": 0.0154,
+     "pPlace": 0.0817,
+     "pOdds": 0.0302,
+     "odds": 28,
      "value": null,
      "reasons": [
-      "− activité du driver ou du jockey",
+      "− gains par course",
       "− gains de l'année",
-      "− déferré des quatre pieds"
+      "− classements récents"
      ],
      "nonRunner": false
     },
     {
      "number": 9,
      "name": "MATY ROYALE",
-     "rank": 13,
-     "pWin": 0.0122,
-     "pPlace": 0.0655,
-     "pOdds": null,
-     "odds": null,
+     "rank": 12,
+     "pWin": 0.0144,
+     "pPlace": 0.0779,
+     "pOdds": 0.0216,
+     "odds": 39,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -2108,18 +2097,34 @@
      "nonRunner": false
     },
     {
-     "number": 1,
-     "name": "MERVEILLE DU FRENE",
-     "rank": 14,
-     "pWin": 0.0048,
-     "pPlace": 0.034,
-     "pOdds": null,
-     "odds": null,
+     "number": 6,
+     "name": "MAMBA BERRY",
+     "rank": 13,
+     "pWin": 0.0122,
+     "pPlace": 0.0693,
+     "pOdds": 0.0122,
+     "odds": 69,
      "value": null,
      "reasons": [
-      "− gains par course",
+      "+ déferré des quatre pieds",
+      "− activité du driver ou du jockey",
+      "− déferré partiellement"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 2,
+     "name": "MUSTANGA DU NOYER",
+     "rank": 14,
+     "pWin": 0.0104,
+     "pPlace": 0.0619,
+     "pOdds": 0.0148,
+     "odds": 57,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
       "− gains de l'année",
-      "− classements récents"
+      "− déferré des quatre pieds"
      ],
      "nonRunner": false
     }
