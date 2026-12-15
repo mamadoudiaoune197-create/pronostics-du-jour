@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T18:07:20.521Z",
- "dataUpdatedAt": "2026-12-15T18:07:20.416Z",
+ "generatedAt": "2026-12-15T18:27:23.082Z",
+ "dataUpdatedAt": "2026-12-15T18:27:22.935Z",
  "timezone": "UTC",
  "date": "2026-12-15",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-15",
-  "races": 142,
-  "racesWithOddsH30": 142,
+  "races": 143,
+  "racesWithOddsH30": 143,
   "firstChoice": {
-   "races": 142,
+   "races": 143,
    "modelWins": 37,
-   "modelRate": 0.2606,
+   "modelRate": 0.2587,
    "favouriteWins": 30,
-   "favouriteRate": 0.2113
+   "favouriteRate": 0.2098
   },
   "likelihood": {
-   "meanLogRatio": 0.0545,
-   "z": 3.0629
+   "meanLogRatio": 0.0565,
+   "z": 3.1786
   },
-  "podiumInTop5": 1.9225,
+  "podiumInTop5": 1.9231,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 124,
-   "winners": 26,
-   "placed": 61,
-   "expectedWinnersModel": 24.53,
-   "expectedWinnersOdds": 19.71,
-   "stakes": 124,
-   "returned": 120.3,
-   "yield": -0.0298
+   "badges": 127,
+   "winners": 27,
+   "placed": 62,
+   "expectedWinnersModel": 25.02,
+   "expectedWinnersOdds": 20.11,
+   "stakes": 127,
+   "returned": 127.4,
+   "yield": 0.0031
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -6236,7 +6236,7 @@
    "distance": 2000,
    "quinte": false,
    "startTime": "2026-12-15T18:13:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-15T18:07:18.419Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -6426,8 +6426,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    1,
+    8,
+    6,
+    5,
+    10
+   ],
+   "winners": [
+    1
+   ]
   },
   {
    "id": "R5C5",
@@ -6438,54 +6446,22 @@
    "name": "PRIX HENRI CHAPELLE",
    "distance": 2000,
    "quinte": false,
-   "startTime": "2026-12-15T18:43:00.000Z",
+   "startTime": "2026-12-15T18:45:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-15T05:32:12.054Z",
+   "publishedAt": "2026-12-15T18:27:20.928Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-15T18:13:00.000Z",
    "runners": [
-    {
-     "number": 5,
-     "name": "BAGAZ",
-     "rank": 1,
-     "pWin": 0.185,
-     "pPlace": 0.4913,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "+ expérience",
-      "+ dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 7,
-     "name": "CROCUS BORGET",
-     "rank": 2,
-     "pWin": 0.1702,
-     "pPlace": 0.4646,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "+ dernière course",
-      "+ réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 4,
      "name": "MAGIC TREVILLE",
-     "rank": 3,
-     "pWin": 0.1282,
-     "pPlace": 0.3797,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.1512,
+     "pPlace": 0.423,
+     "pOdds": 0.1467,
+     "odds": 5.8,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -6495,13 +6471,49 @@
      "nonRunner": false
     },
     {
+     "number": 7,
+     "name": "CROCUS BORGET",
+     "rank": 2,
+     "pWin": 0.1495,
+     "pPlace": 0.4196,
+     "pOdds": 0.1252,
+     "odds": 6.8,
+     "value": {
+      "ratio": 1.1941
+     },
+     "reasons": [
+      "+ valeur au handicap",
+      "+ dernière course",
+      "+ réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 5,
+     "name": "BAGAZ",
+     "rank": 3,
+     "pWin": 0.1429,
+     "pPlace": 0.4063,
+     "pOdds": 0.1135,
+     "odds": 7.5,
+     "value": {
+      "ratio": 1.259
+     },
+     "reasons": [
+      "+ valeur au handicap",
+      "+ expérience",
+      "+ dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 8,
      "name": "IDAHO JAMES",
      "rank": 4,
-     "pWin": 0.1238,
-     "pPlace": 0.3699,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1376,
+     "pPlace": 0.3952,
+     "pOdds": 0.133,
+     "odds": 6.4,
      "value": null,
      "reasons": [
       "+ mâle",
@@ -6514,10 +6526,10 @@
      "number": 1,
      "name": "GOLDEN CITY",
      "rank": 5,
-     "pWin": 0.1071,
-     "pPlace": 0.3314,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1312,
+     "pPlace": 0.3817,
+     "pOdds": 0.1351,
+     "odds": 6.3,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -6530,10 +6542,10 @@
      "number": 9,
      "name": "MARINER BOY",
      "rank": 6,
-     "pWin": 0.1068,
-     "pPlace": 0.3308,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0932,
+     "pPlace": 0.2938,
+     "pOdds": 0.0887,
+     "odds": 9.6,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -6546,10 +6558,10 @@
      "number": 3,
      "name": "ELUSIVE NELSON",
      "rank": 7,
-     "pWin": 0.0898,
-     "pPlace": 0.2887,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0777,
+     "pPlace": 0.2539,
+     "pOdds": 0.0774,
+     "odds": 11,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -6559,13 +6571,29 @@
      "nonRunner": false
     },
     {
+     "number": 6,
+     "name": "PRINCE LOS",
+     "rank": 8,
+     "pWin": 0.0495,
+     "pPlace": 0.175,
+     "pOdds": 0.0887,
+     "odds": 9.6,
+     "value": null,
+     "reasons": [
+      "− valeur au handicap",
+      "− expérience",
+      "− victoires récentes"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 10,
      "name": "BURWASH",
-     "rank": 8,
-     "pWin": 0.0344,
-     "pPlace": 0.1303,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0385,
+     "pPlace": 0.1416,
+     "pOdds": 0.0532,
+     "odds": 16,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -6577,32 +6605,16 @@
     {
      "number": 2,
      "name": "BOSQUET",
-     "rank": 9,
-     "pWin": 0.0314,
-     "pPlace": 0.1205,
-     "pOdds": null,
-     "odds": null,
+     "rank": 10,
+     "pWin": 0.0287,
+     "pPlace": 0.1099,
+     "pOdds": 0.0387,
+     "odds": 22,
      "value": null,
      "reasons": [
       "− valeur au handicap",
       "− poids porté",
       "− réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 6,
-     "name": "PRINCE LOS",
-     "rank": 10,
-     "pWin": 0.0232,
-     "pPlace": 0.0928,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− valeur au handicap",
-      "− expérience",
-      "− victoires récentes"
      ],
      "nonRunner": false
     }
