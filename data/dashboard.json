@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T19:47:26.829Z",
- "dataUpdatedAt": "2026-12-15T19:47:26.672Z",
+ "generatedAt": "2026-12-15T20:07:38.033Z",
+ "dataUpdatedAt": "2026-12-15T20:07:37.711Z",
  "timezone": "UTC",
  "date": "2026-12-15",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-15",
-  "races": 145,
-  "racesWithOddsH30": 145,
+  "races": 146,
+  "racesWithOddsH30": 146,
   "firstChoice": {
-   "races": 145,
-   "modelWins": 37,
-   "modelRate": 0.2552,
-   "favouriteWins": 30,
-   "favouriteRate": 0.2069
+   "races": 146,
+   "modelWins": 38,
+   "modelRate": 0.2603,
+   "favouriteWins": 31,
+   "favouriteRate": 0.2123
   },
   "likelihood": {
-   "meanLogRatio": 0.0564,
-   "z": 3.2183
+   "meanLogRatio": 0.0566,
+   "z": 3.25
   },
-  "podiumInTop5": 1.9379,
+  "podiumInTop5": 1.9384,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 131,
+   "badges": 132,
    "winners": 27,
    "placed": 64,
-   "expectedWinnersModel": 25.69,
-   "expectedWinnersOdds": 20.64,
-   "stakes": 131,
+   "expectedWinnersModel": 25.83,
+   "expectedWinnersOdds": 20.74,
+   "stakes": 132,
    "returned": 127.4,
-   "yield": -0.0275
+   "yield": -0.0348
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -6817,7 +6817,7 @@
    "distance": 2600,
    "quinte": false,
    "startTime": "2026-12-15T19:51:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-15T19:47:22.674Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -6939,8 +6939,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    7,
+    4,
+    8,
+    1,
+    6
+   ],
+   "winners": [
+    7
+   ]
   },
   {
    "id": "R5C8",
@@ -6951,11 +6959,11 @@
    "name": "PRIX EMILE RIBAL (PRIX DE MIRAMAS)",
    "distance": 2000,
    "quinte": false,
-   "startTime": "2026-12-15T20:17:00.000Z",
+   "startTime": "2026-12-15T20:21:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-15T19:47:24.667Z",
+   "publishedAt": "2026-12-15T20:07:35.712Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
+   "passStatus": "nominal",
    "oddsSource": "H-30",
    "oddsAt": "2026-12-15T19:47:00.000Z",
    "runners": [
