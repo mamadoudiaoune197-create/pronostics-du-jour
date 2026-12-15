@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T17:47:22.763Z",
- "dataUpdatedAt": "2026-12-15T17:47:22.643Z",
+ "generatedAt": "2026-12-15T18:07:20.521Z",
+ "dataUpdatedAt": "2026-12-15T18:07:20.416Z",
  "timezone": "UTC",
  "date": "2026-12-15",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-15",
-  "races": 141,
-  "racesWithOddsH30": 141,
+  "races": 142,
+  "racesWithOddsH30": 142,
   "firstChoice": {
-   "races": 141,
+   "races": 142,
    "modelWins": 37,
-   "modelRate": 0.2624,
+   "modelRate": 0.2606,
    "favouriteWins": 30,
-   "favouriteRate": 0.2128
+   "favouriteRate": 0.2113
   },
   "likelihood": {
-   "meanLogRatio": 0.0546,
-   "z": 3.046
+   "meanLogRatio": 0.0545,
+   "z": 3.0629
   },
-  "podiumInTop5": 1.9149,
+  "podiumInTop5": 1.9225,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 123,
+   "badges": 124,
    "winners": 26,
-   "placed": 60,
-   "expectedWinnersModel": 24.22,
-   "expectedWinnersOdds": 19.44,
-   "stakes": 123,
+   "placed": 61,
+   "expectedWinnersModel": 24.53,
+   "expectedWinnersOdds": 19.71,
+   "stakes": 124,
    "returned": 120.3,
-   "yield": -0.022
+   "yield": -0.0298
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -6061,7 +6061,7 @@
    "distance": 1500,
    "quinte": false,
    "startTime": "2026-12-15T17:42:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-15T17:27:22.806Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -6215,8 +6215,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    7,
+    2,
+    1,
+    9,
+    4
+   ],
+   "winners": [
+    7
+   ]
   },
   {
    "id": "R5C4",
@@ -6227,9 +6235,9 @@
    "name": "PRIX IRISMOND",
    "distance": 2000,
    "quinte": false,
-   "startTime": "2026-12-15T18:11:00.000Z",
+   "startTime": "2026-12-15T18:13:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-15T17:47:20.481Z",
+   "publishedAt": "2026-12-15T18:07:18.419Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
    "oddsSource": "H-30",
