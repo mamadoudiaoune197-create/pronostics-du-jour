@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T18:27:23.082Z",
- "dataUpdatedAt": "2026-12-15T18:27:22.935Z",
+ "generatedAt": "2026-12-15T18:47:21.947Z",
+ "dataUpdatedAt": "2026-12-15T18:47:21.277Z",
  "timezone": "UTC",
  "date": "2026-12-15",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -6633,52 +6633,20 @@
    "quinte": false,
    "startTime": "2026-12-15T19:15:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-15T05:32:13.774Z",
+   "publishedAt": "2026-12-15T18:47:21.277Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-15T18:45:00.000Z",
    "runners": [
-    {
-     "number": 3,
-     "name": "BINOTTO",
-     "rank": 1,
-     "pWin": 0.2521,
-     "pPlace": 0.6305,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ réussite du driver ou du jockey",
-      "+ mâle",
-      "+ gains par course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 7,
-     "name": "MAMONCEY",
-     "rank": 2,
-     "pWin": 0.213,
-     "pPlace": 0.5735,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ gains par course",
-      "+ classements récents",
-      "+ places récentes"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 2,
      "name": "YELLOW DONUTS",
-     "rank": 3,
-     "pWin": 0.1765,
-     "pPlace": 0.5104,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.3028,
+     "pPlace": 0.6982,
+     "pOdds": 0.3107,
+     "odds": 2.7,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -6688,13 +6656,49 @@
      "nonRunner": false
     },
     {
+     "number": 7,
+     "name": "MAMONCEY",
+     "rank": 2,
+     "pWin": 0.1987,
+     "pPlace": 0.5583,
+     "pOdds": 0.1678,
+     "odds": 5,
+     "value": {
+      "ratio": 1.1841
+     },
+     "reasons": [
+      "+ gains par course",
+      "+ classements récents",
+      "+ places récentes"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 3,
+     "name": "BINOTTO",
+     "rank": 3,
+     "pWin": 0.1745,
+     "pPlace": 0.5148,
+     "pOdds": 0.1311,
+     "odds": 6.4,
+     "value": {
+      "ratio": 1.331
+     },
+     "reasons": [
+      "+ réussite du driver ou du jockey",
+      "+ mâle",
+      "+ gains par course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 8,
      "name": "KRISS DE VALNOR",
      "rank": 4,
-     "pWin": 0.1356,
-     "pPlace": 0.4259,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.115,
+     "pPlace": 0.3842,
+     "pOdds": 0.1076,
+     "odds": 7.8,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -6704,29 +6708,13 @@
      "nonRunner": false
     },
     {
-     "number": 9,
-     "name": "PERLE DE LUNE",
-     "rank": 5,
-     "pWin": 0.0797,
-     "pPlace": 0.2841,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− réussite du driver ou du jockey",
-      "+ poids porté",
-      "+ gains par course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 6,
      "name": "PLATINIUM STRIKE",
-     "rank": 6,
-     "pWin": 0.0591,
-     "pPlace": 0.2229,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0575,
+     "pPlace": 0.2221,
+     "pOdds": 0.0699,
+     "odds": 12,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -6736,29 +6724,29 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "SECRETSIRE",
-     "rank": 7,
-     "pWin": 0.0393,
-     "pPlace": 0.1583,
-     "pOdds": null,
-     "odds": null,
+     "number": 9,
+     "name": "PERLE DE LUNE",
+     "rank": 6,
+     "pWin": 0.0543,
+     "pPlace": 0.2119,
+     "pOdds": 0.0559,
+     "odds": 15,
      "value": null,
      "reasons": [
-      "− gains par course",
-      "+ mâle",
-      "+ expérience"
+      "− réussite du driver ou du jockey",
+      "+ poids porté",
+      "+ gains par course"
      ],
      "nonRunner": false
     },
     {
      "number": 4,
      "name": "HEAVEN CAN WAIT",
-     "rank": 8,
-     "pWin": 0.0297,
-     "pPlace": 0.1248,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0405,
+     "pPlace": 0.1658,
+     "pOdds": 0.0645,
+     "odds": 13,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -6768,13 +6756,29 @@
      "nonRunner": false
     },
     {
+     "number": 5,
+     "name": "SECRETSIRE",
+     "rank": 8,
+     "pWin": 0.0308,
+     "pPlace": 0.1315,
+     "pOdds": 0.04,
+     "odds": 21,
+     "value": null,
+     "reasons": [
+      "− gains par course",
+      "+ mâle",
+      "+ expérience"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 1,
      "name": "VADAROMA",
      "rank": 9,
-     "pWin": 0.0151,
-     "pPlace": 0.0697,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0259,
+     "pPlace": 0.1132,
+     "pOdds": 0.0524,
+     "odds": 16,
      "value": null,
      "reasons": [
       "− gains par course",
