@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T16:47:46.131Z",
- "dataUpdatedAt": "2026-12-15T16:47:45.728Z",
+ "generatedAt": "2026-12-15T17:07:27.399Z",
+ "dataUpdatedAt": "2026-12-15T17:07:27.262Z",
  "timezone": "UTC",
  "date": "2026-12-15",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-15",
-  "races": 138,
-  "racesWithOddsH30": 138,
+  "races": 139,
+  "racesWithOddsH30": 139,
   "firstChoice": {
-   "races": 138,
+   "races": 139,
    "modelWins": 37,
-   "modelRate": 0.2681,
+   "modelRate": 0.2662,
    "favouriteWins": 30,
-   "favouriteRate": 0.2174
+   "favouriteRate": 0.2158
   },
   "likelihood": {
-   "meanLogRatio": 0.0565,
-   "z": 3.0949
+   "meanLogRatio": 0.0562,
+   "z": 3.1006
   },
-  "podiumInTop5": 1.9203,
+  "podiumInTop5": 1.9209,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 118,
+   "badges": 120,
    "winners": 26,
    "placed": 59,
-   "expectedWinnersModel": 23.46,
-   "expectedWinnersOdds": 18.83,
-   "stakes": 118,
+   "expectedWinnersModel": 23.73,
+   "expectedWinnersOdds": 19.05,
+   "stakes": 120,
    "returned": 120.3,
-   "yield": 0.0195
+   "yield": 0.0025
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -5372,7 +5372,7 @@
    "distance": 2175,
    "quinte": false,
    "startTime": "2026-12-15T16:49:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-15T16:27:28.248Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -5592,8 +5592,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    1,
+    10,
+    7,
+    11,
+    6
+   ],
+   "winners": [
+    1
+   ]
   },
   {
    "id": "R5C2",
@@ -5805,23 +5813,25 @@
    "name": "PRIX DE QUISSAC",
    "distance": 2175,
    "quinte": false,
-   "startTime": "2026-12-15T17:20:00.000Z",
+   "startTime": "2026-12-15T17:23:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-15T16:47:41.436Z",
+   "publishedAt": "2026-12-15T17:07:23.236Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-15T16:45:52.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-15T16:50:00.000Z",
    "runners": [
     {
      "number": 6,
      "name": "MAYA GRIFF",
      "rank": 1,
-     "pWin": 0.1565,
-     "pPlace": 0.3875,
-     "pOdds": 0.1257,
+     "pWin": 0.1561,
+     "pPlace": 0.3869,
+     "pOdds": 0.1252,
      "odds": 6.7,
-     "value": null,
+     "value": {
+      "ratio": 1.2468
+     },
      "reasons": [
       "+ classements récents",
       "+ taux de victoire en carrière",
@@ -5833,10 +5843,10 @@
      "number": 9,
      "name": "MERVEILLE",
      "rank": 2,
-     "pWin": 0.1329,
-     "pPlace": 0.3477,
-     "pOdds": 0.1755,
-     "odds": 4.8,
+     "pWin": 0.1352,
+     "pPlace": 0.3518,
+     "pOdds": 0.1785,
+     "odds": 4.7,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -5846,29 +5856,13 @@
      "nonRunner": false
     },
     {
-     "number": 11,
-     "name": "MY LADY BLUE",
-     "rank": 3,
-     "pWin": 0.1065,
-     "pPlace": 0.2991,
-     "pOdds": 0.0946,
-     "odds": 8.9,
-     "value": null,
-     "reasons": [
-      "+ réussite de l'entraîneur",
-      "− activité du driver ou du jockey",
-      "+ taux de victoire en carrière"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 1,
      "name": "MARVA KILY",
-     "rank": 4,
-     "pWin": 0.1007,
-     "pPlace": 0.2878,
-     "pOdds": 0.0946,
-     "odds": 8.9,
+     "rank": 3,
+     "pWin": 0.1037,
+     "pPlace": 0.2937,
+     "pOdds": 0.0976,
+     "odds": 8.6,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -5878,12 +5872,28 @@
      "nonRunner": false
     },
     {
+     "number": 11,
+     "name": "MY LADY BLUE",
+     "rank": 4,
+     "pWin": 0.103,
+     "pPlace": 0.2924,
+     "pOdds": 0.0912,
+     "odds": 9.2,
+     "value": null,
+     "reasons": [
+      "+ réussite de l'entraîneur",
+      "− activité du driver ou du jockey",
+      "+ taux de victoire en carrière"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 10,
      "name": "MARMARA BLEUE",
      "rank": 5,
-     "pWin": 0.0912,
-     "pPlace": 0.2687,
-     "pOdds": 0.0842,
+     "pWin": 0.091,
+     "pPlace": 0.2683,
+     "pOdds": 0.0839,
      "odds": 10,
      "value": null,
      "reasons": [
@@ -5897,9 +5907,9 @@
      "number": 13,
      "name": "MICHKA",
      "rank": 6,
-     "pWin": 0.0783,
-     "pPlace": 0.2414,
-     "pOdds": 0.0766,
+     "pWin": 0.0781,
+     "pPlace": 0.241,
+     "pOdds": 0.0763,
      "odds": 11,
      "value": null,
      "reasons": [
@@ -5913,9 +5923,9 @@
      "number": 3,
      "name": "MARBELLA TEJY",
      "rank": 7,
-     "pWin": 0.0755,
-     "pPlace": 0.2352,
-     "pOdds": 0.086,
+     "pWin": 0.0753,
+     "pPlace": 0.2349,
+     "pOdds": 0.0856,
      "odds": 9.8,
      "value": null,
      "reasons": [
@@ -5929,9 +5939,9 @@
      "number": 12,
      "name": "MY QUEEN DELO",
      "rank": 8,
-     "pWin": 0.0678,
-     "pPlace": 0.2181,
-     "pOdds": 0.0648,
+     "pWin": 0.0676,
+     "pPlace": 0.2178,
+     "pOdds": 0.0645,
      "odds": 13,
      "value": null,
      "reasons": [
@@ -5945,9 +5955,9 @@
      "number": 8,
      "name": "MASTERCLASS D'EARL",
      "rank": 9,
-     "pWin": 0.0533,
-     "pPlace": 0.1837,
-     "pOdds": 0.0562,
+     "pWin": 0.0531,
+     "pPlace": 0.1834,
+     "pOdds": 0.0559,
      "odds": 15,
      "value": null,
      "reasons": [
@@ -5961,9 +5971,9 @@
      "number": 7,
      "name": "MARIE JOSE LABELLE",
      "rank": 10,
-     "pWin": 0.0498,
-     "pPlace": 0.1752,
-     "pOdds": 0.0468,
+     "pWin": 0.0497,
+     "pPlace": 0.1749,
+     "pOdds": 0.0466,
      "odds": 18,
      "value": null,
      "reasons": [
@@ -5977,9 +5987,9 @@
      "number": 4,
      "name": "MISS IS DU CANET",
      "rank": 11,
-     "pWin": 0.0379,
-     "pPlace": 0.1438,
-     "pOdds": 0.0421,
+     "pWin": 0.0378,
+     "pPlace": 0.1435,
+     "pOdds": 0.042,
      "odds": 20,
      "value": null,
      "reasons": [
@@ -5993,9 +6003,9 @@
      "number": 2,
      "name": "MISS DU RABUTIN",
      "rank": 12,
-     "pWin": 0.0278,
-     "pPlace": 0.1152,
-     "pOdds": 0.0281,
+     "pWin": 0.0277,
+     "pPlace": 0.115,
+     "pOdds": 0.028,
      "odds": 30,
      "value": null,
      "reasons": [
@@ -6009,9 +6019,9 @@
      "number": 5,
      "name": "MARGOT DE BETAN",
      "rank": 13,
-     "pWin": 0.0218,
-     "pPlace": 0.0966,
-     "pOdds": 0.0248,
+     "pWin": 0.0217,
+     "pPlace": 0.0964,
+     "pOdds": 0.0247,
      "odds": 34,
      "value": null,
      "reasons": [
@@ -6036,20 +6046,20 @@
    "quinte": false,
    "startTime": "2026-12-15T17:38:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-15T05:32:08.084Z",
+   "publishedAt": "2026-12-15T17:07:25.194Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "latest_available",
+   "oddsAt": "2026-12-15T17:00:34.000Z",
    "runners": [
     {
      "number": 2,
      "name": "BAZOUKA",
      "rank": 1,
-     "pWin": 0.2755,
-     "pPlace": 0.6461,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.306,
+     "pPlace": 0.6891,
+     "pOdds": 0.256,
+     "odds": 3.3,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -6059,29 +6069,13 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "TRUE ALICE",
-     "rank": 2,
-     "pWin": 0.1742,
-     "pPlace": 0.4933,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ gains par course",
-      "− expérience",
-      "+ repos depuis la dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 7,
      "name": "SORAYONAK",
-     "rank": 3,
-     "pWin": 0.1553,
-     "pPlace": 0.4565,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.1644,
+     "pPlace": 0.483,
+     "pOdds": 0.1594,
+     "odds": 5.3,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -6091,13 +6085,29 @@
      "nonRunner": false
     },
     {
+     "number": 6,
+     "name": "TRUE ALICE",
+     "rank": 3,
+     "pWin": 0.1444,
+     "pPlace": 0.4418,
+     "pOdds": 0.128,
+     "odds": 6.6,
+     "value": null,
+     "reasons": [
+      "+ gains par course",
+      "− expérience",
+      "+ repos depuis la dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 9,
      "name": "URSULITE",
      "rank": 4,
-     "pWin": 0.1053,
-     "pPlace": 0.3437,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1105,
+     "pPlace": 0.3633,
+     "pOdds": 0.119,
+     "odds": 7.1,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -6110,10 +6120,10 @@
      "number": 1,
      "name": "DEFI",
      "rank": 5,
-     "pWin": 0.075,
-     "pPlace": 0.263,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0938,
+     "pPlace": 0.3205,
+     "pOdds": 0.1157,
+     "odds": 7.3,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -6126,10 +6136,10 @@
      "number": 4,
      "name": "MANUIA",
      "rank": 6,
-     "pWin": 0.0636,
-     "pPlace": 0.2301,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0586,
+     "pPlace": 0.2196,
+     "pOdds": 0.0704,
+     "odds": 12,
      "value": null,
      "reasons": [
       "− réussite de l'entraîneur",
@@ -6139,29 +6149,13 @@
      "nonRunner": false
     },
     {
-     "number": 3,
-     "name": "ZELROMY",
-     "rank": 7,
-     "pWin": 0.0569,
-     "pPlace": 0.2101,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− valeur au handicap",
-      "+ gains par course",
-      "− dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 8,
      "name": "FOX DANCE",
-     "rank": 8,
-     "pWin": 0.0562,
-     "pPlace": 0.2079,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0557,
+     "pPlace": 0.2105,
+     "pOdds": 0.0704,
+     "odds": 12,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -6171,13 +6165,29 @@
      "nonRunner": false
     },
     {
+     "number": 3,
+     "name": "ZELROMY",
+     "rank": 8,
+     "pWin": 0.0422,
+     "pPlace": 0.167,
+     "pOdds": 0.0497,
+     "odds": 17,
+     "value": null,
+     "reasons": [
+      "− valeur au handicap",
+      "+ gains par course",
+      "− dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 5,
      "name": "MISS RETRO",
      "rank": 9,
-     "pWin": 0.0379,
-     "pPlace": 0.1492,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0245,
+     "pPlace": 0.1051,
+     "pOdds": 0.0313,
+     "odds": 27,
      "value": null,
      "reasons": [
       "− réussite de l'entraîneur",
