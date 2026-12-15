@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T10:07:28.588Z",
- "dataUpdatedAt": "2026-12-15T09:47:25.468Z",
+ "generatedAt": "2026-12-15T10:27:23.689Z",
+ "dataUpdatedAt": "2026-12-15T10:27:23.533Z",
  "timezone": "UTC",
  "date": "2026-12-15",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -16,21 +16,21 @@
  "statistics": {
   "scope": "v1",
   "since": "2026-12-11",
-  "until": "2026-12-14",
-  "races": 116,
-  "racesWithOddsH30": 116,
+  "until": "2026-12-15",
+  "races": 117,
+  "racesWithOddsH30": 117,
   "firstChoice": {
-   "races": 116,
+   "races": 117,
    "modelWins": 34,
-   "modelRate": 0.2931,
+   "modelRate": 0.2906,
    "favouriteWins": 27,
-   "favouriteRate": 0.2328
+   "favouriteRate": 0.2308
   },
   "likelihood": {
-   "meanLogRatio": 0.0648,
-   "z": 3.0982
+   "meanLogRatio": 0.0646,
+   "z": 3.1165
   },
-  "podiumInTop5": 1.9483,
+  "podiumInTop5": 1.9573,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
@@ -64,7 +64,7 @@
    "distance": 2650,
    "quinte": false,
    "startTime": "2026-12-15T10:12:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-15T09:47:25.468Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -360,8 +360,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    16,
+    12,
+    17,
+    1,
+    11
+   ],
+   "winners": [
+    16
+   ]
   },
   {
    "id": "R3C2",
@@ -374,21 +382,23 @@
    "quinte": false,
    "startTime": "2026-12-15T10:44:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-15T05:31:20.052Z",
+   "publishedAt": "2026-12-15T10:27:21.535Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-15T10:14:00.000Z",
    "runners": [
     {
      "number": 11,
      "name": "LORFEVRE DU VINOIS",
      "rank": 1,
-     "pWin": 0.3006,
-     "pPlace": 0.5854,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.2842,
+     "pPlace": 0.5724,
+     "pOdds": 0.2163,
+     "odds": 3.9,
+     "value": {
+      "ratio": 1.3139
+     },
      "reasons": [
       "+ déferré des quatre pieds",
       "+ taux de victoire en carrière",
@@ -400,10 +410,10 @@
      "number": 4,
      "name": "LIGHT FEELING",
      "rank": 2,
-     "pWin": 0.1269,
-     "pPlace": 0.3444,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1708,
+     "pPlace": 0.4229,
+     "pOdds": 0.1592,
+     "odds": 5.3,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -413,61 +423,29 @@
      "nonRunner": false
     },
     {
-     "number": 13,
-     "name": "LUTTEUR DU RIEU",
+     "number": 14,
+     "name": "LORD MERITE",
      "rank": 3,
-     "pWin": 0.0973,
-     "pPlace": 0.2875,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1026,
+     "pPlace": 0.3016,
+     "pOdds": 0.1172,
+     "odds": 7.2,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
-      "+ mâle",
-      "− déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 10,
-     "name": "LORD OF WOOD",
-     "rank": 4,
-     "pWin": 0.0718,
-     "pPlace": 0.2323,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ activité du driver ou du jockey",
-      "− déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 6,
-     "name": "LEAVING NEW YORK",
-     "rank": 5,
-     "pWin": 0.0637,
-     "pPlace": 0.2136,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré partiellement",
-      "− déferré des quatre pieds",
-      "− activité du driver ou du jockey"
+      "− courses récentes",
+      "− place à la corde"
      ],
      "nonRunner": false
     },
     {
      "number": 5,
      "name": "LOVE TO RUN",
-     "rank": 6,
-     "pWin": 0.057,
-     "pPlace": 0.1973,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.0914,
+     "pPlace": 0.2785,
+     "pOdds": 0.1016,
+     "odds": 8.3,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -479,11 +457,11 @@
     {
      "number": 9,
      "name": "LEWIS DU PADOUENG",
-     "rank": 7,
-     "pWin": 0.0551,
-     "pPlace": 0.1925,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0556,
+     "pPlace": 0.1964,
+     "pOdds": 0.0603,
+     "odds": 14,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -493,29 +471,13 @@
      "nonRunner": false
     },
     {
-     "number": 14,
-     "name": "LORD MERITE",
-     "rank": 8,
-     "pWin": 0.0534,
-     "pPlace": 0.1884,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− courses récentes",
-      "− place à la corde"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 12,
      "name": "LEOTIE DE MAKA",
-     "rank": 9,
-     "pWin": 0.0418,
-     "pPlace": 0.1582,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0555,
+     "pPlace": 0.1962,
+     "pOdds": 0.0649,
+     "odds": 13,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -527,11 +489,11 @@
     {
      "number": 7,
      "name": "LUKYA CHOISIE",
-     "rank": 10,
-     "pWin": 0.0383,
-     "pPlace": 0.1484,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0447,
+     "pPlace": 0.1681,
+     "pOdds": 0.0527,
+     "odds": 16,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -541,13 +503,29 @@
      "nonRunner": false
     },
     {
+     "number": 13,
+     "name": "LUTTEUR DU RIEU",
+     "rank": 8,
+     "pWin": 0.0423,
+     "pPlace": 0.1616,
+     "pOdds": 0.0383,
+     "odds": 22,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "+ mâle",
+      "− déferré partiellement"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 2,
      "name": "LIBERTINE ECAJEUL",
-     "rank": 11,
-     "pWin": 0.0325,
-     "pPlace": 0.1321,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0348,
+     "pPlace": 0.1406,
+     "pOdds": 0.0422,
+     "odds": 20,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -557,13 +535,61 @@
      "nonRunner": false
     },
     {
+     "number": 10,
+     "name": "LORD OF WOOD",
+     "rank": 10,
+     "pWin": 0.0323,
+     "pPlace": 0.1332,
+     "pOdds": 0.0312,
+     "odds": 27,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "+ activité du driver ou du jockey",
+      "− déferré partiellement"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 6,
+     "name": "LEAVING NEW YORK",
+     "rank": 11,
+     "pWin": 0.0275,
+     "pPlace": 0.1188,
+     "pOdds": 0.0272,
+     "odds": 31,
+     "value": null,
+     "reasons": [
+      "+ déferré partiellement",
+      "− déferré des quatre pieds",
+      "− activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 15,
+     "name": "LILOU",
+     "rank": 12,
+     "pWin": 0.0234,
+     "pPlace": 0.1056,
+     "pOdds": 0.0383,
+     "odds": 22,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "− place à la corde",
+      "− déferré partiellement"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 8,
      "name": "LOVALIE ROC",
-     "rank": 12,
-     "pWin": 0.0265,
-     "pPlace": 0.1139,
-     "pOdds": null,
-     "odds": null,
+     "rank": 13,
+     "pWin": 0.0126,
+     "pPlace": 0.0681,
+     "pOdds": 0.0151,
+     "odds": 56,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -573,45 +599,13 @@
      "nonRunner": false
     },
     {
-     "number": 16,
-     "name": "LINE GASCOGNE",
-     "rank": 13,
-     "pWin": 0.0105,
-     "pPlace": 0.0589,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "− place à la corde",
-      "− déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 15,
-     "name": "LILOU",
-     "rank": 14,
-     "pWin": 0.0098,
-     "pPlace": 0.0561,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "− place à la corde",
-      "− déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 1,
      "name": "LOLITA DE LORIOL",
-     "rank": 15,
-     "pWin": 0.0076,
-     "pPlace": 0.0466,
-     "pOdds": null,
-     "odds": null,
+     "rank": 14,
+     "pWin": 0.0122,
+     "pPlace": 0.0665,
+     "pOdds": 0.0206,
+     "odds": 41,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -623,16 +617,32 @@
     {
      "number": 3,
      "name": "LEONIDAS DE GUELLE",
-     "rank": 16,
-     "pWin": 0.0071,
-     "pPlace": 0.0447,
-     "pOdds": null,
-     "odds": null,
+     "rank": 15,
+     "pWin": 0.0053,
+     "pPlace": 0.0372,
+     "pOdds": 0.0086,
+     "odds": 98,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
       "− déferré des quatre pieds",
       "− classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 16,
+     "name": "LINE GASCOGNE",
+     "rank": 16,
+     "pWin": 0.0044,
+     "pPlace": 0.0324,
+     "pOdds": 0.0062,
+     "odds": 135,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "− place à la corde",
+      "− déferré partiellement"
      ],
      "nonRunner": false
     }
