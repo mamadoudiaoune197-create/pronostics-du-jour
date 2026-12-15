@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T10:47:26.971Z",
- "dataUpdatedAt": "2026-12-15T10:47:26.159Z",
+ "generatedAt": "2026-12-15T11:07:26.239Z",
+ "dataUpdatedAt": "2026-12-15T11:07:26.083Z",
  "timezone": "UTC",
  "date": "2026-12-15",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-15",
-  "races": 117,
-  "racesWithOddsH30": 117,
+  "races": 118,
+  "racesWithOddsH30": 118,
   "firstChoice": {
-   "races": 117,
+   "races": 118,
    "modelWins": 34,
-   "modelRate": 0.2906,
+   "modelRate": 0.2881,
    "favouriteWins": 27,
-   "favouriteRate": 0.2308
+   "favouriteRate": 0.2288
   },
   "likelihood": {
-   "meanLogRatio": 0.0646,
-   "z": 3.1165
+   "meanLogRatio": 0.0652,
+   "z": 3.1695
   },
-  "podiumInTop5": 1.9573,
+  "podiumInTop5": 1.9492,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 103,
+   "badges": 104,
    "winners": 25,
    "placed": 51,
-   "expectedWinnersModel": 20.22,
-   "expectedWinnersOdds": 16.18,
-   "stakes": 103,
+   "expectedWinnersModel": 20.5,
+   "expectedWinnersOdds": 16.42,
+   "stakes": 104,
    "returned": 118.3,
-   "yield": 0.1485
+   "yield": 0.1375
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -381,7 +381,7 @@
    "distance": 2550,
    "quinte": false,
    "startTime": "2026-12-15T10:44:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-15T10:27:21.535Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -647,8 +647,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    10,
+    13,
+    4,
+    9,
+    14
+   ],
+   "winners": [
+    10
+   ]
   },
   {
    "id": "R3C3",
@@ -892,20 +900,20 @@
    "quinte": false,
    "startTime": "2026-12-15T11:34:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-15T05:31:23.780Z",
+   "publishedAt": "2026-12-15T11:07:24.078Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-15T11:04:00.000Z",
    "runners": [
     {
      "number": 1,
      "name": "NOAH TAHOE",
      "rank": 1,
-     "pWin": 0.1986,
-     "pPlace": 0.4783,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.3023,
+     "pPlace": 0.6341,
+     "pOdds": 0.2819,
+     "odds": 3,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -915,45 +923,13 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "NUMEROBIS",
-     "rank": 2,
-     "pWin": 0.1303,
-     "pPlace": 0.3639,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ réussite du driver ou du jockey",
-      "+ dernière course",
-      "+ places récentes"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 7,
-     "name": "TROIS DE COEUR",
-     "rank": 3,
-     "pWin": 0.1288,
-     "pPlace": 0.361,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ musique absente",
-      "+ activité de l'entraîneur",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 3,
      "name": "KING BROTHER",
-     "rank": 4,
-     "pWin": 0.1273,
-     "pPlace": 0.3582,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.1823,
+     "pPlace": 0.479,
+     "pOdds": 0.1838,
+     "odds": 4.6,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -965,11 +941,11 @@
     {
      "number": 2,
      "name": "EDGE OF PARADISE",
-     "rank": 5,
-     "pWin": 0.1074,
-     "pPlace": 0.3185,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.1081,
+     "pPlace": 0.3407,
+     "pOdds": 0.1084,
+     "odds": 7.8,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -979,29 +955,45 @@
      "nonRunner": false
     },
     {
-     "number": 11,
-     "name": "NEZ A NEZ",
-     "rank": 6,
-     "pWin": 0.0837,
-     "pPlace": 0.2669,
-     "pOdds": null,
-     "odds": null,
+     "number": 7,
+     "name": "TROIS DE COEUR",
+     "rank": 4,
+     "pWin": 0.1029,
+     "pPlace": 0.3293,
+     "pOdds": 0.0972,
+     "odds": 8.7,
      "value": null,
      "reasons": [
       "+ musique absente",
       "+ activité de l'entraîneur",
-      "− gains par course"
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 5,
+     "name": "NUMEROBIS",
+     "rank": 5,
+     "pWin": 0.0927,
+     "pPlace": 0.3063,
+     "pOdds": 0.0863,
+     "odds": 9.8,
+     "value": null,
+     "reasons": [
+      "+ réussite du driver ou du jockey",
+      "+ dernière course",
+      "+ places récentes"
      ],
      "nonRunner": false
     },
     {
      "number": 8,
      "name": "NOELLETAIN",
-     "rank": 7,
-     "pWin": 0.0821,
-     "pPlace": 0.2632,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0498,
+     "pPlace": 0.1958,
+     "pOdds": 0.0497,
+     "odds": 17,
      "value": null,
      "reasons": [
       "+ réussite de l'entraîneur",
@@ -1011,29 +1003,29 @@
      "nonRunner": false
     },
     {
-     "number": 9,
-     "name": "LOVELY VANA",
-     "rank": 8,
-     "pWin": 0.0489,
-     "pPlace": 0.1799,
-     "pOdds": null,
-     "odds": null,
+     "number": 11,
+     "name": "NEZ A NEZ",
+     "rank": 7,
+     "pWin": 0.0475,
+     "pPlace": 0.1892,
+     "pOdds": 0.047,
+     "odds": 18,
      "value": null,
      "reasons": [
-      "+ gains par course",
-      "− classements récents",
-      "− activité du driver ou du jockey"
+      "+ musique absente",
+      "+ activité de l'entraîneur",
+      "− gains par course"
      ],
      "nonRunner": false
     },
     {
      "number": 6,
      "name": "NEPHALION",
-     "rank": 9,
-     "pWin": 0.0268,
-     "pPlace": 0.1147,
-     "pOdds": null,
-     "odds": null,
+     "rank": 8,
+     "pWin": 0.0438,
+     "pPlace": 0.1782,
+     "pOdds": 0.0604,
+     "odds": 14,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -1043,17 +1035,17 @@
      "nonRunner": false
     },
     {
-     "number": 10,
-     "name": "CELESTE DE MAINE",
-     "rank": 10,
-     "pWin": 0.0268,
-     "pPlace": 0.1146,
-     "pOdds": null,
-     "odds": null,
+     "number": 9,
+     "name": "LOVELY VANA",
+     "rank": 9,
+     "pWin": 0.0357,
+     "pPlace": 0.1532,
+     "pOdds": 0.0403,
+     "odds": 21,
      "value": null,
      "reasons": [
-      "− activité de l'entraîneur",
-      "+ musique absente",
+      "+ gains par course",
+      "− classements récents",
       "− activité du driver ou du jockey"
      ],
      "nonRunner": false
@@ -1061,11 +1053,11 @@
     {
      "number": 12,
      "name": "NOBLESSE DE COEUR",
-     "rank": 11,
-     "pWin": 0.0224,
-     "pPlace": 0.1,
-     "pOdds": null,
-     "odds": null,
+     "rank": 10,
+     "pWin": 0.0187,
+     "pPlace": 0.0945,
+     "pOdds": 0.0249,
+     "odds": 34,
      "value": null,
      "reasons": [
       "− réussite de l'entraîneur",
@@ -1077,16 +1069,32 @@
     {
      "number": 4,
      "name": "LOCK HEART",
-     "rank": 12,
-     "pWin": 0.0169,
-     "pPlace": 0.0808,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.0097,
+     "pPlace": 0.0575,
+     "pOdds": 0.013,
+     "odds": 65,
      "value": null,
      "reasons": [
       "− classements récents",
       "− réussite du driver ou du jockey",
       "− réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 10,
+     "name": "CELESTE DE MAINE",
+     "rank": 12,
+     "pWin": 0.0064,
+     "pPlace": 0.0422,
+     "pOdds": 0.0072,
+     "odds": 118,
+     "value": null,
+     "reasons": [
+      "− activité de l'entraîneur",
+      "+ musique absente",
+      "− activité du driver ou du jockey"
      ],
      "nonRunner": false
     }
