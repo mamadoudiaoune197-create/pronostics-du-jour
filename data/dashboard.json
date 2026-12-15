@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T19:07:20.992Z",
- "dataUpdatedAt": "2026-12-15T19:07:20.880Z",
+ "generatedAt": "2026-12-15T19:27:22.724Z",
+ "dataUpdatedAt": "2026-12-15T19:27:21.888Z",
  "timezone": "UTC",
  "date": "2026-12-15",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -6810,36 +6810,20 @@
    "quinte": false,
    "startTime": "2026-12-15T19:47:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-15T05:32:16.055Z",
+   "publishedAt": "2026-12-15T19:27:21.888Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-15T19:17:00.000Z",
    "runners": [
-    {
-     "number": 6,
-     "name": "POUVOIR ROYAL",
-     "rank": 1,
-     "pWin": 0.2248,
-     "pPlace": 0.57,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "− repos depuis la dernière course",
-      "+ taux de victoire en carrière"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 7,
      "name": "BOOGIE",
-     "rank": 2,
-     "pWin": 0.1925,
-     "pPlace": 0.5182,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.2977,
+     "pPlace": 0.5153,
+     "pOdds": 0.2746,
+     "odds": 3.1,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -6849,34 +6833,52 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "MAX VERST",
-     "rank": 3,
-     "pWin": 0.1311,
-     "pPlace": 0.3979,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "number": 6,
+     "name": "POUVOIR ROYAL",
+     "rank": 2,
+     "pWin": 0.1365,
+     "pPlace": 0.2827,
+     "pOdds": 0.0967,
+     "odds": 8.8,
+     "value": {
+      "ratio": 1.4116
+     },
      "reasons": [
       "+ valeur au handicap",
-      "− expérience",
-      "− taux de victoire en carrière"
+      "− repos depuis la dernière course",
+      "+ victoires récentes"
      ],
      "nonRunner": false
     },
     {
      "number": 2,
      "name": "USER KINDLY",
-     "rank": 4,
-     "pWin": 0.1082,
-     "pPlace": 0.3447,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.1339,
+     "pPlace": 0.2782,
+     "pOdds": 0.1373,
+     "odds": 6.2,
      "value": null,
      "reasons": [
       "− valeur au handicap",
       "+ mâle",
-      "− expérience"
+      "+ dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 8,
+     "name": "MAX VERST",
+     "rank": 4,
+     "pWin": 0.1284,
+     "pPlace": 0.2685,
+     "pOdds": 0.1182,
+     "odds": 7.2,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "− taux de victoire en carrière",
+      "+ victoires récentes"
      ],
      "nonRunner": false
     },
@@ -6884,10 +6886,10 @@
      "number": 1,
      "name": "CAPMAN FAL",
      "rank": 5,
-     "pWin": 0.1033,
-     "pPlace": 0.3326,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1278,
+     "pPlace": 0.2674,
+     "pOdds": 0.133,
+     "odds": 6.4,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -6897,29 +6899,13 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "PIRLO",
-     "rank": 6,
-     "pWin": 0.1031,
-     "pPlace": 0.3322,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ expérience",
-      "− courses récentes",
-      "+ dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 4,
      "name": "COUPE D'EUROPE",
-     "rank": 7,
-     "pWin": 0.0745,
-     "pPlace": 0.2568,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.095,
+     "pPlace": 0.2075,
+     "pOdds": 0.1091,
+     "odds": 7.8,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -6931,32 +6917,16 @@
     {
      "number": 3,
      "name": "CAVANI KAIZEN",
-     "rank": 8,
-     "pWin": 0.0353,
-     "pPlace": 0.1377,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0808,
+     "pPlace": 0.1803,
+     "pOdds": 0.131,
+     "odds": 6.5,
      "value": null,
      "reasons": [
       "− valeur au handicap",
-      "+ taux de victoire en carrière",
-      "− dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 9,
-     "name": "SUPER QUARTZ",
-     "rank": 9,
-     "pWin": 0.0271,
-     "pPlace": 0.1099,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
       "− dernière course",
-      "− classements récents",
-      "− réussite du driver ou du jockey"
+      "+ taux de victoire en carrière"
      ],
      "nonRunner": false
     }
