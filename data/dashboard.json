@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T10:27:23.689Z",
- "dataUpdatedAt": "2026-12-15T10:27:23.533Z",
+ "generatedAt": "2026-12-15T10:47:26.971Z",
+ "dataUpdatedAt": "2026-12-15T10:47:26.159Z",
  "timezone": "UTC",
  "date": "2026-12-15",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -661,21 +661,23 @@
    "quinte": false,
    "startTime": "2026-12-15T11:16:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-15T05:31:22.033Z",
+   "publishedAt": "2026-12-15T10:47:26.159Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-15T10:46:00.000Z",
    "runners": [
     {
      "number": 1,
      "name": "LOLITA GIRL",
      "rank": 1,
-     "pWin": 0.4981,
-     "pPlace": 0.8063,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.6017,
+     "pPlace": 0.8878,
+     "pOdds": 0.4855,
+     "odds": 1.7,
+     "value": {
+      "ratio": 1.2393
+     },
      "reasons": [
       "+ activité du driver ou du jockey",
       "+ classements récents",
@@ -684,13 +686,29 @@
      "nonRunner": false
     },
     {
+     "number": 7,
+     "name": "LOROSYO",
+     "rank": 2,
+     "pWin": 0.1036,
+     "pPlace": 0.4195,
+     "pOdds": 0.131,
+     "odds": 6.3,
+     "value": null,
+     "reasons": [
+      "+ taux de victoire en carrière",
+      "− déferré des quatre pieds",
+      "+ gains par course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 12,
      "name": "LOST IN FRANCE",
-     "rank": 2,
-     "pWin": 0.1193,
-     "pPlace": 0.3974,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.0995,
+     "pPlace": 0.4092,
+     "pOdds": 0.1058,
+     "odds": 7.8,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -700,114 +718,98 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "LAZZARO DREAM",
-     "rank": 3,
-     "pWin": 0.0993,
-     "pPlace": 0.3531,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ vitesse récente (écart au gagnant)",
-      "+ activité du driver ou du jockey",
-      "+ déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 9,
-     "name": "LEON JERSOP",
-     "rank": 4,
-     "pWin": 0.067,
-     "pPlace": 0.2718,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ vitesse récente (écart au gagnant)",
-      "+ activité du driver ou du jockey",
-      "− gains par course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 7,
-     "name": "LOROSYO",
-     "rank": 5,
-     "pWin": 0.0635,
-     "pPlace": 0.2621,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ taux de victoire en carrière",
-      "+ gains par course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 8,
-     "name": "LE PIREE",
-     "rank": 6,
-     "pWin": 0.038,
-     "pPlace": 0.1844,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "+ déferré des quatre pieds",
-      "+ courses au-dessus de sa cote"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 6,
      "name": "LANA DE BEAUMEE",
-     "rank": 7,
-     "pWin": 0.0369,
-     "pPlace": 0.1806,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.0586,
+     "pPlace": 0.2912,
+     "pOdds": 0.0825,
+     "odds": 10,
      "value": null,
      "reasons": [
-      "+ activité du driver ou du jockey",
       "+ déferré des quatre pieds",
+      "+ activité du driver ou du jockey",
       "− taux de victoire en carrière"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 5,
+     "name": "LAZZARO DREAM",
+     "rank": 5,
+     "pWin": 0.0488,
+     "pPlace": 0.2582,
+     "pOdds": 0.0516,
+     "odds": 16,
+     "value": null,
+     "reasons": [
+      "+ vitesse récente (écart au gagnant)",
+      "+ déferré des quatre pieds",
+      "+ activité du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 3,
      "name": "LOULIE MANATHIS",
-     "rank": 8,
-     "pWin": 0.0183,
-     "pPlace": 0.111,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0217,
+     "pPlace": 0.1488,
+     "pOdds": 0.0344,
+     "odds": 24,
      "value": null,
      "reasons": [
-      "− déferré des quatre pieds",
       "+ déferré partiellement",
+      "− déferré des quatre pieds",
       "− repos depuis la dernière course"
      ],
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "LA KIFFANCE MIL",
-     "rank": 9,
-     "pWin": 0.0126,
-     "pPlace": 0.0853,
-     "pOdds": null,
-     "odds": null,
+     "number": 9,
+     "name": "LEON JERSOP",
+     "rank": 7,
+     "pWin": 0.0144,
+     "pPlace": 0.1126,
+     "pOdds": 0.0156,
+     "odds": 53,
      "value": null,
      "reasons": [
-      "− activité du driver ou du jockey",
+      "+ vitesse récente (écart au gagnant)",
       "+ déferré des quatre pieds",
-      "− taux de victoire en carrière"
+      "− gains par course"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 14,
+     "name": "LILY DE TROUVILLE",
+     "rank": 8,
+     "pWin": 0.0126,
+     "pPlace": 0.1028,
+     "pOdds": 0.0236,
+     "odds": 35,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "− place à la corde",
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 11,
+     "name": "LOUNA DE SUZON",
+     "rank": 9,
+     "pWin": 0.0106,
+     "pPlace": 0.0911,
+     "pOdds": 0.0206,
+     "odds": 40,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "− classements récents",
+      "− place à la corde"
      ],
      "nonRunner": false
     },
@@ -815,10 +817,10 @@
      "number": 2,
      "name": "L'OR DU MELEUC",
      "rank": 10,
-     "pWin": 0.0118,
-     "pPlace": 0.0818,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0092,
+     "pPlace": 0.0832,
+     "pOdds": 0.0156,
+     "odds": 53,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -828,66 +830,50 @@
      "nonRunner": false
     },
     {
-     "number": 13,
-     "name": "LA PETITE MANON",
-     "rank": 11,
-     "pWin": 0.0095,
-     "pPlace": 0.0703,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "+ déferré des quatre pieds",
-      "− place à la corde"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 14,
-     "name": "LILY DE TROUVILLE",
-     "rank": 12,
-     "pWin": 0.0092,
-     "pPlace": 0.0686,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ activité du driver ou du jockey",
-      "− place à la corde"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 10,
      "name": "LUMIERE DU LOOK",
-     "rank": 13,
-     "pWin": 0.0091,
-     "pPlace": 0.0683,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.0078,
+     "pPlace": 0.0739,
+     "pOdds": 0.014,
+     "odds": 59,
      "value": null,
      "reasons": [
-      "+ déferré des quatre pieds",
       "− activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
       "− gains par course"
      ],
      "nonRunner": false
     },
     {
-     "number": 11,
-     "name": "LOUNA DE SUZON",
-     "rank": 14,
-     "pWin": 0.0074,
-     "pPlace": 0.0591,
-     "pOdds": null,
-     "odds": null,
+     "number": 13,
+     "name": "LA PETITE MANON",
+     "rank": 12,
+     "pWin": 0.0067,
+     "pPlace": 0.0667,
+     "pOdds": 0.0118,
+     "odds": 70,
      "value": null,
      "reasons": [
-      "− déferré des quatre pieds",
-      "− classements récents",
-      "+ activité du driver ou du jockey"
+      "− activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "− place à la corde"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 4,
+     "name": "LA KIFFANCE MIL",
+     "rank": 13,
+     "pWin": 0.005,
+     "pPlace": 0.0549,
+     "pOdds": 0.0079,
+     "odds": 104,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "− taux de victoire en carrière"
      ],
      "nonRunner": false
     }
