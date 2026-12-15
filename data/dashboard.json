@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T14:27:42.876Z",
- "dataUpdatedAt": "2026-12-15T14:27:42.540Z",
+ "generatedAt": "2026-12-15T14:47:27.350Z",
+ "dataUpdatedAt": "2026-12-15T14:47:27.221Z",
  "timezone": "UTC",
  "date": "2026-12-15",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-15",
-  "races": 130,
-  "racesWithOddsH30": 130,
+  "races": 131,
+  "racesWithOddsH30": 131,
   "firstChoice": {
-   "races": 130,
+   "races": 131,
    "modelWins": 37,
-   "modelRate": 0.2846,
+   "modelRate": 0.2824,
    "favouriteWins": 30,
-   "favouriteRate": 0.2308
+   "favouriteRate": 0.229
   },
   "likelihood": {
-   "meanLogRatio": 0.0606,
-   "z": 3.1625
+   "meanLogRatio": 0.06,
+   "z": 3.1533
   },
-  "podiumInTop5": 1.9385,
+  "podiumInTop5": 1.9389,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 115,
+   "badges": 116,
    "winners": 26,
-   "placed": 56,
-   "expectedWinnersModel": 22.75,
-   "expectedWinnersOdds": 18.23,
-   "stakes": 115,
+   "placed": 57,
+   "expectedWinnersModel": 22.95,
+   "expectedWinnersOdds": 18.39,
+   "stakes": 116,
    "returned": 120.3,
-   "yield": 0.0461
+   "yield": 0.0371
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -3422,7 +3422,7 @@
    "distance": 2700,
    "quinte": false,
    "startTime": "2026-12-15T14:23:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-15T14:07:23.289Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -3640,8 +3640,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    8,
+    7,
+    5,
+    13,
+    2
+   ],
+   "winners": [
+    8
+   ]
   },
   {
    "id": "R1C6",
@@ -3931,11 +3939,11 @@
    "name": "PRIX DE BAZAS",
    "distance": 2850,
    "quinte": false,
-   "startTime": "2026-12-15T14:57:00.000Z",
+   "startTime": "2026-12-15T15:02:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-15T14:27:40.252Z",
+   "publishedAt": "2026-12-15T14:47:23.220Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
+   "passStatus": "nominal",
    "oddsSource": "H-30",
    "oddsAt": "2026-12-15T14:27:00.000Z",
    "runners": [
@@ -4180,36 +4188,20 @@
    "quinte": false,
    "startTime": "2026-12-15T15:15:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-15T05:31:52.047Z",
+   "publishedAt": "2026-12-15T14:47:25.037Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-15T14:45:00.000Z",
    "runners": [
-    {
-     "number": 1,
-     "name": "NALON RIVER",
-     "rank": 1,
-     "pWin": 0.1736,
-     "pPlace": 0.4521,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "− poids porté",
-      "+ réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 3,
      "name": "LE LEGIONNAIRE",
-     "rank": 2,
-     "pWin": 0.1603,
-     "pPlace": 0.4276,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.1874,
+     "pPlace": 0.4839,
+     "pOdds": 0.169,
+     "odds": 5,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -4219,13 +4211,31 @@
      "nonRunner": false
     },
     {
+     "number": 1,
+     "name": "NALON RIVER",
+     "rank": 2,
+     "pWin": 0.1848,
+     "pPlace": 0.4794,
+     "pOdds": 0.1595,
+     "odds": 5.3,
+     "value": {
+      "ratio": 1.1586
+     },
+     "reasons": [
+      "+ valeur au handicap",
+      "− poids porté",
+      "+ réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 4,
      "name": "BLEU NUIT",
      "rank": 3,
-     "pWin": 0.1366,
-     "pPlace": 0.3809,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1211,
+     "pPlace": 0.3545,
+     "pOdds": 0.107,
+     "odds": 7.9,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -4235,45 +4245,13 @@
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "LIGHTNING GIRL",
-     "rank": 4,
-     "pWin": 0.0792,
-     "pPlace": 0.2495,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ dernière course",
-      "− victoires récentes",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "NEW RUN",
-     "rank": 5,
-     "pWin": 0.0747,
-     "pPlace": 0.2379,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "− poids porté",
-      "+ réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 10,
      "name": "MERLE",
-     "rank": 6,
-     "pWin": 0.0734,
-     "pPlace": 0.2345,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.0987,
+     "pPlace": 0.3029,
+     "pOdds": 0.1142,
+     "odds": 7.4,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -4283,13 +4261,29 @@
      "nonRunner": false
     },
     {
+     "number": 7,
+     "name": "LIGHTNING GIRL",
+     "rank": 5,
+     "pWin": 0.0832,
+     "pPlace": 0.2645,
+     "pOdds": 0.089,
+     "odds": 9.5,
+     "value": null,
+     "reasons": [
+      "+ dernière course",
+      "− victoires récentes",
+      "+ classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 6,
      "name": "MICOCOULIER",
-     "rank": 7,
-     "pWin": 0.0712,
-     "pPlace": 0.2286,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0764,
+     "pPlace": 0.2467,
+     "pOdds": 0.0845,
+     "odds": 10,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -4299,13 +4293,29 @@
      "nonRunner": false
     },
     {
+     "number": 2,
+     "name": "NEW RUN",
+     "rank": 7,
+     "pWin": 0.0721,
+     "pPlace": 0.2356,
+     "pOdds": 0.0768,
+     "odds": 11,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "− poids porté",
+      "+ réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 5,
      "name": "FINEPAL FAL",
      "rank": 8,
-     "pWin": 0.0679,
-     "pPlace": 0.2199,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0693,
+     "pPlace": 0.228,
+     "pOdds": 0.0768,
+     "odds": 11,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -4318,10 +4328,10 @@
      "number": 11,
      "name": "ESPRONCEDA",
      "rank": 9,
-     "pWin": 0.0621,
-     "pPlace": 0.2043,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0412,
+     "pPlace": 0.1475,
+     "pOdds": 0.0423,
+     "odds": 20,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -4331,29 +4341,13 @@
      "nonRunner": false
     },
     {
-     "number": 9,
-     "name": "ENBAKIRUN",
-     "rank": 10,
-     "pWin": 0.04,
-     "pPlace": 0.1411,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− valeur au handicap",
-      "+ poids porté",
-      "− dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 12,
      "name": "MOONZIKNUIT",
-     "rank": 11,
-     "pWin": 0.0307,
-     "pPlace": 0.1123,
-     "pOdds": null,
-     "odds": null,
+     "rank": 10,
+     "pWin": 0.0274,
+     "pPlace": 0.1041,
+     "pOdds": 0.0367,
+     "odds": 23,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -4363,13 +4357,29 @@
      "nonRunner": false
     },
     {
+     "number": 9,
+     "name": "ENBAKIRUN",
+     "rank": 11,
+     "pWin": 0.0223,
+     "pPlace": 0.0871,
+     "pOdds": 0.0249,
+     "odds": 34,
+     "value": null,
+     "reasons": [
+      "− valeur au handicap",
+      "+ poids porté",
+      "− dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 8,
      "name": "SPIRIT GIRL",
      "rank": 12,
-     "pWin": 0.0303,
-     "pPlace": 0.1112,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0161,
+     "pPlace": 0.0657,
+     "pOdds": 0.0192,
+     "odds": 44,
      "value": null,
      "reasons": [
       "− valeur au handicap",
