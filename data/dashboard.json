@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T19:27:22.724Z",
- "dataUpdatedAt": "2026-12-15T19:27:21.888Z",
+ "generatedAt": "2026-12-15T19:47:26.829Z",
+ "dataUpdatedAt": "2026-12-15T19:47:26.672Z",
  "timezone": "UTC",
  "date": "2026-12-15",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-15",
-  "races": 144,
-  "racesWithOddsH30": 144,
+  "races": 145,
+  "racesWithOddsH30": 145,
   "firstChoice": {
-   "races": 144,
+   "races": 145,
    "modelWins": 37,
-   "modelRate": 0.2569,
+   "modelRate": 0.2552,
    "favouriteWins": 30,
-   "favouriteRate": 0.2083
+   "favouriteRate": 0.2069
   },
   "likelihood": {
    "meanLogRatio": 0.0564,
-   "z": 3.192
+   "z": 3.2183
   },
-  "podiumInTop5": 1.9306,
+  "podiumInTop5": 1.9379,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 129,
+   "badges": 131,
    "winners": 27,
-   "placed": 63,
-   "expectedWinnersModel": 25.32,
-   "expectedWinnersOdds": 20.35,
-   "stakes": 129,
+   "placed": 64,
+   "expectedWinnersModel": 25.69,
+   "expectedWinnersOdds": 20.64,
+   "stakes": 131,
    "returned": 127.4,
-   "yield": -0.0124
+   "yield": -0.0275
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -6640,7 +6640,7 @@
    "distance": 2000,
    "quinte": false,
    "startTime": "2026-12-15T19:19:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-15T19:07:18.714Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -6796,8 +6796,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    8,
+    3,
+    2,
+    6,
+    9
+   ],
+   "winners": [
+    8
+   ]
   },
   {
    "id": "R5C7",
@@ -6808,9 +6816,9 @@
    "name": "PRIX DES SOCIETAIRES",
    "distance": 2600,
    "quinte": false,
-   "startTime": "2026-12-15T19:47:00.000Z",
+   "startTime": "2026-12-15T19:51:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-15T19:27:21.888Z",
+   "publishedAt": "2026-12-15T19:47:22.674Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
    "oddsSource": "H-30",
@@ -6945,20 +6953,20 @@
    "quinte": false,
    "startTime": "2026-12-15T20:17:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-15T05:32:17.782Z",
+   "publishedAt": "2026-12-15T19:47:24.667Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-15T19:47:00.000Z",
    "runners": [
     {
      "number": 1,
      "name": "LE DOC",
      "rank": 1,
-     "pWin": 0.2106,
-     "pPlace": 0.5382,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.3177,
+     "pPlace": 0.6934,
+     "pOdds": 0.2928,
+     "odds": 2.9,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -6971,10 +6979,10 @@
      "number": 7,
      "name": "VALDERRAMA",
      "rank": 2,
-     "pWin": 0.1506,
-     "pPlace": 0.4307,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1647,
+     "pPlace": 0.4763,
+     "pOdds": 0.1544,
+     "odds": 5.5,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -6987,11 +6995,13 @@
      "number": 9,
      "name": "SPACE GOOD",
      "rank": 3,
-     "pWin": 0.1469,
-     "pPlace": 0.4231,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.1124,
+     "pPlace": 0.3625,
+     "pOdds": 0.0976,
+     "odds": 8.7,
+     "value": {
+      "ratio": 1.1516
+     },
      "reasons": [
       "− valeur au handicap",
       "+ poids porté",
@@ -7000,13 +7010,29 @@
      "nonRunner": false
     },
     {
+     "number": 8,
+     "name": "WARHOLM",
+     "rank": 4,
+     "pWin": 0.0903,
+     "pPlace": 0.3061,
+     "pOdds": 0.1089,
+     "odds": 7.8,
+     "value": null,
+     "reasons": [
+      "− valeur au handicap",
+      "− classements récents",
+      "+ poids porté"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 6,
      "name": "CELAGO",
-     "rank": 4,
-     "pWin": 0.1414,
-     "pPlace": 0.4116,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0799,
+     "pPlace": 0.278,
+     "pOdds": 0.0653,
+     "odds": 13,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -7018,11 +7044,11 @@
     {
      "number": 3,
      "name": "MEFIE TOI",
-     "rank": 5,
-     "pWin": 0.0904,
-     "pPlace": 0.2931,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0708,
+     "pPlace": 0.2523,
+     "pOdds": 0.0708,
+     "odds": 12,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -7032,29 +7058,13 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "FAITH IN YOU",
-     "rank": 6,
-     "pWin": 0.0829,
-     "pPlace": 0.2736,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ réussite de l'entraîneur",
-      "− activité du driver ou du jockey",
-      "+ valeur au handicap"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 2,
      "name": "MARIE LA CROIX",
      "rank": 7,
-     "pWin": 0.0711,
-     "pPlace": 0.2417,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0641,
+     "pPlace": 0.2326,
+     "pOdds": 0.0708,
+     "odds": 12,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -7064,18 +7074,18 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "WARHOLM",
+     "number": 5,
+     "name": "FAITH IN YOU",
      "rank": 8,
-     "pWin": 0.0699,
-     "pPlace": 0.2385,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0492,
+     "pPlace": 0.1869,
+     "pOdds": 0.0472,
+     "odds": 18,
      "value": null,
      "reasons": [
-      "− valeur au handicap",
-      "− classements récents",
-      "+ poids porté"
+      "+ réussite de l'entraîneur",
+      "− activité du driver ou du jockey",
+      "+ valeur au handicap"
      ],
      "nonRunner": false
     },
@@ -7083,10 +7093,10 @@
      "number": 4,
      "name": "PAS DE VAGUES",
      "rank": 9,
-     "pWin": 0.0263,
-     "pPlace": 0.1045,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.032,
+     "pPlace": 0.1299,
+     "pOdds": 0.0499,
+     "odds": 17,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -7099,10 +7109,10 @@
      "number": 10,
      "name": "NYMPHEAS",
      "rank": 10,
-     "pWin": 0.01,
-     "pPlace": 0.045,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0188,
+     "pPlace": 0.0821,
+     "pOdds": 0.0425,
+     "odds": 20,
      "value": null,
      "reasons": [
       "− valeur au handicap",
