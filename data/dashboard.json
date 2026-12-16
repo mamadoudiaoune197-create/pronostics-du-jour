@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-16T11:47:24.665Z",
- "dataUpdatedAt": "2026-12-16T11:47:24.555Z",
+ "generatedAt": "2026-12-16T12:07:28.075Z",
+ "dataUpdatedAt": "2026-12-16T12:07:27.920Z",
  "timezone": "UTC",
  "date": "2026-12-16",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,20 +17,20 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-16",
-  "races": 149,
-  "racesWithOddsH30": 149,
+  "races": 150,
+  "racesWithOddsH30": 150,
   "firstChoice": {
-   "races": 149,
+   "races": 150,
    "modelWins": 39,
-   "modelRate": 0.2617,
+   "modelRate": 0.26,
    "favouriteWins": 32,
-   "favouriteRate": 0.2148
+   "favouriteRate": 0.2133
   },
   "likelihood": {
-   "meanLogRatio": 0.0547,
-   "z": 3.1946
+   "meanLogRatio": 0.0517,
+   "z": 2.989
   },
-  "podiumInTop5": 1.9597,
+  "podiumInTop5": 1.9667,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
@@ -345,7 +345,7 @@
    "distance": 3700,
    "quinte": false,
    "startTime": "2026-12-16T11:55:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-16T11:27:25.508Z",
    "publishedBeforeStart": true,
    "passStatus": "anticipe",
@@ -481,8 +481,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    1,
+    3,
+    8,
+    4,
+    2
+   ],
+   "winners": [
+    1
+   ]
   },
   {
    "id": "R2C4",
@@ -495,20 +503,20 @@
    "quinte": false,
    "startTime": "2026-12-16T12:27:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-16T03:53:18.885Z",
+   "publishedAt": "2026-12-16T12:07:25.876Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-16T11:57:00.000Z",
    "runners": [
     {
      "number": 3,
      "name": "ROCK AND ROLL",
      "rank": 1,
-     "pWin": 0.358,
-     "pPlace": 0.7064,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.5053,
+     "pPlace": 0.8357,
+     "pOdds": 0.4433,
+     "odds": 1.9,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -521,10 +529,10 @@
      "number": 8,
      "name": "LE PETIT NICE",
      "rank": 2,
-     "pWin": 0.1793,
-     "pPlace": 0.4953,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1073,
+     "pPlace": 0.3966,
+     "pOdds": 0.0979,
+     "odds": 8.6,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -534,29 +542,13 @@
      "nonRunner": false
     },
     {
-     "number": 1,
-     "name": "MONTSERRAT",
-     "rank": 3,
-     "pWin": 0.1176,
-     "pPlace": 0.3792,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ connaît l'hippodrome",
-      "+ gains de l'an dernier",
-      "+ valeur au handicap"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 2,
      "name": "DUNSTALL STAR",
-     "rank": 4,
-     "pWin": 0.068,
-     "pPlace": 0.2595,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.0981,
+     "pPlace": 0.3739,
+     "pOdds": 0.1186,
+     "odds": 7.1,
      "value": null,
      "reasons": [
       "+ réussite de l'entraîneur",
@@ -568,11 +560,11 @@
     {
      "number": 5,
      "name": "COW BOY",
-     "rank": 5,
-     "pWin": 0.0599,
-     "pPlace": 0.237,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.0696,
+     "pPlace": 0.2962,
+     "pOdds": 0.0842,
+     "odds": 10,
      "value": null,
      "reasons": [
       "− gains de l'an dernier",
@@ -582,45 +574,29 @@
      "nonRunner": false
     },
     {
-     "number": 10,
-     "name": "GOLDEN BEACH",
-     "rank": 6,
-     "pWin": 0.0581,
-     "pPlace": 0.2319,
-     "pOdds": null,
-     "odds": null,
+     "number": 1,
+     "name": "MONTSERRAT",
+     "rank": 5,
+     "pWin": 0.058,
+     "pPlace": 0.2605,
+     "pOdds": 0.0561,
+     "odds": 15,
      "value": null,
      "reasons": [
-      "− connaît l'hippodrome",
+      "+ connaît l'hippodrome",
       "+ gains de l'an dernier",
-      "− réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 7,
-     "name": "LUTTEUR BAIE",
-     "rank": 7,
-     "pWin": 0.0573,
-     "pPlace": 0.2297,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− connaît l'hippodrome",
-      "− repos depuis la dernière course",
-      "+ classements récents"
+      "+ valeur au handicap"
      ],
      "nonRunner": false
     },
     {
      "number": 4,
      "name": "GALIWAY D'ANGE",
-     "rank": 8,
-     "pWin": 0.0438,
-     "pPlace": 0.1888,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0543,
+     "pPlace": 0.2486,
+     "pOdds": 0.0702,
+     "odds": 12,
      "value": null,
      "reasons": [
       "− gains de l'an dernier",
@@ -630,13 +606,29 @@
      "nonRunner": false
     },
     {
+     "number": 7,
+     "name": "LUTTEUR BAIE",
+     "rank": 7,
+     "pWin": 0.0426,
+     "pPlace": 0.2092,
+     "pOdds": 0.0495,
+     "odds": 17,
+     "value": null,
+     "reasons": [
+      "− connaît l'hippodrome",
+      "− repos depuis la dernière course",
+      "+ classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 6,
      "name": "WORTH A TEAM",
-     "rank": 9,
-     "pWin": 0.0425,
-     "pPlace": 0.1848,
-     "pOdds": null,
-     "odds": null,
+     "rank": 8,
+     "pWin": 0.0278,
+     "pPlace": 0.1532,
+     "pOdds": 0.0337,
+     "odds": 25,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -646,13 +638,29 @@
      "nonRunner": false
     },
     {
+     "number": 10,
+     "name": "GOLDEN BEACH",
+     "rank": 9,
+     "pWin": 0.0229,
+     "pPlace": 0.133,
+     "pOdds": 0.0248,
+     "odds": 34,
+     "value": null,
+     "reasons": [
+      "− connaît l'hippodrome",
+      "+ gains de l'an dernier",
+      "− réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 9,
      "name": "CHAMPAGNE BLUE",
      "rank": 10,
-     "pWin": 0.0155,
-     "pPlace": 0.0874,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0141,
+     "pPlace": 0.0932,
+     "pOdds": 0.0216,
+     "odds": 39,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
