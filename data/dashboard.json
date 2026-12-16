@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-16T15:27:26.122Z",
- "dataUpdatedAt": "2026-12-16T15:27:25.964Z",
+ "generatedAt": "2026-12-16T15:47:31.398Z",
+ "dataUpdatedAt": "2026-12-16T15:47:31.053Z",
  "timezone": "UTC",
  "date": "2026-12-16",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-16",
-  "races": 159,
-  "racesWithOddsH30": 159,
+  "races": 160,
+  "racesWithOddsH30": 160,
   "firstChoice": {
-   "races": 159,
+   "races": 160,
    "modelWins": 40,
-   "modelRate": 0.2516,
+   "modelRate": 0.25,
    "favouriteWins": 35,
-   "favouriteRate": 0.2201
+   "favouriteRate": 0.2188
   },
   "likelihood": {
-   "meanLogRatio": 0.0439,
-   "z": 2.6247
+   "meanLogRatio": 0.0453,
+   "z": 2.7124
   },
-  "podiumInTop5": 1.9748,
+  "podiumInTop5": 1.9813,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 143,
-   "winners": 27,
-   "placed": 68,
-   "expectedWinnersModel": 27.75,
-   "expectedWinnersOdds": 22.22,
-   "stakes": 143,
-   "returned": 127.4,
-   "yield": -0.1091
+   "badges": 145,
+   "winners": 28,
+   "placed": 70,
+   "expectedWinnersModel": 28.22,
+   "expectedWinnersOdds": 22.61,
+   "stakes": 145,
+   "returned": 133.9,
+   "yield": -0.0766
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -2606,7 +2606,7 @@
    "distance": 2700,
    "quinte": false,
    "startTime": "2026-12-16T15:23:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-16T15:07:33.728Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -2890,8 +2890,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    10,
+    14,
+    16,
+    5,
+    15
+   ],
+   "winners": [
+    10
+   ]
   },
   {
    "id": "R4C2",
@@ -3119,22 +3127,22 @@
    "name": "PRIX DE LANGEAC",
    "distance": 2175,
    "quinte": false,
-   "startTime": "2026-12-16T16:01:00.000Z",
+   "startTime": "2026-12-16T16:02:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-16T15:27:23.956Z",
+   "publishedAt": "2026-12-16T15:47:27.218Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-16T15:15:30.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-16T15:31:00.000Z",
    "runners": [
     {
      "number": 9,
      "name": "L'IDEALISTE",
      "rank": 1,
-     "pWin": 0.2308,
-     "pPlace": 0.5404,
-     "pOdds": 0.2502,
-     "odds": 3.4,
+     "pWin": 0.2395,
+     "pPlace": 0.5551,
+     "pOdds": 0.2641,
+     "odds": 3.2,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -3144,13 +3152,31 @@
      "nonRunner": false
     },
     {
+     "number": 11,
+     "name": "L'AMOUR",
+     "rank": 2,
+     "pWin": 0.2244,
+     "pPlace": 0.5353,
+     "pOdds": 0.1625,
+     "odds": 5.2,
+     "value": {
+      "ratio": 1.3809
+     },
+     "reasons": [
+      "+ victoires récentes",
+      "+ taux de victoire en carrière",
+      "− même driver ou jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 7,
      "name": "LAVALLOISE GIRL",
-     "rank": 2,
-     "pWin": 0.218,
-     "pPlace": 0.5232,
-     "pOdds": 0.2431,
-     "odds": 3.5,
+     "rank": 3,
+     "pWin": 0.2116,
+     "pPlace": 0.5176,
+     "pOdds": 0.2348,
+     "odds": 3.6,
      "value": null,
      "reasons": [
       "− gains de l'année",
@@ -3160,28 +3186,12 @@
      "nonRunner": false
     },
     {
-     "number": 11,
-     "name": "L'AMOUR",
-     "rank": 3,
-     "pWin": 0.2141,
-     "pPlace": 0.5177,
-     "pOdds": 0.1519,
-     "odds": 5.6,
-     "value": null,
-     "reasons": [
-      "+ victoires récentes",
-      "+ taux de victoire en carrière",
-      "− même driver ou jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 4,
      "name": "LADY DE GREZ",
      "rank": 4,
-     "pWin": 0.0575,
-     "pPlace": 0.2165,
-     "pOdds": 0.0608,
+     "pWin": 0.057,
+     "pPlace": 0.217,
+     "pOdds": 0.0604,
      "odds": 14,
      "value": null,
      "reasons": [
@@ -3195,9 +3205,9 @@
      "number": 8,
      "name": "LIOUBA JAMES",
      "rank": 5,
-     "pWin": 0.0475,
-     "pPlace": 0.189,
-     "pOdds": 0.05,
+     "pWin": 0.0471,
+     "pPlace": 0.1895,
+     "pOdds": 0.0497,
      "odds": 17,
      "value": null,
      "reasons": [
@@ -3211,10 +3221,10 @@
      "number": 3,
      "name": "LOU DU DERBY",
      "rank": 6,
-     "pWin": 0.0459,
-     "pPlace": 0.1844,
-     "pOdds": 0.0448,
-     "odds": 19,
+     "pWin": 0.0438,
+     "pPlace": 0.1799,
+     "pOdds": 0.0423,
+     "odds": 20,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -3227,10 +3237,10 @@
      "number": 2,
      "name": "LEDORIKA",
      "rank": 7,
-     "pWin": 0.0428,
-     "pPlace": 0.1753,
-     "pOdds": 0.0387,
-     "odds": 22,
+     "pWin": 0.041,
+     "pPlace": 0.1717,
+     "pOdds": 0.0367,
+     "odds": 23,
      "value": null,
      "reasons": [
       "+ même driver ou jockey",
@@ -3243,10 +3253,10 @@
      "number": 5,
      "name": "LE VENT DU HOULET",
      "rank": 8,
-     "pWin": 0.0367,
-     "pPlace": 0.1572,
-     "pOdds": 0.0315,
-     "odds": 27,
+     "pWin": 0.0345,
+     "pPlace": 0.1517,
+     "pOdds": 0.0291,
+     "odds": 29,
      "value": null,
      "reasons": [
       "+ victoires récentes",
@@ -3259,10 +3269,10 @@
      "number": 12,
      "name": "LOVELY JENILOU",
      "rank": 9,
-     "pWin": 0.0364,
-     "pPlace": 0.1563,
-     "pOdds": 0.0473,
-     "odds": 18,
+     "pWin": 0.0334,
+     "pPlace": 0.1481,
+     "pOdds": 0.0423,
+     "odds": 20,
      "value": null,
      "reasons": [
       "− réussite de l'entraîneur",
@@ -3275,10 +3285,10 @@
      "number": 1,
      "name": "LISA MI FOR CLARA",
      "rank": 10,
-     "pWin": 0.0308,
-     "pPlace": 0.1385,
-     "pOdds": 0.037,
-     "odds": 23,
+     "pWin": 0.0296,
+     "pPlace": 0.1358,
+     "pOdds": 0.0352,
+     "odds": 24,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -3291,10 +3301,10 @@
      "number": 10,
      "name": "LOYAL FRIEND",
      "rank": 11,
-     "pWin": 0.0214,
-     "pPlace": 0.1065,
-     "pOdds": 0.0218,
-     "odds": 39,
+     "pWin": 0.0208,
+     "pPlace": 0.1054,
+     "pOdds": 0.0211,
+     "odds": 40,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -3307,10 +3317,10 @@
      "number": 6,
      "name": "LUCIANO ROYAL",
      "rank": 12,
-     "pWin": 0.0183,
-     "pPlace": 0.0951,
-     "pOdds": 0.023,
-     "odds": 37,
+     "pWin": 0.0174,
+     "pPlace": 0.0927,
+     "pOdds": 0.0217,
+     "odds": 39,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -3334,68 +3344,52 @@
    "quinte": false,
    "startTime": "2026-12-16T16:20:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-16T03:53:42.922Z",
+   "publishedAt": "2026-12-16T15:47:29.049Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "latest_available",
+   "oddsAt": "2026-12-16T15:45:26.000Z",
    "runners": [
+    {
+     "number": 3,
+     "name": "LORENZO DE MEDICI",
+     "rank": 1,
+     "pWin": 0.1722,
+     "pPlace": 0.4429,
+     "pOdds": 0.1659,
+     "odds": 5.1,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "− poids porté",
+      "+ dernière course"
+     ],
+     "nonRunner": false
+    },
     {
      "number": 13,
      "name": "JOURDEGLOIREDARMOR",
-     "rank": 1,
-     "pWin": 0.1493,
-     "pPlace": 0.3972,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.1379,
+     "pPlace": 0.3778,
+     "pOdds": 0.1128,
+     "odds": 7.5,
      "value": null,
      "reasons": [
       "− valeur au handicap",
       "+ poids porté",
       "+ dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 3,
-     "name": "LORENZO DE MEDICI",
-     "rank": 2,
-     "pWin": 0.12,
-     "pPlace": 0.3376,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "− poids porté",
-      "+ dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "UN JOUR POUR MOI",
-     "rank": 3,
-     "pWin": 0.1125,
-     "pPlace": 0.3211,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "− poids porté",
-      "− victoires récentes"
      ],
      "nonRunner": false
     },
     {
      "number": 4,
      "name": "DICX",
-     "rank": 4,
-     "pWin": 0.1082,
+     "rank": 3,
+     "pWin": 0.107,
      "pPlace": 0.3116,
-     "pOdds": null,
-     "odds": null,
+     "pOdds": 0.0972,
+     "odds": 8.7,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -3405,77 +3399,13 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "THE LAST FOAL",
-     "rank": 5,
-     "pWin": 0.1005,
-     "pPlace": 0.2941,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "− dernière course",
-      "+ réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 8,
-     "name": "LUKALEO",
-     "rank": 6,
-     "pWin": 0.0774,
-     "pPlace": 0.2385,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ expérience",
-      "− valeur au handicap",
-      "+ poids porté"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 7,
-     "name": "L'AGORA GAME",
-     "rank": 7,
-     "pWin": 0.0769,
-     "pPlace": 0.2373,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− hongre",
-      "− expérience",
-      "− valeur au handicap"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 9,
-     "name": "RUE DAGUERRE",
-     "rank": 8,
-     "pWin": 0.058,
-     "pPlace": 0.1879,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− valeur au handicap",
-      "+ poids porté",
-      "− classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 1,
      "name": "LA GUERCHE",
-     "rank": 9,
-     "pWin": 0.0512,
-     "pPlace": 0.1692,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.1006,
+     "pPlace": 0.2968,
+     "pOdds": 0.1322,
+     "odds": 6.4,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -3485,29 +3415,93 @@
      "nonRunner": false
     },
     {
-     "number": 11,
-     "name": "SAINTE JENNY",
-     "rank": 10,
-     "pWin": 0.047,
-     "pPlace": 0.1574,
-     "pOdds": null,
-     "odds": null,
+     "number": 7,
+     "name": "L'AGORA GAME",
+     "rank": 5,
+     "pWin": 0.0896,
+     "pPlace": 0.2708,
+     "pOdds": 0.093,
+     "odds": 9.1,
+     "value": null,
+     "reasons": [
+      "− hongre",
+      "− expérience",
+      "− valeur au handicap"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 8,
+     "name": "LUKALEO",
+     "rank": 6,
+     "pWin": 0.077,
+     "pPlace": 0.2397,
+     "pOdds": 0.0769,
+     "odds": 11,
+     "value": null,
+     "reasons": [
+      "+ expérience",
+      "− valeur au handicap",
+      "+ poids porté"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 2,
+     "name": "UN JOUR POUR MOI",
+     "rank": 7,
+     "pWin": 0.074,
+     "pPlace": 0.232,
+     "pOdds": 0.0604,
+     "odds": 14,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "− poids porté",
+      "− victoires récentes"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 5,
+     "name": "THE LAST FOAL",
+     "rank": 8,
+     "pWin": 0.0603,
+     "pPlace": 0.1961,
+     "pOdds": 0.0498,
+     "odds": 17,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "− dernière course",
+      "+ réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 9,
+     "name": "RUE DAGUERRE",
+     "rank": 9,
+     "pWin": 0.0562,
+     "pPlace": 0.1848,
+     "pOdds": 0.0604,
+     "odds": 14,
      "value": null,
      "reasons": [
       "− valeur au handicap",
       "+ poids porté",
-      "+ classements récents"
+      "− classements récents"
      ],
      "nonRunner": false
     },
     {
      "number": 6,
      "name": "BECQUANIENTE",
-     "rank": 11,
-     "pWin": 0.0451,
-     "pPlace": 0.1521,
-     "pOdds": null,
-     "odds": null,
+     "rank": 10,
+     "pWin": 0.0413,
+     "pPlace": 0.1425,
+     "pOdds": 0.047,
+     "odds": 18,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -3517,34 +3511,50 @@
      "nonRunner": false
     },
     {
-     "number": 10,
-     "name": "DON'T WATCH ME CRY",
-     "rank": 12,
-     "pWin": 0.0276,
-     "pPlace": 0.0997,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− valeur au handicap",
-      "+ poids porté",
-      "− réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 12,
      "name": "SPIRIT OF DANCE",
-     "rank": 13,
-     "pWin": 0.0264,
-     "pPlace": 0.0961,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.0317,
+     "pPlace": 0.1135,
+     "pOdds": 0.0445,
+     "odds": 19,
      "value": null,
      "reasons": [
       "− valeur au handicap",
       "+ poids porté",
       "− expérience"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 11,
+     "name": "SAINTE JENNY",
+     "rank": 12,
+     "pWin": 0.0271,
+     "pPlace": 0.099,
+     "pOdds": 0.0273,
+     "odds": 31,
+     "value": null,
+     "reasons": [
+      "− valeur au handicap",
+      "+ poids porté",
+      "+ classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 10,
+     "name": "DON'T WATCH ME CRY",
+     "rank": 13,
+     "pWin": 0.025,
+     "pPlace": 0.0925,
+     "pOdds": 0.0325,
+     "odds": 26,
+     "value": null,
+     "reasons": [
+      "− valeur au handicap",
+      "+ poids porté",
+      "− réussite du driver ou du jockey"
      ],
      "nonRunner": false
     }
