@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-16T14:07:25.401Z",
- "dataUpdatedAt": "2026-12-16T14:07:25.259Z",
+ "generatedAt": "2026-12-16T14:27:32.583Z",
+ "dataUpdatedAt": "2026-12-16T14:27:32.407Z",
  "timezone": "UTC",
  "date": "2026-12-16",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-16",
-  "races": 155,
-  "racesWithOddsH30": 155,
+  "races": 156,
+  "racesWithOddsH30": 156,
   "firstChoice": {
-   "races": 155,
+   "races": 156,
    "modelWins": 40,
-   "modelRate": 0.2581,
+   "modelRate": 0.2564,
    "favouriteWins": 34,
-   "favouriteRate": 0.2194
+   "favouriteRate": 0.2179
   },
   "likelihood": {
-   "meanLogRatio": 0.0485,
-   "z": 2.8745
+   "meanLogRatio": 0.0486,
+   "z": 2.9009
   },
-  "podiumInTop5": 1.9613,
+  "podiumInTop5": 1.9615,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 138,
+   "badges": 139,
    "winners": 27,
-   "placed": 65,
-   "expectedWinnersModel": 26.76,
-   "expectedWinnersOdds": 21.48,
-   "stakes": 138,
+   "placed": 66,
+   "expectedWinnersModel": 27.01,
+   "expectedWinnersOdds": 21.69,
+   "stakes": 139,
    "returned": 127.4,
-   "yield": -0.0768
+   "yield": -0.0835
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -1600,7 +1600,7 @@
    "distance": 2100,
    "quinte": false,
    "startTime": "2026-12-16T14:12:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-16T14:07:21.258Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -1882,8 +1882,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    16,
+    15,
+    11,
+    13,
+    3
+   ],
+   "winners": [
+    16
+   ]
   },
   {
    "id": "R2C7",
@@ -2077,21 +2085,23 @@
    "quinte": false,
    "startTime": "2026-12-16T14:46:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-16T03:53:32.892Z",
+   "publishedAt": "2026-12-16T14:27:30.363Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-16T14:16:00.000Z",
    "runners": [
     {
      "number": 4,
      "name": "NEW GRASS",
      "rank": 1,
-     "pWin": 0.2107,
-     "pPlace": 0.4795,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.191,
+     "pPlace": 0.451,
+     "pOdds": 0.1491,
+     "odds": 5.7,
+     "value": {
+      "ratio": 1.281
+     },
      "reasons": [
       "+ activité du driver ou du jockey",
       "+ réussite du driver ou du jockey",
@@ -2100,29 +2110,13 @@
      "nonRunner": false
     },
     {
-     "number": 9,
-     "name": "NEMEKITEPAS FORGAN",
-     "rank": 2,
-     "pWin": 0.177,
-     "pPlace": 0.4298,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ réussite du driver ou du jockey",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 13,
      "name": "NEW HOLIDAY",
-     "rank": 3,
-     "pWin": 0.1441,
-     "pPlace": 0.3758,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.1848,
+     "pPlace": 0.4417,
+     "pOdds": 0.1735,
+     "odds": 4.9,
      "value": null,
      "reasons": [
       "+ réussite de l'entraîneur",
@@ -2132,61 +2126,47 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "NEW EPATANTE",
+     "number": 9,
+     "name": "NEMEKITEPAS FORGAN",
+     "rank": 3,
+     "pWin": 0.1347,
+     "pPlace": 0.359,
+     "pOdds": 0.1024,
+     "odds": 8.3,
+     "value": {
+      "ratio": 1.3154
+     },
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ réussite du driver ou du jockey",
+      "+ classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 1,
+     "name": "NUIT CLASSIC",
      "rank": 4,
-     "pWin": 0.0746,
-     "pPlace": 0.2379,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1099,
+     "pPlace": 0.3124,
+     "pOdds": 0.1667,
+     "odds": 5.1,
      "value": null,
      "reasons": [
-      "+ activité du driver ou du jockey",
-      "− victoires récentes",
-      "− activité de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "NINAMYS",
-     "rank": 5,
-     "pWin": 0.0624,
-     "pPlace": 0.2092,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "− réussite de l'entraîneur",
-      "+ même driver ou jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 8,
-     "name": "NIGHT LILOMA",
-     "rank": 6,
-     "pWin": 0.048,
-     "pPlace": 0.173,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− victoires récentes",
-      "− réussite de l'entraîneur",
-      "+ même driver ou jockey"
+      "+ victoires récentes",
+      "− réussite du driver ou du jockey",
+      "− même driver ou jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 10,
      "name": "NOEMIE D'AVEL",
-     "rank": 7,
-     "pWin": 0.0477,
-     "pPlace": 0.1722,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0657,
+     "pPlace": 0.2171,
+     "pOdds": 0.0773,
+     "odds": 11,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -2198,11 +2178,11 @@
     {
      "number": 11,
      "name": "NINIA FOREVER",
-     "rank": 8,
-     "pWin": 0.0456,
-     "pPlace": 0.1667,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0539,
+     "pPlace": 0.1881,
+     "pOdds": 0.0607,
+     "odds": 14,
      "value": null,
      "reasons": [
       "− changement de distance",
@@ -2212,61 +2192,29 @@
      "nonRunner": false
     },
     {
-     "number": 12,
-     "name": "NAYAMA BERRY",
-     "rank": 9,
-     "pWin": 0.042,
-     "pPlace": 0.1569,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− réussite du driver ou du jockey",
-      "− activité du driver ou du jockey",
-      "− classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 1,
-     "name": "NUIT CLASSIC",
-     "rank": 10,
+     "number": 8,
+     "name": "NIGHT LILOMA",
+     "rank": 7,
      "pWin": 0.0405,
-     "pPlace": 0.1529,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ victoires récentes",
-      "− réussite du driver ou du jockey",
-      "− même driver ou jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 7,
-     "name": "NAGINATA",
-     "rank": 11,
-     "pWin": 0.0391,
-     "pPlace": 0.1489,
-     "pOdds": null,
-     "odds": null,
+     "pPlace": 0.1528,
+     "pOdds": 0.0405,
+     "odds": 21,
      "value": null,
      "reasons": [
       "− victoires récentes",
-      "+ même driver ou jockey",
-      "− classements récents"
+      "− réussite de l'entraîneur",
+      "+ même driver ou jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 5,
      "name": "NOKITA DU RIB",
-     "rank": 12,
-     "pWin": 0.0288,
-     "pPlace": 0.1191,
-     "pOdds": null,
-     "odds": null,
+     "rank": 8,
+     "pWin": 0.039,
+     "pPlace": 0.1486,
+     "pOdds": 0.05,
+     "odds": 17,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -2276,13 +2224,45 @@
      "nonRunner": false
     },
     {
+     "number": 2,
+     "name": "NINAMYS",
+     "rank": 9,
+     "pWin": 0.0382,
+     "pPlace": 0.1464,
+     "pOdds": 0.0327,
+     "odds": 26,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "− réussite de l'entraîneur",
+      "+ même driver ou jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 6,
+     "name": "NEW EPATANTE",
+     "rank": 10,
+     "pWin": 0.0368,
+     "pPlace": 0.1423,
+     "pOdds": 0.0283,
+     "odds": 30,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "− victoires récentes",
+      "− activité de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 14,
      "name": "NOA BY STEED",
-     "rank": 13,
-     "pWin": 0.0261,
-     "pPlace": 0.1107,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.036,
+     "pPlace": 0.14,
+     "pOdds": 0.0472,
+     "odds": 18,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -2292,13 +2272,45 @@
      "nonRunner": false
     },
     {
+     "number": 12,
+     "name": "NAYAMA BERRY",
+     "rank": 12,
+     "pWin": 0.0287,
+     "pPlace": 0.1188,
+     "pOdds": 0.0274,
+     "odds": 31,
+     "value": null,
+     "reasons": [
+      "− réussite du driver ou du jockey",
+      "− activité du driver ou du jockey",
+      "− classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 7,
+     "name": "NAGINATA",
+     "rank": 13,
+     "pWin": 0.0286,
+     "pPlace": 0.1186,
+     "pOdds": 0.0283,
+     "odds": 30,
+     "value": null,
+     "reasons": [
+      "− victoires récentes",
+      "+ même driver ou jockey",
+      "− classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 3,
      "name": "NAIADE DE LA NADE",
      "rank": 14,
-     "pWin": 0.0132,
-     "pPlace": 0.0673,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0121,
+     "pPlace": 0.0632,
+     "pOdds": 0.0157,
+     "odds": 54,
      "value": null,
      "reasons": [
       "− réussite de l'entraîneur",
