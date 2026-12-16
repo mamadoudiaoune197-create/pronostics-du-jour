@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-16T11:07:24.862Z",
- "dataUpdatedAt": "2026-12-16T11:07:24.719Z",
+ "generatedAt": "2026-12-16T11:27:26.558Z",
+ "dataUpdatedAt": "2026-12-16T11:27:25.508Z",
  "timezone": "UTC",
  "date": "2026-12-16",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -338,36 +338,20 @@
    "quinte": false,
    "startTime": "2026-12-16T11:55:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-16T03:53:16.702Z",
+   "publishedAt": "2026-12-16T11:27:25.508Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-16T11:25:00.000Z",
    "runners": [
-    {
-     "number": 7,
-     "name": "NEWS DES BRIERES",
-     "rank": 1,
-     "pWin": 0.273,
-     "pPlace": 0.6413,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ places récentes",
-      "+ réussite du driver ou du jockey",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 3,
      "name": "NATUNA",
-     "rank": 2,
-     "pWin": 0.2259,
-     "pPlace": 0.5829,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.3163,
+     "pPlace": 0.6998,
+     "pOdds": 0.3025,
+     "odds": 2.8,
      "value": null,
      "reasons": [
       "+ réussite de l'entraîneur",
@@ -377,13 +361,29 @@
      "nonRunner": false
     },
     {
+     "number": 7,
+     "name": "NEWS DES BRIERES",
+     "rank": 2,
+     "pWin": 0.2795,
+     "pPlace": 0.6628,
+     "pOdds": 0.2491,
+     "odds": 3.4,
+     "value": null,
+     "reasons": [
+      "+ places récentes",
+      "+ réussite du driver ou du jockey",
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 8,
      "name": "NEATIKAT",
      "rank": 3,
-     "pWin": 0.2064,
-     "pPlace": 0.5552,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1122,
+     "pPlace": 0.3947,
+     "pOdds": 0.0985,
+     "odds": 8.6,
      "value": null,
      "reasons": [
       "+ victoires récentes",
@@ -393,29 +393,13 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "NO MORE CHAMPAGNE",
-     "rank": 4,
-     "pWin": 0.0718,
-     "pPlace": 0.2815,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− places récentes",
-      "− dernière course",
-      "− classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 1,
      "name": "SUMAVA",
-     "rank": 5,
-     "pWin": 0.059,
-     "pPlace": 0.2449,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.0894,
+     "pPlace": 0.339,
+     "pOdds": 0.1114,
+     "odds": 7.6,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -427,11 +411,11 @@
     {
      "number": 2,
      "name": "NEXTOBE HAS",
-     "rank": 6,
-     "pWin": 0.0585,
-     "pPlace": 0.2433,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0696,
+     "pPlace": 0.2852,
+     "pOdds": 0.0847,
+     "odds": 10,
      "value": null,
      "reasons": [
       "− connaît l'hippodrome",
@@ -443,11 +427,11 @@
     {
      "number": 4,
      "name": "BETTY ARGIAN",
-     "rank": 7,
-     "pWin": 0.0582,
-     "pPlace": 0.2424,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0513,
+     "pPlace": 0.2298,
+     "pOdds": 0.0605,
+     "odds": 14,
      "value": null,
      "reasons": [
       "+ musique absente",
@@ -457,13 +441,29 @@
      "nonRunner": false
     },
     {
+     "number": 6,
+     "name": "NO MORE CHAMPAGNE",
+     "rank": 7,
+     "pWin": 0.0481,
+     "pPlace": 0.2195,
+     "pOdds": 0.0529,
+     "odds": 16,
+     "value": null,
+     "reasons": [
+      "− places récentes",
+      "− dernière course",
+      "− classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 5,
      "name": "NOCES DE KARWIN",
      "rank": 8,
-     "pWin": 0.0472,
-     "pPlace": 0.2084,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0336,
+     "pPlace": 0.1692,
+     "pOdds": 0.0403,
+     "odds": 21,
      "value": null,
      "reasons": [
       "− réussite du driver ou du jockey",
