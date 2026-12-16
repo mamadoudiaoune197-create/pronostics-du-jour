@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-16T17:47:33.407Z",
- "dataUpdatedAt": "2026-12-16T17:47:33.251Z",
+ "generatedAt": "2026-12-16T18:07:24.916Z",
+ "dataUpdatedAt": "2026-12-16T18:07:20.840Z",
  "timezone": "UTC",
  "date": "2026-12-16",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -4692,20 +4692,20 @@
    "quinte": false,
    "startTime": "2026-12-16T18:30:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-16T03:53:54.921Z",
+   "publishedAt": "2026-12-16T18:07:20.840Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-16T18:00:00.000Z",
    "runners": [
     {
      "number": 2,
      "name": "NESTORDELABARRIERE",
      "rank": 1,
-     "pWin": 0.2877,
-     "pPlace": 0.5385,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.3663,
+     "pPlace": 0.6344,
+     "pOdds": 0.3391,
+     "odds": 2.5,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -4718,10 +4718,10 @@
      "number": 6,
      "name": "NATORSPEED ESSEF",
      "rank": 2,
-     "pWin": 0.2684,
-     "pPlace": 0.5137,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.2914,
+     "pPlace": 0.5536,
+     "pOdds": 0.2649,
+     "odds": 3.2,
      "value": null,
      "reasons": [
       "+ mâle",
@@ -4731,29 +4731,13 @@
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "WINTERBERRY",
-     "rank": 3,
-     "pWin": 0.2582,
-     "pPlace": 0.4999,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ dernière course",
-      "+ classements récents",
-      "+ gains par course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 3,
      "name": "MY WAY",
-     "rank": 4,
-     "pWin": 0.1158,
-     "pPlace": 0.264,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.1367,
+     "pPlace": 0.3091,
+     "pOdds": 0.16,
+     "odds": 5.3,
      "value": null,
      "reasons": [
       "− expérience",
@@ -4763,13 +4747,31 @@
      "nonRunner": false
     },
     {
+     "number": 4,
+     "name": "WINTERBERRY",
+     "rank": 4,
+     "pWin": 0.1178,
+     "pPlace": 0.2728,
+     "pOdds": 0.0883,
+     "odds": 9.6,
+     "value": {
+      "ratio": 1.3341
+     },
+     "reasons": [
+      "+ dernière course",
+      "+ classements récents",
+      "+ gains par course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 1,
      "name": "LOVING QUEEN",
      "rank": 5,
-     "pWin": 0.0447,
-     "pPlace": 0.115,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0475,
+     "pPlace": 0.1236,
+     "pOdds": 0.0706,
+     "odds": 12,
      "value": null,
      "reasons": [
       "− poids porté",
@@ -4782,10 +4784,10 @@
      "number": 5,
      "name": "TAYLOR",
      "rank": 6,
-     "pWin": 0.0252,
-     "pPlace": 0.0689,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0402,
+     "pPlace": 0.1066,
+     "pOdds": 0.0771,
+     "odds": 11,
      "value": null,
      "reasons": [
       "− gains par course",
