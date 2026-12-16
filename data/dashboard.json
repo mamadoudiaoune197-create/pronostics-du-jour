@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-16T16:27:31.819Z",
- "dataUpdatedAt": "2026-12-16T16:27:31.684Z",
+ "generatedAt": "2026-12-16T16:47:41.330Z",
+ "dataUpdatedAt": "2026-12-16T16:47:40.937Z",
  "timezone": "UTC",
  "date": "2026-12-16",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-16",
-  "races": 162,
-  "racesWithOddsH30": 162,
+  "races": 163,
+  "racesWithOddsH30": 163,
   "firstChoice": {
-   "races": 162,
+   "races": 163,
    "modelWins": 40,
-   "modelRate": 0.2469,
+   "modelRate": 0.2454,
    "favouriteWins": 35,
-   "favouriteRate": 0.216
+   "favouriteRate": 0.2147
   },
   "likelihood": {
-   "meanLogRatio": 0.0445,
-   "z": 2.6982
+   "meanLogRatio": 0.0455,
+   "z": 2.7667
   },
-  "podiumInTop5": 1.9691,
+  "podiumInTop5": 1.9693,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 148,
-   "winners": 28,
-   "placed": 70,
-   "expectedWinnersModel": 28.73,
-   "expectedWinnersOdds": 22.99,
-   "stakes": 148,
-   "returned": 133.9,
-   "yield": -0.0953
+   "badges": 149,
+   "winners": 29,
+   "placed": 71,
+   "expectedWinnersModel": 28.87,
+   "expectedWinnersOdds": 23.11,
+   "stakes": 149,
+   "returned": 137.4,
+   "yield": -0.0779
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -3359,7 +3359,7 @@
    "distance": 3100,
    "quinte": false,
    "startTime": "2026-12-16T16:20:00.000Z",
-   "status": "a_venir",
+   "status": "provisoire",
    "publishedAt": "2026-12-16T16:07:21.783Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -3577,8 +3577,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    13,
+    3,
+    2,
+    4,
+    1
+   ],
+   "winners": [
+    13
+   ]
   },
   {
    "id": "R1C7",
@@ -4035,21 +4043,23 @@
    "quinte": false,
    "startTime": "2026-12-16T17:13:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-16T03:53:48.708Z",
+   "publishedAt": "2026-12-16T16:47:38.935Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-16T16:43:00.000Z",
    "runners": [
     {
      "number": 4,
      "name": "IMAGINE D'ATOUT",
      "rank": 1,
-     "pWin": 0.337,
-     "pPlace": 0.6497,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.3729,
+     "pPlace": 0.6825,
+     "pOdds": 0.3027,
+     "odds": 2.8,
+     "value": {
+      "ratio": 1.2319
+     },
      "reasons": [
       "+ victoires récentes",
       "+ activité du driver ou du jockey",
@@ -4061,11 +4071,13 @@
      "number": 5,
      "name": "INDIGO DU PORET",
      "rank": 2,
-     "pWin": 0.1573,
-     "pPlace": 0.4206,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.1166,
+     "pPlace": 0.3461,
+     "pOdds": 0.0952,
+     "odds": 8.9,
+     "value": {
+      "ratio": 1.2248
+     },
      "reasons": [
       "+ victoires récentes",
       "+ activité du driver ou du jockey",
@@ -4077,10 +4089,10 @@
      "number": 8,
      "name": "INDIGO DE FONTAINE",
      "rank": 3,
-     "pWin": 0.1185,
-     "pPlace": 0.3489,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1132,
+     "pPlace": 0.3393,
+     "pOdds": 0.106,
+     "odds": 8,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -4090,13 +4102,29 @@
      "nonRunner": false
     },
     {
+     "number": 15,
+     "name": "JEROBOAM D'ERABLE",
+     "rank": 4,
+     "pWin": 0.0775,
+     "pPlace": 0.2608,
+     "pOdds": 0.1087,
+     "odds": 7.8,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "+ mâle"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 10,
      "name": "KEENGAME",
-     "rank": 4,
-     "pWin": 0.1141,
-     "pPlace": 0.34,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0696,
+     "pPlace": 0.2418,
+     "pOdds": 0.0565,
+     "odds": 15,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -4108,11 +4136,11 @@
     {
      "number": 13,
      "name": "KELLY DE BANVILLE",
-     "rank": 5,
-     "pWin": 0.0607,
-     "pPlace": 0.2187,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0688,
+     "pPlace": 0.24,
+     "pOdds": 0.0771,
+     "odds": 11,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -4122,61 +4150,13 @@
      "nonRunner": false
     },
     {
-     "number": 15,
-     "name": "JEROBOAM D'ERABLE",
-     "rank": 6,
-     "pWin": 0.0422,
-     "pPlace": 0.1684,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "+ mâle"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 12,
-     "name": "HYMNE DU GERS",
-     "rank": 7,
-     "pWin": 0.0321,
-     "pPlace": 0.1383,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "− même driver ou jockey",
-      "+ déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 6,
-     "name": "HEURISTIQUE",
-     "rank": 8,
-     "pWin": 0.0223,
-     "pPlace": 0.106,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ même driver ou jockey",
-      "+ déferré des quatre pieds",
-      "− activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 14,
      "name": "HALFA",
-     "rank": 9,
-     "pWin": 0.0215,
-     "pPlace": 0.1032,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0385,
+     "pPlace": 0.158,
+     "pOdds": 0.0605,
+     "odds": 14,
      "value": null,
      "reasons": [
       "− activité de l'entraîneur",
@@ -4188,11 +4168,11 @@
     {
      "number": 16,
      "name": "HORCHESTRO",
-     "rank": 10,
-     "pWin": 0.0203,
-     "pPlace": 0.0991,
-     "pOdds": null,
-     "odds": null,
+     "rank": 8,
+     "pWin": 0.0268,
+     "pPlace": 0.1216,
+     "pOdds": 0.0385,
+     "odds": 22,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -4202,13 +4182,29 @@
      "nonRunner": false
     },
     {
+     "number": 12,
+     "name": "HYMNE DU GERS",
+     "rank": 9,
+     "pWin": 0.0226,
+     "pPlace": 0.1073,
+     "pOdds": 0.0242,
+     "odds": 35,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "− même driver ou jockey",
+      "+ déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 1,
      "name": "KAYA DREAM",
-     "rank": 11,
-     "pWin": 0.0171,
-     "pPlace": 0.0874,
-     "pOdds": null,
-     "odds": null,
+     "rank": 10,
+     "pWin": 0.0199,
+     "pPlace": 0.0978,
+     "pOdds": 0.0283,
+     "odds": 30,
      "value": null,
      "reasons": [
       "+ âge",
@@ -4218,45 +4214,13 @@
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "HEDEN CRUZ",
-     "rank": 12,
-     "pWin": 0.0161,
-     "pPlace": 0.0836,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "− réussite de l'entraîneur",
-      "+ même driver ou jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "HANNAH",
-     "rank": 13,
-     "pWin": 0.0153,
-     "pPlace": 0.0807,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− taux de victoire en carrière",
-      "+ même driver ou jockey",
-      "+ déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 9,
      "name": "GOLD VOICE",
-     "rank": 14,
-     "pWin": 0.0148,
-     "pPlace": 0.0788,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.0188,
+     "pPlace": 0.0939,
+     "pOdds": 0.0283,
+     "odds": 30,
      "value": null,
      "reasons": [
       "− réussite du driver ou du jockey",
@@ -4266,13 +4230,61 @@
      "nonRunner": false
     },
     {
+     "number": 7,
+     "name": "HEDEN CRUZ",
+     "rank": 12,
+     "pWin": 0.0173,
+     "pPlace": 0.0884,
+     "pOdds": 0.0242,
+     "odds": 35,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "− réussite de l'entraîneur",
+      "+ même driver ou jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 6,
+     "name": "HEURISTIQUE",
+     "rank": 13,
+     "pWin": 0.0144,
+     "pPlace": 0.0773,
+     "pOdds": 0.016,
+     "odds": 53,
+     "value": null,
+     "reasons": [
+      "+ même driver ou jockey",
+      "+ déferré des quatre pieds",
+      "− activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 2,
+     "name": "HANNAH",
+     "rank": 14,
+     "pWin": 0.0132,
+     "pPlace": 0.0726,
+     "pOdds": 0.0173,
+     "odds": 49,
+     "value": null,
+     "reasons": [
+      "− taux de victoire en carrière",
+      "+ même driver ou jockey",
+      "+ déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 3,
      "name": "GO OR NOT",
      "rank": 15,
-     "pWin": 0.0071,
-     "pPlace": 0.0466,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0057,
+     "pPlace": 0.0398,
+     "pOdds": 0.0084,
+     "odds": 101,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -4285,10 +4297,10 @@
      "number": 11,
      "name": "HIDALGO DES NOES",
      "rank": 16,
-     "pWin": 0.0038,
-     "pPlace": 0.0298,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0043,
+     "pPlace": 0.0328,
+     "pOdds": 0.0081,
+     "odds": 105,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
