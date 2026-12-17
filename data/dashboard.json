@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T12:27:27.995Z",
- "dataUpdatedAt": "2026-12-17T12:27:27.884Z",
+ "generatedAt": "2026-12-17T12:47:41.798Z",
+ "dataUpdatedAt": "2026-12-17T12:47:41.496Z",
  "timezone": "UTC",
  "date": "2026-12-17",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-17",
-  "races": 178,
-  "racesWithOddsH30": 178,
+  "races": 180,
+  "racesWithOddsH30": 180,
   "firstChoice": {
-   "races": 178,
+   "races": 180,
    "modelWins": 40,
-   "modelRate": 0.2247,
+   "modelRate": 0.2222,
    "favouriteWins": 35,
-   "favouriteRate": 0.1966
+   "favouriteRate": 0.1944
   },
   "likelihood": {
-   "meanLogRatio": 0.0393,
-   "z": 2.5195
+   "meanLogRatio": 0.0356,
+   "z": 2.2616
   },
-  "podiumInTop5": 1.9775,
+  "podiumInTop5": 1.9667,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 164,
+   "badges": 166,
    "winners": 29,
    "placed": 76,
-   "expectedWinnersModel": 32.69,
-   "expectedWinnersOdds": 26.19,
-   "stakes": 164,
+   "expectedWinnersModel": 33.03,
+   "expectedWinnersOdds": 26.46,
+   "stakes": 166,
    "returned": 137.4,
-   "yield": -0.1622
+   "yield": -0.1723
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -2150,7 +2150,7 @@
    "distance": 2550,
    "quinte": false,
    "startTime": "2026-12-17T12:14:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-17T12:07:28.526Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -2430,8 +2430,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    11,
+    5,
+    4,
+    8,
+    16
+   ],
+   "winners": [
+    11
+   ]
   },
   {
    "id": "R3C5",
@@ -2443,7 +2451,7 @@
    "distance": 1600,
    "quinte": false,
    "startTime": "2026-12-17T12:32:00.000Z",
-   "status": "a_venir",
+   "status": "provisoire",
    "publishedAt": "2026-12-17T12:27:21.694Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -2711,8 +2719,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    7,
+    13,
+    9,
+    1,
+    2
+   ],
+   "winners": [
+    7
+   ]
   },
   {
    "id": "R2C6",
@@ -2970,11 +2986,11 @@
    "name": "PRIX DE ROANNE",
    "distance": 2100,
    "quinte": true,
-   "startTime": "2026-12-17T12:55:00.000Z",
+   "startTime": "2026-12-17T12:59:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-17T12:27:26.132Z",
+   "publishedAt": "2026-12-17T12:47:33.498Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
+   "passStatus": "nominal",
    "oddsSource": "H-30",
    "oddsAt": "2026-12-17T12:25:00.000Z",
    "runners": [
@@ -3219,21 +3235,39 @@
    "quinte": false,
    "startTime": "2026-12-17T13:12:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-17T01:24:28.991Z",
+   "publishedAt": "2026-12-17T12:47:35.497Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-17T12:42:00.000Z",
    "runners": [
+    {
+     "number": 5,
+     "name": "BREIZHY BOY",
+     "rank": 1,
+     "pWin": 0.1799,
+     "pPlace": 0.4487,
+     "pOdds": 0.1905,
+     "odds": 4.4,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "− poids porté",
+      "+ hongre"
+     ],
+     "nonRunner": false
+    },
     {
      "number": 2,
      "name": "SOUVENIR D'ECAJEUL",
-     "rank": 1,
-     "pWin": 0.1629,
-     "pPlace": 0.4142,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "rank": 2,
+     "pWin": 0.1367,
+     "pPlace": 0.3684,
+     "pOdds": 0.101,
+     "odds": 8.3,
+     "value": {
+      "ratio": 1.3535
+     },
      "reasons": [
       "+ valeur au handicap",
       "− poids porté",
@@ -3244,12 +3278,14 @@
     {
      "number": 3,
      "name": "MIKEY",
-     "rank": 2,
-     "pWin": 0.1131,
-     "pPlace": 0.3154,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "rank": 3,
+     "pWin": 0.1054,
+     "pPlace": 0.3018,
+     "pOdds": 0.0883,
+     "odds": 9.5,
+     "value": {
+      "ratio": 1.1937
+     },
      "reasons": [
       "+ valeur au handicap",
       "− poids porté",
@@ -3258,29 +3294,13 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "BREIZHY BOY",
-     "rank": 3,
-     "pWin": 0.0916,
-     "pPlace": 0.2672,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "− poids porté",
-      "+ hongre"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 6,
      "name": "GARRIS",
      "rank": 4,
-     "pWin": 0.0857,
-     "pPlace": 0.2533,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.099,
+     "pPlace": 0.2874,
+     "pOdds": 0.0942,
+     "odds": 8.9,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -3290,13 +3310,61 @@
      "nonRunner": false
     },
     {
+     "number": 8,
+     "name": "PERLI CHOPE",
+     "rank": 5,
+     "pWin": 0.0833,
+     "pPlace": 0.2503,
+     "pOdds": 0.0838,
+     "odds": 10,
+     "value": null,
+     "reasons": [
+      "+ dernière course",
+      "+ activité du driver ou du jockey",
+      "+ places récentes"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 14,
+     "name": "VIRIMOON ETOILE",
+     "rank": 6,
+     "pWin": 0.0543,
+     "pPlace": 0.1757,
+     "pOdds": 0.0838,
+     "odds": 10,
+     "value": null,
+     "reasons": [
+      "− valeur au handicap",
+      "+ poids porté",
+      "− dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 4,
+     "name": "MARYZIA",
+     "rank": 7,
+     "pWin": 0.0521,
+     "pPlace": 0.1696,
+     "pOdds": 0.0441,
+     "odds": 19,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "− poids porté",
+      "+ dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 1,
      "name": "DISILLUSION",
-     "rank": 5,
-     "pWin": 0.0855,
-     "pPlace": 0.2526,
-     "pOdds": null,
-     "odds": null,
+     "rank": 8,
+     "pWin": 0.0514,
+     "pPlace": 0.1676,
+     "pOdds": 0.0419,
+     "odds": 20,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -3308,11 +3376,11 @@
     {
      "number": 7,
      "name": "SHEARKAN",
-     "rank": 6,
-     "pWin": 0.0828,
-     "pPlace": 0.2463,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0507,
+     "pPlace": 0.1657,
+     "pOdds": 0.0419,
+     "odds": 20,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -3322,61 +3390,13 @@
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "MARYZIA",
-     "rank": 7,
-     "pWin": 0.0799,
-     "pPlace": 0.2392,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "− poids porté",
-      "+ dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 8,
-     "name": "PERLI CHOPE",
-     "rank": 8,
-     "pWin": 0.0709,
-     "pPlace": 0.217,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ dernière course",
-      "+ activité du driver ou du jockey",
-      "+ places récentes"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 9,
-     "name": "VARZUGA",
-     "rank": 9,
-     "pWin": 0.043,
-     "pPlace": 0.1425,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− dernière course",
-      "− classements récents",
-      "+ expérience"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 10,
      "name": "INSTRUIT",
      "rank": 10,
-     "pWin": 0.0355,
-     "pPlace": 0.1208,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0427,
+     "pPlace": 0.1434,
+     "pOdds": 0.0524,
+     "odds": 16,
      "value": null,
      "reasons": [
       "− victoires récentes",
@@ -3389,10 +3409,10 @@
      "number": 13,
      "name": "NEPTUNE BAILLY",
      "rank": 11,
-     "pWin": 0.0341,
-     "pPlace": 0.1169,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0351,
+     "pPlace": 0.1212,
+     "pOdds": 0.0419,
+     "odds": 20,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -3402,45 +3422,29 @@
      "nonRunner": false
     },
     {
-     "number": 11,
-     "name": "PIC PEN",
+     "number": 9,
+     "name": "VARZUGA",
      "rank": 12,
-     "pWin": 0.0262,
-     "pPlace": 0.0929,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0294,
+     "pPlace": 0.1041,
+     "pOdds": 0.0299,
+     "odds": 28,
      "value": null,
      "reasons": [
-      "− valeur au handicap",
-      "+ poids porté",
-      "+ hongre"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 14,
-     "name": "VIRIMOON ETOILE",
-     "rank": 13,
-     "pWin": 0.0253,
-     "pPlace": 0.0901,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− valeur au handicap",
-      "+ poids porté",
-      "− dernière course"
+      "− dernière course",
+      "− classements récents",
+      "+ expérience"
      ],
      "nonRunner": false
     },
     {
      "number": 12,
      "name": "WOODWOODED",
-     "rank": 14,
-     "pWin": 0.0236,
-     "pPlace": 0.085,
-     "pOdds": null,
-     "odds": null,
+     "rank": 13,
+     "pWin": 0.026,
+     "pPlace": 0.0935,
+     "pOdds": 0.0349,
+     "odds": 24,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -3452,11 +3456,11 @@
     {
      "number": 15,
      "name": "DADAS BOY",
-     "rank": 15,
-     "pWin": 0.0225,
-     "pPlace": 0.0813,
-     "pOdds": null,
-     "odds": null,
+     "rank": 14,
+     "pWin": 0.0239,
+     "pPlace": 0.0868,
+     "pOdds": 0.0322,
+     "odds": 26,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -3468,16 +3472,32 @@
     {
      "number": 16,
      "name": "ARIANE",
-     "rank": 16,
-     "pWin": 0.0175,
-     "pPlace": 0.0654,
-     "pOdds": null,
-     "odds": null,
+     "rank": 15,
+     "pWin": 0.0182,
+     "pPlace": 0.0685,
+     "pOdds": 0.0262,
+     "odds": 32,
      "value": null,
      "reasons": [
       "− valeur au handicap",
       "+ poids porté",
       "− classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 11,
+     "name": "PIC PEN",
+     "rank": 16,
+     "pWin": 0.012,
+     "pPlace": 0.0474,
+     "pOdds": 0.0127,
+     "odds": 66,
+     "value": null,
+     "reasons": [
+      "− valeur au handicap",
+      "+ poids porté",
+      "+ hongre"
      ],
      "nonRunner": false
     }
@@ -3494,27 +3514,27 @@
    "name": "PRIX DE FLEURANCE",
    "distance": 2550,
    "quinte": false,
-   "startTime": "2026-12-17T13:15:00.000Z",
+   "startTime": "2026-12-17T13:18:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-17T01:24:30.828Z",
+   "publishedAt": "2026-12-17T12:47:37.497Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "latest_available",
+   "oddsAt": "2026-12-17T12:45:36.000Z",
    "runners": [
     {
-     "number": 15,
-     "name": "KAISER DU CHATELET",
+     "number": 14,
+     "name": "LOTI SOLO",
      "rank": 1,
-     "pWin": 0.1495,
-     "pPlace": 0.3691,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1682,
+     "pPlace": 0.4105,
+     "pOdds": 0.198,
+     "odds": 4.3,
      "value": null,
      "reasons": [
-      "+ victoires récentes",
-      "+ même driver ou jockey",
-      "− déferré des quatre pieds"
+      "+ déferré des quatre pieds",
+      "+ réussite du driver ou du jockey",
+      "+ activité du driver ou du jockey"
      ],
      "nonRunner": false
     },
@@ -3522,10 +3542,10 @@
      "number": 13,
      "name": "LOVE ME DE CERISY",
      "rank": 2,
-     "pWin": 0.124,
-     "pPlace": 0.3247,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1529,
+     "pPlace": 0.3856,
+     "pOdds": 0.1443,
+     "odds": 5.9,
      "value": null,
      "reasons": [
       "+ même driver ou jockey",
@@ -3535,13 +3555,61 @@
      "nonRunner": false
     },
     {
+     "number": 15,
+     "name": "KAISER DU CHATELET",
+     "rank": 3,
+     "pWin": 0.1227,
+     "pPlace": 0.3324,
+     "pOdds": 0.0978,
+     "odds": 8.7,
+     "value": null,
+     "reasons": [
+      "+ victoires récentes",
+      "+ même driver ou jockey",
+      "− déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 7,
+     "name": "KISSME COOL D'EB",
+     "rank": 4,
+     "pWin": 0.1201,
+     "pPlace": 0.3275,
+     "pOdds": 0.1606,
+     "odds": 5.3,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "− même driver ou jockey",
+      "− déferré partiellement"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 11,
+     "name": "L'ARTISTE ZEN",
+     "rank": 5,
+     "pWin": 0.0946,
+     "pPlace": 0.2773,
+     "pOdds": 0.0869,
+     "odds": 9.8,
+     "value": null,
+     "reasons": [
+      "+ activité de l'entraîneur",
+      "+ déferré des quatre pieds",
+      "+ victoires récentes"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 8,
      "name": "LUMIO FALL",
-     "rank": 3,
-     "pWin": 0.109,
-     "pPlace": 0.2967,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0804,
+     "pPlace": 0.247,
+     "pOdds": 0.0655,
+     "odds": 13,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -3553,11 +3621,11 @@
     {
      "number": 2,
      "name": "KONQUISTADOR",
-     "rank": 4,
-     "pWin": 0.1054,
-     "pPlace": 0.2898,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0621,
+     "pPlace": 0.2052,
+     "pOdds": 0.0473,
+     "odds": 18,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -3567,45 +3635,13 @@
      "nonRunner": false
     },
     {
-     "number": 11,
-     "name": "L'ARTISTE ZEN",
-     "rank": 5,
-     "pWin": 0.0959,
-     "pPlace": 0.2712,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité de l'entraîneur",
-      "+ déferré des quatre pieds",
-      "+ victoires récentes"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 14,
-     "name": "LOTI SOLO",
-     "rank": 6,
-     "pWin": 0.0858,
-     "pPlace": 0.2504,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ réussite du driver ou du jockey",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 10,
      "name": "LEWIS D'EVRON",
-     "rank": 7,
-     "pWin": 0.054,
-     "pPlace": 0.1788,
-     "pOdds": null,
-     "odds": null,
+     "rank": 8,
+     "pWin": 0.0613,
+     "pPlace": 0.2032,
+     "pOdds": 0.0655,
+     "odds": 13,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -3615,29 +3651,13 @@
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "KISSME COOL D'EB",
-     "rank": 8,
-     "pWin": 0.0539,
-     "pPlace": 0.1785,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− même driver ou jockey",
-      "− déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 1,
      "name": "JAMAICAIN D'ORTUGE",
      "rank": 9,
-     "pWin": 0.0521,
-     "pPlace": 0.1742,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0276,
+     "pPlace": 0.1133,
+     "pOdds": 0.023,
+     "odds": 37,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -3647,17 +3667,17 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "KARMELO JONES",
+     "number": 9,
+     "name": "JADIS PRIOR",
      "rank": 10,
-     "pWin": 0.0318,
-     "pPlace": 0.1209,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0266,
+     "pPlace": 0.1105,
+     "pOdds": 0.0294,
+     "odds": 29,
      "value": null,
      "reasons": [
-      "− déferré des quatre pieds",
-      "+ taux de victoire en carrière",
+      "+ déferré des quatre pieds",
+      "− réussite de l'entraîneur",
       "− même driver ou jockey"
      ],
      "nonRunner": false
@@ -3666,10 +3686,10 @@
      "number": 12,
      "name": "KING DE BOUTEAU",
      "rank": 11,
-     "pWin": 0.0314,
-     "pPlace": 0.12,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0242,
+     "pPlace": 0.1028,
+     "pOdds": 0.025,
+     "odds": 34,
      "value": null,
      "reasons": [
       "+ même driver ou jockey",
@@ -3682,10 +3702,10 @@
      "number": 4,
      "name": "LORD DU GILET",
      "rank": 12,
-     "pWin": 0.0313,
-     "pPlace": 0.1196,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0231,
+     "pPlace": 0.0995,
+     "pOdds": 0.0236,
+     "odds": 36,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -3695,17 +3715,33 @@
      "nonRunner": false
     },
     {
-     "number": 9,
-     "name": "JADIS PRIOR",
+     "number": 5,
+     "name": "KARMELO JONES",
      "rank": 13,
-     "pWin": 0.0297,
-     "pPlace": 0.1152,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0153,
+     "pPlace": 0.0734,
+     "pOdds": 0.0135,
+     "odds": 63,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ taux de victoire en carrière",
+      "− même driver ou jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 6,
+     "name": "JILOU DU RADON",
+     "rank": 14,
+     "pWin": 0.0118,
+     "pPlace": 0.061,
+     "pOdds": 0.0117,
+     "odds": 73,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
-      "− réussite de l'entraîneur",
+      "− activité de l'entraîneur",
       "− même driver ou jockey"
      ],
      "nonRunner": false
@@ -3713,32 +3749,16 @@
     {
      "number": 3,
      "name": "J'AIME BARAKA",
-     "rank": 14,
-     "pWin": 0.0243,
-     "pPlace": 0.0991,
-     "pOdds": null,
-     "odds": null,
+     "rank": 15,
+     "pWin": 0.0092,
+     "pPlace": 0.051,
+     "pOdds": 0.008,
+     "odds": 107,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
       "− activité de l'entraîneur",
       "− déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 6,
-     "name": "JILOU DU RADON",
-     "rank": 15,
-     "pWin": 0.0218,
-     "pPlace": 0.0917,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− activité de l'entraîneur",
-      "− même driver ou jockey"
      ],
      "nonRunner": false
     }
