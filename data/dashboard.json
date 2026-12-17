@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T17:07:24.784Z",
- "dataUpdatedAt": "2026-12-17T17:07:24.615Z",
+ "generatedAt": "2026-12-17T17:27:30.857Z",
+ "dataUpdatedAt": "2026-12-17T17:27:30.706Z",
  "timezone": "UTC",
  "date": "2026-12-17",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-17",
-  "races": 196,
-  "racesWithOddsH30": 196,
+  "races": 197,
+  "racesWithOddsH30": 197,
   "firstChoice": {
-   "races": 196,
+   "races": 197,
    "modelWins": 44,
-   "modelRate": 0.2245,
+   "modelRate": 0.2234,
    "favouriteWins": 40,
-   "favouriteRate": 0.2041
+   "favouriteRate": 0.203
   },
   "likelihood": {
-   "meanLogRatio": 0.0321,
-   "z": 2.1487
+   "meanLogRatio": 0.03,
+   "z": 1.9912
   },
-  "podiumInTop5": 1.9592,
+  "podiumInTop5": 1.9594,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 184,
+   "badges": 185,
    "winners": 30,
    "placed": 81,
-   "expectedWinnersModel": 35.48,
-   "expectedWinnersOdds": 28.35,
-   "stakes": 184,
+   "expectedWinnersModel": 35.7,
+   "expectedWinnersOdds": 28.51,
+   "stakes": 185,
    "returned": 146.6,
-   "yield": -0.2033
+   "yield": -0.2076
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -6903,7 +6903,7 @@
    "distance": 2175,
    "quinte": false,
    "startTime": "2026-12-17T17:04:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-17T16:47:28.567Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -7169,8 +7169,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    16,
+    10,
+    9,
+    11,
+    4
+   ],
+   "winners": [
+    16
+   ]
   },
   {
    "id": "R4C4",
@@ -7368,36 +7376,20 @@
    "quinte": false,
    "startTime": "2026-12-17T17:55:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-17T01:25:00.829Z",
+   "publishedAt": "2026-12-17T17:27:28.707Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-17T17:25:00.000Z",
    "runners": [
-    {
-     "number": 1,
-     "name": "YES BOY",
-     "rank": 1,
-     "pWin": 0.1739,
-     "pPlace": 0.4459,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "+ réussite du driver ou du jockey",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 10,
      "name": "MAESTRO CHOP",
-     "rank": 2,
-     "pWin": 0.1326,
-     "pPlace": 0.3669,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.1493,
+     "pPlace": 0.3996,
+     "pOdds": 0.1323,
+     "odds": 6.4,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -7409,12 +7401,14 @@
     {
      "number": 4,
      "name": "L'ENNEMI",
-     "rank": 3,
-     "pWin": 0.1313,
-     "pPlace": 0.3641,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "rank": 2,
+     "pWin": 0.1295,
+     "pPlace": 0.3597,
+     "pOdds": 0.1114,
+     "odds": 7.6,
+     "value": {
+      "ratio": 1.1625
+     },
      "reasons": [
       "+ dernière course",
       "− victoires récentes",
@@ -7423,13 +7417,29 @@
      "nonRunner": false
     },
     {
+     "number": 14,
+     "name": "CRIN NOIR",
+     "rank": 3,
+     "pWin": 0.1123,
+     "pPlace": 0.3228,
+     "pOdds": 0.1366,
+     "odds": 6.2,
+     "value": null,
+     "reasons": [
+      "− valeur au handicap",
+      "+ poids porté",
+      "+ dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 5,
      "name": "NATH SHOW",
      "rank": 4,
-     "pWin": 0.0884,
-     "pPlace": 0.2679,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1024,
+     "pPlace": 0.3003,
+     "pOdds": 0.102,
+     "odds": 8.3,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -7442,10 +7452,10 @@
      "number": 11,
      "name": "ECLAIR DE VATI",
      "rank": 5,
-     "pWin": 0.072,
-     "pPlace": 0.2268,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.096,
+     "pPlace": 0.2854,
+     "pOdds": 0.1033,
+     "odds": 8.2,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -7455,13 +7465,31 @@
      "nonRunner": false
     },
     {
+     "number": 1,
+     "name": "YES BOY",
+     "rank": 6,
+     "pWin": 0.0887,
+     "pPlace": 0.2682,
+     "pOdds": 0.0605,
+     "odds": 14,
+     "value": {
+      "ratio": 1.4661
+     },
+     "reasons": [
+      "+ valeur au handicap",
+      "+ réussite du driver ou du jockey",
+      "+ classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 2,
      "name": "LUNATICOS",
-     "rank": 6,
-     "pWin": 0.0663,
-     "pPlace": 0.2119,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0827,
+     "pPlace": 0.2534,
+     "pOdds": 0.0911,
+     "odds": 9.3,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -7471,45 +7499,13 @@
      "nonRunner": false
     },
     {
-     "number": 14,
-     "name": "CRIN NOIR",
-     "rank": 7,
-     "pWin": 0.0626,
-     "pPlace": 0.2021,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− valeur au handicap",
-      "+ poids porté",
-      "+ dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 3,
-     "name": "WINGS OF FIRE",
-     "rank": 8,
-     "pWin": 0.0611,
-     "pPlace": 0.1982,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "− réussite de l'entraîneur",
-      "− poids porté"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 7,
      "name": "CLOUD MAN",
-     "rank": 9,
-     "pWin": 0.061,
-     "pPlace": 0.1978,
-     "pOdds": null,
-     "odds": null,
+     "rank": 8,
+     "pWin": 0.0651,
+     "pPlace": 0.2084,
+     "pOdds": 0.0706,
+     "odds": 12,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -7519,29 +7515,29 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "BELLE VICTORIA",
-     "rank": 10,
-     "pWin": 0.0522,
-     "pPlace": 0.1737,
-     "pOdds": null,
-     "odds": null,
+     "number": 3,
+     "name": "WINGS OF FIRE",
+     "rank": 9,
+     "pWin": 0.0546,
+     "pPlace": 0.18,
+     "pOdds": 0.0565,
+     "odds": 15,
      "value": null,
      "reasons": [
-      "+ réussite de l'entraîneur",
-      "+ expérience",
-      "− hongre"
+      "+ valeur au handicap",
+      "− réussite de l'entraîneur",
+      "− poids porté"
      ],
      "nonRunner": false
     },
     {
      "number": 8,
      "name": "AMICIS",
-     "rank": 11,
-     "pWin": 0.0516,
-     "pPlace": 0.1718,
-     "pOdds": null,
-     "odds": null,
+     "rank": 10,
+     "pWin": 0.0509,
+     "pPlace": 0.1695,
+     "pOdds": 0.0565,
+     "odds": 15,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -7551,13 +7547,29 @@
      "nonRunner": false
     },
     {
+     "number": 6,
+     "name": "BELLE VICTORIA",
+     "rank": 11,
+     "pWin": 0.0291,
+     "pPlace": 0.1051,
+     "pOdds": 0.0282,
+     "odds": 30,
+     "value": null,
+     "reasons": [
+      "+ réussite de l'entraîneur",
+      "+ expérience",
+      "− hongre"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 12,
      "name": "JOHNNY JANE",
      "rank": 12,
-     "pWin": 0.0332,
-     "pPlace": 0.118,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.029,
+     "pPlace": 0.1048,
+     "pOdds": 0.0353,
+     "odds": 24,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -7570,10 +7582,10 @@
      "number": 9,
      "name": "ARNAGA",
      "rank": 13,
-     "pWin": 0.0137,
-     "pPlace": 0.0548,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0104,
+     "pPlace": 0.0428,
+     "pOdds": 0.0157,
+     "odds": 54,
      "value": null,
      "reasons": [
       "− classements récents",
