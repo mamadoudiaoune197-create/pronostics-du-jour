@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T12:07:33.098Z",
- "dataUpdatedAt": "2026-12-17T12:07:32.967Z",
+ "generatedAt": "2026-12-17T12:27:27.995Z",
+ "dataUpdatedAt": "2026-12-17T12:27:27.884Z",
  "timezone": "UTC",
  "date": "2026-12-17",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-17",
-  "races": 177,
-  "racesWithOddsH30": 177,
+  "races": 178,
+  "racesWithOddsH30": 178,
   "firstChoice": {
-   "races": 177,
+   "races": 178,
    "modelWins": 40,
-   "modelRate": 0.226,
+   "modelRate": 0.2247,
    "favouriteWins": 35,
-   "favouriteRate": 0.1977
+   "favouriteRate": 0.1966
   },
   "likelihood": {
-   "meanLogRatio": 0.0401,
-   "z": 2.557
+   "meanLogRatio": 0.0393,
+   "z": 2.5195
   },
-  "podiumInTop5": 1.9718,
+  "podiumInTop5": 1.9775,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 163,
+   "badges": 164,
    "winners": 29,
-   "placed": 75,
-   "expectedWinnersModel": 32.25,
-   "expectedWinnersOdds": 25.9,
-   "stakes": 163,
+   "placed": 76,
+   "expectedWinnersModel": 32.69,
+   "expectedWinnersOdds": 26.19,
+   "stakes": 164,
    "returned": 137.4,
-   "yield": -0.1571
+   "yield": -0.1622
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -1879,7 +1879,7 @@
    "distance": 2000,
    "quinte": false,
    "startTime": "2026-12-17T12:00:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-17T11:47:22.567Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -2129,8 +2129,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    2,
+    4,
+    3,
+    14,
+    8
+   ],
+   "winners": [
+    2
+   ]
   },
   {
    "id": "R2C5",
@@ -2434,9 +2442,9 @@
    "name": "PRIX SHATEH",
    "distance": 1600,
    "quinte": false,
-   "startTime": "2026-12-17T12:27:00.000Z",
+   "startTime": "2026-12-17T12:32:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-17T12:07:30.675Z",
+   "publishedAt": "2026-12-17T12:27:21.694Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
    "oddsSource": "H-30",
@@ -2717,36 +2725,20 @@
    "quinte": false,
    "startTime": "2026-12-17T12:43:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-17T01:24:24.998Z",
+   "publishedAt": "2026-12-17T12:27:23.882Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-17T12:13:00.000Z",
    "runners": [
-    {
-     "number": 1,
-     "name": "NUAGE DUEM",
-     "rank": 1,
-     "pWin": 0.2337,
-     "pPlace": 0.4939,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ réussite du driver ou du jockey",
-      "+ place à la corde",
-      "+ gains par course"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 2,
      "name": "NOBLESSE DE BEYLEV",
-     "rank": 2,
-     "pWin": 0.111,
-     "pPlace": 0.3038,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.2164,
+     "pPlace": 0.4781,
+     "pOdds": 0.2008,
+     "odds": 4.2,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -2756,13 +2748,63 @@
      "nonRunner": false
     },
     {
+     "number": 4,
+     "name": "NOVA MIX",
+     "rank": 2,
+     "pWin": 0.114,
+     "pPlace": 0.3151,
+     "pOdds": 0.1278,
+     "odds": 6.6,
+     "value": null,
+     "reasons": [
+      "+ place à la corde",
+      "− repos depuis la dernière course",
+      "+ courses au-dessus de sa cote"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 5,
+     "name": "NOUR STARDUST",
+     "rank": 3,
+     "pWin": 0.1118,
+     "pPlace": 0.3109,
+     "pOdds": 0.1259,
+     "odds": 6.7,
+     "value": null,
+     "reasons": [
+      "− classements récents",
+      "+ activité du driver ou du jockey",
+      "+ repos depuis la dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 1,
+     "name": "NUAGE DUEM",
+     "rank": 4,
+     "pWin": 0.107,
+     "pPlace": 0.3018,
+     "pOdds": 0.0767,
+     "odds": 11,
+     "value": {
+      "ratio": 1.395
+     },
+     "reasons": [
+      "+ réussite du driver ou du jockey",
+      "+ place à la corde",
+      "+ gains par course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 6,
      "name": "NIXON DE BANVILLE",
-     "rank": 3,
-     "pWin": 0.0993,
-     "pPlace": 0.2812,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.1063,
+     "pPlace": 0.3005,
+     "pOdds": 0.0969,
+     "odds": 8.7,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -2772,13 +2814,61 @@
      "nonRunner": false
     },
     {
+     "number": 7,
+     "name": "NATURE DAIRPET",
+     "rank": 6,
+     "pWin": 0.0565,
+     "pPlace": 0.1927,
+     "pOdds": 0.0703,
+     "odds": 12,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "+ vitesse inconnue",
+      "− courses récentes"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 13,
+     "name": "NARCOS SMART",
+     "rank": 7,
+     "pWin": 0.0549,
+     "pPlace": 0.1889,
+     "pOdds": 0.0649,
+     "odds": 13,
+     "value": null,
+     "reasons": [
+      "− place à la corde",
+      "− repos depuis la dernière course",
+      "− réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 12,
+     "name": "NINO VERO",
+     "rank": 8,
+     "pWin": 0.0469,
+     "pPlace": 0.1686,
+     "pOdds": 0.0496,
+     "odds": 17,
+     "value": null,
+     "reasons": [
+      "+ réussite du driver ou du jockey",
+      "+ gains de l'an dernier",
+      "− place à la corde"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 8,
      "name": "NATAELCO DU PELUT",
-     "rank": 4,
-     "pWin": 0.0952,
-     "pPlace": 0.2732,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0462,
+     "pPlace": 0.1668,
+     "pOdds": 0.0402,
+     "odds": 21,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -2790,11 +2880,11 @@
     {
      "number": 9,
      "name": "NEW MAN JIJI",
-     "rank": 5,
-     "pWin": 0.0829,
-     "pPlace": 0.2479,
-     "pOdds": null,
-     "odds": null,
+     "rank": 10,
+     "pWin": 0.0409,
+     "pPlace": 0.1529,
+     "pOdds": 0.0367,
+     "odds": 23,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -2804,130 +2894,50 @@
      "nonRunner": false
     },
     {
-     "number": 3,
-     "name": "NARNIA PAN",
-     "rank": 6,
-     "pWin": 0.053,
-     "pPlace": 0.1802,
-     "pOdds": null,
-     "odds": null,
+     "number": 16,
+     "name": "NUAGE DU RABUTIN",
+     "rank": 11,
+     "pWin": 0.0307,
+     "pPlace": 0.1244,
+     "pOdds": 0.0337,
+     "odds": 25,
      "value": null,
      "reasons": [
-      "+ place à la corde",
-      "− classements récents",
-      "− activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 4,
-     "name": "NOVA MIX",
-     "rank": 7,
-     "pWin": 0.0477,
-     "pPlace": 0.167,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ place à la corde",
-      "− repos depuis la dernière course",
+      "− place à la corde",
+      "+ activité du driver ou du jockey",
       "+ courses au-dessus de sa cote"
      ],
      "nonRunner": false
     },
     {
-     "number": 12,
-     "name": "NINO VERO",
-     "rank": 8,
-     "pWin": 0.0476,
-     "pPlace": 0.1668,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ réussite du driver ou du jockey",
-      "+ gains de l'an dernier",
-      "− classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 5,
-     "name": "NOUR STARDUST",
-     "rank": 9,
-     "pWin": 0.0469,
-     "pPlace": 0.1649,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "− classements récents",
-      "+ repos depuis la dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 16,
-     "name": "NUAGE DU RABUTIN",
-     "rank": 10,
-     "pWin": 0.0377,
-     "pPlace": 0.141,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− place à la corde",
-      "+ activité du driver ou du jockey",
-      "− taux de victoire en carrière"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 14,
-     "name": "NOE DE BELLEVUE",
-     "rank": 11,
-     "pWin": 0.0374,
-     "pPlace": 0.1402,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "− place à la corde",
-      "+ vitesse inconnue"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 13,
-     "name": "NARCOS SMART",
+     "number": 3,
+     "name": "NARNIA PAN",
      "rank": 12,
-     "pWin": 0.0336,
-     "pPlace": 0.1295,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0305,
+     "pPlace": 0.1237,
+     "pOdds": 0.0301,
+     "odds": 28,
      "value": null,
      "reasons": [
-      "− place à la corde",
-      "− repos depuis la dernière course",
-      "− réussite du driver ou du jockey"
+      "− classements récents",
+      "+ place à la corde",
+      "− activité du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "NATURE DAIRPET",
+     "number": 10,
+     "name": "NIKITA DE LAPENCHE",
      "rank": 13,
-     "pWin": 0.0276,
-     "pPlace": 0.1125,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0226,
+     "pPlace": 0.0998,
+     "pOdds": 0.0291,
+     "odds": 29,
      "value": null,
      "reasons": [
-      "− activité du driver ou du jockey",
-      "+ vitesse inconnue",
-      "− courses récentes"
+      "− gains par course",
+      "− réussite du driver ou du jockey",
+      "− taux de victoire en carrière"
      ],
      "nonRunner": false
     },
@@ -2935,31 +2945,15 @@
      "number": 11,
      "name": "NINIA DOUNA",
      "rank": 14,
-     "pWin": 0.027,
-     "pPlace": 0.1109,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0154,
+     "pPlace": 0.0758,
+     "pOdds": 0.0176,
+     "odds": 48,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
       "+ gains de l'an dernier",
       "− place à la corde"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 10,
-     "name": "NIKITA DE LAPENCHE",
-     "rank": 15,
-     "pWin": 0.0193,
-     "pPlace": 0.087,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− gains par course",
-      "− réussite du driver ou du jockey",
-      "− taux de victoire en carrière"
      ],
      "nonRunner": false
     }
@@ -2978,21 +2972,23 @@
    "quinte": true,
    "startTime": "2026-12-17T12:55:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-17T01:24:26.989Z",
+   "publishedAt": "2026-12-17T12:27:26.132Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-17T12:25:00.000Z",
    "runners": [
     {
      "number": 5,
      "name": "LE PORTO",
      "rank": 1,
-     "pWin": 0.3181,
-     "pPlace": 0.6081,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.2111,
+     "pPlace": 0.48,
+     "pOdds": 0.1534,
+     "odds": 5.5,
+     "value": {
+      "ratio": 1.3761
+     },
      "reasons": [
       "+ réussite du driver ou du jockey",
       "− déferré des quatre pieds",
@@ -3001,29 +2997,13 @@
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "LARABIEN",
-     "rank": 2,
-     "pWin": 0.087,
-     "pPlace": 0.2698,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ réussite du driver ou du jockey",
-      "+ déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 7,
      "name": "LINDIR",
-     "rank": 3,
-     "pWin": 0.083,
-     "pPlace": 0.2612,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.1876,
+     "pPlace": 0.4465,
+     "pOdds": 0.1962,
+     "odds": 4.3,
      "value": null,
      "reasons": [
       "− réussite du driver ou du jockey",
@@ -3033,29 +3013,61 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "LOVER DE CHENU",
+     "number": 1,
+     "name": "LUCIDE CASTELETS",
+     "rank": 3,
+     "pWin": 0.12,
+     "pPlace": 0.3339,
+     "pOdds": 0.1406,
+     "odds": 6,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "+ place à la corde"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 4,
+     "name": "LARABIEN",
      "rank": 4,
-     "pWin": 0.0785,
-     "pPlace": 0.2512,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1064,
+     "pPlace": 0.3077,
+     "pOdds": 0.1055,
+     "odds": 8,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
-      "+ déferré des quatre pieds",
-      "+ réussite du driver ou du jockey"
+      "+ réussite du driver ou du jockey",
+      "+ déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 10,
+     "name": "L'ESPOIR BELRI",
+     "rank": 5,
+     "pWin": 0.0633,
+     "pPlace": 0.2144,
+     "pOdds": 0.0703,
+     "odds": 12,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "+ taux de victoire en carrière"
      ],
      "nonRunner": false
     },
     {
      "number": 3,
      "name": "LITTLE CASH",
-     "rank": 5,
-     "pWin": 0.0771,
-     "pPlace": 0.248,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0612,
+     "pPlace": 0.2093,
+     "pOdds": 0.0603,
+     "odds": 14,
      "value": null,
      "reasons": [
       "+ mâle",
@@ -3067,11 +3079,11 @@
     {
      "number": 12,
      "name": "LUTIN DE LA FYE",
-     "rank": 6,
-     "pWin": 0.0563,
-     "pPlace": 0.1986,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0564,
+     "pPlace": 0.1976,
+     "pOdds": 0.0603,
+     "odds": 14,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -3081,13 +3093,29 @@
      "nonRunner": false
     },
     {
+     "number": 6,
+     "name": "LOVER DE CHENU",
+     "rank": 8,
+     "pWin": 0.0441,
+     "pPlace": 0.1658,
+     "pOdds": 0.0422,
+     "odds": 20,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "+ réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 9,
      "name": "LANNISTER",
-     "rank": 7,
-     "pWin": 0.0524,
-     "pPlace": 0.1888,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0417,
+     "pPlace": 0.1592,
+     "pOdds": 0.0444,
+     "odds": 19,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -3097,45 +3125,29 @@
      "nonRunner": false
     },
     {
-     "number": 10,
-     "name": "L'ESPOIR BELRI",
-     "rank": 8,
-     "pWin": 0.0504,
-     "pPlace": 0.1836,
-     "pOdds": null,
-     "odds": null,
+     "number": 8,
+     "name": "LEO PERRINE",
+     "rank": 10,
+     "pWin": 0.0371,
+     "pPlace": 0.1466,
+     "pOdds": 0.0422,
+     "odds": 20,
      "value": null,
      "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "+ taux de victoire en carrière"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 1,
-     "name": "LUCIDE CASTELETS",
-     "rank": 9,
-     "pWin": 0.049,
-     "pPlace": 0.1801,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "+ place à la corde"
+      "− activité du driver ou du jockey",
+      "+ réussite de l'entraîneur",
+      "+ déferré des quatre pieds"
      ],
      "nonRunner": false
     },
     {
      "number": 2,
      "name": "LINGUIST D'HERIPRE",
-     "rank": 10,
-     "pWin": 0.0424,
-     "pPlace": 0.1623,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.0284,
+     "pPlace": 0.1211,
+     "pOdds": 0.0312,
+     "odds": 27,
      "value": null,
      "reasons": [
       "+ place à la corde",
@@ -3147,11 +3159,11 @@
     {
      "number": 14,
      "name": "LAZZARO THE BEST",
-     "rank": 11,
-     "pWin": 0.0407,
-     "pPlace": 0.1577,
-     "pOdds": null,
-     "odds": null,
+     "rank": 12,
+     "pWin": 0.0221,
+     "pPlace": 0.1011,
+     "pOdds": 0.0241,
+     "odds": 35,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -3161,29 +3173,13 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "LEO PERRINE",
-     "rank": 12,
-     "pWin": 0.0403,
-     "pPlace": 0.1565,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "+ réussite de l'entraîneur",
-      "+ déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 11,
      "name": "LE BOSS DANOVER",
      "rank": 13,
-     "pWin": 0.0155,
-     "pPlace": 0.0791,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0126,
+     "pPlace": 0.0677,
+     "pOdds": 0.0172,
+     "odds": 49,
      "value": null,
      "reasons": [
       "− taux de victoire en carrière",
@@ -3196,10 +3192,10 @@
      "number": 13,
      "name": "LEOLIO",
      "rank": 14,
-     "pWin": 0.0093,
-     "pPlace": 0.055,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.008,
+     "pPlace": 0.0492,
+     "pOdds": 0.0122,
+     "odds": 69,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
