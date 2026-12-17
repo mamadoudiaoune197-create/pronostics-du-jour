@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T11:47:26.741Z",
- "dataUpdatedAt": "2026-12-17T11:47:26.568Z",
+ "generatedAt": "2026-12-17T12:07:33.098Z",
+ "dataUpdatedAt": "2026-12-17T12:07:32.967Z",
  "timezone": "UTC",
  "date": "2026-12-17",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,20 +17,20 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-17",
-  "races": 176,
-  "racesWithOddsH30": 176,
+  "races": 177,
+  "racesWithOddsH30": 177,
   "firstChoice": {
-   "races": 176,
+   "races": 177,
    "modelWins": 40,
-   "modelRate": 0.2273,
+   "modelRate": 0.226,
    "favouriteWins": 35,
-   "favouriteRate": 0.1989
+   "favouriteRate": 0.1977
   },
   "likelihood": {
-   "meanLogRatio": 0.0405,
-   "z": 2.5697
+   "meanLogRatio": 0.0401,
+   "z": 2.557
   },
-  "podiumInTop5": 1.9716,
+  "podiumInTop5": 1.9718,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
@@ -1594,7 +1594,7 @@
    "distance": 2550,
    "quinte": false,
    "startTime": "2026-12-17T11:41:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-17T11:27:20.393Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -1858,8 +1858,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    10,
+    14,
+    2,
+    9,
+    16
+   ],
+   "winners": [
+    10
+   ]
   },
   {
    "id": "R3C4",
@@ -2133,9 +2141,9 @@
    "name": "PRIX D'EAUZE - PRIX AUBERGE DE LA GIMONE",
    "distance": 2550,
    "quinte": false,
-   "startTime": "2026-12-17T12:11:00.000Z",
+   "startTime": "2026-12-17T12:14:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-17T11:47:24.564Z",
+   "publishedAt": "2026-12-17T12:07:28.526Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
    "oddsSource": "H-30",
@@ -2428,21 +2436,23 @@
    "quinte": false,
    "startTime": "2026-12-17T12:27:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-17T01:24:22.798Z",
+   "publishedAt": "2026-12-17T12:07:30.675Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-17T11:57:00.000Z",
    "runners": [
     {
      "number": 12,
      "name": "RAQTAA",
      "rank": 1,
-     "pWin": 0.1974,
-     "pPlace": 0.4774,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.1767,
+     "pPlace": 0.4525,
+     "pOdds": 0.1297,
+     "odds": 6.5,
+     "value": {
+      "ratio": 1.3624
+     },
      "reasons": [
       "+ gains par course",
       "+ réussite du driver ou du jockey",
@@ -2454,11 +2464,13 @@
      "number": 1,
      "name": "QASHMIR",
      "rank": 2,
-     "pWin": 0.1576,
-     "pPlace": 0.4085,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.1695,
+     "pPlace": 0.4396,
+     "pOdds": 0.1382,
+     "odds": 6.1,
+     "value": {
+      "ratio": 1.2265
+     },
      "reasons": [
       "+ gains par course",
       "+ classements récents",
@@ -2470,10 +2482,10 @@
      "number": 11,
      "name": "MISK",
      "rank": 3,
-     "pWin": 0.0758,
-     "pPlace": 0.2317,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1546,
+     "pPlace": 0.4118,
+     "pOdds": 0.1794,
+     "odds": 4.7,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -2483,13 +2495,45 @@
      "nonRunner": false
     },
     {
+     "number": 6,
+     "name": "AL GHAZLANIYA",
+     "rank": 4,
+     "pWin": 0.0717,
+     "pPlace": 0.2268,
+     "pOdds": 0.0907,
+     "odds": 9.3,
+     "value": null,
+     "reasons": [
+      "+ gains par course",
+      "+ dernière course",
+      "− expérience"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 7,
+     "name": "ZARYAN DE MIREVAL",
+     "rank": 5,
+     "pWin": 0.0702,
+     "pPlace": 0.2229,
+     "pOdds": 0.0766,
+     "odds": 11,
+     "value": null,
+     "reasons": [
+      "− gains par course",
+      "+ mâle",
+      "+ réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 5,
      "name": "AWWAAD",
-     "rank": 4,
-     "pWin": 0.0725,
-     "pPlace": 0.2232,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0666,
+     "pPlace": 0.2133,
+     "pOdds": 0.0649,
+     "odds": 13,
      "value": null,
      "reasons": [
       "+ mâle",
@@ -2501,11 +2545,11 @@
     {
      "number": 9,
      "name": "BELLA AL SHAHANIA",
-     "rank": 5,
-     "pWin": 0.062,
-     "pPlace": 0.1963,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0588,
+     "pPlace": 0.1924,
+     "pOdds": 0.0602,
+     "odds": 14,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -2515,45 +2559,13 @@
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "ZARYAN DE MIREVAL",
-     "rank": 6,
-     "pWin": 0.0594,
-     "pPlace": 0.1895,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− gains par course",
-      "+ mâle",
-      "+ réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 4,
-     "name": "HK AQEEQ",
-     "rank": 7,
-     "pWin": 0.057,
-     "pPlace": 0.1828,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ mâle",
-      "− poids porté",
-      "+ réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 13,
      "name": "LEGTAIFIYA",
      "rank": 8,
-     "pWin": 0.0524,
-     "pPlace": 0.1703,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0518,
+     "pPlace": 0.1731,
+     "pOdds": 0.0562,
+     "odds": 15,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -2563,29 +2575,13 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "AL GHAZLANIYA",
+     "number": 14,
+     "name": "MAYA DE MONLAU",
      "rank": 9,
-     "pWin": 0.045,
-     "pPlace": 0.1499,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ gains par course",
-      "+ dernière course",
-      "− expérience"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 15,
-     "name": "MISS JUDE",
-     "rank": 10,
-     "pWin": 0.0424,
-     "pPlace": 0.1424,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0501,
+     "pPlace": 0.1683,
+     "pOdds": 0.0649,
+     "odds": 13,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -2597,11 +2593,11 @@
     {
      "number": 3,
      "name": "AL SAFIR",
-     "rank": 11,
-     "pWin": 0.0378,
-     "pPlace": 0.1292,
-     "pOdds": null,
-     "odds": null,
+     "rank": 10,
+     "pWin": 0.0258,
+     "pPlace": 0.0954,
+     "pOdds": 0.0281,
+     "odds": 30,
      "value": null,
      "reasons": [
       "+ mâle",
@@ -2611,13 +2607,13 @@
      "nonRunner": false
     },
     {
-     "number": 14,
-     "name": "MAYA DE MONLAU",
-     "rank": 12,
-     "pWin": 0.0366,
-     "pPlace": 0.1254,
-     "pOdds": null,
-     "odds": null,
+     "number": 15,
+     "name": "MISS JUDE",
+     "rank": 11,
+     "pWin": 0.0251,
+     "pPlace": 0.093,
+     "pOdds": 0.0255,
+     "odds": 33,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -2627,29 +2623,29 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "NOUT DE LITTRE",
-     "rank": 13,
-     "pWin": 0.0329,
-     "pPlace": 0.1147,
-     "pOdds": null,
-     "odds": null,
+     "number": 4,
+     "name": "HK AQEEQ",
+     "rank": 12,
+     "pWin": 0.0199,
+     "pPlace": 0.0761,
+     "pOdds": 0.0165,
+     "odds": 51,
      "value": null,
      "reasons": [
-      "+ gains par course",
-      "− dernière course",
-      "− réussite du driver ou du jockey"
+      "+ mâle",
+      "− poids porté",
+      "+ réussite de l'entraîneur"
      ],
      "nonRunner": false
     },
     {
      "number": 16,
      "name": "SHAILAH",
-     "rank": 14,
-     "pWin": 0.0274,
-     "pPlace": 0.0978,
-     "pOdds": null,
-     "odds": null,
+     "rank": 13,
+     "pWin": 0.0172,
+     "pPlace": 0.067,
+     "pOdds": 0.0201,
+     "odds": 42,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -2659,34 +2655,50 @@
      "nonRunner": false
     },
     {
-     "number": 2,
-     "name": "NOLIMIT MM HIPOLYT",
-     "rank": 15,
-     "pWin": 0.0231,
-     "pPlace": 0.0844,
-     "pOdds": null,
-     "odds": null,
+     "number": 8,
+     "name": "NOUT DE LITTRE",
+     "rank": 14,
+     "pWin": 0.0152,
+     "pPlace": 0.0599,
+     "pOdds": 0.0156,
+     "odds": 54,
      "value": null,
      "reasons": [
-      "− gains par course",
-      "+ réussite du driver ou du jockey",
-      "+ mâle"
+      "+ gains par course",
+      "− dernière course",
+      "− réussite du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 10,
      "name": "DORRAH",
-     "rank": 16,
-     "pWin": 0.0207,
-     "pPlace": 0.0765,
-     "pOdds": null,
-     "odds": null,
+     "rank": 15,
+     "pWin": 0.015,
+     "pPlace": 0.0595,
+     "pOdds": 0.0196,
+     "odds": 43,
      "value": null,
      "reasons": [
       "− classements récents",
       "− gains par course",
       "+ réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 2,
+     "name": "NOLIMIT MM HIPOLYT",
+     "rank": 16,
+     "pWin": 0.0119,
+     "pPlace": 0.0483,
+     "pOdds": 0.0138,
+     "odds": 61,
+     "value": null,
+     "reasons": [
+      "− gains par course",
+      "+ réussite du driver ou du jockey",
+      "+ mâle"
      ],
      "nonRunner": false
     }
