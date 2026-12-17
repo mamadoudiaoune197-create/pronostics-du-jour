@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T15:27:23.566Z",
- "dataUpdatedAt": "2026-12-17T15:27:23.432Z",
+ "generatedAt": "2026-12-17T15:46:04.230Z",
+ "dataUpdatedAt": "2026-12-17T15:46:04.109Z",
  "timezone": "UTC",
  "date": "2026-12-17",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,20 +17,20 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-17",
-  "races": 190,
-  "racesWithOddsH30": 190,
+  "races": 191,
+  "racesWithOddsH30": 191,
   "firstChoice": {
-   "races": 190,
-   "modelWins": 43,
-   "modelRate": 0.2263,
-   "favouriteWins": 38,
-   "favouriteRate": 0.2
+   "races": 191,
+   "modelWins": 44,
+   "modelRate": 0.2304,
+   "favouriteWins": 39,
+   "favouriteRate": 0.2042
   },
   "likelihood": {
-   "meanLogRatio": 0.0349,
-   "z": 2.2854
+   "meanLogRatio": 0.0352,
+   "z": 2.3171
   },
-  "podiumInTop5": 1.9632,
+  "podiumInTop5": 1.9634,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
@@ -5388,7 +5388,7 @@
    "distance": 2100,
    "quinte": false,
    "startTime": "2026-12-17T15:21:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-17T15:07:24.020Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -5652,8 +5652,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    8,
+    5,
+    7,
+    3,
+    4
+   ],
+   "winners": [
+    8
+   ]
   },
   {
    "id": "R4C1",
@@ -5877,9 +5885,9 @@
    "name": "PRIX DE JUSSY",
    "distance": 2850,
    "quinte": false,
-   "startTime": "2026-12-17T15:50:00.000Z",
+   "startTime": "2026-12-17T15:54:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-17T15:27:21.449Z",
+   "publishedAt": "2026-12-17T15:46:00.269Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
    "oddsSource": "H-30",
@@ -6094,21 +6102,23 @@
    "quinte": false,
    "startTime": "2026-12-17T16:07:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-17T01:24:50.851Z",
+   "publishedAt": "2026-12-17T15:46:02.275Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-17T15:37:00.000Z",
    "runners": [
     {
      "number": 8,
      "name": "ZARTOP",
      "rank": 1,
-     "pWin": 0.1434,
-     "pPlace": 0.3759,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.1617,
+     "pPlace": 0.4121,
+     "pOdds": 0.1374,
+     "odds": 6.1,
+     "value": {
+      "ratio": 1.1769
+     },
      "reasons": [
       "+ dernière course",
       "+ classements récents",
@@ -6117,14 +6127,32 @@
      "nonRunner": false
     },
     {
+     "number": 6,
+     "name": "SIN CITY",
+     "rank": 2,
+     "pWin": 0.1091,
+     "pPlace": 0.3069,
+     "pOdds": 0.1089,
+     "odds": 7.7,
+     "value": null,
+     "reasons": [
+      "+ expérience",
+      "− victoires récentes",
+      "+ classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 11,
      "name": "LE GARDOLOT",
-     "rank": 2,
-     "pWin": 0.1273,
-     "pPlace": 0.344,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "rank": 3,
+     "pWin": 0.1032,
+     "pPlace": 0.2938,
+     "pOdds": 0.0838,
+     "odds": 10,
+     "value": {
+      "ratio": 1.2315
+     },
      "reasons": [
       "+ dernière course",
       "+ classements récents",
@@ -6135,11 +6163,11 @@
     {
      "number": 7,
      "name": "BIALYSTOK",
-     "rank": 3,
-     "pWin": 0.1002,
-     "pPlace": 0.2856,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.095,
+     "pPlace": 0.2751,
+     "pOdds": 0.0855,
+     "odds": 9.8,
      "value": null,
      "reasons": [
       "+ hongre",
@@ -6149,29 +6177,45 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "SIN CITY",
-     "rank": 4,
-     "pWin": 0.0873,
-     "pPlace": 0.2557,
-     "pOdds": null,
-     "odds": null,
+     "number": 13,
+     "name": "LOOK OF CECCA",
+     "rank": 5,
+     "pWin": 0.0849,
+     "pPlace": 0.2514,
+     "pOdds": 0.0873,
+     "odds": 9.6,
      "value": null,
      "reasons": [
-      "+ expérience",
-      "− victoires récentes",
-      "+ classements récents"
+      "− dernière course",
+      "+ classements récents",
+      "+ hongre"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 9,
+     "name": "ZODD",
+     "rank": 6,
+     "pWin": 0.0688,
+     "pPlace": 0.2115,
+     "pOdds": 0.0838,
+     "odds": 10,
+     "value": null,
+     "reasons": [
+      "− dernière course",
+      "− classements récents",
+      "+ hongre"
      ],
      "nonRunner": false
     },
     {
      "number": 12,
      "name": "LOU MARINA",
-     "rank": 5,
-     "pWin": 0.0797,
-     "pPlace": 0.2377,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.062,
+     "pPlace": 0.194,
+     "pOdds": 0.0559,
+     "odds": 15,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -6181,77 +6225,13 @@
      "nonRunner": false
     },
     {
-     "number": 13,
-     "name": "LOOK OF CECCA",
-     "rank": 6,
-     "pWin": 0.0733,
-     "pPlace": 0.2219,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− dernière course",
-      "+ classements récents",
-      "+ hongre"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 10,
-     "name": "ANNA MANDARA",
-     "rank": 7,
-     "pWin": 0.055,
-     "pPlace": 0.1747,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ dernière course",
-      "− victoires récentes",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 3,
-     "name": "CATHERINE'S GIFT",
-     "rank": 8,
-     "pWin": 0.0495,
-     "pPlace": 0.1599,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− dernière course",
-      "− victoires récentes",
-      "− hongre"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 9,
-     "name": "ZODD",
-     "rank": 9,
-     "pWin": 0.0477,
-     "pPlace": 0.1549,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− dernière course",
-      "− classements récents",
-      "+ hongre"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 15,
      "name": "MAHJOUBA",
-     "rank": 10,
-     "pWin": 0.0466,
-     "pPlace": 0.1519,
-     "pOdds": null,
-     "odds": null,
+     "rank": 8,
+     "pWin": 0.0491,
+     "pPlace": 0.1595,
+     "pOdds": 0.0559,
+     "odds": 15,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -6261,29 +6241,45 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "MISS BRESIL DELF",
-     "rank": 11,
-     "pWin": 0.0433,
-     "pPlace": 0.1427,
-     "pOdds": null,
-     "odds": null,
+     "number": 3,
+     "name": "CATHERINE'S GIFT",
+     "rank": 9,
+     "pWin": 0.0481,
+     "pPlace": 0.1568,
+     "pOdds": 0.0524,
+     "odds": 16,
      "value": null,
      "reasons": [
       "− dernière course",
-      "+ expérience",
-      "− classements récents"
+      "− victoires récentes",
+      "− hongre"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 10,
+     "name": "ANNA MANDARA",
+     "rank": 10,
+     "pWin": 0.0421,
+     "pPlace": 0.14,
+     "pOdds": 0.0419,
+     "odds": 20,
+     "value": null,
+     "reasons": [
+      "+ dernière course",
+      "− victoires récentes",
+      "+ classements récents"
      ],
      "nonRunner": false
     },
     {
      "number": 2,
      "name": "IN THE ARMY NOW",
-     "rank": 12,
-     "pWin": 0.0402,
-     "pPlace": 0.134,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.0417,
+     "pPlace": 0.1389,
+     "pOdds": 0.0493,
+     "odds": 17,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -6293,29 +6289,29 @@
      "nonRunner": false
     },
     {
-     "number": 1,
-     "name": "LOUIS DEUX",
-     "rank": 13,
-     "pWin": 0.0384,
-     "pPlace": 0.1286,
-     "pOdds": null,
-     "odds": null,
+     "number": 5,
+     "name": "MISS BRESIL DELF",
+     "rank": 12,
+     "pWin": 0.0411,
+     "pPlace": 0.137,
+     "pOdds": 0.0466,
+     "odds": 18,
      "value": null,
      "reasons": [
-      "− classements récents",
-      "+ mâle",
-      "− dernière course"
+      "− dernière course",
+      "+ expérience",
+      "− classements récents"
      ],
      "nonRunner": false
     },
     {
      "number": 4,
      "name": "FLAMBOYANTE",
-     "rank": 14,
-     "pWin": 0.0351,
-     "pPlace": 0.1193,
-     "pOdds": null,
-     "odds": null,
+     "rank": 13,
+     "pWin": 0.0376,
+     "pPlace": 0.1272,
+     "pOdds": 0.0466,
+     "odds": 18,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -6327,16 +6323,32 @@
     {
      "number": 14,
      "name": "ZILCOVER",
-     "rank": 15,
-     "pWin": 0.0331,
-     "pPlace": 0.1132,
-     "pOdds": null,
-     "odds": null,
+     "rank": 14,
+     "pWin": 0.0324,
+     "pPlace": 0.1118,
+     "pOdds": 0.0399,
+     "odds": 21,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
       "− dernière course",
       "+ hongre"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 1,
+     "name": "LOUIS DEUX",
+     "rank": 15,
+     "pWin": 0.0233,
+     "pPlace": 0.0841,
+     "pOdds": 0.0247,
+     "odds": 34,
+     "value": null,
+     "reasons": [
+      "− classements récents",
+      "+ mâle",
+      "− dernière course"
      ],
      "nonRunner": false
     }
