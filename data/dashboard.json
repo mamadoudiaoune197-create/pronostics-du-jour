@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T13:07:30.316Z",
- "dataUpdatedAt": "2026-12-17T13:07:30.176Z",
+ "generatedAt": "2026-12-17T13:27:27.298Z",
+ "dataUpdatedAt": "2026-12-17T13:27:27.157Z",
  "timezone": "UTC",
  "date": "2026-12-17",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-17",
-  "races": 181,
-  "racesWithOddsH30": 181,
+  "races": 182,
+  "racesWithOddsH30": 182,
   "firstChoice": {
-   "races": 181,
+   "races": 182,
    "modelWins": 41,
-   "modelRate": 0.2265,
+   "modelRate": 0.2253,
    "favouriteWins": 36,
-   "favouriteRate": 0.1989
+   "favouriteRate": 0.1978
   },
   "likelihood": {
-   "meanLogRatio": 0.0358,
-   "z": 2.2878
+   "meanLogRatio": 0.0351,
+   "z": 2.2481
   },
-  "podiumInTop5": 1.9724,
+  "podiumInTop5": 1.9725,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 167,
+   "badges": 168,
    "winners": 29,
    "placed": 76,
-   "expectedWinnersModel": 33.14,
-   "expectedWinnersOdds": 26.53,
-   "stakes": 167,
+   "expectedWinnersModel": 33.35,
+   "expectedWinnersOdds": 26.69,
+   "stakes": 168,
    "returned": 137.4,
-   "yield": -0.1772
+   "yield": -0.1821
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -2995,7 +2995,7 @@
    "distance": 2100,
    "quinte": true,
    "startTime": "2026-12-17T12:59:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-17T12:47:33.498Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -3229,8 +3229,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    10,
+    1,
+    12,
+    4,
+    7
+   ],
+   "winners": [
+    10
+   ]
   },
   {
    "id": "R3C6",
@@ -3787,9 +3795,9 @@
    "name": "PRIX DE LA FORET SUR SEVRE",
    "distance": 2200,
    "quinte": false,
-   "startTime": "2026-12-17T13:30:00.000Z",
+   "startTime": "2026-12-17T13:34:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-17T13:07:26.169Z",
+   "publishedAt": "2026-12-17T13:27:23.155Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
    "oddsSource": "H-30",
@@ -4050,22 +4058,22 @@
    "name": "PRIX DE GAN",
    "distance": 2000,
    "quinte": false,
-   "startTime": "2026-12-17T13:47:00.000Z",
+   "startTime": "2026-12-17T13:49:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-17T01:24:34.840Z",
+   "publishedAt": "2026-12-17T13:27:25.162Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-17T13:17:00.000Z",
    "runners": [
     {
      "number": 11,
      "name": "BEAUTIFUL MESS",
      "rank": 1,
-     "pWin": 0.1393,
-     "pPlace": 0.3668,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1751,
+     "pPlace": 0.4401,
+     "pOdds": 0.1534,
+     "odds": 5.5,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -4075,77 +4083,13 @@
      "nonRunner": false
     },
     {
-     "number": 14,
-     "name": "SNATCHER",
-     "rank": 2,
-     "pWin": 0.0952,
-     "pPlace": 0.2731,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ dernière course",
-      "− valeur au handicap",
-      "+ poids porté"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 3,
-     "name": "MALWINA BELLA",
-     "rank": 3,
-     "pWin": 0.095,
-     "pPlace": 0.2728,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ classements récents",
-      "+ valeur au handicap",
-      "+ expérience"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 5,
-     "name": "JUBILE",
-     "rank": 4,
-     "pWin": 0.082,
-     "pPlace": 0.2423,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ dernière course",
-      "− victoires récentes",
-      "+ valeur au handicap"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 9,
-     "name": "GWENN HA DU",
-     "rank": 5,
-     "pWin": 0.0817,
-     "pPlace": 0.2415,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ réussite du driver ou du jockey",
-      "− victoires récentes",
-      "− dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 13,
      "name": "AGAMEMNON",
-     "rank": 6,
-     "pWin": 0.0785,
-     "pPlace": 0.2337,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.1221,
+     "pPlace": 0.338,
+     "pOdds": 0.1318,
+     "odds": 6.4,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -4155,61 +4099,45 @@
      "nonRunner": false
     },
     {
-     "number": 2,
-     "name": "LOR LAGOON",
-     "rank": 7,
-     "pWin": 0.0735,
-     "pPlace": 0.2214,
-     "pOdds": null,
-     "odds": null,
+     "number": 14,
+     "name": "SNATCHER",
+     "rank": 3,
+     "pWin": 0.1127,
+     "pPlace": 0.3178,
+     "pOdds": 0.1081,
+     "odds": 7.8,
      "value": null,
      "reasons": [
-      "+ valeur au handicap",
-      "− poids porté",
-      "− places récentes"
+      "+ dernière course",
+      "− valeur au handicap",
+      "+ poids porté"
      ],
      "nonRunner": false
     },
     {
-     "number": 10,
-     "name": "SEVEN FOR ALL",
-     "rank": 8,
-     "pWin": 0.0642,
-     "pPlace": 0.1981,
-     "pOdds": null,
-     "odds": null,
+     "number": 9,
+     "name": "GWENN HA DU",
+     "rank": 4,
+     "pWin": 0.0951,
+     "pPlace": 0.2781,
+     "pOdds": 0.0948,
+     "odds": 8.9,
      "value": null,
      "reasons": [
-      "− dernière course",
-      "− classements récents",
-      "+ expérience"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 8,
-     "name": "QUDILLERO",
-     "rank": 9,
-     "pWin": 0.0625,
-     "pPlace": 0.1938,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "− expérience",
-      "− réussite du driver ou du jockey"
+      "+ réussite du driver ou du jockey",
+      "− victoires récentes",
+      "− dernière course"
      ],
      "nonRunner": false
     },
     {
      "number": 6,
      "name": "ARYVESAN",
-     "rank": 10,
-     "pWin": 0.0546,
-     "pPlace": 0.1729,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0732,
+     "pPlace": 0.225,
+     "pOdds": 0.0844,
+     "odds": 10,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -4219,13 +4147,93 @@
      "nonRunner": false
     },
     {
+     "number": 2,
+     "name": "LOR LAGOON",
+     "rank": 6,
+     "pWin": 0.0714,
+     "pPlace": 0.2206,
+     "pOdds": 0.0703,
+     "odds": 12,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "− poids porté",
+      "− places récentes"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 5,
+     "name": "JUBILE",
+     "rank": 7,
+     "pWin": 0.0592,
+     "pPlace": 0.1889,
+     "pOdds": 0.0527,
+     "odds": 16,
+     "value": null,
+     "reasons": [
+      "+ dernière course",
+      "− victoires récentes",
+      "+ valeur au handicap"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 8,
+     "name": "QUDILLERO",
+     "rank": 8,
+     "pWin": 0.0529,
+     "pPlace": 0.1718,
+     "pOdds": 0.0527,
+     "odds": 16,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "− expérience",
+      "− réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 10,
+     "name": "SEVEN FOR ALL",
+     "rank": 9,
+     "pWin": 0.0486,
+     "pPlace": 0.16,
+     "pOdds": 0.0469,
+     "odds": 18,
+     "value": null,
+     "reasons": [
+      "− dernière course",
+      "− classements récents",
+      "+ expérience"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 3,
+     "name": "MALWINA BELLA",
+     "rank": 10,
+     "pWin": 0.0439,
+     "pPlace": 0.1466,
+     "pOdds": 0.0337,
+     "odds": 25,
+     "value": null,
+     "reasons": [
+      "+ classements récents",
+      "+ valeur au handicap",
+      "+ expérience"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 7,
      "name": "SOLAIRE",
      "rank": 11,
-     "pWin": 0.0466,
-     "pPlace": 0.1513,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0391,
+     "pPlace": 0.1329,
+     "pOdds": 0.0422,
+     "odds": 20,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -4238,10 +4246,10 @@
      "number": 15,
      "name": "JOSHUA MOON",
      "rank": 12,
-     "pWin": 0.041,
-     "pPlace": 0.1355,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.032,
+     "pPlace": 0.1118,
+     "pOdds": 0.0351,
+     "odds": 24,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -4254,10 +4262,10 @@
      "number": 1,
      "name": "VIF DE BOISTRON",
      "rank": 13,
-     "pWin": 0.0397,
-     "pPlace": 0.1318,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0316,
+     "pPlace": 0.1105,
+     "pOdds": 0.0351,
+     "odds": 24,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -4270,10 +4278,10 @@
      "number": 12,
      "name": "RAYO DE LUZ",
      "rank": 14,
-     "pWin": 0.0246,
-     "pPlace": 0.0871,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.03,
+     "pPlace": 0.1058,
+     "pOdds": 0.0422,
+     "odds": 20,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -4286,10 +4294,10 @@
      "number": 4,
      "name": "GAST A GAST",
      "rank": 15,
-     "pWin": 0.0216,
-     "pPlace": 0.0778,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0133,
+     "pPlace": 0.0521,
+     "pOdds": 0.0165,
+     "odds": 51,
      "value": null,
      "reasons": [
       "− classements récents",
