@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T17:27:30.857Z",
- "dataUpdatedAt": "2026-12-17T17:27:30.706Z",
+ "generatedAt": "2026-12-17T17:47:23.204Z",
+ "dataUpdatedAt": "2026-12-17T17:47:22.957Z",
  "timezone": "UTC",
  "date": "2026-12-17",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-17",
-  "races": 197,
-  "racesWithOddsH30": 197,
+  "races": 198,
+  "racesWithOddsH30": 198,
   "firstChoice": {
-   "races": 197,
-   "modelWins": 44,
-   "modelRate": 0.2234,
+   "races": 198,
+   "modelWins": 45,
+   "modelRate": 0.2273,
    "favouriteWins": 40,
-   "favouriteRate": 0.203
+   "favouriteRate": 0.202
   },
   "likelihood": {
-   "meanLogRatio": 0.03,
-   "z": 1.9912
+   "meanLogRatio": 0.031,
+   "z": 2.0686
   },
-  "podiumInTop5": 1.9594,
+  "podiumInTop5": 1.9646,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 185,
-   "winners": 30,
-   "placed": 81,
-   "expectedWinnersModel": 35.7,
-   "expectedWinnersOdds": 28.51,
-   "stakes": 185,
-   "returned": 146.6,
-   "yield": -0.2076
+   "badges": 187,
+   "winners": 31,
+   "placed": 83,
+   "expectedWinnersModel": 36.03,
+   "expectedWinnersOdds": 28.78,
+   "stakes": 187,
+   "returned": 153.5,
+   "yield": -0.1791
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -7190,7 +7190,7 @@
    "distance": 2500,
    "quinte": false,
    "startTime": "2026-12-17T17:22:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-17T17:07:22.797Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -7362,8 +7362,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    1,
+    5,
+    4,
+    7,
+    10
+   ],
+   "winners": [
+    1
+   ]
   },
   {
    "id": "R4C5",
@@ -7374,11 +7382,11 @@
    "name": "PRIX DES PISTES",
    "distance": 2500,
    "quinte": false,
-   "startTime": "2026-12-17T17:55:00.000Z",
+   "startTime": "2026-12-17T18:00:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-17T17:27:28.707Z",
+   "publishedAt": "2026-12-17T17:47:21.127Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
+   "passStatus": "nominal",
    "oddsSource": "H-30",
    "oddsAt": "2026-12-17T17:25:00.000Z",
    "runners": [
