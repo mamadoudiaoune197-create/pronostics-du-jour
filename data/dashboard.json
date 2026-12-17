@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T17:47:23.204Z",
- "dataUpdatedAt": "2026-12-17T17:47:22.957Z",
+ "generatedAt": "2026-12-17T18:07:22.834Z",
+ "dataUpdatedAt": "2026-12-17T18:07:22.165Z",
  "timezone": "UTC",
  "date": "2026-12-17",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -7617,164 +7617,36 @@
    "quinte": false,
    "startTime": "2026-12-17T18:27:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-17T01:25:02.818Z",
+   "publishedAt": "2026-12-17T18:07:22.165Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-17T17:57:00.000Z",
    "runners": [
     {
      "number": 3,
      "name": "DRIBBLE",
      "rank": 1,
-     "pWin": 0.1722,
-     "pPlace": 0.4421,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.3311,
+     "pPlace": 0.6869,
+     "pOdds": 0.3141,
+     "odds": 2.7,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
       "− poids porté",
       "+ réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "TAKAVOR",
-     "rank": 2,
-     "pWin": 0.1352,
-     "pPlace": 0.3715,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− victoires récentes",
-      "+ valeur au handicap",
-      "− poids porté"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 12,
-     "name": "ADHARA",
-     "rank": 3,
-     "pWin": 0.1046,
-     "pPlace": 0.3055,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− valeur au handicap",
-      "+ poids porté",
-      "+ réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 1,
-     "name": "AZAMRA",
-     "rank": 4,
-     "pWin": 0.0916,
-     "pPlace": 0.2751,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "− poids porté",
-      "+ réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 8,
-     "name": "ALPSEE",
-     "rank": 5,
-     "pWin": 0.0872,
-     "pPlace": 0.2644,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ dernière course",
-      "+ hongre",
-      "− valeur au handicap"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 7,
-     "name": "ZEN STORM",
-     "rank": 6,
-     "pWin": 0.0805,
-     "pPlace": 0.248,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ classements récents",
-      "− mâle",
-      "+ places récentes"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 13,
-     "name": "PETIT GENIE",
-     "rank": 7,
-     "pWin": 0.0752,
-     "pPlace": 0.2346,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− valeur au handicap",
-      "+ poids porté",
-      "+ mâle"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 10,
-     "name": "MENKENT",
-     "rank": 8,
-     "pWin": 0.058,
-     "pPlace": 0.1894,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− valeur au handicap",
-      "+ poids porté",
-      "+ mâle"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 6,
-     "name": "REINE ESTHER",
-     "rank": 9,
-     "pWin": 0.0563,
-     "pPlace": 0.1846,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "− poids porté",
-      "+ dernière course"
      ],
      "nonRunner": false
     },
     {
      "number": 5,
      "name": "QUIET STRENGTH",
-     "rank": 10,
-     "pWin": 0.0556,
-     "pPlace": 0.1826,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.1078,
+     "pPlace": 0.3362,
+     "pOdds": 0.1413,
+     "odds": 6,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -7784,29 +7656,127 @@
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "BLEACH",
-     "rank": 11,
-     "pWin": 0.0341,
-     "pPlace": 0.1207,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "number": 2,
+     "name": "TAKAVOR",
+     "rank": 3,
+     "pWin": 0.0889,
+     "pPlace": 0.2894,
+     "pOdds": 0.0707,
+     "odds": 12,
+     "value": {
+      "ratio": 1.2574
+     },
      "reasons": [
-      "− dernière course",
+      "− victoires récentes",
       "+ valeur au handicap",
       "− poids porté"
      ],
      "nonRunner": false
     },
     {
+     "number": 13,
+     "name": "PETIT GENIE",
+     "rank": 4,
+     "pWin": 0.0857,
+     "pPlace": 0.281,
+     "pOdds": 0.0912,
+     "odds": 9.3,
+     "value": null,
+     "reasons": [
+      "− valeur au handicap",
+      "+ poids porté",
+      "+ mâle"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 12,
+     "name": "ADHARA",
+     "rank": 5,
+     "pWin": 0.0705,
+     "pPlace": 0.2402,
+     "pOdds": 0.0606,
+     "odds": 14,
+     "value": null,
+     "reasons": [
+      "− valeur au handicap",
+      "+ poids porté",
+      "+ réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 7,
+     "name": "ZEN STORM",
+     "rank": 6,
+     "pWin": 0.0672,
+     "pPlace": 0.231,
+     "pOdds": 0.0652,
+     "odds": 13,
+     "value": null,
+     "reasons": [
+      "+ classements récents",
+      "− mâle",
+      "+ places récentes"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 6,
+     "name": "REINE ESTHER",
+     "rank": 7,
+     "pWin": 0.0516,
+     "pPlace": 0.1856,
+     "pOdds": 0.0565,
+     "odds": 15,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "− poids porté",
+      "+ dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 8,
+     "name": "ALPSEE",
+     "rank": 8,
+     "pWin": 0.0511,
+     "pPlace": 0.1841,
+     "pOdds": 0.0446,
+     "odds": 19,
+     "value": null,
+     "reasons": [
+      "+ dernière course",
+      "+ hongre",
+      "− valeur au handicap"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 1,
+     "name": "AZAMRA",
+     "rank": 9,
+     "pWin": 0.05,
+     "pPlace": 0.1808,
+     "pOdds": 0.0424,
+     "odds": 20,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "− poids porté",
+      "+ réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 9,
      "name": "WESTMINSTER FIRE",
-     "rank": 12,
-     "pWin": 0.0333,
-     "pPlace": 0.1183,
-     "pOdds": null,
-     "odds": null,
+     "rank": 10,
+     "pWin": 0.0284,
+     "pPlace": 0.1117,
+     "pOdds": 0.0353,
+     "odds": 24,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -7816,13 +7786,45 @@
      "nonRunner": false
     },
     {
+     "number": 4,
+     "name": "BLEACH",
+     "rank": 11,
+     "pWin": 0.0277,
+     "pPlace": 0.1095,
+     "pOdds": 0.0339,
+     "odds": 25,
+     "value": null,
+     "reasons": [
+      "− dernière course",
+      "+ valeur au handicap",
+      "− poids porté"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 10,
+     "name": "MENKENT",
+     "rank": 12,
+     "pWin": 0.0276,
+     "pPlace": 0.1091,
+     "pOdds": 0.0257,
+     "odds": 33,
+     "value": null,
+     "reasons": [
+      "− valeur au handicap",
+      "+ poids porté",
+      "+ mâle"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 11,
      "name": "FEEL WELL",
      "rank": 13,
-     "pWin": 0.0162,
-     "pPlace": 0.0632,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0124,
+     "pPlace": 0.0545,
+     "pOdds": 0.0184,
+     "odds": 46,
      "value": null,
      "reasons": [
       "− valeur au handicap",
