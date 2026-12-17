@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T13:47:37.528Z",
- "dataUpdatedAt": "2026-12-17T13:47:37.388Z",
+ "generatedAt": "2026-12-17T14:07:27.796Z",
+ "dataUpdatedAt": "2026-12-17T14:07:27.650Z",
  "timezone": "UTC",
  "date": "2026-12-17",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,20 +17,20 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-17",
-  "races": 185,
-  "racesWithOddsH30": 185,
+  "races": 186,
+  "racesWithOddsH30": 186,
   "firstChoice": {
-   "races": 185,
+   "races": 186,
    "modelWins": 42,
-   "modelRate": 0.227,
+   "modelRate": 0.2258,
    "favouriteWins": 37,
-   "favouriteRate": 0.2
+   "favouriteRate": 0.1989
   },
   "likelihood": {
-   "meanLogRatio": 0.0367,
-   "z": 2.3535
+   "meanLogRatio": 0.0372,
+   "z": 2.3927
   },
-  "podiumInTop5": 1.9784,
+  "podiumInTop5": 1.9731,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
@@ -4083,7 +4083,7 @@
    "distance": 2000,
    "quinte": false,
    "startTime": "2026-12-17T13:51:00.000Z",
-   "status": "a_venir",
+   "status": "provisoire",
    "publishedAt": "2026-12-17T13:47:27.386Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -4331,8 +4331,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    5,
+    8,
+    14,
+    11,
+    9
+   ],
+   "winners": [
+    5
+   ]
   },
   {
    "id": "R1C3",
@@ -4343,11 +4351,11 @@
    "name": "PRIX DES FREESIAS",
    "distance": 2100,
    "quinte": false,
-   "startTime": "2026-12-17T14:05:00.000Z",
+   "startTime": "2026-12-17T14:09:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-17T13:47:29.383Z",
+   "publishedAt": "2026-12-17T14:07:21.643Z",
    "publishedBeforeStart": true,
-   "passStatus": "nominal",
+   "passStatus": "tardif",
    "oddsSource": "H-30",
    "oddsAt": "2026-12-17T13:35:00.000Z",
    "runners": [
@@ -4540,22 +4548,22 @@
    "name": "PRIX DE MEILLON",
    "distance": 2000,
    "quinte": false,
-   "startTime": "2026-12-17T14:22:00.000Z",
+   "startTime": "2026-12-17T14:25:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-17T13:47:31.552Z",
+   "publishedAt": "2026-12-17T14:07:23.663Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-17T13:45:07.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-17T13:52:00.000Z",
    "runners": [
     {
      "number": 10,
      "name": "MALICIA",
      "rank": 1,
-     "pWin": 0.1691,
-     "pPlace": 0.4246,
-     "pOdds": 0.15,
-     "odds": 5.6,
+     "pWin": 0.1616,
+     "pPlace": 0.4098,
+     "pOdds": 0.1407,
+     "odds": 6,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -4568,11 +4576,13 @@
      "number": 9,
      "name": "ATAVAMADA",
      "rank": 2,
-     "pWin": 0.1456,
-     "pPlace": 0.3811,
-     "pOdds": 0.1272,
-     "odds": 6.6,
-     "value": null,
+     "pWin": 0.1387,
+     "pPlace": 0.3665,
+     "pOdds": 0.1189,
+     "odds": 7.1,
+     "value": {
+      "ratio": 1.1665
+     },
      "reasons": [
       "+ dernière course",
       "+ classements récents",
@@ -4584,10 +4594,10 @@
      "number": 2,
      "name": "PIERRE LE GRAND",
      "rank": 3,
-     "pWin": 0.0866,
-     "pPlace": 0.2548,
-     "pOdds": 0.084,
-     "odds": 10,
+     "pWin": 0.0944,
+     "pPlace": 0.2722,
+     "pOdds": 0.0927,
+     "odds": 9.1,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -4600,10 +4610,10 @@
      "number": 7,
      "name": "GOLDEN STATE",
      "rank": 4,
-     "pWin": 0.0738,
-     "pPlace": 0.2237,
-     "pOdds": 0.07,
-     "odds": 12,
+     "pWin": 0.0699,
+     "pPlace": 0.2132,
+     "pOdds": 0.0649,
+     "odds": 13,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -4613,13 +4623,29 @@
      "nonRunner": false
     },
     {
+     "number": 13,
+     "name": "MANNE",
+     "rank": 5,
+     "pWin": 0.0649,
+     "pPlace": 0.2005,
+     "pOdds": 0.0959,
+     "odds": 8.8,
+     "value": null,
+     "reasons": [
+      "− expérience",
+      "− classements récents",
+      "− dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 16,
      "name": "NEW BALL",
-     "rank": 5,
-     "pWin": 0.0652,
-     "pPlace": 0.202,
-     "pOdds": 0.07,
-     "odds": 12,
+     "rank": 6,
+     "pWin": 0.0618,
+     "pPlace": 0.1924,
+     "pOdds": 0.0649,
+     "odds": 13,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -4629,28 +4655,12 @@
      "nonRunner": false
     },
     {
-     "number": 11,
-     "name": "LADY DARKA",
-     "rank": 6,
-     "pWin": 0.0581,
-     "pPlace": 0.1833,
-     "pOdds": 0.056,
-     "odds": 15,
-     "value": null,
-     "reasons": [
-      "+ classements récents",
-      "− hongre",
-      "− réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 3,
      "name": "DRUIDE",
      "rank": 7,
-     "pWin": 0.0563,
-     "pPlace": 0.1787,
-     "pOdds": 0.07,
+     "pWin": 0.0569,
+     "pPlace": 0.1797,
+     "pOdds": 0.0703,
      "odds": 12,
      "value": null,
      "reasons": [
@@ -4661,18 +4671,18 @@
      "nonRunner": false
     },
     {
-     "number": 13,
-     "name": "MANNE",
+     "number": 11,
+     "name": "LADY DARKA",
      "rank": 8,
-     "pWin": 0.0536,
-     "pPlace": 0.1715,
-     "pOdds": 0.0763,
-     "odds": 11,
+     "pWin": 0.0557,
+     "pPlace": 0.1764,
+     "pOdds": 0.0527,
+     "odds": 16,
      "value": null,
      "reasons": [
-      "− expérience",
-      "− classements récents",
-      "− dernière course"
+      "+ classements récents",
+      "− hongre",
+      "− réussite du driver ou du jockey"
      ],
      "nonRunner": false
     },
@@ -4680,10 +4690,10 @@
      "number": 15,
      "name": "KRUNGTHEPMAHANAKON",
      "rank": 9,
-     "pWin": 0.0515,
-     "pPlace": 0.1658,
-     "pOdds": 0.0494,
-     "odds": 17,
+     "pWin": 0.0547,
+     "pPlace": 0.1737,
+     "pOdds": 0.0527,
+     "odds": 16,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -4696,10 +4706,10 @@
      "number": 12,
      "name": "LANCEUR D'ALERTE",
      "rank": 10,
-     "pWin": 0.0463,
-     "pPlace": 0.1513,
-     "pOdds": 0.042,
-     "odds": 20,
+     "pWin": 0.0487,
+     "pPlace": 0.1576,
+     "pOdds": 0.0444,
+     "odds": 19,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -4712,10 +4722,10 @@
      "number": 6,
      "name": "CHARM KING",
      "rank": 11,
-     "pWin": 0.0436,
-     "pPlace": 0.1438,
-     "pOdds": 0.042,
-     "odds": 20,
+     "pWin": 0.0423,
+     "pPlace": 0.1398,
+     "pOdds": 0.0402,
+     "odds": 21,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -4728,9 +4738,9 @@
      "number": 1,
      "name": "PIC DU MIDI",
      "rank": 12,
-     "pWin": 0.0417,
-     "pPlace": 0.1385,
-     "pOdds": 0.0442,
+     "pWin": 0.0421,
+     "pPlace": 0.1393,
+     "pOdds": 0.0444,
      "odds": 19,
      "value": null,
      "reasons": [
@@ -4744,10 +4754,10 @@
      "number": 14,
      "name": "BLOWN BY THE WIND",
      "rank": 13,
-     "pWin": 0.038,
-     "pPlace": 0.128,
-     "pOdds": 0.0442,
-     "odds": 19,
+     "pWin": 0.0369,
+     "pPlace": 0.1242,
+     "pOdds": 0.0422,
+     "odds": 20,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -4760,10 +4770,10 @@
      "number": 8,
      "name": "AMITY",
      "rank": 14,
-     "pWin": 0.026,
-     "pPlace": 0.0922,
-     "pOdds": 0.029,
-     "odds": 29,
+     "pWin": 0.0249,
+     "pPlace": 0.0884,
+     "pOdds": 0.0272,
+     "odds": 31,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -4776,9 +4786,9 @@
      "number": 5,
      "name": "ROSE OF THE CITY",
      "rank": 15,
-     "pWin": 0.0245,
-     "pPlace": 0.0875,
-     "pOdds": 0.028,
+     "pWin": 0.0247,
+     "pPlace": 0.088,
+     "pOdds": 0.0281,
      "odds": 30,
      "value": null,
      "reasons": [
@@ -4792,10 +4802,10 @@
      "number": 4,
      "name": "MIMOSA DES SOURCES",
      "rank": 16,
-     "pWin": 0.02,
-     "pPlace": 0.0732,
-     "pOdds": 0.0179,
-     "odds": 47,
+     "pWin": 0.0217,
+     "pPlace": 0.0783,
+     "pOdds": 0.0196,
+     "odds": 43,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -4819,20 +4829,36 @@
    "quinte": false,
    "startTime": "2026-12-17T14:40:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-17T01:24:41.025Z",
+   "publishedAt": "2026-12-17T14:07:25.836Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "latest_available",
+   "oddsAt": "2026-12-17T14:00:34.000Z",
    "runners": [
+    {
+     "number": 13,
+     "name": "MAMOUNIA SEVEN",
+     "rank": 1,
+     "pWin": 0.3175,
+     "pPlace": 0.6317,
+     "pOdds": 0.3243,
+     "odds": 2.6,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "+ réussite du driver ou du jockey",
+      "+ déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
     {
      "number": 7,
      "name": "PAUL SCHERMER",
-     "rank": 1,
-     "pWin": 0.2161,
-     "pPlace": 0.4889,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.1848,
+     "pPlace": 0.4685,
+     "pOdds": 0.1533,
+     "odds": 5.5,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -4844,11 +4870,11 @@
     {
      "number": 3,
      "name": "MILLENIUM JOSSELYN",
-     "rank": 2,
-     "pWin": 0.1908,
-     "pPlace": 0.4531,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.1487,
+     "pPlace": 0.4092,
+     "pOdds": 0.1258,
+     "odds": 6.7,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -4860,11 +4886,11 @@
     {
      "number": 8,
      "name": "MADEMOISELLE JOLIE",
-     "rank": 3,
-     "pWin": 0.1214,
-     "pPlace": 0.3381,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.0667,
+     "pPlace": 0.2391,
+     "pOdds": 0.0602,
+     "odds": 14,
      "value": null,
      "reasons": [
       "+ courses au-dessus de sa cote",
@@ -4874,33 +4900,17 @@
      "nonRunner": false
     },
     {
-     "number": 13,
-     "name": "MAMOUNIA SEVEN",
-     "rank": 4,
-     "pWin": 0.1151,
-     "pPlace": 0.3262,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "+ réussite du driver ou du jockey",
-      "+ déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 12,
-     "name": "MERCURY DELO",
+     "number": 5,
+     "name": "MANGO DU POMMEREUX",
      "rank": 5,
-     "pWin": 0.0738,
-     "pPlace": 0.2402,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0546,
+     "pPlace": 0.2081,
+     "pOdds": 0.0649,
+     "odds": 13,
      "value": null,
      "reasons": [
-      "+ mâle",
       "+ déferré des quatre pieds",
+      "− gains par course",
       "− déferré partiellement"
      ],
      "nonRunner": false
@@ -4909,10 +4919,10 @@
      "number": 2,
      "name": "TOEKY BOUM",
      "rank": 6,
-     "pWin": 0.0487,
-     "pPlace": 0.1792,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0493,
+     "pPlace": 0.1936,
+     "pOdds": 0.0562,
+     "odds": 15,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -4925,26 +4935,10 @@
      "number": 10,
      "name": "MELKIOR DE BAILLY",
      "rank": 7,
-     "pWin": 0.0475,
-     "pPlace": 0.1759,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− gains par course",
-      "+ réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 5,
-     "name": "MANGO DU POMMEREUX",
-     "rank": 8,
-     "pWin": 0.0431,
-     "pPlace": 0.164,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0374,
+     "pPlace": 0.1595,
+     "pOdds": 0.0422,
+     "odds": 20,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -4956,11 +4950,11 @@
     {
      "number": 11,
      "name": "MIRABELLE DE LARRE",
-     "rank": 9,
-     "pWin": 0.0361,
-     "pPlace": 0.1446,
-     "pOdds": null,
-     "odds": null,
+     "rank": 8,
+     "pWin": 0.0366,
+     "pPlace": 0.157,
+     "pOdds": 0.0444,
+     "odds": 19,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -4970,13 +4964,61 @@
      "nonRunner": false
     },
     {
+     "number": 6,
+     "name": "MISSION IMPOSSIBLE",
+     "rank": 9,
+     "pWin": 0.0349,
+     "pPlace": 0.1519,
+     "pOdds": 0.0496,
+     "odds": 17,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "− réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 12,
+     "name": "MERCURY DELO",
+     "rank": 10,
+     "pWin": 0.0288,
+     "pPlace": 0.1324,
+     "pOdds": 0.0281,
+     "odds": 30,
+     "value": null,
+     "reasons": [
+      "+ mâle",
+      "+ déferré des quatre pieds",
+      "− déferré partiellement"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 14,
+     "name": "MEA CULPA",
+     "rank": 11,
+     "pWin": 0.0157,
+     "pPlace": 0.0862,
+     "pOdds": 0.0196,
+     "odds": 43,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "− réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 4,
      "name": "MISTRAL DE LARRE",
-     "rank": 10,
-     "pWin": 0.0276,
-     "pPlace": 0.1194,
-     "pOdds": null,
-     "odds": null,
+     "rank": 12,
+     "pWin": 0.0107,
+     "pPlace": 0.0659,
+     "pOdds": 0.0128,
+     "odds": 66,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -4988,11 +5030,11 @@
     {
      "number": 9,
      "name": "MANZANA",
-     "rank": 11,
-     "pWin": 0.0274,
-     "pPlace": 0.1187,
-     "pOdds": null,
-     "odds": null,
+     "rank": 13,
+     "pWin": 0.0105,
+     "pPlace": 0.0652,
+     "pOdds": 0.0126,
+     "odds": 67,
      "value": null,
      "reasons": [
       "− réussite du driver ou du jockey",
@@ -5002,45 +5044,13 @@
      "nonRunner": false
     },
     {
-     "number": 14,
-     "name": "MEA CULPA",
-     "rank": 12,
-     "pWin": 0.0258,
-     "pPlace": 0.1137,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "− réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 6,
-     "name": "MISSION IMPOSSIBLE",
-     "rank": 13,
-     "pWin": 0.0202,
-     "pPlace": 0.0954,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "− réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 1,
      "name": "MADELIA",
      "rank": 14,
-     "pWin": 0.0065,
-     "pPlace": 0.0427,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0037,
+     "pPlace": 0.0316,
+     "pOdds": 0.0061,
+     "odds": 138,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
