@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T10:07:24.802Z",
- "dataUpdatedAt": "2026-12-17T10:07:24.715Z",
+ "generatedAt": "2026-12-17T10:27:23.492Z",
+ "dataUpdatedAt": "2026-12-17T10:27:23.370Z",
  "timezone": "UTC",
  "date": "2026-12-17",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -16,32 +16,32 @@
  "statistics": {
   "scope": "v1",
   "since": "2026-12-11",
-  "until": "2026-12-16",
-  "races": 170,
-  "racesWithOddsH30": 170,
+  "until": "2026-12-17",
+  "races": 171,
+  "racesWithOddsH30": 171,
   "firstChoice": {
-   "races": 170,
+   "races": 171,
    "modelWins": 40,
-   "modelRate": 0.2353,
+   "modelRate": 0.2339,
    "favouriteWins": 35,
-   "favouriteRate": 0.2059
+   "favouriteRate": 0.2047
   },
   "likelihood": {
-   "meanLogRatio": 0.0411,
-   "z": 2.5499
+   "meanLogRatio": 0.0405,
+   "z": 2.5234
   },
-  "podiumInTop5": 1.9765,
+  "podiumInTop5": 1.9766,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 157,
+   "badges": 158,
    "winners": 29,
-   "placed": 74,
-   "expectedWinnersModel": 30.93,
-   "expectedWinnersOdds": 24.74,
-   "stakes": 157,
+   "placed": 75,
+   "expectedWinnersModel": 31.28,
+   "expectedWinnersOdds": 25.03,
+   "stakes": 158,
    "returned": 137.4,
-   "yield": -0.1248
+   "yield": -0.1304
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -64,7 +64,7 @@
    "distance": 2400,
    "quinte": false,
    "startTime": "2026-12-17T10:05:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-17T09:47:19.832Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -298,8 +298,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    5,
+    4,
+    2,
+    1,
+    12
+   ],
+   "winners": [
+    5
+   ]
   },
   {
    "id": "R3C1",
@@ -557,11 +565,11 @@
    "name": "PRIX DE GRENADE-SUR-GARONNE",
    "distance": 2400,
    "quinte": false,
-   "startTime": "2026-12-17T10:35:00.000Z",
+   "startTime": "2026-12-17T10:40:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-17T10:07:24.715Z",
+   "publishedAt": "2026-12-17T10:27:19.404Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
+   "passStatus": "nominal",
    "oddsSource": "H-30",
    "oddsAt": "2026-12-17T10:05:00.000Z",
    "runners": [
@@ -838,21 +846,23 @@
    "quinte": false,
    "startTime": "2026-12-17T10:51:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-17T01:24:11.006Z",
+   "publishedAt": "2026-12-17T10:27:21.368Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-17T10:21:00.000Z",
    "runners": [
     {
      "number": 7,
      "name": "SECULIER",
      "rank": 1,
-     "pWin": 0.1597,
-     "pPlace": 0.4106,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.1782,
+     "pPlace": 0.4502,
+     "pOdds": 0.1476,
+     "odds": 5.7,
+     "value": {
+      "ratio": 1.2073
+     },
      "reasons": [
       "+ dernière course",
       "+ places récentes",
@@ -861,45 +871,13 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "PEPITO DES CARLES",
-     "rank": 2,
-     "pWin": 0.115,
-     "pPlace": 0.3213,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ classements récents",
-      "+ hongre",
-      "+ dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 1,
-     "name": "SWEET NEBULA",
-     "rank": 3,
-     "pWin": 0.1008,
-     "pPlace": 0.2898,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ réussite du driver ou du jockey",
-      "+ dernière course",
-      "+ valeur au handicap"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 9,
      "name": "DAKOVKA",
-     "rank": 4,
-     "pWin": 0.0946,
-     "pPlace": 0.2757,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.1678,
+     "pPlace": 0.4317,
+     "pOdds": 0.179,
+     "odds": 4.7,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -909,13 +887,45 @@
      "nonRunner": false
     },
     {
+     "number": 1,
+     "name": "SWEET NEBULA",
+     "rank": 3,
+     "pWin": 0.1,
+     "pPlace": 0.2929,
+     "pOdds": 0.0915,
+     "odds": 9.2,
+     "value": null,
+     "reasons": [
+      "+ réussite du driver ou du jockey",
+      "+ dernière course",
+      "+ valeur au handicap"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 8,
+     "name": "PEPITO DES CARLES",
+     "rank": 4,
+     "pWin": 0.0798,
+     "pPlace": 0.2446,
+     "pOdds": 0.0647,
+     "odds": 13,
+     "value": null,
+     "reasons": [
+      "+ classements récents",
+      "+ hongre",
+      "+ dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 15,
      "name": "LILY OFTHE KINGDON",
      "rank": 5,
-     "pWin": 0.083,
-     "pPlace": 0.2481,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0744,
+     "pPlace": 0.231,
+     "pOdds": 0.0701,
+     "odds": 12,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -925,29 +935,13 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "DAZZLE AT DAWN",
-     "rank": 6,
-     "pWin": 0.0789,
-     "pPlace": 0.2382,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ classements récents",
-      "+ valeur au handicap",
-      "− réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 4,
      "name": "BALTIMORE",
-     "rank": 7,
-     "pWin": 0.0686,
-     "pPlace": 0.2123,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0738,
+     "pPlace": 0.2293,
+     "pOdds": 0.0765,
+     "odds": 11,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -957,29 +951,13 @@
      "nonRunner": false
     },
     {
-     "number": 11,
-     "name": "ADELA",
-     "rank": 8,
-     "pWin": 0.0678,
-     "pPlace": 0.2103,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ classements récents",
-      "− dernière course",
-      "+ places récentes"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 3,
      "name": "HARIASA",
-     "rank": 9,
-     "pWin": 0.0534,
-     "pPlace": 0.1723,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0547,
+     "pPlace": 0.179,
+     "pOdds": 0.0601,
+     "odds": 14,
      "value": null,
      "reasons": [
       "− expérience",
@@ -989,13 +967,61 @@
      "nonRunner": false
     },
     {
+     "number": 5,
+     "name": "DAZZLE AT DAWN",
+     "rank": 8,
+     "pWin": 0.0502,
+     "pPlace": 0.1666,
+     "pOdds": 0.0443,
+     "odds": 19,
+     "value": null,
+     "reasons": [
+      "+ classements récents",
+      "+ valeur au handicap",
+      "− réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 11,
+     "name": "ADELA",
+     "rank": 9,
+     "pWin": 0.0493,
+     "pPlace": 0.1639,
+     "pOdds": 0.0467,
+     "odds": 18,
+     "value": null,
+     "reasons": [
+      "+ classements récents",
+      "− dernière course",
+      "+ places récentes"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 14,
+     "name": "TOP GLORY",
+     "rank": 10,
+     "pWin": 0.0446,
+     "pPlace": 0.1506,
+     "pOdds": 0.0647,
+     "odds": 13,
+     "value": null,
+     "reasons": [
+      "− valeur au handicap",
+      "− expérience",
+      "− dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 12,
      "name": "ZOFFWALTZ",
-     "rank": 10,
-     "pWin": 0.045,
-     "pPlace": 0.149,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.0382,
+     "pPlace": 0.1319,
+     "pOdds": 0.0421,
+     "odds": 20,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -1007,11 +1033,11 @@
     {
      "number": 10,
      "name": "LA PORTUGAISE",
-     "rank": 11,
-     "pWin": 0.0403,
-     "pPlace": 0.1356,
-     "pOdds": null,
-     "odds": null,
+     "rank": 12,
+     "pWin": 0.038,
+     "pPlace": 0.1314,
+     "pOdds": 0.0443,
+     "odds": 19,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -1021,29 +1047,13 @@
      "nonRunner": false
     },
     {
-     "number": 14,
-     "name": "TOP GLORY",
-     "rank": 12,
-     "pWin": 0.0282,
-     "pPlace": 0.0998,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− valeur au handicap",
-      "− expérience",
-      "− dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 13,
      "name": "PORT GALLAND",
      "rank": 13,
-     "pWin": 0.023,
-     "pPlace": 0.0837,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0172,
+     "pPlace": 0.0661,
+     "pOdds": 0.0221,
+     "odds": 38,
      "value": null,
      "reasons": [
       "− repos depuis la dernière course",
@@ -1056,10 +1066,10 @@
      "number": 2,
      "name": "T'ES CHIC",
      "rank": 14,
-     "pWin": 0.0229,
-     "pPlace": 0.0832,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0171,
+     "pPlace": 0.0659,
+     "pOdds": 0.0221,
+     "odds": 38,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -1072,10 +1082,10 @@
      "number": 6,
      "name": "KARMAA",
      "rank": 15,
-     "pWin": 0.0188,
-     "pPlace": 0.07,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0169,
+     "pPlace": 0.065,
+     "pOdds": 0.024,
+     "odds": 35,
      "value": null,
      "reasons": [
       "− classements récents",
