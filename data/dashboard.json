@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T18:47:24.268Z",
- "dataUpdatedAt": "2026-12-17T18:47:23.989Z",
+ "generatedAt": "2026-12-17T19:07:27.796Z",
+ "dataUpdatedAt": "2026-12-17T19:07:26.754Z",
  "timezone": "UTC",
  "date": "2026-12-17",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -8125,36 +8125,20 @@
    "quinte": false,
    "startTime": "2026-12-17T19:31:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-17T01:25:07.009Z",
+   "publishedAt": "2026-12-17T19:07:26.754Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-17T19:01:00.000Z",
    "runners": [
-    {
-     "number": 3,
-     "name": "CUMPLEANOS",
-     "rank": 1,
-     "pWin": 0.1559,
-     "pPlace": 0.4164,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ gains par course",
-      "+ dernière course",
-      "+ réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 4,
      "name": "INVICTUS GLADIATOR",
-     "rank": 2,
-     "pWin": 0.1271,
-     "pPlace": 0.3586,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.1996,
+     "pPlace": 0.5028,
+     "pOdds": 0.2005,
+     "odds": 4.2,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -8164,29 +8148,13 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "MIA RARE",
-     "rank": 3,
-     "pWin": 0.1258,
-     "pPlace": 0.3558,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− victoires récentes",
-      "+ dernière course",
-      "+ gains par course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 7,
      "name": "SAXEEN",
-     "rank": 4,
-     "pWin": 0.1246,
-     "pPlace": 0.3532,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.1912,
+     "pPlace": 0.4888,
+     "pOdds": 0.1914,
+     "odds": 4.4,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -8196,13 +8164,49 @@
      "nonRunner": false
     },
     {
+     "number": 3,
+     "name": "CUMPLEANOS",
+     "rank": 3,
+     "pWin": 0.1076,
+     "pPlace": 0.3228,
+     "pOdds": 0.0842,
+     "odds": 10,
+     "value": {
+      "ratio": 1.2779
+     },
+     "reasons": [
+      "+ gains par course",
+      "+ dernière course",
+      "+ réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 6,
+     "name": "MIA RARE",
+     "rank": 4,
+     "pWin": 0.0912,
+     "pPlace": 0.2834,
+     "pOdds": 0.0765,
+     "odds": 11,
+     "value": {
+      "ratio": 1.1922
+     },
+     "reasons": [
+      "− victoires récentes",
+      "+ dernière course",
+      "+ gains par course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 2,
      "name": "GOLDEN PACO",
      "rank": 5,
-     "pWin": 0.1074,
-     "pPlace": 0.3152,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0796,
+     "pPlace": 0.2541,
+     "pOdds": 0.0702,
+     "odds": 12,
      "value": null,
      "reasons": [
       "− victoires récentes",
@@ -8212,45 +8216,13 @@
      "nonRunner": false
     },
     {
-     "number": 10,
-     "name": "NAKAIA",
-     "rank": 6,
-     "pWin": 0.0663,
-     "pPlace": 0.2141,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ poids porté",
-      "− dernière course",
-      "+ gains par course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 11,
-     "name": "IT'S ONLY LOVE",
-     "rank": 7,
-     "pWin": 0.0625,
-     "pPlace": 0.2039,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− valeur au handicap",
-      "− expérience",
-      "+ gains par course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 9,
      "name": "SAMEA",
-     "rank": 8,
-     "pWin": 0.0585,
-     "pPlace": 0.1929,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0668,
+     "pPlace": 0.2204,
+     "pOdds": 0.0765,
+     "odds": 11,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -8260,18 +8232,50 @@
      "nonRunner": false
     },
     {
+     "number": 11,
+     "name": "IT'S ONLY LOVE",
+     "rank": 7,
+     "pWin": 0.0596,
+     "pPlace": 0.2005,
+     "pOdds": 0.0648,
+     "odds": 13,
+     "value": null,
+     "reasons": [
+      "− valeur au handicap",
+      "− expérience",
+      "+ gains par course"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 10,
+     "name": "NAKAIA",
+     "rank": 8,
+     "pWin": 0.0575,
+     "pPlace": 0.1946,
+     "pOdds": 0.0601,
+     "odds": 14,
+     "value": null,
+     "reasons": [
+      "+ poids porté",
+      "− dernière course",
+      "+ gains par course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 1,
      "name": "VIKTOR RAPIDE",
      "rank": 9,
-     "pWin": 0.0574,
-     "pPlace": 0.19,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0413,
+     "pPlace": 0.1474,
+     "pOdds": 0.0421,
+     "odds": 20,
      "value": null,
      "reasons": [
       "− poids porté",
-      "− réussite de l'entraîneur",
-      "+ hongre"
+      "+ hongre",
+      "− réussite de l'entraîneur"
      ],
      "nonRunner": false
     },
@@ -8279,10 +8283,10 @@
      "number": 8,
      "name": "STRONG CROWN",
      "rank": 10,
-     "pWin": 0.0546,
-     "pPlace": 0.1822,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0398,
+     "pPlace": 0.1426,
+     "pOdds": 0.0421,
+     "odds": 20,
      "value": null,
      "reasons": [
       "− réussite du driver ou du jockey",
@@ -8292,34 +8296,34 @@
      "nonRunner": false
     },
     {
-     "number": 12,
-     "name": "VISTA ALEGRE",
-     "rank": 11,
-     "pWin": 0.0342,
-     "pPlace": 0.1225,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− gains par course",
-      "− classements récents",
-      "+ réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 5,
      "name": "UNDER THE LIGHTS",
-     "rank": 12,
-     "pWin": 0.0256,
-     "pPlace": 0.0953,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.033,
+     "pPlace": 0.1217,
+     "pOdds": 0.0495,
+     "odds": 17,
      "value": null,
      "reasons": [
       "− gains par course",
       "− dernière course",
       "+ cinq dernières courses"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 12,
+     "name": "VISTA ALEGRE",
+     "rank": 12,
+     "pWin": 0.0328,
+     "pPlace": 0.1208,
+     "pOdds": 0.0421,
+     "odds": 20,
+     "value": null,
+     "reasons": [
+      "− gains par course",
+      "− classements récents",
+      "+ réussite du driver ou du jockey"
      ],
      "nonRunner": false
     }
