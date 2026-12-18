@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T16:27:30.596Z",
- "dataUpdatedAt": "2026-12-18T16:27:30.455Z",
+ "generatedAt": "2026-12-18T16:47:32.694Z",
+ "dataUpdatedAt": "2026-12-18T16:47:32.449Z",
  "timezone": "UTC",
  "date": "2026-12-18",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-18",
-  "races": 224,
-  "racesWithOddsH30": 224,
+  "races": 225,
+  "racesWithOddsH30": 225,
   "firstChoice": {
-   "races": 224,
-   "modelWins": 53,
-   "modelRate": 0.2366,
-   "favouriteWins": 49,
-   "favouriteRate": 0.2188
+   "races": 225,
+   "modelWins": 54,
+   "modelRate": 0.24,
+   "favouriteWins": 50,
+   "favouriteRate": 0.2222
   },
   "likelihood": {
-   "meanLogRatio": 0.0265,
-   "z": 1.9021
+   "meanLogRatio": 0.0272,
+   "z": 1.9603
   },
-  "podiumInTop5": 1.9866,
+  "podiumInTop5": 1.9867,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 205,
-   "winners": 33,
-   "placed": 91,
-   "expectedWinnersModel": 38.89,
-   "expectedWinnersOdds": 31.12,
-   "stakes": 205,
-   "returned": 166.1,
-   "yield": -0.1898
+   "badges": 206,
+   "winners": 34,
+   "placed": 92,
+   "expectedWinnersModel": 39.16,
+   "expectedWinnersOdds": 31.34,
+   "stakes": 206,
+   "returned": 170,
+   "yield": -0.1748
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -4589,7 +4589,7 @@
    "distance": 1300,
    "quinte": false,
    "startTime": "2026-12-18T16:13:00.000Z",
-   "status": "provisoire",
+   "status": "definitive",
    "publishedAt": "2026-12-18T15:44:05.098Z",
    "publishedBeforeStart": true,
    "passStatus": "anticipe",
@@ -4779,7 +4779,8 @@
     10,
     6,
     1,
-    3
+    3,
+    5
    ],
    "winners": [
     10
@@ -4795,7 +4796,7 @@
    "distance": 2725,
    "quinte": false,
    "startTime": "2026-12-18T16:30:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-18T16:07:28.800Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -5029,8 +5030,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    7,
+    4,
+    2,
+    9,
+    5
+   ],
+   "winners": [
+    7
+   ]
   },
   {
    "id": "R1C4",
@@ -5324,21 +5333,23 @@
    "quinte": false,
    "startTime": "2026-12-18T17:05:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-18T00:30:01.155Z",
+   "publishedAt": "2026-12-18T16:47:28.616Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-18T16:35:00.000Z",
    "runners": [
     {
      "number": 12,
      "name": "NALIUS",
      "rank": 1,
-     "pWin": 0.4972,
-     "pPlace": 0.7987,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.5579,
+     "pPlace": 0.8462,
+     "pOdds": 0.4388,
+     "odds": 1.9,
+     "value": {
+      "ratio": 1.2714
+     },
      "reasons": [
       "+ activité du driver ou du jockey",
       "+ classements récents",
@@ -5350,10 +5361,10 @@
      "number": 4,
      "name": "NOA DES LUCAS",
      "rank": 2,
-     "pWin": 0.1053,
-     "pPlace": 0.3591,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0841,
+     "pPlace": 0.331,
+     "pOdds": 0.0887,
+     "odds": 9.4,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -5363,61 +5374,13 @@
      "nonRunner": false
     },
     {
-     "number": 10,
-     "name": "NOBLE DU CORTA",
-     "rank": 3,
-     "pWin": 0.0916,
-     "pPlace": 0.3278,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ mâle",
-      "+ repos depuis la dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 8,
-     "name": "NEVERMIND ORADEL",
-     "rank": 4,
-     "pWin": 0.055,
-     "pPlace": 0.232,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "− mâle",
-      "+ vitesse inconnue"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 3,
-     "name": "NEVER ALONE VERTAC",
-     "rank": 5,
-     "pWin": 0.0422,
-     "pPlace": 0.1932,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "− gains par course",
-      "+ mâle"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 9,
      "name": "NEW LOOK BOSS",
-     "rank": 6,
-     "pWin": 0.038,
-     "pPlace": 0.1798,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.0659,
+     "pPlace": 0.2816,
+     "pOdds": 0.0906,
+     "odds": 9.2,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -5429,11 +5392,11 @@
     {
      "number": 11,
      "name": "NENO KUNJI WIND",
-     "rank": 7,
-     "pWin": 0.0363,
-     "pPlace": 0.174,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.0603,
+     "pPlace": 0.2651,
+     "pOdds": 0.0834,
+     "odds": 10,
      "value": null,
      "reasons": [
       "− mâle",
@@ -5443,29 +5406,45 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "NARCO KNIGHT",
-     "rank": 8,
-     "pWin": 0.0361,
-     "pPlace": 0.1735,
-     "pOdds": null,
-     "odds": null,
+     "number": 8,
+     "name": "NEVERMIND ORADEL",
+     "rank": 5,
+     "pWin": 0.0526,
+     "pPlace": 0.2419,
+     "pOdds": 0.0641,
+     "odds": 13,
      "value": null,
      "reasons": [
-      "− réussite du driver ou du jockey",
+      "+ activité du driver ou du jockey",
       "− mâle",
-      "+ activité du driver ou du jockey"
+      "+ vitesse inconnue"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 10,
+     "name": "NOBLE DU CORTA",
+     "rank": 6,
+     "pWin": 0.0494,
+     "pPlace": 0.2316,
+     "pOdds": 0.0521,
+     "odds": 16,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ mâle",
+      "+ repos depuis la dernière course"
      ],
      "nonRunner": false
     },
     {
      "number": 13,
      "name": "NEWTON FRECA",
-     "rank": 9,
-     "pWin": 0.0262,
-     "pPlace": 0.1386,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0357,
+     "pPlace": 0.1855,
+     "pOdds": 0.0521,
+     "odds": 16,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -5475,45 +5454,45 @@
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "NAME OF LOVE",
-     "rank": 10,
-     "pWin": 0.0261,
-     "pPlace": 0.1381,
-     "pOdds": null,
-     "odds": null,
+     "number": 3,
+     "name": "NEVER ALONE VERTAC",
+     "rank": 8,
+     "pWin": 0.03,
+     "pPlace": 0.1644,
+     "pOdds": 0.0379,
+     "odds": 22,
      "value": null,
      "reasons": [
-      "− activité du driver ou du jockey",
-      "− classements récents",
-      "+ courses au-dessus de sa cote"
+      "+ activité du driver ou du jockey",
+      "− gains par course",
+      "+ mâle"
      ],
      "nonRunner": false
     },
     {
-     "number": 2,
-     "name": "NEW DEAL PEJI",
-     "rank": 11,
-     "pWin": 0.0183,
-     "pPlace": 0.1079,
-     "pOdds": null,
-     "odds": null,
+     "number": 6,
+     "name": "NARCO KNIGHT",
+     "rank": 9,
+     "pWin": 0.0187,
+     "pPlace": 0.1185,
+     "pOdds": 0.0238,
+     "odds": 35,
      "value": null,
      "reasons": [
-      "− activité du driver ou du jockey",
       "− réussite du driver ou du jockey",
-      "− mâle"
+      "− mâle",
+      "+ activité du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 5,
      "name": "NEW TOONS",
-     "rank": 12,
-     "pWin": 0.0155,
-     "pPlace": 0.0961,
-     "pOdds": null,
-     "odds": null,
+     "rank": 10,
+     "pWin": 0.0136,
+     "pPlace": 0.0949,
+     "pOdds": 0.0214,
+     "odds": 39,
      "value": null,
      "reasons": [
       "− réussite du driver ou du jockey",
@@ -5523,18 +5502,50 @@
      "nonRunner": false
     },
     {
+     "number": 2,
+     "name": "NEW DEAL PEJI",
+     "rank": 11,
+     "pWin": 0.0115,
+     "pPlace": 0.0844,
+     "pOdds": 0.017,
+     "odds": 49,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "− réussite du driver ou du jockey",
+      "− mâle"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 1,
      "name": "NO LIMIT PEJI",
-     "rank": 13,
-     "pWin": 0.0122,
-     "pPlace": 0.0812,
-     "pOdds": null,
-     "odds": null,
+     "rank": 12,
+     "pWin": 0.0101,
+     "pPlace": 0.0775,
+     "pOdds": 0.0167,
+     "odds": 50,
      "value": null,
      "reasons": [
       "− gains par course",
       "− mâle",
       "− repos depuis la dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 7,
+     "name": "NAME OF LOVE",
+     "rank": 13,
+     "pWin": 0.0101,
+     "pPlace": 0.0773,
+     "pOdds": 0.0134,
+     "odds": 62,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "− classements récents",
+      "+ courses au-dessus de sa cote"
      ],
      "nonRunner": false
     }
