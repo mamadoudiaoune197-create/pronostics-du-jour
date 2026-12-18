@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T16:07:33.147Z",
- "dataUpdatedAt": "2026-12-18T16:07:32.972Z",
+ "generatedAt": "2026-12-18T16:27:30.596Z",
+ "dataUpdatedAt": "2026-12-18T16:27:30.455Z",
  "timezone": "UTC",
  "date": "2026-12-18",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-18",
-  "races": 223,
-  "racesWithOddsH30": 223,
+  "races": 224,
+  "racesWithOddsH30": 224,
   "firstChoice": {
-   "races": 223,
-   "modelWins": 52,
-   "modelRate": 0.2332,
-   "favouriteWins": 48,
-   "favouriteRate": 0.2152
+   "races": 224,
+   "modelWins": 53,
+   "modelRate": 0.2366,
+   "favouriteWins": 49,
+   "favouriteRate": 0.2188
   },
   "likelihood": {
-   "meanLogRatio": 0.0264,
-   "z": 1.8906
+   "meanLogRatio": 0.0265,
+   "z": 1.9021
   },
-  "podiumInTop5": 1.9821,
+  "podiumInTop5": 1.9866,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 204,
+   "badges": 205,
    "winners": 33,
    "placed": 91,
-   "expectedWinnersModel": 38.78,
-   "expectedWinnersOdds": 31.03,
-   "stakes": 204,
+   "expectedWinnersModel": 38.89,
+   "expectedWinnersOdds": 31.12,
+   "stakes": 205,
    "returned": 166.1,
-   "yield": -0.1858
+   "yield": -0.1898
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -4589,7 +4589,7 @@
    "distance": 1300,
    "quinte": false,
    "startTime": "2026-12-18T16:13:00.000Z",
-   "status": "a_venir",
+   "status": "provisoire",
    "publishedAt": "2026-12-18T15:44:05.098Z",
    "publishedBeforeStart": true,
    "passStatus": "anticipe",
@@ -4775,8 +4775,15 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    10,
+    6,
+    1,
+    3
+   ],
+   "winners": [
+    10
+   ]
   },
   {
    "id": "R4C4",
@@ -5036,21 +5043,39 @@
    "quinte": false,
    "startTime": "2026-12-18T16:48:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-18T00:29:59.323Z",
+   "publishedAt": "2026-12-18T16:27:28.459Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-18T16:18:00.000Z",
    "runners": [
+    {
+     "number": 6,
+     "name": "CIEL DE PARIS",
+     "rank": 1,
+     "pWin": 0.18,
+     "pPlace": 0.4543,
+     "pOdds": 0.1919,
+     "odds": 4.4,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "+ connaît l'hippodrome",
+      "+ courses récentes"
+     ],
+     "nonRunner": false
+    },
     {
      "number": 14,
      "name": "APAX",
-     "rank": 1,
-     "pWin": 0.1927,
-     "pPlace": 0.4752,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "rank": 2,
+     "pWin": 0.1779,
+     "pPlace": 0.4506,
+     "pOdds": 0.132,
+     "odds": 6.4,
+     "value": {
+      "ratio": 1.3477
+     },
      "reasons": [
       "+ valeur au handicap",
       "+ classements récents",
@@ -5061,12 +5086,14 @@
     {
      "number": 15,
      "name": "SHIAWASE",
-     "rank": 2,
-     "pWin": 0.1555,
-     "pPlace": 0.4093,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "rank": 3,
+     "pWin": 0.105,
+     "pPlace": 0.305,
+     "pOdds": 0.0768,
+     "odds": 11,
+     "value": {
+      "ratio": 1.3672
+     },
      "reasons": [
       "+ valeur au handicap",
       "+ dernière course",
@@ -5075,29 +5102,13 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "CIEL DE PARIS",
-     "rank": 3,
-     "pWin": 0.0954,
-     "pPlace": 0.2826,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "+ connaît l'hippodrome",
-      "+ courses récentes"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 11,
      "name": "CROWDFUNDING",
      "rank": 4,
-     "pWin": 0.0921,
-     "pPlace": 0.2746,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0845,
+     "pPlace": 0.2567,
+     "pOdds": 0.0768,
+     "odds": 11,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -5107,29 +5118,13 @@
      "nonRunner": false
     },
     {
-     "number": 13,
-     "name": "DURYTHME",
-     "rank": 5,
-     "pWin": 0.066,
-     "pPlace": 0.2094,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ réussite de l'entraîneur",
-      "− dernière course",
-      "+ victoires récentes"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 7,
      "name": "MISTER SKETCH",
-     "rank": 6,
-     "pWin": 0.0654,
-     "pPlace": 0.2079,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0683,
+     "pPlace": 0.2158,
+     "pOdds": 0.0704,
+     "odds": 12,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -5139,29 +5134,13 @@
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "ALPARSLAN",
-     "rank": 7,
-     "pWin": 0.0615,
-     "pPlace": 0.1975,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ classements récents",
-      "+ valeur au handicap",
-      "− dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 3,
      "name": "MEHMIST",
-     "rank": 8,
-     "pWin": 0.0595,
-     "pPlace": 0.1923,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0588,
+     "pPlace": 0.1905,
+     "pOdds": 0.0603,
+     "odds": 14,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -5171,29 +5150,45 @@
      "nonRunner": false
     },
     {
-     "number": 1,
-     "name": "KOHAKOU",
-     "rank": 9,
-     "pWin": 0.0431,
-     "pPlace": 0.1464,
-     "pOdds": null,
-     "odds": null,
+     "number": 4,
+     "name": "ALPARSLAN",
+     "rank": 7,
+     "pWin": 0.0587,
+     "pPlace": 0.1903,
+     "pOdds": 0.0603,
+     "odds": 14,
      "value": null,
      "reasons": [
+      "+ classements récents",
       "+ valeur au handicap",
-      "− victoires récentes",
-      "− poids porté"
+      "− dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 13,
+     "name": "DURYTHME",
+     "rank": 8,
+     "pWin": 0.0543,
+     "pPlace": 0.1783,
+     "pOdds": 0.0528,
+     "odds": 16,
+     "value": null,
+     "reasons": [
+      "+ réussite de l'entraîneur",
+      "− dernière course",
+      "+ victoires récentes"
      ],
      "nonRunner": false
     },
     {
      "number": 2,
      "name": "WAZIERS",
-     "rank": 10,
-     "pWin": 0.0393,
-     "pPlace": 0.1354,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0419,
+     "pPlace": 0.1431,
+     "pOdds": 0.0497,
+     "odds": 17,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -5203,13 +5198,45 @@
      "nonRunner": false
     },
     {
+     "number": 5,
+     "name": "SIR DAVID",
+     "rank": 10,
+     "pWin": 0.0383,
+     "pPlace": 0.1325,
+     "pOdds": 0.0528,
+     "odds": 16,
+     "value": null,
+     "reasons": [
+      "− courses récentes",
+      "+ victoires récentes",
+      "− réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 1,
+     "name": "KOHAKOU",
+     "rank": 11,
+     "pWin": 0.0328,
+     "pPlace": 0.116,
+     "pOdds": 0.0352,
+     "odds": 24,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "− victoires récentes",
+      "− poids porté"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 12,
      "name": "BACKES",
-     "rank": 11,
-     "pWin": 0.0375,
-     "pPlace": 0.1301,
-     "pOdds": null,
-     "odds": null,
+     "rank": 12,
+     "pWin": 0.032,
+     "pPlace": 0.1138,
+     "pOdds": 0.0367,
+     "odds": 23,
      "value": null,
      "reasons": [
       "− courses récentes",
@@ -5221,11 +5248,11 @@
     {
      "number": 8,
      "name": "LORD BERTIE",
-     "rank": 12,
-     "pWin": 0.0317,
-     "pPlace": 0.1125,
-     "pOdds": null,
-     "odds": null,
+     "rank": 13,
+     "pWin": 0.0279,
+     "pPlace": 0.1009,
+     "pOdds": 0.0338,
+     "odds": 25,
      "value": null,
      "reasons": [
       "− courses récentes",
@@ -5235,29 +5262,13 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "SIR DAVID",
-     "rank": 13,
-     "pWin": 0.0284,
-     "pPlace": 0.1025,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− courses récentes",
-      "+ victoires récentes",
-      "− réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 9,
      "name": "DISTOR",
      "rank": 14,
-     "pWin": 0.0165,
-     "pPlace": 0.0636,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0248,
+     "pPlace": 0.091,
+     "pOdds": 0.0402,
+     "odds": 21,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -5270,10 +5281,10 @@
      "number": 10,
      "name": "RASCAL RECKNELL",
      "rank": 15,
-     "pWin": 0.0151,
-     "pPlace": 0.0591,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0135,
+     "pPlace": 0.0536,
+     "pOdds": 0.0201,
+     "odds": 42,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -5286,10 +5297,10 @@
      "number": 16,
      "name": "FORZA BELLA",
      "rank": 16,
-     "pWin": 0.0003,
-     "pPlace": 0.0017,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0015,
+     "pPlace": 0.0076,
+     "pOdds": 0.0103,
+     "odds": 82,
      "value": null,
      "reasons": [
       "− valeur au handicap",
