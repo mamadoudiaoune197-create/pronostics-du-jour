@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T19:07:33.143Z",
- "dataUpdatedAt": "2026-12-18T19:07:33.000Z",
+ "generatedAt": "2026-12-18T19:27:26.876Z",
+ "dataUpdatedAt": "2026-12-18T19:27:26.693Z",
  "timezone": "UTC",
  "date": "2026-12-18",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -7030,7 +7030,8 @@
     9,
     10,
     8,
-    1
+    1,
+    7
    ],
    "winners": [
     9
