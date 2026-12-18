@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T17:47:32.362Z",
- "dataUpdatedAt": "2026-12-18T17:47:32.187Z",
+ "generatedAt": "2026-12-18T18:07:42.303Z",
+ "dataUpdatedAt": "2026-12-18T18:07:41.821Z",
  "timezone": "UTC",
  "date": "2026-12-18",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-18",
-  "races": 228,
-  "racesWithOddsH30": 228,
+  "races": 229,
+  "racesWithOddsH30": 229,
   "firstChoice": {
-   "races": 228,
-   "modelWins": 56,
-   "modelRate": 0.2456,
-   "favouriteWins": 52,
-   "favouriteRate": 0.2281
+   "races": 229,
+   "modelWins": 57,
+   "modelRate": 0.2489,
+   "favouriteWins": 53,
+   "favouriteRate": 0.2314
   },
   "likelihood": {
-   "meanLogRatio": 0.0287,
-   "z": 2.0845
+   "meanLogRatio": 0.0295,
+   "z": 2.1462
   },
-  "podiumInTop5": 1.9825,
+  "podiumInTop5": 1.9869,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 212,
-   "winners": 36,
-   "placed": 95,
-   "expectedWinnersModel": 40.29,
-   "expectedWinnersOdds": 32.22,
-   "stakes": 212,
-   "returned": 178.7,
-   "yield": -0.1571
+   "badges": 214,
+   "winners": 37,
+   "placed": 96,
+   "expectedWinnersModel": 40.82,
+   "expectedWinnersOdds": 32.66,
+   "stakes": 214,
+   "returned": 181.3,
+   "yield": -0.1528
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -5838,7 +5838,7 @@
    "distance": 2750,
    "quinte": false,
    "startTime": "2026-12-18T17:40:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-18T17:27:31.417Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -6023,11 +6023,19 @@
       "− réussite du driver ou du jockey",
       "+ déferré partiellement"
      ],
-     "nonRunner": false
+     "nonRunner": true
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    9,
+    6,
+    8,
+    7,
+    4
+   ],
+   "winners": [
+    9
+   ]
   },
   {
    "id": "R1C6",
@@ -6317,11 +6325,11 @@
    "name": "PRIX DES ORMES",
    "distance": 2750,
    "quinte": false,
-   "startTime": "2026-12-18T18:15:00.000Z",
+   "startTime": "2026-12-18T18:18:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-18T17:47:30.130Z",
+   "publishedAt": "2026-12-18T18:07:37.538Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
+   "passStatus": "nominal",
    "oddsSource": "H-30",
    "oddsAt": "2026-12-18T17:45:00.000Z",
    "runners": [
@@ -6546,21 +6554,39 @@
    "quinte": false,
    "startTime": "2026-12-18T18:33:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-18T00:30:11.158Z",
+   "publishedAt": "2026-12-18T18:07:39.828Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-18T18:03:00.000Z",
    "runners": [
+    {
+     "number": 8,
+     "name": "SAINT LAURENT",
+     "rank": 1,
+     "pWin": 0.2034,
+     "pPlace": 0.5042,
+     "pOdds": 0.2651,
+     "odds": 3.2,
+     "value": null,
+     "reasons": [
+      "− dernière course",
+      "− classements récents",
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
     {
      "number": 3,
      "name": "INTRIGUING",
-     "rank": 1,
-     "pWin": 0.274,
-     "pPlace": 0.5984,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "rank": 2,
+     "pWin": 0.2032,
+     "pPlace": 0.5038,
+     "pOdds": 0.1266,
+     "odds": 6.7,
+     "value": {
+      "ratio": 1.6051
+     },
      "reasons": [
       "+ réussite de l'entraîneur",
       "+ réussite du driver ou du jockey",
@@ -6571,11 +6597,11 @@
     {
      "number": 5,
      "name": "COUNTRY CLUB",
-     "rank": 2,
-     "pWin": 0.1041,
-     "pPlace": 0.3081,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.1133,
+     "pPlace": 0.3321,
+     "pOdds": 0.101,
+     "odds": 8.4,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -6585,61 +6611,13 @@
      "nonRunner": false
     },
     {
-     "number": 1,
-     "name": "SFUSATO",
-     "rank": 3,
-     "pWin": 0.081,
-     "pPlace": 0.2524,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "− poids porté",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 9,
-     "name": "MANGAS",
-     "rank": 4,
-     "pWin": 0.0729,
-     "pPlace": 0.2317,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ classements récents",
-      "+ hongre",
-      "− œillères"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 8,
-     "name": "SAINT LAURENT",
-     "rank": 5,
-     "pWin": 0.0649,
-     "pPlace": 0.2105,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− dernière course",
-      "− classements récents",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 15,
      "name": "PARISA",
-     "rank": 6,
-     "pWin": 0.0605,
-     "pPlace": 0.1988,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.0992,
+     "pPlace": 0.2996,
+     "pOdds": 0.1131,
+     "odds": 7.5,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -6649,29 +6627,29 @@
      "nonRunner": false
     },
     {
-     "number": 13,
-     "name": "ANDUGAL",
-     "rank": 7,
-     "pWin": 0.0528,
-     "pPlace": 0.1773,
-     "pOdds": null,
-     "odds": null,
+     "number": 9,
+     "name": "MANGAS",
+     "rank": 5,
+     "pWin": 0.0553,
+     "pPlace": 0.186,
+     "pOdds": 0.0499,
+     "odds": 17,
      "value": null,
      "reasons": [
-      "+ dernière course",
-      "− repos depuis la dernière course",
-      "− valeur au handicap"
+      "+ classements récents",
+      "+ hongre",
+      "− œillères"
      ],
      "nonRunner": false
     },
     {
      "number": 2,
      "name": "CHARLESTON DANCER",
-     "rank": 8,
-     "pWin": 0.0467,
-     "pPlace": 0.1599,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0482,
+     "pPlace": 0.166,
+     "pOdds": 0.053,
+     "odds": 16,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -6681,13 +6659,29 @@
      "nonRunner": false
     },
     {
+     "number": 13,
+     "name": "ANDUGAL",
+     "rank": 7,
+     "pWin": 0.0462,
+     "pPlace": 0.1599,
+     "pOdds": 0.0471,
+     "odds": 18,
+     "value": null,
+     "reasons": [
+      "+ dernière course",
+      "− repos depuis la dernière course",
+      "− valeur au handicap"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 7,
      "name": "NOCTURNE BLOU",
-     "rank": 9,
-     "pWin": 0.0454,
-     "pPlace": 0.1561,
-     "pOdds": null,
-     "odds": null,
+     "rank": 8,
+     "pWin": 0.0415,
+     "pPlace": 0.1461,
+     "pOdds": 0.0446,
+     "odds": 19,
      "value": null,
      "reasons": [
       "+ taux de victoire en carrière",
@@ -6697,29 +6691,13 @@
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "DANAFLO",
-     "rank": 10,
-     "pWin": 0.0426,
-     "pPlace": 0.1479,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− victoires récentes",
-      "− réussite de l'entraîneur",
-      "+ valeur au handicap"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 6,
      "name": "LADIES DAY",
-     "rank": 11,
-     "pWin": 0.0378,
-     "pPlace": 0.1335,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0355,
+     "pPlace": 0.1278,
+     "pOdds": 0.0404,
+     "odds": 21,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -6729,13 +6707,29 @@
      "nonRunner": false
     },
     {
+     "number": 1,
+     "name": "SFUSATO",
+     "rank": 10,
+     "pWin": 0.0355,
+     "pPlace": 0.1277,
+     "pOdds": 0.0274,
+     "odds": 31,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "− poids porté",
+      "+ classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 10,
      "name": "SPARKS OF LOVE",
-     "rank": 12,
-     "pWin": 0.0374,
-     "pPlace": 0.1323,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.0328,
+     "pPlace": 0.1194,
+     "pOdds": 0.0369,
+     "odds": 23,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -6745,13 +6739,29 @@
      "nonRunner": false
     },
     {
+     "number": 4,
+     "name": "DANAFLO",
+     "rank": 12,
+     "pWin": 0.0324,
+     "pPlace": 0.1181,
+     "pOdds": 0.0339,
+     "odds": 25,
+     "value": null,
+     "reasons": [
+      "− victoires récentes",
+      "− réussite de l'entraîneur",
+      "+ valeur au handicap"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 12,
      "name": "EVEROSE",
      "rank": 13,
-     "pWin": 0.0358,
-     "pPlace": 0.1276,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0229,
+     "pPlace": 0.0876,
+     "pOdds": 0.0242,
+     "odds": 35,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -6764,15 +6774,15 @@
      "number": 16,
      "name": "VOGUE A L'AME",
      "rank": 14,
-     "pWin": 0.0313,
-     "pPlace": 0.1135,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0219,
+     "pPlace": 0.0842,
+     "pOdds": 0.0242,
+     "odds": 35,
      "value": null,
      "reasons": [
       "− valeur au handicap",
       "+ poids porté",
-      "− réussite du driver ou du jockey"
+      "− gains par course"
      ],
      "nonRunner": false
     },
@@ -6780,10 +6790,10 @@
      "number": 14,
      "name": "DEUX DE COUPE",
      "rank": 15,
-     "pWin": 0.0128,
-     "pPlace": 0.052,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0087,
+     "pPlace": 0.0377,
+     "pOdds": 0.0125,
+     "odds": 68,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
