@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T13:47:33.849Z",
- "dataUpdatedAt": "2026-12-18T13:47:31.694Z",
+ "generatedAt": "2026-12-18T14:07:49.300Z",
+ "dataUpdatedAt": "2026-12-18T14:07:48.839Z",
  "timezone": "UTC",
  "date": "2026-12-18",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,20 +17,20 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-18",
-  "races": 214,
-  "racesWithOddsH30": 214,
+  "races": 215,
+  "racesWithOddsH30": 215,
   "firstChoice": {
-   "races": 214,
+   "races": 215,
    "modelWins": 50,
-   "modelRate": 0.2336,
+   "modelRate": 0.2326,
    "favouriteWins": 45,
-   "favouriteRate": 0.2103
+   "favouriteRate": 0.2093
   },
   "likelihood": {
-   "meanLogRatio": 0.0277,
-   "z": 1.909
+   "meanLogRatio": 0.0275,
+   "z": 1.904
   },
-  "podiumInTop5": 1.986,
+  "podiumInTop5": 1.9814,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
@@ -2477,7 +2477,7 @@
    "distance": 3500,
    "quinte": false,
    "startTime": "2026-12-18T13:35:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-18T13:07:33.039Z",
    "publishedBeforeStart": true,
    "passStatus": "anticipe",
@@ -2593,7 +2593,7 @@
       "− gains de l'an dernier",
       "− places récentes"
      ],
-     "nonRunner": false
+     "nonRunner": true
     },
     {
      "number": 2,
@@ -2692,8 +2692,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    10,
+    8,
+    4,
+    12,
+    7
+   ],
+   "winners": [
+    10
+   ]
   },
   {
    "id": "R3C7",
@@ -3013,9 +3021,9 @@
    "name": "PRIX PHILIPPE LORAIN",
    "distance": 3500,
    "quinte": false,
-   "startTime": "2026-12-18T14:10:00.000Z",
+   "startTime": "2026-12-18T14:15:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-18T13:47:29.694Z",
+   "publishedAt": "2026-12-18T14:07:45.156Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
    "oddsSource": "H-30",
@@ -3244,23 +3252,41 @@
    "name": "PRIX FITECO",
    "distance": 2875,
    "quinte": false,
-   "startTime": "2026-12-18T14:28:00.000Z",
+   "startTime": "2026-12-18T14:32:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-18T00:29:43.314Z",
+   "publishedAt": "2026-12-18T14:07:46.841Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-18T13:58:00.000Z",
    "runners": [
+    {
+     "number": 14,
+     "name": "POLEPOSITION",
+     "rank": 1,
+     "pWin": 0.2822,
+     "pPlace": 0.6235,
+     "pOdds": 0.3148,
+     "odds": 2.7,
+     "value": null,
+     "reasons": [
+      "+ gains par course",
+      "+ activité du driver ou du jockey",
+      "− déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
     {
      "number": 8,
      "name": "GASPARITO",
-     "rank": 1,
-     "pWin": 0.4071,
-     "pPlace": 0.7137,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "rank": 2,
+     "pWin": 0.2818,
+     "pPlace": 0.6231,
+     "pOdds": 0.2024,
+     "odds": 4.2,
+     "value": {
+      "ratio": 1.3923
+     },
      "reasons": [
       "+ activité du driver ou du jockey",
       "+ réussite du driver ou du jockey",
@@ -3269,29 +3295,13 @@
      "nonRunner": false
     },
     {
-     "number": 16,
-     "name": "IMPERATUR AM",
-     "rank": 2,
-     "pWin": 0.1228,
-     "pPlace": 0.366,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ déferré des quatre pieds",
-      "+ mâle"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 15,
      "name": "KOMEO DU DOME",
      "rank": 3,
-     "pWin": 0.0959,
-     "pPlace": 0.3103,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.137,
+     "pPlace": 0.4135,
+     "pOdds": 0.1393,
+     "odds": 6.1,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -3301,93 +3311,29 @@
      "nonRunner": false
     },
     {
-     "number": 14,
-     "name": "POLEPOSITION",
+     "number": 16,
+     "name": "IMPERATUR AM",
      "rank": 4,
-     "pWin": 0.0831,
-     "pPlace": 0.2816,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.122,
+     "pPlace": 0.3841,
+     "pOdds": 0.1149,
+     "odds": 7.4,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
-      "+ gains par course",
-      "− déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 5,
-     "name": "INDY BOY (DEN)",
-     "rank": 5,
-     "pWin": 0.0685,
-     "pPlace": 0.2466,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ réussite du driver ou du jockey",
       "+ déferré des quatre pieds",
-      "+ âge"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 4,
-     "name": "TOUR DE VALLEY",
-     "rank": 6,
-     "pWin": 0.0539,
-     "pPlace": 0.2084,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ gains par course",
-      "+ déferré des quatre pieds",
-      "− gains de l'année"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 3,
-     "name": "TRIXWITHTRIMMIX",
-     "rank": 7,
-     "pWin": 0.0401,
-     "pPlace": 0.1692,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ âge",
-      "− déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 9,
-     "name": "WITHOUT A DOUBT",
-     "rank": 8,
-     "pWin": 0.0314,
-     "pPlace": 0.1426,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ mâle",
-      "− classements récents"
+      "+ mâle"
      ],
      "nonRunner": false
     },
     {
      "number": 7,
      "name": "JUBII VANG",
-     "rank": 9,
-     "pWin": 0.0283,
-     "pPlace": 0.1324,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0532,
+     "pPlace": 0.2202,
+     "pOdds": 0.0708,
+     "odds": 12,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -3397,13 +3343,61 @@
      "nonRunner": false
     },
     {
+     "number": 5,
+     "name": "INDY BOY (DEN)",
+     "rank": 6,
+     "pWin": 0.0457,
+     "pPlace": 0.1985,
+     "pOdds": 0.0472,
+     "odds": 18,
+     "value": null,
+     "reasons": [
+      "+ réussite du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "+ âge"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 11,
+     "name": "ZENATO",
+     "rank": 7,
+     "pWin": 0.022,
+     "pPlace": 0.1193,
+     "pOdds": 0.037,
+     "odds": 23,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "− âge",
+      "+ gains par course"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 4,
+     "name": "TOUR DE VALLEY",
+     "rank": 8,
+     "pWin": 0.013,
+     "pPlace": 0.0826,
+     "pOdds": 0.0131,
+     "odds": 65,
+     "value": null,
+     "reasons": [
+      "+ gains par course",
+      "+ déferré des quatre pieds",
+      "− gains de l'année"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 6,
      "name": "GLOBAL DUTY",
-     "rank": 10,
-     "pWin": 0.0129,
-     "pPlace": 0.076,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0107,
+     "pPlace": 0.0721,
+     "pOdds": 0.0157,
+     "odds": 54,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -3413,13 +3407,29 @@
      "nonRunner": false
     },
     {
+     "number": 3,
+     "name": "TRIXWITHTRIMMIX",
+     "rank": 10,
+     "pWin": 0.0094,
+     "pPlace": 0.0659,
+     "pOdds": 0.01,
+     "odds": 85,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "+ âge",
+      "− déferré partiellement"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 2,
      "name": "HOLLYWOOD TRICK",
      "rank": 11,
-     "pWin": 0.0123,
-     "pPlace": 0.0736,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0081,
+     "pPlace": 0.0594,
+     "pOdds": 0.0118,
+     "odds": 72,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -3429,18 +3439,18 @@
      "nonRunner": false
     },
     {
-     "number": 1,
-     "name": "MAKIAN DEGATO",
+     "number": 10,
+     "name": "TOSCANA SOUTHWIND",
      "rank": 12,
-     "pWin": 0.0121,
-     "pPlace": 0.0728,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0063,
+     "pPlace": 0.0501,
+     "pOdds": 0.0096,
+     "odds": 89,
      "value": null,
      "reasons": [
-      "− activité du driver ou du jockey",
-      "+ déferré des quatre pieds",
-      "− gains de l'année"
+      "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "− activité du driver ou du jockey"
      ],
      "nonRunner": false
     },
@@ -3448,10 +3458,10 @@
      "number": 12,
      "name": "JOFESCA BUISSONAY",
      "rank": 13,
-     "pWin": 0.0103,
-     "pPlace": 0.0647,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0047,
+     "pPlace": 0.0409,
+     "pOdds": 0.0069,
+     "odds": 123,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -3461,50 +3471,34 @@
      "nonRunner": false
     },
     {
-     "number": 10,
-     "name": "TOSCANA SOUTHWIND",
+     "number": 9,
+     "name": "WITHOUT A DOUBT",
      "rank": 14,
-     "pWin": 0.0101,
-     "pPlace": 0.064,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0025,
+     "pPlace": 0.027,
+     "pOdds": 0.0026,
+     "odds": 324,
      "value": null,
      "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "− réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 11,
-     "name": "ZENATO",
-     "rank": 15,
-     "pWin": 0.0098,
-     "pPlace": 0.0627,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− âge",
-      "− activité du driver ou du jockey",
-      "+ gains par course"
+      "+ déferré des quatre pieds",
+      "+ mâle",
+      "− classements récents"
      ],
      "nonRunner": false
     },
     {
      "number": 13,
      "name": "GIRL DE L'ETOILE",
-     "rank": 16,
-     "pWin": 0.0013,
-     "pPlace": 0.0155,
-     "pOdds": null,
-     "odds": null,
+     "rank": 15,
+     "pWin": 0.0016,
+     "pPlace": 0.0197,
+     "pOdds": 0.0039,
+     "odds": 220,
      "value": null,
      "reasons": [
-      "− gains par course",
+      "− activité du driver ou du jockey",
       "− âge",
-      "− activité du driver ou du jockey"
+      "− gains par course"
      ],
      "nonRunner": false
     }
