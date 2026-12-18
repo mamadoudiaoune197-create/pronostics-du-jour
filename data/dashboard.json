@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T11:47:33.334Z",
- "dataUpdatedAt": "2026-12-18T11:47:33.162Z",
+ "generatedAt": "2026-12-18T12:07:36.068Z",
+ "dataUpdatedAt": "2026-12-18T12:07:35.910Z",
  "timezone": "UTC",
  "date": "2026-12-18",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-18",
-  "races": 207,
-  "racesWithOddsH30": 207,
+  "races": 209,
+  "racesWithOddsH30": 209,
   "firstChoice": {
-   "races": 207,
-   "modelWins": 47,
-   "modelRate": 0.2271,
-   "favouriteWins": 42,
-   "favouriteRate": 0.2029
+   "races": 209,
+   "modelWins": 49,
+   "modelRate": 0.2344,
+   "favouriteWins": 44,
+   "favouriteRate": 0.2105
   },
   "likelihood": {
-   "meanLogRatio": 0.0279,
-   "z": 1.8787
+   "meanLogRatio": 0.0294,
+   "z": 1.9914
   },
-  "podiumInTop5": 1.9758,
+  "podiumInTop5": 1.9809,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 192,
+   "badges": 193,
    "winners": 32,
    "placed": 85,
-   "expectedWinnersModel": 36.72,
-   "expectedWinnersOdds": 29.37,
-   "stakes": 192,
+   "expectedWinnersModel": 36.88,
+   "expectedWinnersOdds": 29.51,
+   "stakes": 193,
    "returned": 162.9,
-   "yield": -0.1516
+   "yield": -0.156
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -838,7 +838,7 @@
    "distance": 2875,
    "quinte": false,
    "startTime": "2026-12-18T11:36:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-18T11:27:29.597Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -1070,8 +1070,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    5,
+    11,
+    15,
+    9,
+    14
+   ],
+   "winners": [
+    5
+   ]
   },
   {
    "id": "R2C3",
@@ -1083,7 +1091,7 @@
    "distance": 4200,
    "quinte": false,
    "startTime": "2026-12-18T11:52:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-18T11:27:31.596Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -1205,8 +1213,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    4,
+    2,
+    3,
+    1,
+    6
+   ],
+   "winners": [
+    4
+   ]
   },
   {
    "id": "R3C4",
@@ -1498,57 +1514,59 @@
    "quinte": false,
    "startTime": "2026-12-18T12:25:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-18T00:29:29.352Z",
+   "publishedAt": "2026-12-18T12:07:29.739Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-18T11:55:00.000Z",
    "runners": [
     {
      "number": 4,
      "name": "KACOU",
      "rank": 1,
-     "pWin": 0.2669,
-     "pPlace": 0.6021,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.2965,
+     "pPlace": 0.6472,
+     "pOdds": 0.2486,
+     "odds": 3.4,
+     "value": {
+      "ratio": 1.1927
+     },
+     "reasons": [
+      "+ changement de driver ou de jockey",
+      "+ réussite du driver ou du jockey",
+      "− activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 9,
+     "name": "NOVA SCOTIA",
+     "rank": 2,
+     "pWin": 0.2155,
+     "pPlace": 0.5486,
+     "pOdds": 0.2486,
+     "odds": 3.4,
      "value": null,
      "reasons": [
-      "+ réussite du driver ou du jockey",
-      "+ connaît l'hippodrome",
-      "+ activité du driver ou du jockey"
+      "+ changement de driver ou de jockey",
+      "− valeur au handicap",
+      "− activité du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 7,
      "name": "TOUGH TIMES",
-     "rank": 2,
-     "pWin": 0.142,
-     "pPlace": 0.4158,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.1114,
+     "pPlace": 0.3641,
+     "pOdds": 0.1031,
+     "odds": 8.2,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
       "+ réussite du driver ou du jockey",
-      "+ connaît l'hippodrome"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "LADY DI LA COLMINE",
-     "rank": 3,
-     "pWin": 0.1355,
-     "pPlace": 0.4032,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− dernière course",
-      "+ valeur au handicap",
-      "+ réussite du driver ou du jockey"
+      "− changement de driver ou de jockey"
      ],
      "nonRunner": false
     },
@@ -1556,10 +1574,10 @@
      "number": 5,
      "name": "LERIKA",
      "rank": 4,
-     "pWin": 0.1252,
-     "pPlace": 0.3828,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.098,
+     "pPlace": 0.3338,
+     "pOdds": 0.0929,
+     "odds": 9.1,
      "value": null,
      "reasons": [
       "+ victoires récentes",
@@ -1569,61 +1587,13 @@
      "nonRunner": false
     },
     {
-     "number": 3,
-     "name": "LINDA SLIDE",
-     "rank": 5,
-     "pWin": 0.1085,
-     "pPlace": 0.3477,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ réussite de l'entraîneur",
-      "+ connaît l'hippodrome",
-      "− hongre"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 9,
-     "name": "NOVA SCOTIA",
-     "rank": 6,
-     "pWin": 0.0849,
-     "pPlace": 0.2933,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− valeur au handicap",
-      "+ activité du driver ou du jockey",
-      "− connaît l'hippodrome"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 6,
-     "name": "HALITE",
-     "rank": 7,
-     "pWin": 0.0684,
-     "pPlace": 0.2516,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− réussite du driver ou du jockey",
-      "− classements récents",
-      "− places récentes"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 1,
      "name": "THE MUST",
-     "rank": 8,
-     "pWin": 0.0366,
-     "pPlace": 0.1595,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0798,
+     "pPlace": 0.2894,
+     "pOdds": 0.107,
+     "odds": 7.9,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -1633,18 +1603,66 @@
      "nonRunner": false
     },
     {
+     "number": 2,
+     "name": "LADY DI LA COLMINE",
+     "rank": 6,
+     "pWin": 0.0726,
+     "pPlace": 0.2706,
+     "pOdds": 0.065,
+     "odds": 13,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "− dernière course",
+      "+ valeur au handicap"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 3,
+     "name": "LINDA SLIDE",
+     "rank": 7,
+     "pWin": 0.051,
+     "pPlace": 0.2099,
+     "pOdds": 0.0469,
+     "odds": 18,
+     "value": null,
+     "reasons": [
+      "+ réussite de l'entraîneur",
+      "− changement de driver ou de jockey",
+      "+ connaît l'hippodrome"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 10,
      "name": "SHINCO DU FICHEAU",
-     "rank": 9,
-     "pWin": 0.0319,
-     "pPlace": 0.144,
-     "pOdds": null,
-     "odds": null,
+     "rank": 8,
+     "pWin": 0.0407,
+     "pPlace": 0.1781,
+     "pOdds": 0.0528,
+     "odds": 16,
      "value": null,
      "reasons": [
       "− connaît l'hippodrome",
       "− valeur au handicap",
       "− réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 6,
+     "name": "HALITE",
+     "rank": 9,
+     "pWin": 0.0347,
+     "pPlace": 0.1583,
+     "pOdds": 0.0352,
+     "odds": 24,
+     "value": null,
+     "reasons": [
+      "− réussite du driver ou du jockey",
+      "− classements récents",
+      "− changement de driver ou de jockey"
      ],
      "nonRunner": false
     }
