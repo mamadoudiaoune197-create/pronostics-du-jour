@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T15:47:27.540Z",
- "dataUpdatedAt": "2026-12-18T15:44:07.109Z",
+ "generatedAt": "2026-12-18T16:07:33.147Z",
+ "dataUpdatedAt": "2026-12-18T16:07:32.972Z",
  "timezone": "UTC",
  "date": "2026-12-18",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-18",
-  "races": 221,
-  "racesWithOddsH30": 221,
+  "races": 223,
+  "racesWithOddsH30": 223,
   "firstChoice": {
-   "races": 221,
-   "modelWins": 51,
-   "modelRate": 0.2308,
-   "favouriteWins": 47,
-   "favouriteRate": 0.2127
+   "races": 223,
+   "modelWins": 52,
+   "modelRate": 0.2332,
+   "favouriteWins": 48,
+   "favouriteRate": 0.2152
   },
   "likelihood": {
-   "meanLogRatio": 0.0266,
-   "z": 1.8864
+   "meanLogRatio": 0.0264,
+   "z": 1.8906
   },
-  "podiumInTop5": 1.9729,
+  "podiumInTop5": 1.9821,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 202,
+   "badges": 204,
    "winners": 33,
-   "placed": 90,
-   "expectedWinnersModel": 38.46,
-   "expectedWinnersOdds": 30.78,
-   "stakes": 202,
+   "placed": 91,
+   "expectedWinnersModel": 38.78,
+   "expectedWinnersOdds": 31.03,
+   "stakes": 204,
    "returned": 166.1,
-   "yield": -0.1777
+   "yield": -0.1858
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -4175,7 +4175,7 @@
    "distance": 1300,
    "quinte": false,
    "startTime": "2026-12-18T15:39:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-18T15:27:52.866Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -4313,8 +4313,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    7,
+    3,
+    4,
+    5,
+    6
+   ],
+   "winners": [
+    7
+   ]
   },
   {
    "id": "R4C3",
@@ -4326,7 +4334,7 @@
    "distance": 2725,
    "quinte": false,
    "startTime": "2026-12-18T15:55:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-18T15:27:54.590Z",
    "publishedBeforeStart": true,
    "passStatus": "anticipe",
@@ -4560,8 +4568,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    7,
+    5,
+    14,
+    11,
+    2
+   ],
+   "winners": [
+    7
+   ]
   },
   {
    "id": "R1C3",
@@ -4773,21 +4789,23 @@
    "quinte": false,
    "startTime": "2026-12-18T16:30:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-18T00:29:57.162Z",
+   "publishedAt": "2026-12-18T16:07:28.800Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-18T16:00:00.000Z",
    "runners": [
     {
      "number": 7,
      "name": "KOKTAIL LUDOIS",
      "rank": 1,
-     "pWin": 0.2396,
-     "pPlace": 0.5159,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.2668,
+     "pPlace": 0.5578,
+     "pOdds": 0.2207,
+     "odds": 3.8,
+     "value": {
+      "ratio": 1.2089
+     },
      "reasons": [
       "+ déferré des quatre pieds",
       "+ activité du driver ou du jockey",
@@ -4796,125 +4814,29 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "KENAVO PAROYO",
-     "rank": 2,
-     "pWin": 0.1072,
-     "pPlace": 0.3083,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ déferré partiellement",
-      "− déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 3,
-     "name": "KENZO D'EVA",
-     "rank": 3,
-     "pWin": 0.1007,
-     "pPlace": 0.2953,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ réussite du driver ou du jockey",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 4,
-     "name": "KAPORAL GAME",
-     "rank": 4,
-     "pWin": 0.0997,
-     "pPlace": 0.2933,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ déferré partiellement",
-      "− déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 2,
      "name": "KOOPER",
-     "rank": 5,
-     "pWin": 0.0924,
-     "pPlace": 0.2783,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.1501,
+     "pPlace": 0.3942,
+     "pOdds": 0.1553,
+     "odds": 5.4,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
       "+ déferré partiellement",
       "− déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 5,
-     "name": "KOLORADO",
-     "rank": 6,
-     "pWin": 0.0902,
-     "pPlace": 0.2737,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− déferré partiellement",
-      "+ taux de victoire en carrière"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 10,
-     "name": "KILLY D'IRATY",
-     "rank": 7,
-     "pWin": 0.0744,
-     "pPlace": 0.2394,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ activité du driver ou du jockey",
-      "− déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 14,
-     "name": "KADOR DES TITHAIS",
-     "rank": 8,
-     "pWin": 0.0661,
-     "pPlace": 0.2202,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré partiellement",
-      "+ activité du driver ou du jockey",
-      "− place à la corde"
      ],
      "nonRunner": false
     },
     {
      "number": 6,
      "name": "KINGSTON DU DOME",
-     "rank": 9,
-     "pWin": 0.0501,
-     "pPlace": 0.181,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.0994,
+     "pPlace": 0.2996,
+     "pOdds": 0.1181,
+     "odds": 7.1,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -4924,13 +4846,125 @@
      "nonRunner": false
     },
     {
+     "number": 10,
+     "name": "KILLY D'IRATY",
+     "rank": 4,
+     "pWin": 0.08,
+     "pPlace": 0.2581,
+     "pOdds": 0.0839,
+     "odds": 10,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "+ activité du driver ou du jockey",
+      "− déferré partiellement"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 8,
+     "name": "KENAVO PAROYO",
+     "rank": 5,
+     "pWin": 0.0742,
+     "pPlace": 0.2447,
+     "pOdds": 0.0699,
+     "odds": 12,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ déferré partiellement",
+      "− déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 4,
+     "name": "KAPORAL GAME",
+     "rank": 6,
+     "pWin": 0.0729,
+     "pPlace": 0.2419,
+     "pOdds": 0.0699,
+     "odds": 12,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ déferré partiellement",
+      "− déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 14,
+     "name": "KADOR DES TITHAIS",
+     "rank": 7,
+     "pWin": 0.071,
+     "pPlace": 0.2374,
+     "pOdds": 0.0763,
+     "odds": 11,
+     "value": null,
+     "reasons": [
+      "+ déferré partiellement",
+      "+ activité du driver ou du jockey",
+      "− place à la corde"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 5,
+     "name": "KOLORADO",
+     "rank": 8,
+     "pWin": 0.0709,
+     "pPlace": 0.2372,
+     "pOdds": 0.0699,
+     "odds": 12,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "− déferré partiellement",
+      "+ taux de victoire en carrière"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 3,
+     "name": "KENZO D'EVA",
+     "rank": 9,
+     "pWin": 0.0558,
+     "pPlace": 0.2004,
+     "pOdds": 0.0524,
+     "odds": 16,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "+ réussite du driver ou du jockey",
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 11,
+     "name": "KOPEK BOURBON",
+     "rank": 10,
+     "pWin": 0.0188,
+     "pPlace": 0.0923,
+     "pOdds": 0.028,
+     "odds": 30,
+     "value": null,
+     "reasons": [
+      "− déferré partiellement",
+      "− déferré des quatre pieds",
+      "− courses au-dessus de sa cote"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 9,
      "name": "KARAMEL DES BOSC",
-     "rank": 10,
-     "pWin": 0.0251,
-     "pPlace": 0.1103,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.0132,
+     "pPlace": 0.072,
+     "pOdds": 0.0164,
+     "odds": 51,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -4942,11 +4976,11 @@
     {
      "number": 1,
      "name": "KIKI DU ROC",
-     "rank": 11,
-     "pWin": 0.0177,
-     "pPlace": 0.086,
-     "pOdds": null,
-     "odds": null,
+     "rank": 12,
+     "pWin": 0.0094,
+     "pPlace": 0.0564,
+     "pOdds": 0.0125,
+     "odds": 67,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -4956,29 +4990,13 @@
      "nonRunner": false
     },
     {
-     "number": 11,
-     "name": "KOPEK BOURBON",
-     "rank": 12,
-     "pWin": 0.0143,
-     "pPlace": 0.074,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré partiellement",
-      "− déferré des quatre pieds",
-      "− courses au-dessus de sa cote"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 13,
      "name": "KORTEX",
      "rank": 13,
-     "pWin": 0.0126,
-     "pPlace": 0.0673,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0088,
+     "pPlace": 0.0541,
+     "pOdds": 0.0129,
+     "odds": 65,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -4991,10 +5009,10 @@
      "number": 12,
      "name": "KINGSTON DU BOURG",
      "rank": 14,
-     "pWin": 0.0099,
-     "pPlace": 0.0569,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0088,
+     "pPlace": 0.054,
+     "pOdds": 0.0138,
+     "odds": 61,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
