@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T15:13:04.309Z",
- "dataUpdatedAt": "2026-12-18T15:13:03.520Z",
+ "generatedAt": "2026-12-18T15:27:57.607Z",
+ "dataUpdatedAt": "2026-12-18T15:27:56.861Z",
  "timezone": "UTC",
  "date": "2026-12-18",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-18",
-  "races": 219,
-  "racesWithOddsH30": 219,
+  "races": 220,
+  "racesWithOddsH30": 220,
   "firstChoice": {
-   "races": 219,
+   "races": 220,
    "modelWins": 51,
-   "modelRate": 0.2329,
+   "modelRate": 0.2318,
    "favouriteWins": 47,
-   "favouriteRate": 0.2146
+   "favouriteRate": 0.2136
   },
   "likelihood": {
-   "meanLogRatio": 0.0272,
-   "z": 1.9128
+   "meanLogRatio": 0.0269,
+   "z": 1.9022
   },
-  "podiumInTop5": 1.9863,
+  "podiumInTop5": 1.9818,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 200,
+   "badges": 202,
    "winners": 33,
-   "placed": 89,
-   "expectedWinnersModel": 38.16,
-   "expectedWinnersOdds": 30.52,
-   "stakes": 200,
+   "placed": 90,
+   "expectedWinnersModel": 38.46,
+   "expectedWinnersOdds": 30.78,
+   "stakes": 202,
    "returned": 166.1,
-   "yield": -0.1695
+   "yield": -0.1777
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -3745,7 +3745,7 @@
    "distance": 1500,
    "quinte": false,
    "startTime": "2026-12-18T15:04:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-18T14:47:22.631Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -3933,8 +3933,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    4,
+    6,
+    10,
+    8,
+    2
+   ],
+   "winners": [
+    4
+   ]
   },
   {
    "id": "R4C2",
@@ -4158,9 +4166,9 @@
    "name": "PRIX DU MERLERAULT",
    "distance": 1300,
    "quinte": false,
-   "startTime": "2026-12-18T15:38:00.000Z",
+   "startTime": "2026-12-18T15:39:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-18T15:13:03.520Z",
+   "publishedAt": "2026-12-18T15:27:52.866Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
    "oddsSource": "H-30",
@@ -4311,20 +4319,20 @@
    "quinte": false,
    "startTime": "2026-12-18T15:55:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-18T00:29:53.153Z",
+   "publishedAt": "2026-12-18T15:27:54.590Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-18T15:25:00.000Z",
    "runners": [
     {
      "number": 7,
      "name": "KINA FOUTEAU",
      "rank": 1,
-     "pWin": 0.1623,
-     "pPlace": 0.4039,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1942,
+     "pPlace": 0.4642,
+     "pOdds": 0.1728,
+     "odds": 4.9,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -4334,29 +4342,13 @@
      "nonRunner": false
     },
     {
-     "number": 1,
-     "name": "KAI LA SHA",
-     "rank": 2,
-     "pWin": 0.1459,
-     "pPlace": 0.3769,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ place à la corde",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 2,
      "name": "KIRENE FLASH",
-     "rank": 3,
-     "pWin": 0.1303,
-     "pPlace": 0.3496,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.1768,
+     "pPlace": 0.4381,
+     "pOdds": 0.166,
+     "odds": 5.1,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -4366,45 +4358,13 @@
      "nonRunner": false
     },
     {
-     "number": 12,
-     "name": "KAZEG TALVA",
-     "rank": 4,
-     "pWin": 0.1016,
-     "pPlace": 0.2955,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ déferré des quatre pieds",
-      "+ réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 14,
-     "name": "KALIE PRIMO",
-     "rank": 5,
-     "pWin": 0.1008,
-     "pPlace": 0.2938,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré partiellement",
-      "+ activité du driver ou du jockey",
-      "− déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 5,
      "name": "KALOUGA",
-     "rank": 6,
-     "pWin": 0.1003,
-     "pPlace": 0.2929,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.1154,
+     "pPlace": 0.332,
+     "pOdds": 0.1129,
+     "odds": 7.5,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -4414,45 +4374,13 @@
      "nonRunner": false
     },
     {
-     "number": 11,
-     "name": "KISS ME DU THENNEY",
-     "rank": 7,
-     "pWin": 0.0751,
-     "pPlace": 0.2394,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ victoires récentes",
-      "+ taux de victoire en carrière"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 6,
-     "name": "KLOE D'ARRY",
-     "rank": 8,
-     "pWin": 0.0485,
-     "pPlace": 0.1757,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "+ déferré des quatre pieds",
-      "+ réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 3,
      "name": "KAROLINE CADE",
-     "rank": 9,
-     "pWin": 0.0455,
-     "pPlace": 0.1679,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.1123,
+     "pPlace": 0.3261,
+     "pOdds": 0.1366,
+     "odds": 6.2,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -4462,29 +4390,79 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "KAVALE DU CHATELET",
-     "rank": 10,
-     "pWin": 0.0391,
-     "pPlace": 0.1506,
-     "pOdds": null,
-     "odds": null,
+     "number": 14,
+     "name": "KALIE PRIMO",
+     "rank": 5,
+     "pWin": 0.1008,
+     "pPlace": 0.3031,
+     "pOdds": 0.0973,
+     "odds": 8.7,
      "value": null,
      "reasons": [
+      "+ déferré partiellement",
+      "+ activité du driver ou du jockey",
+      "− déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 1,
+     "name": "KAI LA SHA",
+     "rank": 6,
+     "pWin": 0.082,
+     "pPlace": 0.2631,
+     "pOdds": 0.0706,
+     "odds": 12,
+     "value": {
+      "ratio": 1.1615
+     },
+     "reasons": [
       "+ déferré des quatre pieds",
-      "− classements récents",
-      "− taux de victoire en carrière"
+      "+ place à la corde",
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 12,
+     "name": "KAZEG TALVA",
+     "rank": 7,
+     "pWin": 0.0747,
+     "pPlace": 0.2467,
+     "pOdds": 0.0706,
+     "odds": 12,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "+ réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 6,
+     "name": "KLOE D'ARRY",
+     "rank": 8,
+     "pWin": 0.0731,
+     "pPlace": 0.243,
+     "pOdds": 0.0847,
+     "odds": 10,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "+ réussite de l'entraîneur"
      ],
      "nonRunner": false
     },
     {
      "number": 4,
      "name": "KARINA JOSSELYN",
-     "rank": 11,
-     "pWin": 0.0223,
-     "pPlace": 0.1006,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0245,
+     "pPlace": 0.1121,
+     "pOdds": 0.0326,
+     "odds": 26,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -4494,29 +4472,45 @@
      "nonRunner": false
     },
     {
-     "number": 9,
-     "name": "KASTILLE",
-     "rank": 12,
-     "pWin": 0.018,
-     "pPlace": 0.0863,
-     "pOdds": null,
-     "odds": null,
+     "number": 11,
+     "name": "KISS ME DU THENNEY",
+     "rank": 10,
+     "pWin": 0.0164,
+     "pPlace": 0.0843,
+     "pOdds": 0.0151,
+     "odds": 56,
      "value": null,
      "reasons": [
-      "− activité du driver ou du jockey",
+      "− déferré des quatre pieds",
+      "+ victoires récentes",
+      "+ taux de victoire en carrière"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 8,
+     "name": "KAVALE DU CHATELET",
+     "rank": 11,
+     "pWin": 0.0132,
+     "pPlace": 0.0723,
+     "pOdds": 0.0144,
+     "odds": 59,
+     "value": null,
+     "reasons": [
       "+ déferré des quatre pieds",
-      "− classements récents"
+      "− classements récents",
+      "− taux de victoire en carrière"
      ],
      "nonRunner": false
     },
     {
      "number": 13,
      "name": "KADENCE DU RENARD",
-     "rank": 13,
-     "pWin": 0.0092,
-     "pPlace": 0.0537,
-     "pOdds": null,
-     "odds": null,
+     "rank": 12,
+     "pWin": 0.0069,
+     "pPlace": 0.0459,
+     "pOdds": 0.0107,
+     "odds": 79,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -4526,13 +4520,29 @@
      "nonRunner": false
     },
     {
+     "number": 9,
+     "name": "KASTILLE",
+     "rank": 13,
+     "pWin": 0.0063,
+     "pPlace": 0.0431,
+     "pOdds": 0.0081,
+     "odds": 105,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "− classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 10,
      "name": "KALINE D'AMOUR",
      "rank": 14,
-     "pWin": 0.0012,
-     "pPlace": 0.013,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.003,
+     "pPlace": 0.026,
+     "pOdds": 0.0078,
+     "odds": 108,
      "value": null,
      "reasons": [
       "− gains par course",
