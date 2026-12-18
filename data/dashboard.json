@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T11:27:33.758Z",
- "dataUpdatedAt": "2026-12-18T11:27:33.595Z",
+ "generatedAt": "2026-12-18T11:47:33.334Z",
+ "dataUpdatedAt": "2026-12-18T11:47:33.162Z",
  "timezone": "UTC",
  "date": "2026-12-18",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,20 +17,20 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-18",
-  "races": 206,
-  "racesWithOddsH30": 206,
+  "races": 207,
+  "racesWithOddsH30": 207,
   "firstChoice": {
-   "races": 206,
-   "modelWins": 46,
-   "modelRate": 0.2233,
-   "favouriteWins": 41,
-   "favouriteRate": 0.199
+   "races": 207,
+   "modelWins": 47,
+   "modelRate": 0.2271,
+   "favouriteWins": 42,
+   "favouriteRate": 0.2029
   },
   "likelihood": {
-   "meanLogRatio": 0.0277,
-   "z": 1.8586
+   "meanLogRatio": 0.0279,
+   "z": 1.8787
   },
-  "podiumInTop5": 1.9757,
+  "podiumInTop5": 1.9758,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
@@ -715,7 +715,7 @@
    "distance": 3800,
    "quinte": false,
    "startTime": "2026-12-18T11:21:00.000Z",
-   "status": "a_venir",
+   "status": "provisoire",
    "publishedAt": "2026-12-18T11:07:25.562Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -819,8 +819,14 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    2,
+    6,
+    3
+   ],
+   "winners": [
+    2
+   ]
   },
   {
    "id": "R3C3",
@@ -1213,36 +1219,20 @@
    "quinte": false,
    "startTime": "2026-12-18T12:08:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-18T00:29:27.309Z",
+   "publishedAt": "2026-12-18T11:47:31.354Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-18T11:38:00.000Z",
    "runners": [
-    {
-     "number": 15,
-     "name": "MIDWAY DE BANVILLE",
-     "rank": 1,
-     "pWin": 0.4515,
-     "pPlace": 0.7559,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ déferré des quatre pieds",
-      "+ réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 6,
      "name": "MANON DU GOUTIER",
-     "rank": 2,
-     "pWin": 0.1448,
-     "pPlace": 0.419,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.5112,
+     "pPlace": 0.8193,
+     "pOdds": 0.4988,
+     "odds": 1.7,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -1254,11 +1244,11 @@
     {
      "number": 12,
      "name": "MARY BEE",
-     "rank": 3,
-     "pWin": 0.0977,
-     "pPlace": 0.3241,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.1428,
+     "pPlace": 0.4512,
+     "pOdds": 0.1413,
+     "odds": 6,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -1268,13 +1258,47 @@
      "nonRunner": false
     },
     {
+     "number": 15,
+     "name": "MIDWAY DE BANVILLE",
+     "rank": 3,
+     "pWin": 0.1314,
+     "pPlace": 0.4287,
+     "pOdds": 0.0848,
+     "odds": 10,
+     "value": {
+      "ratio": 1.5495
+     },
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "+ réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 13,
+     "name": "MILOTTE DU HOULBET",
+     "rank": 4,
+     "pWin": 0.0416,
+     "pPlace": 0.1995,
+     "pOdds": 0.0606,
+     "odds": 14,
+     "value": null,
+     "reasons": [
+      "+ déferré partiellement",
+      "− déferré des quatre pieds",
+      "− classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 3,
      "name": "MARITZA D'ORION",
-     "rank": 4,
-     "pWin": 0.0613,
-     "pPlace": 0.2357,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0348,
+     "pPlace": 0.176,
+     "pOdds": 0.0353,
+     "odds": 24,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -1284,13 +1308,29 @@
      "nonRunner": false
     },
     {
+     "number": 1,
+     "name": "MELISSE D'ELOGES",
+     "rank": 6,
+     "pWin": 0.0221,
+     "pPlace": 0.1285,
+     "pOdds": 0.0326,
+     "odds": 26,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "− activité du driver ou du jockey",
+      "− gains par course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 2,
      "name": "MUSICA D'OURVILLE",
-     "rank": 5,
-     "pWin": 0.0399,
-     "pPlace": 0.1744,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0202,
+     "pPlace": 0.1209,
+     "pOdds": 0.0223,
+     "odds": 38,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -1300,13 +1340,45 @@
      "nonRunner": false
     },
     {
+     "number": 8,
+     "name": "MAUVE DE FLEUR",
+     "rank": 8,
+     "pWin": 0.02,
+     "pPlace": 0.1199,
+     "pOdds": 0.0249,
+     "odds": 34,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "− réussite du driver ou du jockey",
+      "− gains de l'an dernier"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 10,
+     "name": "MISS CHANCE",
+     "rank": 9,
+     "pWin": 0.0186,
+     "pPlace": 0.114,
+     "pOdds": 0.0257,
+     "odds": 33,
+     "value": null,
+     "reasons": [
+      "+ déferré partiellement",
+      "− déferré des quatre pieds",
+      "− gains de l'an dernier"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 5,
      "name": "MASCOTTE DU PERCHE",
-     "rank": 6,
-     "pWin": 0.0368,
-     "pPlace": 0.1649,
-     "pOdds": null,
-     "odds": null,
+     "rank": 10,
+     "pWin": 0.015,
+     "pPlace": 0.0984,
+     "pOdds": 0.0166,
+     "odds": 51,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -1318,11 +1390,11 @@
     {
      "number": 9,
      "name": "MANHATTAN JENILOU",
-     "rank": 7,
-     "pWin": 0.0347,
-     "pPlace": 0.1582,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.0128,
+     "pPlace": 0.0879,
+     "pOdds": 0.0141,
+     "odds": 60,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -1332,45 +1404,45 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "MAUVE DE FLEUR",
-     "rank": 8,
-     "pWin": 0.0256,
-     "pPlace": 0.1278,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− réussite du driver ou du jockey",
-      "− gains de l'an dernier"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 13,
-     "name": "MILOTTE DU HOULBET",
-     "rank": 9,
-     "pWin": 0.0178,
-     "pPlace": 0.0989,
-     "pOdds": null,
-     "odds": null,
+     "number": 16,
+     "name": "MIRELLA DE LOU",
+     "rank": 12,
+     "pWin": 0.0075,
+     "pPlace": 0.0605,
+     "pOdds": 0.0106,
+     "odds": 80,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
       "− déferré des quatre pieds",
-      "− classements récents"
+      "− réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 11,
+     "name": "MISS SCARLET",
+     "rank": 13,
+     "pWin": 0.0064,
+     "pPlace": 0.0548,
+     "pOdds": 0.0112,
+     "odds": 76,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "− déferré des quatre pieds",
+      "− réussite du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 7,
      "name": "MAGNIFIK BOSDARROS",
-     "rank": 10,
-     "pWin": 0.0177,
-     "pPlace": 0.0985,
-     "pOdds": null,
-     "odds": null,
+     "rank": 14,
+     "pWin": 0.0064,
+     "pPlace": 0.0542,
+     "pOdds": 0.0081,
+     "odds": 105,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -1380,29 +1452,13 @@
      "nonRunner": false
     },
     {
-     "number": 10,
-     "name": "MISS CHANCE",
-     "rank": 11,
-     "pWin": 0.0174,
-     "pPlace": 0.0974,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré partiellement",
-      "− déferré des quatre pieds",
-      "− gains de l'an dernier"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 14,
      "name": "MARIE D'ATTAQUE",
-     "rank": 12,
-     "pWin": 0.0159,
-     "pPlace": 0.091,
-     "pOdds": null,
-     "odds": null,
+     "rank": 15,
+     "pWin": 0.0054,
+     "pPlace": 0.0486,
+     "pOdds": 0.007,
+     "odds": 121,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -1412,66 +1468,18 @@
      "nonRunner": false
     },
     {
-     "number": 1,
-     "name": "MELISSE D'ELOGES",
-     "rank": 13,
-     "pWin": 0.0143,
-     "pPlace": 0.0848,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− activité du driver ou du jockey",
-      "− gains par course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 16,
-     "name": "MIRELLA DE LOU",
-     "rank": 14,
-     "pWin": 0.0124,
-     "pPlace": 0.0764,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré partiellement",
-      "− déferré des quatre pieds",
-      "− réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 4,
      "name": "MELODY MADJI",
-     "rank": 15,
-     "pWin": 0.0063,
-     "pPlace": 0.0477,
-     "pOdds": null,
-     "odds": null,
+     "rank": 16,
+     "pWin": 0.0037,
+     "pPlace": 0.0376,
+     "pOdds": 0.0061,
+     "odds": 140,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
       "− déferré des quatre pieds",
       "− déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 11,
-     "name": "MISS SCARLET",
-     "rank": 16,
-     "pWin": 0.0059,
-     "pPlace": 0.0454,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "− déferré des quatre pieds",
-      "− réussite du driver ou du jockey"
      ],
      "nonRunner": false
     }
