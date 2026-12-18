@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T14:47:28.741Z",
- "dataUpdatedAt": "2026-12-18T14:47:28.631Z",
+ "generatedAt": "2026-12-18T15:07:37.911Z",
+ "dataUpdatedAt": "2026-12-18T15:07:37.637Z",
  "timezone": "UTC",
  "date": "2026-12-18",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,20 +17,20 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-18",
-  "races": 218,
-  "racesWithOddsH30": 218,
+  "races": 219,
+  "racesWithOddsH30": 219,
   "firstChoice": {
-   "races": 218,
+   "races": 219,
    "modelWins": 51,
-   "modelRate": 0.2339,
+   "modelRate": 0.2329,
    "favouriteWins": 47,
-   "favouriteRate": 0.2156
+   "favouriteRate": 0.2146
   },
   "likelihood": {
-   "meanLogRatio": 0.0267,
-   "z": 1.8742
+   "meanLogRatio": 0.0272,
+   "z": 1.9128
   },
-  "podiumInTop5": 1.9862,
+  "podiumInTop5": 1.9863,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
@@ -3269,7 +3269,7 @@
    "distance": 2875,
    "quinte": false,
    "startTime": "2026-12-18T14:32:00.000Z",
-   "status": "provisoire",
+   "status": "definitive",
    "publishedAt": "2026-12-18T14:07:46.841Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -3540,7 +3540,7 @@
    "distance": 2725,
    "quinte": false,
    "startTime": "2026-12-18T14:45:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-18T14:27:29.345Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -3724,8 +3724,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    2,
+    10,
+    4,
+    6,
+    8
+   ],
+   "winners": [
+    2
+   ]
   },
   {
    "id": "R1C1",
@@ -3939,20 +3947,20 @@
    "quinte": false,
    "startTime": "2026-12-18T15:20:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-18T14:47:24.629Z",
+   "publishedAt": "2026-12-18T15:07:31.630Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-18T14:45:46.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-18T14:50:00.000Z",
    "runners": [
     {
      "number": 5,
      "name": "MIMI D'AMBRI",
      "rank": 1,
-     "pWin": 0.2658,
-     "pPlace": 0.5669,
-     "pOdds": 0.2403,
-     "odds": 3.5,
+     "pWin": 0.2724,
+     "pPlace": 0.5757,
+     "pOdds": 0.2475,
+     "odds": 3.4,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -3965,9 +3973,9 @@
      "number": 3,
      "name": "MEC D'ERLANGER",
      "rank": 2,
-     "pWin": 0.1852,
-     "pPlace": 0.4602,
-     "pOdds": 0.1716,
+     "pWin": 0.1848,
+     "pPlace": 0.4607,
+     "pOdds": 0.1717,
      "odds": 4.9,
      "value": null,
      "reasons": [
@@ -3981,8 +3989,8 @@
      "number": 10,
      "name": "MY WAY D'ALB",
      "rank": 3,
-     "pWin": 0.0957,
-     "pPlace": 0.2997,
+     "pWin": 0.0954,
+     "pPlace": 0.3001,
      "pOdds": 0.0956,
      "odds": 8.8,
      "value": null,
@@ -3994,29 +4002,13 @@
      "nonRunner": false
     },
     {
-     "number": 12,
-     "name": "MIRADOR PLANCHETTE",
-     "rank": 4,
-     "pWin": 0.0936,
-     "pPlace": 0.2954,
-     "pOdds": 0.0914,
-     "odds": 9.2,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ réussite du driver ou du jockey",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 4,
      "name": "MONTY BOY",
-     "rank": 5,
-     "pWin": 0.0899,
-     "pPlace": 0.2873,
-     "pOdds": 0.0885,
-     "odds": 9.5,
+     "rank": 4,
+     "pWin": 0.0924,
+     "pPlace": 0.2936,
+     "pOdds": 0.0915,
+     "odds": 9.2,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -4026,11 +4018,27 @@
      "nonRunner": false
     },
     {
+     "number": 12,
+     "name": "MIRADOR PLANCHETTE",
+     "rank": 5,
+     "pWin": 0.0889,
+     "pPlace": 0.286,
+     "pOdds": 0.0867,
+     "odds": 9.7,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "+ réussite du driver ou du jockey",
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 7,
      "name": "MANGANOU DU DOME",
      "rank": 6,
-     "pWin": 0.07,
-     "pPlace": 0.2419,
+     "pWin": 0.0698,
+     "pPlace": 0.2422,
      "pOdds": 0.0765,
      "odds": 11,
      "value": null,
@@ -4045,10 +4053,10 @@
      "number": 6,
      "name": "MILTON DU CHATELET",
      "rank": 7,
-     "pWin": 0.057,
-     "pPlace": 0.2094,
-     "pOdds": 0.0765,
-     "odds": 11,
+     "pWin": 0.0524,
+     "pPlace": 0.1982,
+     "pOdds": 0.0701,
+     "odds": 12,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -4061,10 +4069,10 @@
      "number": 1,
      "name": "MAGE DES MONTS",
      "rank": 8,
-     "pWin": 0.0404,
-     "pPlace": 0.1646,
-     "pOdds": 0.0336,
-     "odds": 25,
+     "pWin": 0.0436,
+     "pPlace": 0.1742,
+     "pOdds": 0.0366,
+     "odds": 23,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -4077,8 +4085,8 @@
      "number": 8,
      "name": "MYSTERE DES ARRIS",
      "rank": 9,
-     "pWin": 0.032,
-     "pPlace": 0.1394,
+     "pWin": 0.0319,
+     "pPlace": 0.1396,
      "pOdds": 0.0495,
      "odds": 17,
      "value": null,
@@ -4093,8 +4101,8 @@
      "number": 2,
      "name": "MAKAO DE REVE D'OR",
      "rank": 10,
-     "pWin": 0.0257,
-     "pPlace": 0.1193,
+     "pWin": 0.0256,
+     "pPlace": 0.1196,
      "pOdds": 0.0255,
      "odds": 33,
      "value": null,
@@ -4109,10 +4117,10 @@
      "number": 11,
      "name": "MAESTRO DES NOES",
      "rank": 11,
-     "pWin": 0.0243,
-     "pPlace": 0.1148,
-     "pOdds": 0.0255,
-     "odds": 33,
+     "pWin": 0.0236,
+     "pPlace": 0.1128,
+     "pOdds": 0.0247,
+     "odds": 34,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -4125,10 +4133,10 @@
      "number": 9,
      "name": "MY HOPE FLIGNY",
      "rank": 12,
-     "pWin": 0.0203,
-     "pPlace": 0.1011,
-     "pOdds": 0.0255,
-     "odds": 33,
+     "pWin": 0.0192,
+     "pPlace": 0.0975,
+     "pOdds": 0.024,
+     "odds": 35,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -4152,20 +4160,36 @@
    "quinte": false,
    "startTime": "2026-12-18T15:38:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-18T00:29:51.314Z",
+   "publishedAt": "2026-12-18T15:07:33.678Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "latest_available",
+   "oddsAt": "2026-12-18T15:00:37.000Z",
    "runners": [
+    {
+     "number": 6,
+     "name": "FOREIGN MINISTER",
+     "rank": 1,
+     "pWin": 0.2685,
+     "pPlace": 0.6738,
+     "pOdds": 0.2898,
+     "odds": 2.9,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "+ dernière course",
+      "− classements récents"
+     ],
+     "nonRunner": false
+    },
     {
      "number": 3,
      "name": "STORM RUN",
-     "rank": 1,
-     "pWin": 0.3235,
-     "pPlace": 0.7301,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.2325,
+     "pPlace": 0.6258,
+     "pOdds": 0.1715,
+     "odds": 4.9,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -4177,11 +4201,11 @@
     {
      "number": 2,
      "name": "CARAMAN",
-     "rank": 2,
-     "pWin": 0.1839,
-     "pPlace": 0.5439,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.1868,
+     "pPlace": 0.5513,
+     "pOdds": 0.1751,
+     "odds": 4.8,
      "value": null,
      "reasons": [
       "+ réussite de l'entraîneur",
@@ -4191,29 +4215,13 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "FOREIGN MINISTER",
-     "rank": 3,
-     "pWin": 0.1649,
-     "pPlace": 0.5073,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "+ dernière course",
-      "− classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 7,
      "name": "DRYAS",
      "rank": 4,
-     "pWin": 0.1175,
-     "pPlace": 0.4001,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1434,
+     "pPlace": 0.4629,
+     "pOdds": 0.1585,
+     "odds": 5.3,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -4223,29 +4231,13 @@
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "TOLOMEIH",
-     "rank": 5,
-     "pWin": 0.0882,
-     "pPlace": 0.3216,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− classements récents",
-      "+ réussite de l'entraîneur",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 5,
      "name": "HOMBRE VERTICAL",
-     "rank": 6,
-     "pWin": 0.0592,
-     "pPlace": 0.2335,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0602,
+     "pPlace": 0.2374,
+     "pOdds": 0.0764,
+     "odds": 11,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -4255,13 +4247,29 @@
      "nonRunner": false
     },
     {
+     "number": 4,
+     "name": "TOLOMEIH",
+     "rank": 6,
+     "pWin": 0.0548,
+     "pPlace": 0.2197,
+     "pOdds": 0.056,
+     "odds": 15,
+     "value": null,
+     "reasons": [
+      "− classements récents",
+      "+ réussite de l'entraîneur",
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 1,
      "name": "LAMEGO",
      "rank": 7,
-     "pWin": 0.0534,
-     "pPlace": 0.2145,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0471,
+     "pPlace": 0.1937,
+     "pOdds": 0.06,
+     "odds": 14,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -4274,10 +4282,10 @@
      "number": 8,
      "name": "VLATY'LEZ",
      "rank": 8,
-     "pWin": 0.0095,
-     "pPlace": 0.0489,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0066,
+     "pPlace": 0.0354,
+     "pOdds": 0.0127,
+     "odds": 66,
      "value": null,
      "reasons": [
       "− gains par course",
