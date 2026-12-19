@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-19T18:27:27.810Z",
- "dataUpdatedAt": "2026-12-19T18:27:27.666Z",
+ "generatedAt": "2026-12-19T18:47:30.055Z",
+ "dataUpdatedAt": "2026-12-19T18:47:29.902Z",
  "timezone": "UTC",
  "date": "2026-12-19",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-19",
-  "races": 273,
-  "racesWithOddsH30": 273,
+  "races": 274,
+  "racesWithOddsH30": 274,
   "firstChoice": {
-   "races": 273,
+   "races": 274,
    "modelWins": 67,
-   "modelRate": 0.2454,
+   "modelRate": 0.2445,
    "favouriteWins": 63,
-   "favouriteRate": 0.2308
+   "favouriteRate": 0.2299
   },
   "likelihood": {
-   "meanLogRatio": 0.0259,
-   "z": 2.1011
+   "meanLogRatio": 0.0264,
+   "z": 2.1492
   },
-  "podiumInTop5": 1.9963,
+  "podiumInTop5": 1.9964,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 260,
-   "winners": 46,
-   "placed": 123,
-   "expectedWinnersModel": 49.79,
-   "expectedWinnersOdds": 39.65,
-   "stakes": 260,
-   "returned": 218.4,
-   "yield": -0.16
+   "badges": 262,
+   "winners": 47,
+   "placed": 124,
+   "expectedWinnersModel": 49.97,
+   "expectedWinnersOdds": 39.8,
+   "stakes": 262,
+   "returned": 225.5,
+   "yield": -0.1393
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -8844,7 +8844,7 @@
    "distance": 3200,
    "quinte": false,
    "startTime": "2026-12-19T18:34:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-19T18:07:23.092Z",
    "publishedBeforeStart": true,
    "passStatus": "anticipe",
@@ -9048,8 +9048,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    6,
+    4,
+    5,
+    3,
+    7
+   ],
+   "winners": [
+    6
+   ]
   },
   {
    "id": "R4C8",
@@ -9062,36 +9070,20 @@
    "quinte": false,
    "startTime": "2026-12-19T19:06:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-19T00:25:08.821Z",
+   "publishedAt": "2026-12-19T18:47:27.909Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-19T18:36:00.000Z",
    "runners": [
-    {
-     "number": 3,
-     "name": "HOTTOT",
-     "rank": 1,
-     "pWin": 0.3446,
-     "pPlace": 0.5849,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ réussite de l'entraîneur",
-      "+ valeur au handicap",
-      "+ hongre"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 6,
      "name": "ASTRAL DREAM",
-     "rank": 2,
-     "pWin": 0.1633,
-     "pPlace": 0.3409,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.3231,
+     "pPlace": 0.5643,
+     "pOdds": 0.3682,
+     "odds": 2.3,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -9101,13 +9093,31 @@
      "nonRunner": false
     },
     {
+     "number": 3,
+     "name": "HOTTOT",
+     "rank": 2,
+     "pWin": 0.2345,
+     "pPlace": 0.4533,
+     "pOdds": 0.1694,
+     "odds": 5,
+     "value": {
+      "ratio": 1.3843
+     },
+     "reasons": [
+      "+ réussite de l'entraîneur",
+      "+ valeur au handicap",
+      "+ hongre"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 1,
      "name": "LILY DES ROSES",
      "rank": 3,
-     "pWin": 0.1453,
-     "pPlace": 0.3097,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1328,
+     "pPlace": 0.2879,
+     "pOdds": 0.1303,
+     "odds": 6.5,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -9117,50 +9127,50 @@
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "MODELE ABSOLU",
-     "rank": 4,
-     "pWin": 0.1417,
-     "pPlace": 0.3032,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− victoires récentes",
-      "− dernière course",
-      "+ réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 5,
      "name": "EXXPERT",
-     "rank": 5,
-     "pWin": 0.1033,
-     "pPlace": 0.2321,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.127,
+     "pPlace": 0.2773,
+     "pOdds": 0.146,
+     "odds": 5.8,
      "value": null,
      "reasons": [
       "+ victoires récentes",
       "− repos depuis la dernière course",
-      "− réussite de l'entraîneur"
+      "− taux de victoire en carrière"
      ],
      "nonRunner": false
     },
     {
      "number": 2,
      "name": "MAPAQUITA",
-     "rank": 6,
-     "pWin": 0.1018,
-     "pPlace": 0.2292,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.1078,
+     "pPlace": 0.2414,
+     "pOdds": 0.121,
+     "odds": 7,
      "value": null,
      "reasons": [
       "− dernière course",
       "− classements récents",
       "− hongre"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 4,
+     "name": "MODELE ABSOLU",
+     "rank": 6,
+     "pWin": 0.0748,
+     "pPlace": 0.1758,
+     "pOdds": 0.0651,
+     "odds": 13,
+     "value": null,
+     "reasons": [
+      "− victoires récentes",
+      "− dernière course",
+      "+ réussite du driver ou du jockey"
      ],
      "nonRunner": false
     }
