@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-19T17:27:39.522Z",
- "dataUpdatedAt": "2026-12-19T17:27:39.370Z",
+ "generatedAt": "2026-12-19T17:47:29.420Z",
+ "dataUpdatedAt": "2026-12-19T17:47:29.260Z",
  "timezone": "UTC",
  "date": "2026-12-19",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-19",
-  "races": 271,
-  "racesWithOddsH30": 271,
+  "races": 272,
+  "racesWithOddsH30": 272,
   "firstChoice": {
-   "races": 271,
+   "races": 272,
    "modelWins": 67,
-   "modelRate": 0.2472,
+   "modelRate": 0.2463,
    "favouriteWins": 63,
-   "favouriteRate": 0.2325
+   "favouriteRate": 0.2316
   },
   "likelihood": {
    "meanLogRatio": 0.0258,
-   "z": 2.0821
+   "z": 2.0857
   },
   "podiumInTop5": 1.9963,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 258,
+   "badges": 259,
    "winners": 46,
-   "placed": 121,
-   "expectedWinnersModel": 49.21,
-   "expectedWinnersOdds": 39.3,
-   "stakes": 258,
+   "placed": 122,
+   "expectedWinnersModel": 49.43,
+   "expectedWinnersOdds": 39.47,
+   "stakes": 259,
    "returned": 218.4,
-   "yield": -0.1535
+   "yield": -0.1568
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -8478,7 +8478,7 @@
    "distance": 1800,
    "quinte": false,
    "startTime": "2026-12-19T17:30:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-19T17:07:26.871Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -8600,8 +8600,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    1,
+    2,
+    4,
+    3,
+    5
+   ],
+   "winners": [
+    1
+   ]
   },
   {
    "id": "R4C6",
@@ -8614,21 +8622,23 @@
    "quinte": false,
    "startTime": "2026-12-19T18:02:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-19T17:27:33.652Z",
+   "publishedAt": "2026-12-19T17:47:27.521Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-19T17:15:32.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-19T17:32:00.000Z",
    "runners": [
     {
      "number": 2,
      "name": "CITOYEN",
      "rank": 1,
-     "pWin": 0.3466,
-     "pPlace": 0.7309,
-     "pOdds": 0.1728,
-     "odds": 4.9,
-     "value": null,
+     "pWin": 0.3565,
+     "pPlace": 0.7412,
+     "pOdds": 0.1799,
+     "odds": 4.7,
+     "value": {
+      "ratio": 1.9817
+     },
      "reasons": [
       "+ valeur au handicap",
       "+ classements récents",
@@ -8640,10 +8650,10 @@
      "number": 7,
      "name": "AGNESI",
      "rank": 2,
-     "pWin": 0.1716,
-     "pPlace": 0.5003,
-     "pOdds": 0.1628,
-     "odds": 5.2,
+     "pWin": 0.1681,
+     "pPlace": 0.4955,
+     "pOdds": 0.1596,
+     "odds": 5.3,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -8656,10 +8666,10 @@
      "number": 4,
      "name": "ARTOA",
      "rank": 3,
-     "pWin": 0.1269,
-     "pPlace": 0.406,
-     "pOdds": 0.1365,
-     "odds": 6.2,
+     "pWin": 0.123,
+     "pPlace": 0.3987,
+     "pOdds": 0.1322,
+     "odds": 6.4,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -8672,9 +8682,9 @@
      "number": 1,
      "name": "ANAHEIM",
      "rank": 4,
-     "pWin": 0.0967,
-     "pPlace": 0.331,
-     "pOdds": 0.1045,
+     "pWin": 0.0962,
+     "pPlace": 0.3312,
+     "pOdds": 0.1044,
      "odds": 8.1,
      "value": null,
      "reasons": [
@@ -8688,10 +8698,10 @@
      "number": 5,
      "name": "SITULA",
      "rank": 5,
-     "pWin": 0.0927,
-     "pPlace": 0.3203,
-     "pOdds": 0.1099,
-     "odds": 7.7,
+     "pWin": 0.0885,
+     "pPlace": 0.3104,
+     "pOdds": 0.1044,
+     "odds": 8.1,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -8704,10 +8714,10 @@
      "number": 9,
      "name": "RODRIGUE",
      "rank": 6,
-     "pWin": 0.0374,
-     "pPlace": 0.152,
-     "pOdds": 0.0564,
-     "odds": 15,
+     "pWin": 0.0393,
+     "pPlace": 0.1595,
+     "pOdds": 0.0604,
+     "odds": 14,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -8720,8 +8730,8 @@
      "number": 12,
      "name": "HONEYBLISS",
      "rank": 7,
-     "pWin": 0.031,
-     "pPlace": 0.1298,
+     "pWin": 0.0309,
+     "pPlace": 0.1299,
      "pOdds": 0.0498,
      "odds": 17,
      "value": null,
@@ -8736,10 +8746,10 @@
      "number": 10,
      "name": "TO BE NICE",
      "rank": 8,
-     "pWin": 0.0273,
-     "pPlace": 0.1165,
-     "pOdds": 0.047,
-     "odds": 18,
+     "pWin": 0.0299,
+     "pPlace": 0.1265,
+     "pOdds": 0.0529,
+     "odds": 16,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -8752,8 +8762,8 @@
      "number": 3,
      "name": "LINDEN BLOSSOM",
      "rank": 9,
-     "pWin": 0.0241,
-     "pPlace": 0.1043,
+     "pWin": 0.0239,
+     "pPlace": 0.1044,
      "pOdds": 0.0564,
      "odds": 15,
      "value": null,
@@ -8765,29 +8775,13 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "SECRET QUEEN",
-     "rank": 10,
-     "pWin": 0.0183,
-     "pPlace": 0.0825,
-     "pOdds": 0.0385,
-     "odds": 22,
-     "value": null,
-     "reasons": [
-      "− valeur au handicap",
-      "− classements récents",
-      "− gains par course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 11,
      "name": "PERD PAS L'NORD",
-     "rank": 11,
-     "pWin": 0.0181,
-     "pPlace": 0.0815,
-     "pOdds": 0.0423,
-     "odds": 20,
+     "rank": 10,
+     "pWin": 0.0173,
+     "pPlace": 0.0788,
+     "pOdds": 0.0403,
+     "odds": 21,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -8797,13 +8791,29 @@
      "nonRunner": false
     },
     {
+     "number": 8,
+     "name": "SECRET QUEEN",
+     "rank": 11,
+     "pWin": 0.0159,
+     "pPlace": 0.0734,
+     "pOdds": 0.0325,
+     "odds": 26,
+     "value": null,
+     "reasons": [
+      "− valeur au handicap",
+      "− classements récents",
+      "− gains par course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 6,
      "name": "PULP FICTION",
      "rank": 12,
-     "pWin": 0.0091,
-     "pPlace": 0.0448,
-     "pOdds": 0.0229,
-     "odds": 37,
+     "pWin": 0.0104,
+     "pPlace": 0.0508,
+     "pOdds": 0.0273,
+     "odds": 31,
      "value": null,
      "reasons": [
       "− valeur au handicap",
