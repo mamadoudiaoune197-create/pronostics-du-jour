@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-19T11:07:29.563Z",
- "dataUpdatedAt": "2026-12-19T11:07:29.408Z",
+ "generatedAt": "2026-12-19T11:27:33.509Z",
+ "dataUpdatedAt": "2026-12-19T11:27:33.329Z",
  "timezone": "UTC",
  "date": "2026-12-19",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -17,31 +17,31 @@
   "scope": "v1",
   "since": "2026-12-11",
   "until": "2026-12-19",
-  "races": 238,
-  "racesWithOddsH30": 238,
+  "races": 240,
+  "racesWithOddsH30": 240,
   "firstChoice": {
-   "races": 238,
-   "modelWins": 58,
-   "modelRate": 0.2437,
-   "favouriteWins": 54,
-   "favouriteRate": 0.2269
+   "races": 240,
+   "modelWins": 59,
+   "modelRate": 0.2458,
+   "favouriteWins": 55,
+   "favouriteRate": 0.2292
   },
   "likelihood": {
-   "meanLogRatio": 0.0252,
-   "z": 1.879
+   "meanLogRatio": 0.0257,
+   "z": 1.9306
   },
-  "podiumInTop5": 1.9832,
+  "podiumInTop5": 1.9917,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 222,
-   "winners": 37,
-   "placed": 98,
-   "expectedWinnersModel": 42.13,
-   "expectedWinnersOdds": 33.63,
-   "stakes": 222,
-   "returned": 181.3,
-   "yield": -0.1833
+   "badges": 225,
+   "winners": 38,
+   "placed": 101,
+   "expectedWinnersModel": 42.74,
+   "expectedWinnersOdds": 34.13,
+   "stakes": 225,
+   "returned": 184.5,
+   "yield": -0.18
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -810,7 +810,7 @@
    "distance": 4000,
    "quinte": false,
    "startTime": "2026-12-19T10:59:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-19T10:47:22.898Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -964,8 +964,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    1,
+    2,
+    8,
+    9,
+    6
+   ],
+   "winners": [
+    1
+   ]
   },
   {
    "id": "R2C4",
@@ -977,7 +985,7 @@
    "distance": 2925,
    "quinte": false,
    "startTime": "2026-12-19T11:15:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-19T11:07:25.391Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -1197,8 +1205,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    7,
+    12,
+    13,
+    8,
+    3
+   ],
+   "winners": [
+    7
+   ]
   },
   {
    "id": "R3C3",
@@ -1209,9 +1225,9 @@
    "name": "PRIX DU SYNDICAT DES ELEVEURS DE CHEVAUX DE SANG DU S-O (PX D'OLORON)",
    "distance": 3500,
    "quinte": false,
-   "startTime": "2026-12-19T11:31:00.000Z",
+   "startTime": "2026-12-19T11:33:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-19T11:07:27.517Z",
+   "publishedAt": "2026-12-19T11:27:27.490Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
    "oddsSource": "H-30",
@@ -1374,102 +1390,22 @@
    "name": "PRIX OURASI",
    "distance": 2925,
    "quinte": false,
-   "startTime": "2026-12-19T11:47:00.000Z",
+   "startTime": "2026-12-19T11:49:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-19T00:24:03.027Z",
+   "publishedAt": "2026-12-19T11:27:29.325Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-19T11:17:00.000Z",
    "runners": [
-    {
-     "number": 8,
-     "name": "INSTINCT SAINT BAR",
-     "rank": 1,
-     "pWin": 0.1788,
-     "pPlace": 0.4282,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ taux de victoire en carrière",
-      "+ déferré des quatre pieds",
-      "− repos depuis la dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "KISS ME HONEY",
-     "rank": 2,
-     "pWin": 0.155,
-     "pPlace": 0.3906,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ réussite du driver ou du jockey",
-      "+ âge",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 14,
-     "name": "JOUR DE FETE",
-     "rank": 3,
-     "pWin": 0.1539,
-     "pPlace": 0.3889,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ déferré des quatre pieds",
-      "+ mâle"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 7,
-     "name": "JOJOBA DE QUERAY",
-     "rank": 4,
-     "pWin": 0.1469,
-     "pPlace": 0.3772,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "+ déferré des quatre pieds",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 11,
-     "name": "KHAL'S FELLA",
-     "rank": 5,
-     "pWin": 0.0655,
-     "pPlace": 0.2164,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "+ âge"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 12,
      "name": "JASON",
-     "rank": 6,
-     "pWin": 0.0635,
-     "pPlace": 0.2116,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.2354,
+     "pPlace": 0.507,
+     "pOdds": 0.2574,
+     "odds": 3.3,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -1479,29 +1415,49 @@
      "nonRunner": false
     },
     {
-     "number": 9,
-     "name": "HESCORT LOVE",
-     "rank": 7,
-     "pWin": 0.049,
-     "pPlace": 0.1759,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "number": 7,
+     "name": "JOJOBA DE QUERAY",
+     "rank": 2,
+     "pWin": 0.1224,
+     "pPlace": 0.334,
+     "pOdds": 0.1011,
+     "odds": 8.4,
+     "value": {
+      "ratio": 1.2107
+     },
      "reasons": [
+      "− activité du driver ou du jockey",
       "+ déferré des quatre pieds",
-      "− âge",
       "+ classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 2,
+     "name": "KISS ME HONEY",
+     "rank": 3,
+     "pWin": 0.1129,
+     "pPlace": 0.3161,
+     "pOdds": 0.0913,
+     "odds": 9.3,
+     "value": {
+      "ratio": 1.2366
+     },
+     "reasons": [
+      "+ réussite du driver ou du jockey",
+      "+ âge",
+      "+ activité du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 10,
      "name": "KELLE BEAUTE",
-     "rank": 8,
-     "pWin": 0.0454,
-     "pPlace": 0.1666,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.0968,
+     "pPlace": 0.2844,
+     "pOdds": 0.1089,
+     "odds": 7.8,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -1511,13 +1467,79 @@
      "nonRunner": false
     },
     {
+     "number": 14,
+     "name": "JOUR DE FETE",
+     "rank": 5,
+     "pWin": 0.0963,
+     "pPlace": 0.2836,
+     "pOdds": 0.0772,
+     "odds": 11,
+     "value": {
+      "ratio": 1.2474
+     },
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "+ mâle"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 11,
+     "name": "KHAL'S FELLA",
+     "rank": 6,
+     "pWin": 0.0852,
+     "pPlace": 0.2604,
+     "pOdds": 0.0858,
+     "odds": 9.9,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "+ âge"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 9,
+     "name": "HESCORT LOVE",
+     "rank": 7,
+     "pWin": 0.066,
+     "pPlace": 0.2177,
+     "pOdds": 0.0708,
+     "odds": 12,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "− âge",
+      "+ classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 8,
+     "name": "INSTINCT SAINT BAR",
+     "rank": 8,
+     "pWin": 0.0433,
+     "pPlace": 0.1612,
+     "pOdds": 0.0315,
+     "odds": 27,
+     "value": null,
+     "reasons": [
+      "+ taux de victoire en carrière",
+      "+ déferré des quatre pieds",
+      "− repos depuis la dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 6,
      "name": "GREAT DANCER",
      "rank": 9,
-     "pWin": 0.0333,
-     "pPlace": 0.1333,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0371,
+     "pPlace": 0.1442,
+     "pOdds": 0.0425,
+     "odds": 20,
      "value": null,
      "reasons": [
       "− âge",
@@ -1530,10 +1552,10 @@
      "number": 5,
      "name": "HORS BORD",
      "rank": 10,
-     "pWin": 0.029,
-     "pPlace": 0.1208,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0342,
+     "pPlace": 0.1361,
+     "pOdds": 0.0404,
+     "odds": 21,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -1543,45 +1565,13 @@
      "nonRunner": false
     },
     {
-     "number": 13,
-     "name": "IRON MESLOIS",
-     "rank": 11,
-     "pWin": 0.0242,
-     "pPlace": 0.1061,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− taux de victoire en carrière",
-      "+ déferré des quatre pieds",
-      "− réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 3,
-     "name": "HIGH FIRE DAIRPET",
-     "rank": 12,
-     "pWin": 0.0181,
-     "pPlace": 0.086,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− âge",
-      "− réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 15,
      "name": "HELIOS SI",
-     "rank": 13,
-     "pWin": 0.0142,
-     "pPlace": 0.0726,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.0225,
+     "pPlace": 0.1008,
+     "pOdds": 0.0315,
+     "odds": 27,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -1591,17 +1581,33 @@
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "IRIS FROM",
-     "rank": 14,
-     "pWin": 0.0118,
-     "pPlace": 0.0636,
-     "pOdds": null,
-     "odds": null,
+     "number": 3,
+     "name": "HIGH FIRE DAIRPET",
+     "rank": 12,
+     "pWin": 0.0174,
+     "pPlace": 0.0838,
+     "pOdds": 0.0223,
+     "odds": 38,
      "value": null,
      "reasons": [
-      "− déferré des quatre pieds",
-      "− réussite du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "− âge",
+      "− réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 13,
+     "name": "IRON MESLOIS",
+     "rank": 13,
+     "pWin": 0.0116,
+     "pPlace": 0.0626,
+     "pOdds": 0.0133,
+     "odds": 64,
+     "value": null,
+     "reasons": [
+      "− taux de victoire en carrière",
+      "+ déferré des quatre pieds",
       "− réussite de l'entraîneur"
      ],
      "nonRunner": false
@@ -1609,16 +1615,32 @@
     {
      "number": 1,
      "name": "IPALIO",
-     "rank": 15,
-     "pWin": 0.0115,
-     "pPlace": 0.0622,
-     "pOdds": null,
-     "odds": null,
+     "rank": 14,
+     "pWin": 0.0101,
+     "pPlace": 0.0569,
+     "pOdds": 0.0142,
+     "odds": 60,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
       "− taux de victoire en carrière",
       "+ même driver ou jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 4,
+     "name": "IRIS FROM",
+     "rank": 15,
+     "pWin": 0.0087,
+     "pPlace": 0.0512,
+     "pOdds": 0.012,
+     "odds": 71,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "− réussite du driver ou du jockey",
+      "− réussite de l'entraîneur"
      ],
      "nonRunner": false
     }
