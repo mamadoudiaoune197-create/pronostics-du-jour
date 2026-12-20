@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-20T10:47:28.130Z",
- "dataUpdatedAt": "2026-12-20T10:47:27.935Z",
+ "generatedAt": "2026-12-20T11:07:31.051Z",
+ "dataUpdatedAt": "2026-12-20T11:07:29.919Z",
  "timezone": "UTC",
  "date": "2026-12-20",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -50,21 +50,21 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 254,
+    "predicted": 255,
     "counted": 235,
-    "waiting": 2,
+    "waiting": 3,
     "abandoned": 0,
     "excluded": 17,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 39,
+    "predicted": 38,
     "counted": 16,
-    "waiting": 22,
+    "waiting": 21,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 25,
+     "passage_matin": 24,
      "ref_absente": 0,
      "ref_trop_ancienne": 0,
      "ref_incomplete": 0,
@@ -689,20 +689,52 @@
    "quinte": false,
    "startTime": "2026-12-20T11:31:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-20T08:33:28.683Z",
+   "publishedAt": "2026-12-20T11:07:29.919Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-20T08:30:17.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-20T11:01:00.000Z",
    "runners": [
+    {
+     "number": 12,
+     "name": "NOUGAT ALDO",
+     "rank": 1,
+     "pWin": 0.1572,
+     "pPlace": 0.3863,
+     "pOdds": 0.1591,
+     "odds": 5.3,
+     "value": null,
+     "reasons": [
+      "− classements récents",
+      "+ taux de victoire en carrière",
+      "+ vitesse inconnue"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 14,
+     "name": "NARVAL DU PINAGUET",
+     "rank": 2,
+     "pWin": 0.142,
+     "pPlace": 0.3613,
+     "pOdds": 0.1454,
+     "odds": 5.8,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "− courses au-dessus de sa cote",
+      "+ classements récents"
+     ],
+     "nonRunner": false
+    },
     {
      "number": 4,
      "name": "NONAME DE CHENU",
-     "rank": 1,
-     "pWin": 0.1976,
-     "pPlace": 0.4509,
-     "pOdds": 0.1829,
-     "odds": 4.6,
+     "rank": 3,
+     "pWin": 0.136,
+     "pPlace": 0.3511,
+     "pOdds": 0.1222,
+     "odds": 6.9,
      "value": null,
      "reasons": [
       "+ mâle",
@@ -714,11 +746,11 @@
     {
      "number": 6,
      "name": "NAPOLEON RANAIS",
-     "rank": 2,
-     "pWin": 0.1089,
-     "pPlace": 0.3046,
-     "pOdds": 0.1153,
-     "odds": 7.3,
+     "rank": 4,
+     "pWin": 0.1138,
+     "pPlace": 0.311,
+     "pOdds": 0.1204,
+     "odds": 7,
      "value": null,
      "reasons": [
       "+ repos depuis la dernière course",
@@ -728,45 +760,29 @@
      "nonRunner": false
     },
     {
-     "number": 14,
-     "name": "NARVAL DU PINAGUET",
-     "rank": 3,
-     "pWin": 0.1047,
-     "pPlace": 0.2966,
-     "pOdds": 0.1052,
-     "odds": 8,
+     "number": 1,
+     "name": "NUREYEV DES GLENAN",
+     "rank": 5,
+     "pWin": 0.0725,
+     "pPlace": 0.227,
+     "pOdds": 0.0703,
+     "odds": 12,
      "value": null,
      "reasons": [
-      "+ activité du driver ou du jockey",
-      "− courses au-dessus de sa cote",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 12,
-     "name": "NOUGAT ALDO",
-     "rank": 4,
-     "pWin": 0.1041,
-     "pPlace": 0.2954,
-     "pOdds": 0.1026,
-     "odds": 8.2,
-     "value": null,
-     "reasons": [
-      "− classements récents",
-      "+ taux de victoire en carrière",
-      "+ vitesse inconnue"
+      "+ vitesse inconnue",
+      "+ réussite de l'entraîneur",
+      "− courses récentes"
      ],
      "nonRunner": false
     },
     {
      "number": 5,
      "name": "NEW COUET",
-     "rank": 5,
-     "pWin": 0.0904,
-     "pPlace": 0.2677,
-     "pOdds": 0.0841,
-     "odds": 10,
+     "rank": 6,
+     "pWin": 0.0663,
+     "pPlace": 0.2132,
+     "pOdds": 0.0602,
+     "odds": 14,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -778,123 +794,27 @@
     {
      "number": 11,
      "name": "NIRVANA D'HELIOS",
-     "rank": 6,
-     "pWin": 0.0785,
-     "pPlace": 0.2427,
-     "pOdds": 0.0841,
-     "odds": 10,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "− courses au-dessus de sa cote",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 1,
-     "name": "NUREYEV DES GLENAN",
      "rank": 7,
-     "pWin": 0.0721,
-     "pPlace": 0.2286,
-     "pOdds": 0.0701,
-     "odds": 12,
-     "value": null,
-     "reasons": [
-      "+ vitesse inconnue",
-      "+ réussite de l'entraîneur",
-      "− courses récentes"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 3,
-     "name": "NEW LIFE",
-     "rank": 8,
-     "pWin": 0.0616,
-     "pPlace": 0.2043,
-     "pOdds": 0.0701,
-     "odds": 12,
-     "value": null,
-     "reasons": [
-      "− gains par course",
-      "+ courses au-dessus de sa cote",
-      "+ gains de l'an dernier"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 8,
-     "name": "NEYMAR DU POTO",
-     "rank": 9,
-     "pWin": 0.0567,
-     "pPlace": 0.1926,
-     "pOdds": 0.0601,
+     "pWin": 0.0577,
+     "pPlace": 0.1929,
+     "pOdds": 0.0602,
      "odds": 14,
      "value": null,
      "reasons": [
-      "− courses au-dessus de sa cote",
-      "− réussite de l'entraîneur",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 9,
-     "name": "NO DOUBT WALLIE",
-     "rank": 10,
-     "pWin": 0.0376,
-     "pPlace": 0.1435,
-     "pOdds": 0.0443,
-     "odds": 19,
-     "value": null,
-     "reasons": [
       "− activité du driver ou du jockey",
-      "+ classements récents",
-      "− repos depuis la dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 13,
-     "name": "NASSFELD",
-     "rank": 11,
-     "pWin": 0.0344,
-     "pPlace": 0.1346,
-     "pOdds": 0.0301,
-     "odds": 28,
-     "value": null,
-     "reasons": [
-      "+ gains par course",
-      "− repos depuis la dernière course",
-      "+ réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 7,
-     "name": "NIGHT FOR MONEY",
-     "rank": 12,
-     "pWin": 0.0254,
-     "pPlace": 0.1082,
-     "pOdds": 0.0234,
-     "odds": 36,
-     "value": null,
-     "reasons": [
-      "+ repos depuis la dernière course",
-      "+ réussite de l'entraîneur",
-      "− hongre"
+      "− courses au-dessus de sa cote",
+      "+ classements récents"
      ],
      "nonRunner": false
     },
     {
      "number": 10,
      "name": "NACRE GLAM",
-     "rank": 13,
-     "pWin": 0.0252,
-     "pPlace": 0.1075,
-     "pOdds": 0.0247,
-     "odds": 34,
+     "rank": 8,
+     "pWin": 0.0542,
+     "pPlace": 0.1845,
+     "pOdds": 0.0562,
+     "odds": 15,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -904,13 +824,93 @@
      "nonRunner": false
     },
     {
+     "number": 8,
+     "name": "NEYMAR DU POTO",
+     "rank": 9,
+     "pWin": 0.0475,
+     "pPlace": 0.1679,
+     "pOdds": 0.0496,
+     "odds": 17,
+     "value": null,
+     "reasons": [
+      "− courses au-dessus de sa cote",
+      "− réussite de l'entraîneur",
+      "+ classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 7,
+     "name": "NIGHT FOR MONEY",
+     "rank": 10,
+     "pWin": 0.0387,
+     "pPlace": 0.1449,
+     "pOdds": 0.0367,
+     "odds": 23,
+     "value": null,
+     "reasons": [
+      "+ repos depuis la dernière course",
+      "+ réussite de l'entraîneur",
+      "− hongre"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 13,
+     "name": "NASSFELD",
+     "rank": 11,
+     "pWin": 0.0358,
+     "pPlace": 0.1368,
+     "pOdds": 0.0312,
+     "odds": 27,
+     "value": null,
+     "reasons": [
+      "+ gains par course",
+      "− repos depuis la dernière course",
+      "+ réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 9,
+     "name": "NO DOUBT WALLIE",
+     "rank": 12,
+     "pWin": 0.033,
+     "pPlace": 0.129,
+     "pOdds": 0.0383,
+     "odds": 22,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "+ classements récents",
+      "− repos depuis la dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 3,
+     "name": "NEW LIFE",
+     "rank": 13,
+     "pWin": 0.0312,
+     "pPlace": 0.1241,
+     "pOdds": 0.0337,
+     "odds": 25,
+     "value": null,
+     "reasons": [
+      "− gains par course",
+      "+ courses au-dessus de sa cote",
+      "+ gains de l'an dernier"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 2,
      "name": "NECTAR DE JANZE",
      "rank": 14,
-     "pWin": 0.0028,
-     "pPlace": 0.0228,
-     "pOdds": 0.0029,
-     "odds": 288,
+     "pWin": 0.0141,
+     "pPlace": 0.07,
+     "pOdds": 0.0165,
+     "odds": 51,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
