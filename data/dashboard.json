@@ -1,16 +1,13 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-20T18:27:22.339Z",
- "dataUpdatedAt": "2026-12-20T14:44:25.065Z",
+ "generatedAt": "2026-12-20T18:47:35.761Z",
+ "dataUpdatedAt": "2026-12-20T18:47:35.586Z",
  "timezone": "UTC",
  "date": "2026-12-20",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
  "collection": {
   "pmu": {
-   "state": "suspended",
-   "since": "2026-12-20T15:07:22.259Z",
-   "reason": "403",
-   "resume": "on_decision"
+   "state": "active"
   },
   "malijet": {
    "state": "active"
@@ -21,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-20",
   "j0": null,
-  "races": 287,
+  "races": 292,
   "coverage": {
    "days": 10,
    "incompleteDays": 1,
@@ -53,21 +50,21 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 266,
+    "predicted": 267,
     "counted": 235,
-    "waiting": 14,
+    "waiting": 15,
     "abandoned": 0,
     "excluded": 17,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 28,
+    "predicted": 27,
     "counted": 16,
-    "waiting": 11,
+    "waiting": 10,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 14,
+     "passage_matin": 13,
      "ref_absente": 0,
      "ref_trop_ancienne": 0,
      "ref_incomplete": 0,
@@ -4966,7 +4963,7 @@
    "distance": 2600,
    "quinte": false,
    "startTime": "2026-12-20T16:52:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-20T08:34:02.807Z",
    "publishedBeforeStart": true,
    "passStatus": "matin",
@@ -5118,8 +5115,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    9,
+    6,
+    3,
+    5,
+    2
+   ],
+   "winners": [
+    9
+   ]
   },
   {
    "id": "R1C9",
@@ -5131,7 +5136,7 @@
    "distance": 2850,
    "quinte": false,
    "startTime": "2026-12-20T17:10:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-20T08:34:04.709Z",
    "publishedBeforeStart": true,
    "passStatus": "matin",
@@ -5395,8 +5400,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    2,
+    10,
+    7,
+    13,
+    4
+   ],
+   "winners": [
+    2
+   ]
   },
   {
    "id": "R5C5",
@@ -5408,7 +5421,7 @@
    "distance": 1500,
    "quinte": false,
    "startTime": "2026-12-20T17:27:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-20T08:34:06.983Z",
    "publishedBeforeStart": true,
    "passStatus": "matin",
@@ -5544,8 +5557,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    5,
+    2,
+    8,
+    6,
+    1
+   ],
+   "winners": [
+    5
+   ]
   },
   {
    "id": "R5C6",
@@ -5557,7 +5578,7 @@
    "distance": 2600,
    "quinte": false,
    "startTime": "2026-12-20T18:02:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-20T08:34:08.743Z",
    "publishedBeforeStart": true,
    "passStatus": "matin",
@@ -5693,8 +5714,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    7,
+    4,
+    6,
+    3,
+    1
+   ],
+   "winners": [
+    7
+   ]
   },
   {
    "id": "R5C7",
@@ -5706,7 +5735,7 @@
    "distance": 2000,
    "quinte": false,
    "startTime": "2026-12-20T18:34:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-20T08:34:10.712Z",
    "publishedBeforeStart": true,
    "passStatus": "matin",
@@ -5842,8 +5871,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    3,
+    1,
+    8,
+    4,
+    7
+   ],
+   "winners": [
+    3
+   ]
   },
   {
    "id": "R5C8",
@@ -5856,20 +5893,20 @@
    "quinte": false,
    "startTime": "2026-12-20T19:06:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-20T08:34:12.713Z",
+   "publishedAt": "2026-12-20T18:47:25.753Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-20T08:30:35.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-20T18:37:43.000Z",
    "runners": [
     {
      "number": 4,
      "name": "ATARA",
      "rank": 1,
-     "pWin": 0.2998,
-     "pPlace": 0.6831,
-     "pOdds": 0.312,
-     "odds": 2.7,
+     "pWin": 0.3837,
+     "pPlace": 0.7835,
+     "pOdds": 0.4188,
+     "odds": 2,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -5879,29 +5916,13 @@
      "nonRunner": false
     },
     {
-     "number": 1,
-     "name": "CANNCITY",
-     "rank": 2,
-     "pWin": 0.1398,
-     "pPlace": 0.4323,
-     "pOdds": 0.1428,
-     "odds": 5.9,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "− poids porté",
-      "+ mâle"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 6,
      "name": "DULCINA CHOP",
-     "rank": 3,
-     "pWin": 0.1388,
-     "pPlace": 0.43,
-     "pOdds": 0.1296,
-     "odds": 6.5,
+     "rank": 2,
+     "pWin": 0.1549,
+     "pPlace": 0.4926,
+     "pOdds": 0.147,
+     "odds": 5.7,
      "value": null,
      "reasons": [
       "+ mâle",
@@ -5911,13 +5932,47 @@
      "nonRunner": false
     },
     {
+     "number": 7,
+     "name": "MAX WIN",
+     "rank": 3,
+     "pWin": 0.1273,
+     "pPlace": 0.4302,
+     "pOdds": 0.1269,
+     "odds": 6.6,
+     "value": null,
+     "reasons": [
+      "− valeur au handicap",
+      "+ poids porté",
+      "− mâle"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 2,
+     "name": "SEA JOLIE",
+     "rank": 4,
+     "pWin": 0.1004,
+     "pPlace": 0.3612,
+     "pOdds": 0.0873,
+     "odds": 9.6,
+     "value": {
+      "ratio": 1.1501
+     },
+     "reasons": [
+      "+ valeur au handicap",
+      "+ réussite du driver ou du jockey",
+      "− poids porté"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 3,
      "name": "TROPHY WINNER",
-     "rank": 4,
-     "pWin": 0.1116,
-     "pPlace": 0.3665,
-     "pOdds": 0.0991,
-     "odds": 8.5,
+     "rank": 5,
+     "pWin": 0.0794,
+     "pPlace": 0.3011,
+     "pOdds": 0.0644,
+     "odds": 13,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -5929,11 +5984,11 @@
     {
      "number": 5,
      "name": "GOODMONT",
-     "rank": 5,
-     "pWin": 0.1007,
-     "pPlace": 0.339,
-     "pOdds": 0.1138,
-     "odds": 7.4,
+     "rank": 6,
+     "pWin": 0.0603,
+     "pPlace": 0.2414,
+     "pOdds": 0.0598,
+     "odds": 14,
      "value": null,
      "reasons": [
       "− mâle",
@@ -5943,34 +5998,18 @@
      "nonRunner": false
     },
     {
-     "number": 2,
-     "name": "SEA JOLIE",
-     "rank": 6,
-     "pWin": 0.0896,
-     "pPlace": 0.3096,
-     "pOdds": 0.0766,
-     "odds": 11,
+     "number": 1,
+     "name": "CANNCITY",
+     "rank": 7,
+     "pWin": 0.0596,
+     "pPlace": 0.2389,
+     "pOdds": 0.0493,
+     "odds": 17,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
-      "+ réussite du driver ou du jockey",
-      "− poids porté"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 7,
-     "name": "MAX WIN",
-     "rank": 7,
-     "pWin": 0.0839,
-     "pPlace": 0.2938,
-     "pOdds": 0.0766,
-     "odds": 11,
-     "value": null,
-     "reasons": [
-      "− valeur au handicap",
-      "+ poids porté",
-      "− mâle"
+      "− poids porté",
+      "+ mâle"
      ],
      "nonRunner": false
     },
@@ -5978,10 +6017,10 @@
      "number": 8,
      "name": "MARIBELLA",
      "rank": 8,
-     "pWin": 0.0359,
-     "pPlace": 0.1458,
-     "pOdds": 0.0496,
-     "odds": 17,
+     "pWin": 0.0344,
+     "pPlace": 0.1511,
+     "pOdds": 0.0465,
+     "odds": 18,
      "value": null,
      "reasons": [
       "− valeur au handicap",
