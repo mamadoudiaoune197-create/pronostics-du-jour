@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-20T12:47:31.046Z",
- "dataUpdatedAt": "2026-12-20T12:47:30.866Z",
+ "generatedAt": "2026-12-20T13:07:31.439Z",
+ "dataUpdatedAt": "2026-12-20T13:07:31.260Z",
  "timezone": "UTC",
  "date": "2026-12-20",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-20",
   "j0": null,
-  "races": 280,
+  "races": 281,
   "coverage": {
    "days": 10,
    "incompleteDays": 1,
@@ -50,21 +50,21 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 260,
+    "predicted": 261,
     "counted": 235,
-    "waiting": 8,
+    "waiting": 9,
     "abandoned": 0,
     "excluded": 17,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 34,
+    "predicted": 33,
     "counted": 16,
-    "waiting": 17,
+    "waiting": 16,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 20,
+     "passage_matin": 19,
      "ref_absente": 0,
      "ref_trop_ancienne": 0,
      "ref_incomplete": 0,
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 264,
-   "winners": 47,
-   "placed": 124,
-   "expectedWinnersModel": 50.4,
-   "expectedWinnersOdds": 40.22,
-   "stakes": 264,
-   "returned": 225.5,
-   "yield": -0.1458
+   "badges": 266,
+   "winners": 48,
+   "placed": 125,
+   "expectedWinnersModel": 50.62,
+   "expectedWinnersOdds": 40.37,
+   "stakes": 266,
+   "returned": 231.8,
+   "yield": -0.1286
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -1407,7 +1407,7 @@
    "distance": 2800,
    "quinte": false,
    "startTime": "2026-12-20T12:40:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-20T12:27:24.783Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -1659,8 +1659,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    14,
+    1,
+    5,
+    8,
+    10
+   ],
+   "winners": [
+    14
+   ]
   },
   {
    "id": "R1C2",
@@ -1888,22 +1896,22 @@
    "quinte": false,
    "startTime": "2026-12-20T13:15:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-20T12:47:28.863Z",
+   "publishedAt": "2026-12-20T13:07:27.259Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
+   "passStatus": "nominal",
    "oddsSource": "H-30",
-   "oddsAt": "2026-12-20T12:45:00.000Z",
+   "oddsAt": "2026-12-20T12:57:02.000Z",
    "runners": [
     {
      "number": 4,
      "name": "KANSAS DJOB",
      "rank": 1,
-     "pWin": 0.194,
-     "pPlace": 0.4427,
-     "pOdds": 0.1659,
+     "pWin": 0.1935,
+     "pPlace": 0.4438,
+     "pOdds": 0.1656,
      "odds": 5.1,
      "value": {
-      "ratio": 1.1694
+      "ratio": 1.1685
      },
      "reasons": [
       "+ déferré des quatre pieds",
@@ -1916,9 +1924,9 @@
      "number": 17,
      "name": "JANGO DU THANA",
      "rank": 2,
-     "pWin": 0.1746,
-     "pPlace": 0.414,
-     "pOdds": 0.1801,
+     "pWin": 0.1742,
+     "pPlace": 0.4151,
+     "pOdds": 0.1797,
      "odds": 4.7,
      "value": null,
      "reasons": [
@@ -1932,9 +1940,9 @@
      "number": 9,
      "name": "KOMINA",
      "rank": 3,
-     "pWin": 0.0981,
-     "pPlace": 0.2807,
-     "pOdds": 0.0973,
+     "pWin": 0.0979,
+     "pPlace": 0.2817,
+     "pOdds": 0.0971,
      "odds": 8.7,
      "value": null,
      "reasons": [
@@ -1948,10 +1956,10 @@
      "number": 14,
      "name": "KOPA VRIE",
      "rank": 4,
-     "pWin": 0.0918,
-     "pPlace": 0.2679,
-     "pOdds": 0.092,
-     "odds": 9.2,
+     "pWin": 0.0925,
+     "pPlace": 0.2708,
+     "pOdds": 0.0928,
+     "odds": 9.1,
      "value": null,
      "reasons": [
       "+ réussite de l'entraîneur",
@@ -1964,10 +1972,10 @@
      "number": 15,
      "name": "JOKER DE MARZY",
      "rank": 5,
-     "pWin": 0.0874,
-     "pPlace": 0.2589,
-     "pOdds": 0.0891,
-     "odds": 9.5,
+     "pWin": 0.088,
+     "pPlace": 0.2616,
+     "pOdds": 0.0898,
+     "odds": 9.4,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -1980,9 +1988,9 @@
      "number": 11,
      "name": "KANGALA DE FAEL",
      "rank": 6,
-     "pWin": 0.0793,
-     "pPlace": 0.2419,
-     "pOdds": 0.0769,
+     "pWin": 0.0792,
+     "pPlace": 0.2428,
+     "pOdds": 0.0768,
      "odds": 11,
      "value": null,
      "reasons": [
@@ -1996,15 +2004,15 @@
      "number": 2,
      "name": "KID D'ECHAL",
      "rank": 7,
-     "pWin": 0.0599,
-     "pPlace": 0.1979,
-     "pOdds": 0.0564,
+     "pWin": 0.0597,
+     "pPlace": 0.1988,
+     "pOdds": 0.0563,
      "odds": 15,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
       "− déferré des quatre pieds",
-      "+ réussite de l'entraîneur"
+      "− classements récents"
      ],
      "nonRunner": false
     },
@@ -2012,15 +2020,15 @@
      "number": 7,
      "name": "KISS ME SMART",
      "rank": 8,
-     "pWin": 0.0499,
-     "pPlace": 0.1736,
-     "pOdds": 0.0564,
+     "pWin": 0.0497,
+     "pPlace": 0.1744,
+     "pOdds": 0.0563,
      "odds": 15,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
       "− réussite de l'entraîneur",
-      "− réussite du driver ou du jockey"
+      "− activité du driver ou du jockey"
      ],
      "nonRunner": false
     },
@@ -2028,14 +2036,14 @@
      "number": 12,
      "name": "JOUR ET NUIT",
      "rank": 9,
-     "pWin": 0.044,
-     "pPlace": 0.1588,
-     "pOdds": 0.0529,
-     "odds": 16,
+     "pWin": 0.0467,
+     "pPlace": 0.1666,
+     "pOdds": 0.0563,
+     "odds": 15,
      "value": null,
      "reasons": [
-      "+ activité du driver ou du jockey",
       "− classements récents",
+      "+ activité du driver ou du jockey",
       "− déferré des quatre pieds"
      ],
      "nonRunner": false
@@ -2044,9 +2052,9 @@
      "number": 5,
      "name": "JOLI ALEZAN",
      "rank": 10,
-     "pWin": 0.0288,
-     "pPlace": 0.1168,
-     "pOdds": 0.0242,
+     "pWin": 0.0287,
+     "pPlace": 0.1174,
+     "pOdds": 0.0241,
      "odds": 35,
      "value": null,
      "reasons": [
@@ -2060,10 +2068,10 @@
      "number": 6,
      "name": "KATANE DU CORTA",
      "rank": 11,
-     "pWin": 0.0274,
-     "pPlace": 0.1128,
-     "pOdds": 0.0264,
-     "odds": 32,
+     "pWin": 0.0282,
+     "pPlace": 0.1158,
+     "pOdds": 0.0272,
+     "odds": 31,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -2076,9 +2084,9 @@
      "number": 13,
      "name": "KID PARKER",
      "rank": 12,
-     "pWin": 0.0252,
-     "pPlace": 0.1061,
-     "pOdds": 0.0353,
+     "pWin": 0.0251,
+     "pPlace": 0.1067,
+     "pOdds": 0.0352,
      "odds": 24,
      "value": null,
      "reasons": [
@@ -2092,15 +2100,15 @@
      "number": 10,
      "name": "KING DE GINAI",
      "rank": 13,
-     "pWin": 0.0129,
-     "pPlace": 0.0654,
+     "pWin": 0.0128,
+     "pPlace": 0.0658,
      "pOdds": 0.0154,
      "odds": 55,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
-      "− réussite du driver ou du jockey",
-      "− recul au départ"
+      "− activité du driver ou du jockey",
+      "− réussite du driver ou du jockey"
      ],
      "nonRunner": false
     },
@@ -2108,15 +2116,15 @@
      "number": 8,
      "name": "KACHA DE L'ITON",
      "rank": 14,
-     "pWin": 0.0097,
-     "pPlace": 0.0535,
-     "pOdds": 0.0113,
-     "odds": 75,
+     "pWin": 0.0098,
+     "pPlace": 0.0543,
+     "pOdds": 0.0114,
+     "odds": 74,
      "value": null,
      "reasons": [
       "− repos depuis la dernière course",
       "− déferré des quatre pieds",
-      "+ réussite de l'entraîneur"
+      "− activité du driver ou du jockey"
      ],
      "nonRunner": false
     },
@@ -2125,7 +2133,7 @@
      "name": "KEL AIR D'EOLE",
      "rank": 15,
      "pWin": 0.009,
-     "pPlace": 0.0506,
+     "pPlace": 0.051,
      "pOdds": 0.0094,
      "odds": 90,
      "value": null,
@@ -2141,30 +2149,14 @@
      "name": "KARINE DU DOLLAR",
      "rank": 16,
      "pWin": 0.0049,
-     "pPlace": 0.033,
+     "pPlace": 0.0334,
      "pOdds": 0.0066,
-     "odds": 129,
+     "odds": 128,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
       "− réussite de l'entraîneur",
-      "− réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 1,
-     "name": "KIRMANE DE LAVAU",
-     "rank": 17,
-     "pWin": 0.0033,
-     "pPlace": 0.0252,
-     "pOdds": 0.0044,
-     "odds": 192,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "− déferré des quatre pieds",
-      "− classements récents"
+      "− déferré des quatre pieds"
      ],
      "nonRunner": false
     }
@@ -2183,36 +2175,20 @@
    "quinte": false,
    "startTime": "2026-12-20T13:33:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-20T08:33:40.694Z",
+   "publishedAt": "2026-12-20T13:07:29.437Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-20T08:30:45.000Z",
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-20T13:07:20.000Z",
    "runners": [
-    {
-     "number": 12,
-     "name": "NUEVO CASH",
-     "rank": 1,
-     "pWin": 0.3322,
-     "pPlace": 0.655,
-     "pOdds": 0.3815,
-     "odds": 2.2,
-     "value": null,
-     "reasons": [
-      "+ réussite de l'entraîneur",
-      "+ mâle",
-      "+ activité de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 11,
      "name": "NIKITA DES CHARMES",
-     "rank": 2,
-     "pWin": 0.148,
-     "pPlace": 0.4143,
-     "pOdds": 0.1354,
-     "odds": 6.2,
+     "rank": 1,
+     "pWin": 0.2759,
+     "pPlace": 0.6022,
+     "pOdds": 0.3136,
+     "odds": 2.7,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -2222,13 +2198,29 @@
      "nonRunner": false
     },
     {
+     "number": 12,
+     "name": "NUEVO CASH",
+     "rank": 2,
+     "pWin": 0.2201,
+     "pPlace": 0.5328,
+     "pOdds": 0.2229,
+     "odds": 3.8,
+     "value": null,
+     "reasons": [
+      "+ réussite de l'entraîneur",
+      "− activité du driver ou du jockey",
+      "+ même driver ou jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 7,
      "name": "NELSON DU PONT",
      "rank": 3,
-     "pWin": 0.1458,
-     "pPlace": 0.4104,
-     "pOdds": 0.1354,
-     "odds": 6.2,
+     "pWin": 0.1439,
+     "pPlace": 0.4117,
+     "pOdds": 0.1344,
+     "odds": 6.3,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -2238,29 +2230,13 @@
      "nonRunner": false
     },
     {
-     "number": 13,
-     "name": "NINJA DE L'ENVOL",
-     "rank": 4,
-     "pWin": 0.078,
-     "pPlace": 0.2691,
-     "pOdds": 0.0839,
-     "odds": 10,
-     "value": null,
-     "reasons": [
-      "− victoires récentes",
-      "− réussite du driver ou du jockey",
-      "− réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 10,
      "name": "NOVA JENILOU",
-     "rank": 5,
-     "pWin": 0.0708,
-     "pPlace": 0.2515,
-     "pOdds": 0.06,
-     "odds": 14,
+     "rank": 4,
+     "pWin": 0.0794,
+     "pPlace": 0.2764,
+     "pOdds": 0.0706,
+     "odds": 12,
      "value": null,
      "reasons": [
       "+ victoires récentes",
@@ -2270,29 +2246,13 @@
      "nonRunner": false
     },
     {
-     "number": 9,
-     "name": "NEW MONEY",
-     "rank": 6,
-     "pWin": 0.06,
-     "pPlace": 0.2238,
-     "pOdds": 0.0525,
-     "odds": 16,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ réussite du driver ou du jockey",
-      "− victoires récentes"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 5,
      "name": "NATIVITY QUICK",
-     "rank": 7,
-     "pWin": 0.0537,
-     "pPlace": 0.2069,
-     "pOdds": 0.04,
-     "odds": 21,
+     "rank": 5,
+     "pWin": 0.069,
+     "pPlace": 0.2508,
+     "pOdds": 0.0565,
+     "odds": 15,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -2302,13 +2262,45 @@
      "nonRunner": false
     },
     {
+     "number": 13,
+     "name": "NINJA DE L'ENVOL",
+     "rank": 6,
+     "pWin": 0.0639,
+     "pPlace": 0.2377,
+     "pOdds": 0.0651,
+     "odds": 13,
+     "value": null,
+     "reasons": [
+      "− victoires récentes",
+      "− réussite du driver ou du jockey",
+      "− réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 9,
+     "name": "NEW MONEY",
+     "rank": 7,
+     "pWin": 0.0599,
+     "pPlace": 0.227,
+     "pOdds": 0.0529,
+     "odds": 16,
+     "value": null,
+     "reasons": [
+      "+ réussite du driver ou du jockey",
+      "+ activité du driver ou du jockey",
+      "− victoires récentes"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 3,
      "name": "NESTINA",
      "rank": 8,
-     "pWin": 0.0342,
-     "pPlace": 0.1499,
-     "pOdds": 0.0323,
-     "odds": 26,
+     "pWin": 0.0315,
+     "pPlace": 0.1437,
+     "pOdds": 0.0292,
+     "odds": 29,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -2318,45 +2310,29 @@
      "nonRunner": false
     },
     {
-     "number": 1,
-     "name": "NIGHT FOR YOU",
-     "rank": 9,
-     "pWin": 0.0242,
-     "pPlace": 0.1168,
-     "pOdds": 0.0289,
-     "odds": 29,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "− victoires récentes",
-      "+ même driver ou jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 8,
      "name": "NYX DE VAL",
-     "rank": 10,
-     "pWin": 0.0155,
-     "pPlace": 0.0846,
-     "pOdds": 0.0138,
-     "odds": 61,
+     "rank": 9,
+     "pWin": 0.023,
+     "pPlace": 0.1145,
+     "pOdds": 0.0235,
+     "odds": 36,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
       "+ même driver ou jockey",
-      "− activité de l'entraîneur"
+      "− mâle"
      ],
      "nonRunner": false
     },
     {
      "number": 4,
      "name": "NEWTON ELLIS",
-     "rank": 11,
-     "pWin": 0.0149,
-     "pPlace": 0.0822,
-     "pOdds": 0.0122,
-     "odds": 69,
+     "rank": 10,
+     "pWin": 0.0132,
+     "pPlace": 0.0768,
+     "pOdds": 0.0105,
+     "odds": 81,
      "value": null,
      "reasons": [
       "− même driver ou jockey",
@@ -2366,34 +2342,34 @@
      "nonRunner": false
     },
     {
+     "number": 2,
+     "name": "NEMESIS DU METZ",
+     "rank": 11,
+     "pWin": 0.0121,
+     "pPlace": 0.0725,
+     "pOdds": 0.013,
+     "odds": 65,
+     "value": null,
+     "reasons": [
+      "− victoires récentes",
+      "− activité du driver ou du jockey",
+      "− taux de victoire en carrière"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 6,
      "name": "NINA JAVO",
      "rank": 12,
-     "pWin": 0.0127,
-     "pPlace": 0.0735,
-     "pOdds": 0.0142,
-     "odds": 59,
+     "pWin": 0.008,
+     "pPlace": 0.054,
+     "pOdds": 0.0078,
+     "odds": 109,
      "value": null,
      "reasons": [
       "− réussite de l'entraîneur",
       "− même driver ou jockey",
       "− activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "NEMESIS DU METZ",
-     "rank": 13,
-     "pWin": 0.01,
-     "pPlace": 0.062,
-     "pOdds": 0.01,
-     "odds": 84,
-     "value": null,
-     "reasons": [
-      "− victoires récentes",
-      "− taux de victoire en carrière",
-      "− réussite de l'entraîneur"
      ],
      "nonRunner": false
     }
