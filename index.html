@@ -27,6 +27,12 @@ h1{font-weight:700;font-size:clamp(28px,7vw,44px);line-height:1.05;margin:0}
 .score{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 14px;margin-top:14px}
 .score b{display:block;font-weight:700;font-size:26px;line-height:1.1;color:var(--silk);font-variant-numeric:tabular-nums}
 .score span{font-size:12.5px;opacity:.85;line-height:1.25;display:block}
+.niveau{font-size:14px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin:14px 0 0;opacity:.85}
+.niveau.contraste{color:var(--mute);opacity:1}
+.stat-detail{margin:4px 0 0;font-size:14px;opacity:.92}
+.exploratoire{margin-top:8px}
+.bandeau-exploratoire{margin:5px 0 0;border:1px solid color-mix(in srgb,var(--silk) 50%,var(--line));border-radius:10px;padding:10px 12px;background:color-mix(in srgb,var(--silk) 12%,transparent);font-size:14px}
+.bandeau-exploratoire b{color:var(--silk)}
 .detail{margin:10px 0 0;font-size:13.5px}
 .detail>summary{cursor:pointer;opacity:.9;min-height:32px;display:flex;align-items:center}
 .statut{margin:4px 0 0;opacity:.9}
@@ -104,13 +110,20 @@ footer{color:var(--mute);font-size:13px;margin-top:26px}
     <h1 class="cond">Pronostics du jour</h1>
     <p class="sous">Toutes les courses françaises : chance de gagner et d'être placé, cheval par cheval. Heures en UTC (heure de Bamako).</p>
     <span class="frais" id="frais" role="status">Chargement…</span>
+    <h2 class="niveau">Principal</h2>
     <div class="score">
-      <div><b id="s-n">–</b><span>courses suivies</span></div>
-      <div><b id="s-m">–</b><span>1er choix gagnant</span></div>
-      <div><b id="s-c">–</b><span>favori de la cote (H-30)</span></div>
-      <div><b id="s-v">–</b><span>« Valeur » gagnants</span></div>
+      <div><b id="s-n">–</b><span>courses éligibles / 2 500</span></div>
+      <div><b id="s-d">–</b><span>écart moyen d̄ · IC 95 % <span id="s-ic">–</span></span></div>
     </div>
-    <details class="detail"><summary>Détail du suivi et du test</summary><p class="statut" id="statut"></p></details>
+    <p class="stat-detail" id="principal-note"></p>
+    <h2 class="niveau">Descriptif</h2>
+    <p class="stat-detail" id="statut"></p>
+    <p class="stat-detail" id="avant-d113"></p>
+    <p class="stat-detail" id="couverture"></p>
+    <section class="exploratoire" aria-label="Exploratoire">
+      <h2 class="niveau">Exploratoire</h2>
+      <div class="bandeau-exploratoire" id="exploratoire-valeur"></div>
+    </section>
     <div id="bandeau"></div>
   </div>
 </header>
@@ -128,7 +141,7 @@ footer{color:var(--mute);font-size:13px;margin-top:26px}
   <div class="wrap">
     <p class="titre-jour cond" id="jour">…</p>
     <p class="meta" id="meta"></p>
-    <p class="legende"><span><i></i>pronostic (chance de gagner)</span><span><i class="c"></i>cote (chance de gagner)</span><span><span class="valeur" style="margin:0 6px 0 0">Valeur +15 %</span>au moins 8 % de chance selon le pronostic et 15 % de plus que la cote de 30 min avant la course ; ce n'est pas un conseil de pari</span></p>
+    <p class="legende"><span><i></i>pronostic (chance de gagner)</span><span><i class="c"></i>cote (chance de gagner)</span></p>
     <div class="liste" id="liste"><div class="vide">Chargement des pronostics…</div></div>
 
     <section class="bloc" aria-label="Discipline et garde-fous">
@@ -293,7 +306,8 @@ async function charger() {
     const r = await fetch(`${URL_DONNEES}?t=${Date.now()}`, { cache: 'no-store', signal: ctrl.signal });
     if (!r.ok) throw new Error(`HTTP ${r.status}`);
     const d = await r.json();
-    if (d?.schemaVersion !== 1 || !Array.isArray(d.courses)) throw new Error('format inattendu');
+    if (Number.isInteger(d?.schemaVersion) && d.schemaVersion !== 2) throw new Error('mise à jour nécessaire : rechargez la page (données de version ' + d.schemaVersion + ', page de version 2)');
+    if (d?.schemaVersion !== 2 || !Array.isArray(d.courses) || !d.statistics?.coverage || !d.statistics?.strata || !d.statistics?.likelihood || !d.statistics?.beforeD113) throw new Error('format inattendu');
     etat.donnees = d; etat.erreur = null;
   } catch (e) {
     etat.erreur = e?.name === 'AbortError' ? 'délai dépassé' : String(e?.message || e); // les données affichées sont gardées
@@ -329,33 +343,43 @@ function fraicheur(d, t) {
 }
 
 function rendreStats(d) {
-  const s = d?.statistics, f = s?.firstChoice, v = s?.value;
-  $('s-n').textContent = s ? String(s.races) : '–';
-  $('s-m').textContent = f && Number.isFinite(f.modelRate) ? pc(f.modelRate) : '–';
-  $('s-c').textContent = f && Number.isFinite(f.favouriteRate) ? pc(f.favouriteRate) : '–';
-  $('s-v').textContent = v?.badges ? `${v.winners} / ${v.badges}` : '–';
+  const s = d?.statistics, f = s?.firstChoice, v = s?.value, l = s?.likelihood, av = s?.beforeD113;
+  const ecart = (x) => (Number.isFinite(x?.meanLogRatio) ? `${virg(x.meanLogRatio, 3)}${Number.isFinite(x.ci95?.lower) && Number.isFinite(x.ci95?.upper) ? ` [${virg(x.ci95.lower, 3)} ; ${virg(x.ci95.upper, 3)}]` : ' (IC non calculable)'}` : 'non calculable');
+  $('s-n').textContent = l ? `${Number(l.n).toLocaleString('fr-FR')} / ${Number(l.target).toLocaleString('fr-FR')}` : '–';
+  $('s-d').textContent = Number.isFinite(l?.meanLogRatio) ? virg(l.meanLogRatio, 3) : '–';
+  $('s-ic').textContent = Number.isFinite(l?.ci95?.lower) && Number.isFinite(l?.ci95?.upper) ? `[${virg(l.ci95.lower, 3)} ; ${virg(l.ci95.upper, 3)}]` : 'non calculable';
+  $('principal-note').textContent = !s ? '' : s.j0 === null
+    ? 'J0 non fixé : le suivi D113 n\'a pas commencé, aucune course n\'est comptée ici. Mesure prévue : écart moyen de log-vraisemblance du gagnant, modèle moins cote finale (comparateur provisoire), courses éligibles de la strate cote de référence, IC 95 % calculé par course. Verdict à 2 500 courses.'
+    : `Depuis J0 (${esc(s.j0)}) : écart moyen de log-vraisemblance du gagnant, modèle moins cote finale (comparateur provisoire), courses éligibles de la strate cote de référence, IC 95 % calculé par course. Verdict à 2 500 courses ; aucun test statistique n'est affiché d'ici là.`;
   const p = [];
   if (s?.races) {
-    const l = s.likelihood || {};
-    p.push(`Suivi depuis le ${esc(s.since)} sur ${s.races} courses prédites avant leur départ : 1er choix gagnant ${pc(f.modelRate)} contre ${pc(f.favouriteRate)} pour le favori de la cote de H-30 (${f.races} courses) ; vraisemblance du gagnant ${Number.isFinite(l.meanLogRatio) ? (l.meanLogRatio > 0 ? 'meilleure' : 'moins bonne') + ` que la cote (z = ${virg(l.z)})` : 'non mesurée'}.`);
-    if (v?.badges) p.push(`« Valeur » : ${v.badges} cas, ${v.winners} gagnant${v.winners > 1 ? 's' : ''} (attendus : ${virg(v.expectedWinnersModel)} selon le modèle, ${virg(v.expectedWinnersOdds)} selon la cote), ${v.placed} placé${v.placed > 1 ? 's' : ''} ; rendement indicatif à la cote finale ${Number.isFinite(v.yield) ? `${v.yield >= 0 ? '+' : '−'}${Math.round(Math.abs(v.yield) * 100)} %` : 'en attente des cotes finales'} (avant retenue, descriptif).`);
+    p.push(`Depuis le ${esc(s.since || '–')}, strate cote de référence (courses éligibles) : premier choix gagnant ${pc(f.modelRate)} contre ${pc(f.favouriteRate)} pour le favori de la cote de référence (${f.races} courses).`);
   } else p.push('Le suivi commence avec les premières arrivées.');
   const tv = s?.testVerdict;
-  if (tv) p.push(`Test hors échantillon (${esc(tv.period || '2026')}, ${Number(tv.races).toLocaleString('fr-FR')} courses) : ${esc(tv.verdict)}, z = ${virg(tv.z)}.`);
+  if (tv) p.push(`Avant D113 — test hors échantillon figé (${esc(tv.period || '2026')}, ${Number(tv.races).toLocaleString('fr-FR')} courses) : ${esc(tv.verdict)}, d̄ ${virg(tv.meanLogRatio, 3)}.`);
   $('statut').textContent = p.join(' ');
-  const c = d?.collection, b = [];
-  if (c?.pmu?.state === 'suspended') b.push(`Collecte PMU suspendue depuis ${c.pmu.since ? hUTC(c.pmu.since) + ' UTC le ' + esc(c.pmu.since.slice(0, 10)) : '?'} (${esc(c.pmu.reason)}) : les pronostics ne sont plus mis à jour ; reprise ${c.pmu.resume === 'on_decision' ? 'sur décision' : 'le ' + esc(String(c.pmu.resume).slice(0, 10)) + ' à ' + hUTC(c.pmu.resume) + ' UTC'}.`);
-  if (c?.malijet?.state === 'suspended') b.push(`Collecte Malijet suspendue (${esc(c.malijet.reason)}).`);
+  $('avant-d113').textContent = av ? `Avant D113 (historique, sans poids confirmatoire) : ${Number(av.n).toLocaleString('fr-FR')} courses éligibles de la strate cote de référence, écart moyen d̄ ${ecart(av)}, contre la cote finale.` : '';
+  const c = s?.coverage, st = s?.strata;
+  $('couverture').textContent = c ? `Couverture D113 : E0 ${c.e0} → E1 ${c.e1} → E2 ${c.e2} → E3 ${c.e3} ; ${c.waiting} en attente, dont ${c.abandoned} abandonnée(s). Strates : cote de référence récente ${st.recentRef.counted}/${st.recentRef.predicted} comptées ; repli direct ${st.fallbackDirect.counted}/${st.fallbackDirect.predicted} ; modèle seul ${st.fundamentalOnly.counted}/${st.fundamentalOnly.predicted}.` : '';
+  const chevauxValeurJour = (d?.courses || []).flatMap((c) => (c.runners || []).filter((p) => p.value && Number.isFinite(p.value.ratio)).map((p) => {
+    const hausse = Math.round((p.value.ratio - 1) * 100);
+    return `<span class="valeur">${esc(c.id)} · ${esc(p.number)} ${esc(p.name)} +${hausse} %</span>`;
+  }));
+  $('exploratoire-valeur').innerHTML = v?.badges
+    ? `<b>Valeur — exploratoire, pas un conseil de pari.</b> Badge si au moins 8 % de chance selon le pronostic et 15 % de plus que la cote de référence. ${v.badges} cas, ${v.winners} gagnant${v.winners > 1 ? 's' : ''}, ${v.placed} placé${v.placed > 1 ? 's' : ''} ; rendement descriptif à la cote finale ${Number.isFinite(v.yield) ? `${v.yield >= 0 ? '+' : '−'}${Math.round(Math.abs(v.yield) * 100)} %` : 'en attente des cotes finales'} (avant retenue).${chevauxValeurJour.length ? `<div class="valeurs-jour">${chevauxValeurJour.join(' ')}</div>` : ''}`
+    : '<b>Valeur — indicateur exploratoire.</b> Badge si au moins 8 % de chance selon le pronostic et 15 % de plus que la cote de référence. Aucun cas disponible.';
+  const collection = d?.collection, b = [];
+  if (collection?.pmu?.state === 'suspended') b.push(`Collecte PMU suspendue depuis ${collection.pmu.since ? hUTC(collection.pmu.since) + ' UTC le ' + esc(collection.pmu.since.slice(0, 10)) : '?'} (${esc(collection.pmu.reason)}) : les pronostics ne sont plus mis à jour ; reprise ${collection.pmu.resume === 'on_decision' ? 'sur décision' : 'le ' + esc(String(collection.pmu.resume).slice(0, 10)) + ' à ' + hUTC(collection.pmu.resume) + ' UTC'}.`);
+  if (collection?.malijet?.state === 'suspended') b.push(`Collecte Malijet suspendue (${esc(collection.malijet.reason)}).`);
   $('bandeau').innerHTML = b.map((x) => `<p class="bandeau">${esc(x)}</p>`).join('');
 }
 
 function ligne(p, max, gagnants) {
   const w = (x) => (Number.isFinite(x) ? Math.max(2, Math.round((x / max) * 100)) : 0);
-  const v = p.value && Number.isFinite(p.value.ratio) ? Math.round((p.value.ratio - 1) * 100) : null;
   const gagne = gagnants.includes(p.number), np = p.nonRunner === true; // D111 : dead-heat en tête, non-partant tardif
   const mention = gagne ? (gagnants.length > 1 ? ' · 1er ex æquo' : ' · 1er') : np ? ' · non-partant' : '';
   return `<div class="l${p.rank === 1 ? ' r1' : ''}${gagne ? ' gagne' : ''}${np ? ' np' : ''}"><div class="dos">${esc(p.number)}</div>
-    <div class="nom">${esc(p.name)}${v !== null ? `<span class="valeur" title="Le pronostic lui donne ${v} % de chances de plus que la cote de H-30">Valeur +${v} %</span>` : ''}${mention}</div>
+    <div class="nom">${esc(p.name)}${mention}</div>
     <div class="barres"><i style="width:${w(p.pWin)}%"></i>${Number.isFinite(p.pOdds) ? `<i class="c" style="width:${w(p.pOdds)}%"></i>` : ''}</div>
     <div class="pct">${pc(p.pWin)}<small>placé ${pc(p.pPlace)}</small></div></div>`;
 }
@@ -368,7 +392,7 @@ function carte(c, t, prochaine) {
   const gagnants = Array.isArray(c.winners) && c.winners.length ? c.winners : arr.slice(0, 1); // tableaux d'avant D111 : arr[0]
   const np = (p) => (p.nonRunner === true ? ' (NP)' : '');
   const etiquette = c.status === 'definitive' ? '<span class="badge vert">arrivée définitive</span>' : c.status === 'provisoire' ? '<span class="badge gris">arrivée provisoire</span>' : est ? '<span class="badge gris">partie</span>' : prochaine ? '<span class="badge">prochaine</span>' : '';
-  const source = c.oddsSource === 'H-30' ? 'cote de H-30' : c.oddsSource === 'latest_available' ? `dernière cote disponible${c.oddsAt ? ` (${hUTC(c.oddsAt)} UTC)` : ''}` : 'sans cote, modèle seul';
+  const source = c.oddsSource === 'H-30' ? 'cote de référence (au plus 35 min avant le départ)' : c.oddsSource === 'latest_available' ? `dernière cote disponible${c.oddsAt ? ` (${hUTC(c.oddsAt)} UTC)` : ''}` : 'sans cote, modèle seul';
   const pub = c.publishedAt ? `pronostic de ${hUTC(c.publishedAt)} UTC (${esc(PASSAGE[c.passStatus] || c.passStatus)}, ${source})` : '';
   const hors = c.publishedBeforeStart ? '' : ' · établi après le départ : hors suivi';
   const attente = est && !arr.length ? ' · arrivée en attente' : '';
@@ -394,7 +418,7 @@ function rendre() {
   const courses = [...d.courses].sort((a, b) => String(a.startTime).localeCompare(String(b.startTime)));
   const jour = new Date(`${d.date}T12:00:00Z`).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
   $('jour').textContent = `Courses du ${jour}`;
-  $('meta').textContent = d.date === jourUTC() ? `${courses.length} courses · chaque pronostic garde l'heure où il a été établi ; le suivi le compare à la cote de 30 minutes avant la course.` : `Pronostics d'un jour passé (${d.date}) : ceux du jour paraissent après le passage du matin, vers 08 h 40 UTC.`;
+  $('meta').textContent = d.date === jourUTC() ? `${courses.length} courses · chaque pronostic garde l'heure où il a été établi ; le suivi le compare à la cote de référence (au plus 35 minutes avant la course).` : `Pronostics d'un jour passé (${d.date}) : ceux du jour paraissent après le passage du matin, vers 08 h 40 UTC.`;
   for (const [k, f] of Object.entries(FILTRES)) $(`n-${k}`).textContent = String(courses.filter((c) => f(c, t)).length);
   const prochaine = prochaineCourse({ courses }, t);
   const vues = courses.filter((c) => FILTRES[etat.onglet](c, t));
