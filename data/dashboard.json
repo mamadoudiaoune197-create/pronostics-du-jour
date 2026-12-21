@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-21T11:47:30.419Z",
- "dataUpdatedAt": "2026-12-21T11:47:30.239Z",
+ "generatedAt": "2026-12-21T12:07:35.986Z",
+ "dataUpdatedAt": "2026-12-21T12:07:35.572Z",
  "timezone": "UTC",
  "date": "2026-12-21",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-21",
   "j0": null,
-  "races": 302,
+  "races": 303,
   "coverage": {
    "days": 11,
    "incompleteDays": 1,
@@ -50,21 +50,21 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 270,
+    "predicted": 271,
     "counted": 250,
-    "waiting": 3,
+    "waiting": 4,
     "abandoned": 0,
     "excluded": 17,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 49,
+    "predicted": 48,
     "counted": 26,
-    "waiting": 22,
+    "waiting": 21,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 35,
+     "passage_matin": 34,
      "ref_absente": 0,
      "ref_trop_ancienne": 0,
      "ref_incomplete": 0,
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 278,
+   "badges": 279,
    "winners": 51,
    "placed": 130,
-   "expectedWinnersModel": 53.56,
-   "expectedWinnersOdds": 42.73,
-   "stakes": 278,
+   "expectedWinnersModel": 53.92,
+   "expectedWinnersOdds": 43.01,
+   "stakes": 279,
    "returned": 241.2,
-   "yield": -0.1324
+   "yield": -0.1355
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -634,7 +634,7 @@
    "distance": 2875,
    "quinte": false,
    "startTime": "2026-12-21T11:55:00.000Z",
-   "status": "a_venir",
+   "status": "provisoire",
    "publishedAt": "2026-12-21T11:27:27.454Z",
    "publishedBeforeStart": true,
    "passStatus": "anticipe",
@@ -932,8 +932,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    8,
+    16,
+    9,
+    12,
+    13
+   ],
+   "winners": [
+    8
+   ]
   },
   {
    "id": "R3C4",
@@ -946,36 +954,20 @@
    "quinte": false,
    "startTime": "2026-12-21T12:27:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-21T08:33:01.074Z",
+   "publishedAt": "2026-12-21T12:07:33.831Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-21T08:30:18.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-21T11:57:00.000Z",
    "runners": [
-    {
-     "number": 18,
-     "name": "KENENISA SKILL",
-     "rank": 1,
-     "pWin": 0.1441,
-     "pPlace": 0.3513,
-     "pOdds": 0.1428,
-     "odds": 5.9,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ même driver ou jockey",
-      "+ déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 9,
      "name": "JALIDA DE LA ROQUE",
-     "rank": 2,
-     "pWin": 0.1252,
-     "pPlace": 0.3187,
-     "pOdds": 0.1959,
-     "odds": 4.3,
+     "rank": 1,
+     "pWin": 0.1636,
+     "pPlace": 0.3888,
+     "pOdds": 0.2721,
+     "odds": 3.1,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -987,12 +979,14 @@
     {
      "number": 16,
      "name": "KENOBI D'HERFRAIE",
-     "rank": 3,
-     "pWin": 0.1221,
-     "pPlace": 0.3132,
-     "pOdds": 0.0957,
-     "odds": 8.8,
-     "value": null,
+     "rank": 2,
+     "pWin": 0.1437,
+     "pPlace": 0.356,
+     "pOdds": 0.1155,
+     "odds": 7.3,
+     "value": {
+      "ratio": 1.2442
+     },
      "reasons": [
       "+ même driver ou jockey",
       "+ réussite du driver ou du jockey",
@@ -1001,28 +995,28 @@
      "nonRunner": false
     },
     {
-     "number": 13,
-     "name": "JOUR DE VICTOIRE",
-     "rank": 4,
-     "pWin": 0.1084,
-     "pPlace": 0.2878,
-     "pOdds": 0.0991,
-     "odds": 8.5,
+     "number": 18,
+     "name": "KENENISA SKILL",
+     "rank": 3,
+     "pWin": 0.1386,
+     "pPlace": 0.3473,
+     "pOdds": 0.1318,
+     "odds": 6.4,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
-      "− déferré des quatre pieds",
-      "+ activité de l'entraîneur"
+      "+ même driver ou jockey",
+      "+ déferré des quatre pieds"
      ],
      "nonRunner": false
     },
     {
      "number": 3,
      "name": "KORINA DE BEYLEV",
-     "rank": 5,
-     "pWin": 0.094,
-     "pPlace": 0.2599,
-     "pOdds": 0.0842,
+     "rank": 4,
+     "pWin": 0.0961,
+     "pPlace": 0.2686,
+     "pOdds": 0.0843,
      "odds": 10,
      "value": null,
      "reasons": [
@@ -1033,29 +1027,29 @@
      "nonRunner": false
     },
     {
-     "number": 12,
-     "name": "KINGSTON DU MINON",
-     "rank": 6,
-     "pWin": 0.0482,
-     "pPlace": 0.1594,
-     "pOdds": 0.0383,
-     "odds": 22,
+     "number": 13,
+     "name": "JOUR DE VICTOIRE",
+     "rank": 5,
+     "pWin": 0.0723,
+     "pPlace": 0.2187,
+     "pOdds": 0.0562,
+     "odds": 15,
      "value": null,
      "reasons": [
-      "+ déferré partiellement",
+      "+ activité du driver ou du jockey",
       "− déferré des quatre pieds",
-      "+ activité du driver ou du jockey"
+      "+ activité de l'entraîneur"
      ],
      "nonRunner": false
     },
     {
      "number": 10,
      "name": "KETTY PETTEVINIERE",
-     "rank": 7,
-     "pWin": 0.047,
-     "pPlace": 0.1565,
-     "pOdds": 0.0351,
-     "odds": 24,
+     "rank": 6,
+     "pWin": 0.0721,
+     "pPlace": 0.2181,
+     "pOdds": 0.0602,
+     "odds": 14,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -1067,11 +1061,11 @@
     {
      "number": 4,
      "name": "KANSAS DU RIB",
-     "rank": 8,
-     "pWin": 0.0423,
-     "pPlace": 0.1446,
-     "pOdds": 0.0337,
-     "odds": 25,
+     "rank": 7,
+     "pWin": 0.0446,
+     "pPlace": 0.1533,
+     "pOdds": 0.0351,
+     "odds": 24,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -1081,61 +1075,13 @@
      "nonRunner": false
     },
     {
-     "number": 17,
-     "name": "JACKPOT DES BORDES",
-     "rank": 9,
-     "pWin": 0.0413,
-     "pPlace": 0.1422,
-     "pOdds": 0.0496,
-     "odds": 17,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− activité du driver ou du jockey",
-      "+ victoires récentes"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "KERGRIST",
-     "rank": 10,
-     "pWin": 0.0394,
-     "pPlace": 0.1372,
-     "pOdds": 0.0337,
-     "odds": 25,
-     "value": null,
-     "reasons": [
-      "+ même driver ou jockey",
-      "+ déferré des quatre pieds",
-      "− réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 14,
-     "name": "KOALA DES ARCS",
-     "rank": 11,
-     "pWin": 0.0368,
-     "pPlace": 0.1304,
-     "pOdds": 0.0443,
-     "odds": 19,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "− réussite du driver ou du jockey",
-      "− recul au départ"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 15,
      "name": "KENJI D'AUBERVILLE",
-     "rank": 12,
-     "pWin": 0.0335,
-     "pPlace": 0.1215,
-     "pOdds": 0.0301,
-     "odds": 28,
+     "rank": 8,
+     "pWin": 0.044,
+     "pPlace": 0.1519,
+     "pOdds": 0.0422,
+     "odds": 20,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -1145,29 +1091,29 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "JASMIN DU POHOSE",
-     "rank": 13,
-     "pWin": 0.0295,
-     "pPlace": 0.1106,
-     "pOdds": 0.0272,
-     "odds": 31,
+     "number": 2,
+     "name": "KERGRIST",
+     "rank": 9,
+     "pWin": 0.037,
+     "pPlace": 0.1335,
+     "pOdds": 0.0301,
+     "odds": 28,
      "value": null,
      "reasons": [
-      "+ réussite du driver ou du jockey",
-      "− déferré des quatre pieds",
-      "+ recul au départ"
+      "+ même driver ou jockey",
+      "+ déferré des quatre pieds",
+      "− réussite de l'entraîneur"
      ],
      "nonRunner": false
     },
     {
      "number": 1,
      "name": "KILLER JAYF",
-     "rank": 14,
-     "pWin": 0.0288,
-     "pPlace": 0.1088,
-     "pOdds": 0.0281,
-     "odds": 30,
+     "rank": 10,
+     "pWin": 0.0338,
+     "pPlace": 0.1249,
+     "pOdds": 0.0337,
+     "odds": 25,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -1177,13 +1123,61 @@
      "nonRunner": false
     },
     {
+     "number": 5,
+     "name": "JASMIN DU POHOSE",
+     "rank": 11,
+     "pWin": 0.0334,
+     "pPlace": 0.1239,
+     "pOdds": 0.0312,
+     "odds": 27,
+     "value": null,
+     "reasons": [
+      "+ réussite du driver ou du jockey",
+      "− déferré des quatre pieds",
+      "+ recul au départ"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 12,
+     "name": "KINGSTON DU MINON",
+     "rank": 12,
+     "pWin": 0.0334,
+     "pPlace": 0.1237,
+     "pOdds": 0.0228,
+     "odds": 37,
+     "value": null,
+     "reasons": [
+      "+ déferré partiellement",
+      "− déferré des quatre pieds",
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 17,
+     "name": "JACKPOT DES BORDES",
+     "rank": 13,
+     "pWin": 0.0269,
+     "pPlace": 0.1055,
+     "pOdds": 0.0272,
+     "odds": 31,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "− activité du driver ou du jockey",
+      "+ victoires récentes"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 6,
      "name": "KIMY SIMARDIERE",
-     "rank": 15,
-     "pWin": 0.0249,
-     "pPlace": 0.0975,
-     "pOdds": 0.029,
-     "odds": 29,
+     "rank": 14,
+     "pWin": 0.0212,
+     "pPlace": 0.0884,
+     "pOdds": 0.0228,
+     "odds": 37,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -1193,13 +1187,29 @@
      "nonRunner": false
     },
     {
+     "number": 14,
+     "name": "KOALA DES ARCS",
+     "rank": 15,
+     "pWin": 0.0161,
+     "pPlace": 0.072,
+     "pOdds": 0.0143,
+     "odds": 59,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "− réussite du driver ou du jockey",
+      "− recul au départ"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 7,
      "name": "JOYAU D'INFREVILLE",
      "rank": 16,
-     "pWin": 0.0162,
-     "pPlace": 0.0708,
-     "pOdds": 0.0176,
-     "odds": 48,
+     "pWin": 0.0092,
+     "pPlace": 0.048,
+     "pOdds": 0.0081,
+     "odds": 104,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -1212,10 +1222,10 @@
      "number": 11,
      "name": "KILLER ZOFE",
      "rank": 17,
-     "pWin": 0.0146,
-     "pPlace": 0.0656,
-     "pOdds": 0.0111,
-     "odds": 76,
+     "pWin": 0.009,
+     "pPlace": 0.047,
+     "pOdds": 0.0057,
+     "odds": 149,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -1228,10 +1238,10 @@
      "number": 8,
      "name": "JIMKA COSTARDIERE",
      "rank": 18,
-     "pWin": 0.0037,
-     "pPlace": 0.0242,
-     "pOdds": 0.0045,
-     "odds": 187,
+     "pWin": 0.005,
+     "pPlace": 0.0307,
+     "pOdds": 0.0065,
+     "odds": 130,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
