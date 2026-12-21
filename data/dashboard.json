@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-21T10:07:25.122Z",
- "dataUpdatedAt": "2026-12-21T08:33:43.278Z",
+ "generatedAt": "2026-12-21T10:27:32.451Z",
+ "dataUpdatedAt": "2026-12-21T10:27:31.552Z",
  "timezone": "UTC",
  "date": "2026-12-21",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -50,21 +50,21 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 267,
+    "predicted": 268,
     "counted": 250,
-    "waiting": 0,
+    "waiting": 1,
     "abandoned": 0,
     "excluded": 17,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 52,
+    "predicted": 51,
     "counted": 26,
-    "waiting": 25,
+    "waiting": 24,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 38,
+     "passage_matin": 37,
      "ref_absente": 0,
      "ref_trop_ancienne": 0,
      "ref_incomplete": 0,
@@ -141,21 +141,23 @@
    "quinte": false,
    "startTime": "2026-12-21T10:51:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-21T08:32:42.292Z",
+   "publishedAt": "2026-12-21T10:27:31.552Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-21T08:30:12.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-21T10:21:00.000Z",
    "runners": [
     {
      "number": 11,
      "name": "KIMI DU DOME",
      "rank": 1,
-     "pWin": 0.3344,
-     "pPlace": 0.6404,
-     "pOdds": 0.2638,
-     "odds": 3.2,
-     "value": null,
+     "pWin": 0.3233,
+     "pPlace": 0.6254,
+     "pOdds": 0.2544,
+     "odds": 3.3,
+     "value": {
+      "ratio": 1.2708
+     },
      "reasons": [
       "+ déferré des quatre pieds",
       "+ âge",
@@ -167,10 +169,10 @@
      "number": 4,
      "name": "KASTA DU RIB",
      "rank": 2,
-     "pWin": 0.1586,
-     "pPlace": 0.4191,
-     "pOdds": 0.1919,
-     "odds": 4.4,
+     "pWin": 0.1427,
+     "pPlace": 0.3878,
+     "pOdds": 0.1714,
+     "odds": 4.9,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -183,10 +185,10 @@
      "number": 15,
      "name": "IRON MAN",
      "rank": 3,
-     "pWin": 0.1099,
-     "pPlace": 0.3298,
-     "pOdds": 0.1299,
-     "odds": 6.5,
+     "pWin": 0.111,
+     "pPlace": 0.3283,
+     "pOdds": 0.1312,
+     "odds": 6.4,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -199,9 +201,9 @@
      "number": 2,
      "name": "KERMES",
      "rank": 4,
-     "pWin": 0.0906,
-     "pPlace": 0.2892,
-     "pOdds": 0.0844,
+     "pWin": 0.0901,
+     "pPlace": 0.285,
+     "pOdds": 0.084,
      "odds": 10,
      "value": null,
      "reasons": [
@@ -212,29 +214,13 @@
      "nonRunner": false
     },
     {
-     "number": 14,
-     "name": "JIM DU PALAIS",
-     "rank": 5,
-     "pWin": 0.0643,
-     "pPlace": 0.2281,
-     "pOdds": 0.0563,
-     "odds": 15,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 9,
      "name": "JASON DU PERRON",
-     "rank": 6,
-     "pWin": 0.0631,
-     "pPlace": 0.2251,
-     "pOdds": 0.0563,
-     "odds": 15,
+     "rank": 5,
+     "pWin": 0.0838,
+     "pPlace": 0.2712,
+     "pOdds": 0.0763,
+     "odds": 11,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -244,12 +230,44 @@
      "nonRunner": false
     },
     {
+     "number": 14,
+     "name": "JIM DU PALAIS",
+     "rank": 6,
+     "pWin": 0.0569,
+     "pPlace": 0.2069,
+     "pOdds": 0.0494,
+     "odds": 17,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 13,
+     "name": "INDYDARCHE",
+     "rank": 7,
+     "pWin": 0.0425,
+     "pPlace": 0.1684,
+     "pOdds": 0.0466,
+     "odds": 18,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "− réussite du driver ou du jockey",
+      "− déferré partiellement"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 10,
      "name": "IGOR DES CAILLONS",
-     "rank": 7,
-     "pWin": 0.0418,
-     "pPlace": 0.1684,
-     "pOdds": 0.0563,
+     "rank": 8,
+     "pWin": 0.0416,
+     "pPlace": 0.1657,
+     "pOdds": 0.056,
      "odds": 15,
      "value": null,
      "reasons": [
@@ -260,28 +278,12 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "JOURNAIO DU ROI",
-     "rank": 8,
-     "pWin": 0.0277,
-     "pPlace": 0.1257,
-     "pOdds": 0.0325,
-     "odds": 26,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− activité du driver ou du jockey",
-      "− déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 1,
      "name": "ISEO PRIOR",
      "rank": 9,
-     "pWin": 0.0266,
-     "pPlace": 0.1221,
-     "pOdds": 0.0272,
+     "pWin": 0.0264,
+     "pPlace": 0.1201,
+     "pOdds": 0.0271,
      "odds": 31,
      "value": null,
      "reasons": [
@@ -292,29 +294,13 @@
      "nonRunner": false
     },
     {
-     "number": 13,
-     "name": "INDYDARCHE",
-     "rank": 10,
-     "pWin": 0.023,
-     "pPlace": 0.1101,
-     "pOdds": 0.0241,
-     "odds": 35,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− réussite du driver ou du jockey",
-      "− déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 3,
      "name": "IVOLI ZEUS",
-     "rank": 11,
-     "pWin": 0.0186,
-     "pPlace": 0.0946,
-     "pOdds": 0.0264,
-     "odds": 32,
+     "rank": 10,
+     "pWin": 0.0241,
+     "pPlace": 0.1126,
+     "pOdds": 0.035,
+     "odds": 24,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -324,29 +310,29 @@
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "HARLEM LOCA",
-     "rank": 12,
-     "pWin": 0.0153,
-     "pPlace": 0.0825,
-     "pOdds": 0.0192,
-     "odds": 44,
+     "number": 6,
+     "name": "JOURNAIO DU ROI",
+     "rank": 11,
+     "pWin": 0.0176,
+     "pPlace": 0.09,
+     "pOdds": 0.02,
+     "odds": 42,
      "value": null,
      "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "− âge"
+      "+ déferré des quatre pieds",
+      "− activité du driver ou du jockey",
+      "− déferré partiellement"
      ],
      "nonRunner": false
     },
     {
      "number": 12,
      "name": "IN VIVO",
-     "rank": 13,
-     "pWin": 0.0122,
-     "pPlace": 0.0703,
-     "pOdds": 0.0124,
-     "odds": 68,
+     "rank": 12,
+     "pWin": 0.0136,
+     "pPlace": 0.075,
+     "pOdds": 0.014,
+     "odds": 60,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -356,13 +342,29 @@
      "nonRunner": false
     },
     {
+     "number": 7,
+     "name": "HARLEM LOCA",
+     "rank": 13,
+     "pWin": 0.0109,
+     "pPlace": 0.064,
+     "pOdds": 0.0133,
+     "odds": 63,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "− âge"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 8,
      "name": "HIJO MOKO",
      "rank": 14,
-     "pWin": 0.0091,
-     "pPlace": 0.0571,
-     "pOdds": 0.013,
-     "odds": 65,
+     "pWin": 0.0092,
+     "pPlace": 0.0567,
+     "pOdds": 0.0131,
+     "odds": 64,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -375,10 +377,10 @@
      "number": 5,
      "name": "INSTIGATEUR",
      "rank": 15,
-     "pWin": 0.005,
-     "pPlace": 0.0375,
-     "pOdds": 0.0064,
-     "odds": 131,
+     "pWin": 0.0062,
+     "pPlace": 0.043,
+     "pOdds": 0.0082,
+     "odds": 103,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
