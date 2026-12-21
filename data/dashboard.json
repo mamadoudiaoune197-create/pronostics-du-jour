@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-21T17:47:28.043Z",
- "dataUpdatedAt": "2026-12-21T17:47:27.894Z",
+ "generatedAt": "2026-12-21T18:05:59.345Z",
+ "dataUpdatedAt": "2026-12-21T18:05:59.185Z",
  "timezone": "UTC",
  "date": "2026-12-21",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-21",
   "j0": null,
-  "races": 320,
+  "races": 321,
   "coverage": {
    "days": 11,
    "incompleteDays": 1,
@@ -50,21 +50,21 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 286,
+    "predicted": 287,
     "counted": 250,
-    "waiting": 19,
+    "waiting": 20,
     "abandoned": 0,
     "excluded": 17,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 33,
+    "predicted": 32,
     "counted": 26,
-    "waiting": 6,
+    "waiting": 5,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 16,
+     "passage_matin": 15,
      "ref_absente": 0,
      "ref_trop_ancienne": 3,
      "ref_incomplete": 0,
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 294,
+   "badges": 296,
    "winners": 53,
-   "placed": 134,
-   "expectedWinnersModel": 57.44,
-   "expectedWinnersOdds": 45.88,
-   "stakes": 294,
+   "placed": 135,
+   "expectedWinnersModel": 57.7,
+   "expectedWinnersOdds": 46.09,
+   "stakes": 296,
    "returned": 247.5,
-   "yield": -0.1582
+   "yield": -0.1639
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -5492,7 +5492,7 @@
    "distance": 1500,
    "quinte": false,
    "startTime": "2026-12-21T17:37:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-21T17:07:32.545Z",
    "publishedBeforeStart": true,
    "passStatus": "anticipe",
@@ -5712,8 +5712,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    6,
+    5,
+    8,
+    9,
+    7
+   ],
+   "winners": [
+    6
+   ]
   },
   {
    "id": "R4C5",
@@ -5973,21 +5981,23 @@
    "quinte": false,
    "startTime": "2026-12-21T18:27:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-21T08:33:39.252Z",
+   "publishedAt": "2026-12-21T18:05:57.180Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-21T08:30:58.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-21T17:57:00.000Z",
    "runners": [
     {
      "number": 13,
      "name": "ONE POWER",
      "rank": 1,
-     "pWin": 0.2508,
-     "pPlace": 0.5406,
-     "pOdds": 0.1981,
-     "odds": 4.2,
-     "value": null,
+     "pWin": 0.316,
+     "pPlace": 0.6489,
+     "pOdds": 0.2727,
+     "odds": 3.1,
+     "value": {
+      "ratio": 1.1588
+     },
      "reasons": [
       "+ inédit",
       "− gains par course",
@@ -5999,11 +6009,13 @@
      "number": 5,
      "name": "ONLY BUY FLAC",
      "rank": 2,
-     "pWin": 0.2102,
-     "pPlace": 0.488,
-     "pOdds": 0.1698,
-     "odds": 4.9,
-     "value": null,
+     "pWin": 0.2179,
+     "pPlace": 0.5355,
+     "pOdds": 0.1879,
+     "odds": 4.5,
+     "value": {
+      "ratio": 1.1597
+     },
      "reasons": [
       "+ gains par course",
       "− inédit",
@@ -6012,29 +6024,13 @@
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "ORNELLA ELEVEN",
-     "rank": 3,
-     "pWin": 0.0854,
-     "pPlace": 0.271,
-     "pOdds": 0.0832,
-     "odds": 10,
-     "value": null,
-     "reasons": [
-      "+ gains par course",
-      "− inédit",
-      "+ réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 6,
      "name": "OLVERA BELLA",
-     "rank": 4,
-     "pWin": 0.0799,
-     "pPlace": 0.2588,
-     "pOdds": 0.0832,
-     "odds": 10,
+     "rank": 3,
+     "pWin": 0.1514,
+     "pPlace": 0.4319,
+     "pOdds": 0.1761,
+     "odds": 4.8,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -6046,11 +6042,11 @@
     {
      "number": 8,
      "name": "OFFWEGO",
-     "rank": 5,
-     "pWin": 0.0691,
-     "pPlace": 0.2338,
-     "pOdds": 0.064,
-     "odds": 13,
+     "rank": 4,
+     "pWin": 0.0866,
+     "pPlace": 0.3005,
+     "pOdds": 0.0871,
+     "odds": 9.7,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -6060,13 +6056,45 @@
      "nonRunner": false
     },
     {
+     "number": 7,
+     "name": "ORNELLA ELEVEN",
+     "rank": 5,
+     "pWin": 0.0596,
+     "pPlace": 0.233,
+     "pOdds": 0.0604,
+     "odds": 14,
+     "value": null,
+     "reasons": [
+      "+ gains par course",
+      "− inédit",
+      "+ réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 3,
+     "name": "OMAGNIFICO DREAM",
+     "rank": 6,
+     "pWin": 0.0413,
+     "pPlace": 0.1806,
+     "pOdds": 0.0384,
+     "odds": 22,
+     "value": null,
+     "reasons": [
+      "+ gains par course",
+      "− inédit",
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 1,
      "name": "ORNELA JOSSELYN",
-     "rank": 6,
-     "pWin": 0.0543,
-     "pPlace": 0.1974,
-     "pOdds": 0.0594,
-     "odds": 14,
+     "rank": 7,
+     "pWin": 0.0374,
+     "pPlace": 0.1686,
+     "pOdds": 0.0423,
+     "odds": 20,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -6078,11 +6106,11 @@
     {
      "number": 4,
      "name": "OGIVE DAIRPET",
-     "rank": 7,
-     "pWin": 0.0507,
-     "pPlace": 0.1882,
-     "pOdds": 0.0594,
-     "odds": 14,
+     "rank": 8,
+     "pWin": 0.0263,
+     "pPlace": 0.132,
+     "pOdds": 0.0313,
+     "odds": 27,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -6094,11 +6122,11 @@
     {
      "number": 9,
      "name": "OBELLA DE MORTREE",
-     "rank": 8,
-     "pWin": 0.0476,
-     "pPlace": 0.1799,
-     "pOdds": 0.064,
-     "odds": 13,
+     "rank": 9,
+     "pWin": 0.0185,
+     "pPlace": 0.1031,
+     "pOdds": 0.0249,
+     "odds": 34,
      "value": null,
      "reasons": [
       "+ inédit",
@@ -6108,45 +6136,29 @@
      "nonRunner": false
     },
     {
-     "number": 3,
-     "name": "OMAGNIFICO DREAM",
-     "rank": 9,
-     "pWin": 0.047,
-     "pPlace": 0.1783,
-     "pOdds": 0.0416,
-     "odds": 20,
+     "number": 11,
+     "name": "ONLYSTAR PAGERIE",
+     "rank": 10,
+     "pWin": 0.0179,
+     "pPlace": 0.1008,
+     "pOdds": 0.0249,
+     "odds": 34,
      "value": null,
      "reasons": [
-      "+ gains par course",
-      "− inédit",
-      "+ activité du driver ou du jockey"
+      "+ inédit",
+      "− gains par course",
+      "− réussite du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 12,
      "name": "ONAMARIA",
-     "rank": 10,
-     "pWin": 0.0371,
-     "pPlace": 0.1507,
-     "pOdds": 0.0832,
-     "odds": 10,
-     "value": null,
-     "reasons": [
-      "− gains par course",
-      "− inédit",
-      "− classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 10,
-     "name": "ON MY OWN",
      "rank": 11,
-     "pWin": 0.0343,
-     "pPlace": 0.1426,
-     "pOdds": 0.0462,
-     "odds": 18,
+     "pWin": 0.0169,
+     "pPlace": 0.0968,
+     "pOdds": 0.0384,
+     "odds": 22,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -6159,31 +6171,15 @@
      "number": 2,
      "name": "OPTIMISTE MAJ",
      "rank": 12,
-     "pWin": 0.021,
-     "pPlace": 0.1006,
-     "pOdds": 0.032,
-     "odds": 26,
+     "pWin": 0.0102,
+     "pPlace": 0.0681,
+     "pOdds": 0.0157,
+     "odds": 54,
      "value": null,
      "reasons": [
       "− gains par course",
       "− inédit",
       "− classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 11,
-     "name": "ONLYSTAR PAGERIE",
-     "rank": 13,
-     "pWin": 0.0127,
-     "pPlace": 0.0702,
-     "pOdds": 0.016,
-     "odds": 52,
-     "value": null,
-     "reasons": [
-      "+ inédit",
-      "− gains par course",
-      "− réussite du driver ou du jockey"
      ],
      "nonRunner": false
     }
