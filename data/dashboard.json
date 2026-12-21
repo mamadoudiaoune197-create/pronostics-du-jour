@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-21T14:27:31.740Z",
- "dataUpdatedAt": "2026-12-21T14:27:31.596Z",
+ "generatedAt": "2026-12-21T14:47:31.251Z",
+ "dataUpdatedAt": "2026-12-21T14:47:31.046Z",
  "timezone": "UTC",
  "date": "2026-12-21",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-21",
   "j0": null,
-  "races": 309,
+  "races": 310,
   "coverage": {
    "days": 11,
    "incompleteDays": 1,
@@ -50,21 +50,21 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 276,
+    "predicted": 277,
     "counted": 250,
-    "waiting": 9,
+    "waiting": 10,
     "abandoned": 0,
     "excluded": 17,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 43,
+    "predicted": 42,
     "counted": 26,
-    "waiting": 16,
+    "waiting": 15,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 26,
+     "passage_matin": 25,
      "ref_absente": 0,
      "ref_trop_ancienne": 3,
      "ref_incomplete": 0,
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 282,
+   "badges": 283,
    "winners": 52,
    "placed": 131,
-   "expectedWinnersModel": 54.59,
-   "expectedWinnersOdds": 43.56,
-   "stakes": 282,
+   "expectedWinnersModel": 54.89,
+   "expectedWinnersOdds": 43.81,
+   "stakes": 283,
    "returned": 244.7,
-   "yield": -0.1323
+   "yield": -0.1353
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -2637,7 +2637,7 @@
    "distance": 2875,
    "quinte": false,
    "startTime": "2026-12-21T14:22:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-21T14:07:29.522Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -2887,8 +2887,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    15,
+    2,
+    3,
+    12,
+    5
+   ],
+   "winners": [
+    15
+   ]
   },
   {
    "id": "R1C4",
@@ -3146,11 +3154,11 @@
    "name": "PRIX DE L'ORNE",
    "distance": 2875,
    "quinte": false,
-   "startTime": "2026-12-21T14:57:00.000Z",
+   "startTime": "2026-12-21T14:59:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-21T14:27:27.785Z",
+   "publishedAt": "2026-12-21T14:47:27.047Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
+   "passStatus": "nominal",
    "oddsSource": "H-30",
    "oddsAt": "2026-12-21T14:27:00.000Z",
    "runners": [
@@ -3461,20 +3469,20 @@
    "quinte": false,
    "startTime": "2026-12-21T15:15:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-21T08:33:19.109Z",
+   "publishedAt": "2026-12-21T14:47:29.046Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-21T08:30:02.000Z",
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-21T14:45:00.000Z",
    "runners": [
     {
      "number": 12,
      "name": "ADLAN SENORA",
      "rank": 1,
-     "pWin": 0.2191,
-     "pPlace": 0.5118,
-     "pOdds": 0.1941,
-     "odds": 4.3,
+     "pWin": 0.2305,
+     "pPlace": 0.5402,
+     "pOdds": 0.2106,
+     "odds": 4,
      "value": null,
      "reasons": [
       "+ mâle",
@@ -3487,10 +3495,10 @@
      "number": 11,
      "name": "LARLIB",
      "rank": 2,
-     "pWin": 0.1007,
-     "pPlace": 0.2917,
-     "pOdds": 0.1018,
-     "odds": 8.2,
+     "pWin": 0.1596,
+     "pPlace": 0.4234,
+     "pOdds": 0.1831,
+     "odds": 4.6,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -3503,10 +3511,10 @@
      "number": 10,
      "name": "HAPPY LADY",
      "rank": 3,
-     "pWin": 0.0775,
-     "pPlace": 0.2363,
-     "pOdds": 0.0695,
-     "odds": 12,
+     "pWin": 0.0997,
+     "pPlace": 0.2974,
+     "pOdds": 0.0968,
+     "odds": 8.7,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -3516,13 +3524,29 @@
      "nonRunner": false
     },
     {
+     "number": 1,
+     "name": "KHAMEPHIS GAME",
+     "rank": 4,
+     "pWin": 0.075,
+     "pPlace": 0.2366,
+     "pOdds": 0.0562,
+     "odds": 15,
+     "value": null,
+     "reasons": [
+      "+ dernière course",
+      "+ valeur au handicap",
+      "− poids porté"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 6,
      "name": "CARLSTON",
-     "rank": 4,
-     "pWin": 0.0768,
-     "pPlace": 0.2346,
-     "pOdds": 0.0642,
-     "odds": 13,
+     "rank": 5,
+     "pWin": 0.0679,
+     "pPlace": 0.218,
+     "pOdds": 0.0562,
+     "odds": 15,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -3532,29 +3556,29 @@
      "nonRunner": false
     },
     {
-     "number": 15,
-     "name": "RAW ENERGY",
-     "rank": 5,
-     "pWin": 0.0737,
-     "pPlace": 0.227,
-     "pOdds": 0.0642,
-     "odds": 13,
+     "number": 13,
+     "name": "JAGUARE PRECIEUSE",
+     "rank": 6,
+     "pWin": 0.0626,
+     "pPlace": 0.2038,
+     "pOdds": 0.0842,
+     "odds": 10,
      "value": null,
      "reasons": [
-      "+ dernière course",
+      "− dernière course",
       "− valeur au handicap",
-      "+ classements récents"
+      "− classements récents"
      ],
      "nonRunner": false
     },
     {
      "number": 3,
      "name": "AVANT L'ORAGE",
-     "rank": 6,
-     "pWin": 0.069,
-     "pPlace": 0.2149,
-     "pOdds": 0.0835,
-     "odds": 10,
+     "rank": 7,
+     "pWin": 0.0591,
+     "pPlace": 0.1944,
+     "pOdds": 0.0702,
+     "odds": 12,
      "value": null,
      "reasons": [
       "− réussite de l'entraîneur",
@@ -3566,75 +3590,43 @@
     {
      "number": 14,
      "name": "RECOLETTY",
-     "rank": 7,
-     "pWin": 0.0566,
-     "pPlace": 0.1822,
-     "pOdds": 0.0695,
-     "odds": 12,
-     "value": null,
-     "reasons": [
-      "− dernière course",
-      "− valeur au handicap",
-      "− classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 13,
-     "name": "JAGUARE PRECIEUSE",
      "rank": 8,
-     "pWin": 0.051,
-     "pPlace": 0.1669,
-     "pOdds": 0.0642,
-     "odds": 13,
-     "value": null,
-     "reasons": [
-      "− dernière course",
-      "− valeur au handicap",
-      "− classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 5,
-     "name": "STARGATOR",
-     "rank": 9,
-     "pWin": 0.0494,
-     "pPlace": 0.1626,
-     "pOdds": 0.0596,
-     "odds": 14,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "+ expérience",
-      "− hongre"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 9,
-     "name": "GOOD TO SEE YOU",
-     "rank": 10,
-     "pWin": 0.0464,
-     "pPlace": 0.1542,
-     "pOdds": 0.0491,
+     "pWin": 0.0424,
+     "pPlace": 0.1468,
+     "pOdds": 0.0496,
      "odds": 17,
      "value": null,
      "reasons": [
       "− dernière course",
-      "+ classements récents",
-      "− connaît l'hippodrome"
+      "− valeur au handicap",
+      "− classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 15,
+     "name": "RAW ENERGY",
+     "rank": 9,
+     "pWin": 0.0417,
+     "pPlace": 0.1451,
+     "pOdds": 0.0324,
+     "odds": 26,
+     "value": null,
+     "reasons": [
+      "+ dernière course",
+      "− valeur au handicap",
+      "+ classements récents"
      ],
      "nonRunner": false
     },
     {
      "number": 2,
      "name": "GOT MAN",
-     "rank": 11,
-     "pWin": 0.0434,
-     "pPlace": 0.1457,
-     "pOdds": 0.0363,
-     "odds": 23,
+     "rank": 10,
+     "pWin": 0.0379,
+     "pPlace": 0.1334,
+     "pOdds": 0.0312,
+     "odds": 27,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -3644,34 +3636,50 @@
      "nonRunner": false
     },
     {
-     "number": 1,
-     "name": "KHAMEPHIS GAME",
-     "rank": 12,
-     "pWin": 0.0399,
-     "pPlace": 0.1355,
-     "pOdds": 0.0253,
-     "odds": 33,
+     "number": 9,
+     "name": "GOOD TO SEE YOU",
+     "rank": 11,
+     "pWin": 0.0299,
+     "pPlace": 0.1089,
+     "pOdds": 0.029,
+     "odds": 29,
      "value": null,
      "reasons": [
-      "+ dernière course",
-      "+ valeur au handicap",
-      "− poids porté"
+      "− dernière course",
+      "+ classements récents",
+      "− connaît l'hippodrome"
      ],
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "BELLA MEMORIA",
-     "rank": 13,
-     "pWin": 0.0395,
-     "pPlace": 0.1342,
-     "pOdds": 0.0556,
-     "odds": 15,
+     "number": 5,
+     "name": "STARGATOR",
+     "rank": 12,
+     "pWin": 0.0297,
+     "pPlace": 0.1083,
+     "pOdds": 0.0324,
+     "odds": 26,
      "value": null,
      "reasons": [
-      "− dernière course",
-      "− hongre",
-      "− réussite de l'entraîneur"
+      "+ valeur au handicap",
+      "+ expérience",
+      "− hongre"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 7,
+     "name": "ONE EYE JACK",
+     "rank": 13,
+     "pWin": 0.0281,
+     "pPlace": 0.1033,
+     "pOdds": 0.0263,
+     "odds": 32,
+     "value": null,
+     "reasons": [
+      "+ dernière course",
+      "+ victoires récentes",
+      "− connaît l'hippodrome"
      ],
      "nonRunner": false
     },
@@ -3679,10 +3687,10 @@
      "number": 8,
      "name": "GALAGHER",
      "rank": 14,
-     "pWin": 0.0328,
-     "pPlace": 0.1145,
-     "pOdds": 0.0417,
-     "odds": 20,
+     "pWin": 0.0194,
+     "pPlace": 0.0747,
+     "pOdds": 0.0222,
+     "odds": 38,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -3692,18 +3700,18 @@
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "ONE EYE JACK",
+     "number": 4,
+     "name": "BELLA MEMORIA",
      "rank": 15,
-     "pWin": 0.0241,
-     "pPlace": 0.0878,
-     "pOdds": 0.0214,
-     "odds": 39,
+     "pWin": 0.0167,
+     "pPlace": 0.0656,
+     "pOdds": 0.0196,
+     "odds": 43,
      "value": null,
      "reasons": [
-      "+ dernière course",
-      "+ victoires récentes",
-      "− connaît l'hippodrome"
+      "− dernière course",
+      "− hongre",
+      "− réussite de l'entraîneur"
      ],
      "nonRunner": false
     }
