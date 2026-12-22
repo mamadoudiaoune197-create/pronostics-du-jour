@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-22T12:07:29.750Z",
- "dataUpdatedAt": "2026-12-22T12:07:29.586Z",
+ "generatedAt": "2026-12-22T12:27:35.723Z",
+ "dataUpdatedAt": "2026-12-22T12:27:35.364Z",
  "timezone": "UTC",
  "date": "2026-12-22",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 293,
+    "predicted": 294,
     "counted": 271,
-    "waiting": 4,
+    "waiting": 5,
     "abandoned": 0,
     "excluded": 18,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 27,
+    "predicted": 26,
     "counted": 7,
-    "waiting": 20,
+    "waiting": 19,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -442,7 +442,7 @@
    "distance": 2000,
    "quinte": false,
    "startTime": "2026-12-22T11:55:00.000Z",
-   "status": "provisoire",
+   "status": "definitive",
    "publishedAt": "2026-12-22T11:27:27.909Z",
    "publishedBeforeStart": true,
    "passStatus": "anticipe",
@@ -664,7 +664,8 @@
     6,
     4,
     2,
-    13
+    13,
+    8
    ],
    "winners": [
     6
@@ -944,68 +945,20 @@
    "quinte": true,
    "startTime": "2026-12-22T12:55:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-22T01:21:39.764Z",
+   "publishedAt": "2026-12-22T12:27:33.528Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-22T12:25:00.000Z",
    "runners": [
-    {
-     "number": 7,
-     "name": "IDOLE ELDE",
-     "rank": 1,
-     "pWin": 0.1736,
-     "pPlace": 0.4061,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ activité du driver ou du jockey",
-      "+ réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 3,
-     "name": "IN LOVE REGLISSE",
-     "rank": 2,
-     "pWin": 0.1467,
-     "pPlace": 0.3634,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "+ réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "JERZINHO SPORT",
-     "rank": 3,
-     "pWin": 0.1261,
-     "pPlace": 0.3279,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "+ âge"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 16,
      "name": "JOYEUX DU LANDRET",
-     "rank": 4,
-     "pWin": 0.1045,
-     "pPlace": 0.288,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.2153,
+     "pPlace": 0.4903,
+     "pOdds": 0.2168,
+     "odds": 3.9,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -1015,13 +968,47 @@
      "nonRunner": false
     },
     {
+     "number": 2,
+     "name": "JERZINHO SPORT",
+     "rank": 2,
+     "pWin": 0.19,
+     "pPlace": 0.4543,
+     "pOdds": 0.1799,
+     "odds": 4.7,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "+ âge"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 7,
+     "name": "IDOLE ELDE",
+     "rank": 3,
+     "pWin": 0.1175,
+     "pPlace": 0.3326,
+     "pOdds": 0.0983,
+     "odds": 8.6,
+     "value": {
+      "ratio": 1.1953
+     },
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "+ activité du driver ou du jockey",
+      "+ réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 9,
      "name": "IMPERATRICE VITELA",
-     "rank": 5,
-     "pWin": 0.0821,
-     "pPlace": 0.2432,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.1173,
+     "pPlace": 0.3323,
+     "pOdds": 0.1208,
+     "odds": 7,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -1033,11 +1020,11 @@
     {
      "number": 8,
      "name": "JIBI DU FRUITIER",
-     "rank": 6,
-     "pWin": 0.0762,
-     "pPlace": 0.2306,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.1004,
+     "pPlace": 0.2989,
+     "pOdds": 0.1044,
+     "odds": 8.1,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -1047,77 +1034,63 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "IVOIRE DAIRPET",
-     "rank": 7,
-     "pWin": 0.0631,
-     "pPlace": 0.2014,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ activité du driver ou du jockey",
-      "− déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 10,
-     "name": "IF I TELL YOU",
-     "rank": 8,
-     "pWin": 0.0562,
-     "pPlace": 0.1853,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ activité du driver ou du jockey",
-      "− déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 1,
-     "name": "IN LOVE DE JIEL",
-     "rank": 9,
-     "pWin": 0.0246,
-     "pPlace": 0.102,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "number": 3,
+     "name": "IN LOVE REGLISSE",
+     "rank": 6,
+     "pWin": 0.0894,
+     "pPlace": 0.276,
+     "pOdds": 0.0768,
+     "odds": 11,
+     "value": {
+      "ratio": 1.1641
+     },
      "reasons": [
       "− déferré des quatre pieds",
       "+ déferré partiellement",
-      "− gains de l'année"
+      "+ réussite du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "ISERIA GRIFF",
-     "rank": 10,
-     "pWin": 0.0245,
-     "pPlace": 0.1017,
-     "pOdds": null,
-     "odds": null,
+     "number": 5,
+     "name": "IVOIRE DAIRPET",
+     "rank": 7,
+     "pWin": 0.0574,
+     "pPlace": 0.2023,
+     "pOdds": 0.0604,
+     "odds": 14,
      "value": null,
      "reasons": [
-      "− activité du driver ou du jockey",
       "+ déferré des quatre pieds",
-      "− réussite du driver ou du jockey"
+      "+ activité du driver ou du jockey",
+      "− déferré partiellement"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 13,
+     "name": "IMAGE D'ATALANTE",
+     "rank": 8,
+     "pWin": 0.026,
+     "pPlace": 0.115,
+     "pOdds": 0.0352,
+     "odds": 24,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ activité du driver ou du jockey",
+      "− déferré partiellement"
      ],
      "nonRunner": false
     },
     {
      "number": 14,
      "name": "HOLD UP RANAIS",
-     "rank": 11,
-     "pWin": 0.0241,
-     "pPlace": 0.1004,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0154,
+     "pPlace": 0.0791,
+     "pOdds": 0.0192,
+     "odds": 44,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -1129,11 +1102,11 @@
     {
      "number": 17,
      "name": "HYDROMEL",
-     "rank": 12,
-     "pWin": 0.0223,
-     "pPlace": 0.0951,
-     "pOdds": null,
-     "odds": null,
+     "rank": 10,
+     "pWin": 0.0148,
+     "pPlace": 0.0769,
+     "pOdds": 0.0188,
+     "odds": 45,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -1143,16 +1116,32 @@
      "nonRunner": false
     },
     {
-     "number": 13,
-     "name": "IMAGE D'ATALANTE",
-     "rank": 13,
-     "pWin": 0.0207,
-     "pPlace": 0.0899,
-     "pOdds": null,
-     "odds": null,
+     "number": 1,
+     "name": "IN LOVE DE JIEL",
+     "rank": 11,
+     "pWin": 0.0143,
+     "pPlace": 0.075,
+     "pOdds": 0.0176,
+     "odds": 48,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "− gains de l'année"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 10,
+     "name": "IF I TELL YOU",
+     "rank": 12,
+     "pWin": 0.0139,
+     "pPlace": 0.0736,
+     "pOdds": 0.0136,
+     "odds": 62,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
       "+ activité du driver ou du jockey",
       "− déferré partiellement"
      ],
@@ -1161,11 +1150,11 @@
     {
      "number": 4,
      "name": "JALIMEDE",
-     "rank": 14,
-     "pWin": 0.0203,
-     "pPlace": 0.0886,
-     "pOdds": null,
-     "odds": null,
+     "rank": 13,
+     "pWin": 0.0084,
+     "pPlace": 0.0517,
+     "pOdds": 0.0106,
+     "odds": 80,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -1175,13 +1164,45 @@
      "nonRunner": false
     },
     {
+     "number": 11,
+     "name": "IDOLE DE MEAT",
+     "rank": 14,
+     "pWin": 0.0065,
+     "pPlace": 0.0431,
+     "pOdds": 0.0111,
+     "odds": 76,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "− déferré des quatre pieds",
+      "− réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 6,
+     "name": "ISERIA GRIFF",
+     "rank": 15,
+     "pWin": 0.0064,
+     "pPlace": 0.0427,
+     "pOdds": 0.0075,
+     "odds": 113,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "− réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 12,
      "name": "HERCULE DE LEAU",
-     "rank": 15,
-     "pWin": 0.0152,
-     "pPlace": 0.072,
-     "pOdds": null,
-     "odds": null,
+     "rank": 16,
+     "pWin": 0.0036,
+     "pPlace": 0.0287,
+     "pOdds": 0.0046,
+     "odds": 183,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -1193,32 +1214,16 @@
     {
      "number": 15,
      "name": "GENERAL DU NORD",
-     "rank": 16,
-     "pWin": 0.0136,
-     "pPlace": 0.0665,
-     "pOdds": null,
-     "odds": null,
+     "rank": 17,
+     "pWin": 0.0034,
+     "pPlace": 0.0277,
+     "pOdds": 0.0045,
+     "odds": 188,
      "value": null,
      "reasons": [
       "− âge",
       "− déferré des quatre pieds",
       "+ déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 11,
-     "name": "IDOLE DE MEAT",
-     "rank": 17,
-     "pWin": 0.0062,
-     "pPlace": 0.0379,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "− déferré des quatre pieds",
-      "− réussite du driver ou du jockey"
      ],
      "nonRunner": false
     }
