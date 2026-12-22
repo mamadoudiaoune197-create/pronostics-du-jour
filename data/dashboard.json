@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-22T14:27:35.690Z",
- "dataUpdatedAt": "2026-12-22T14:27:35.503Z",
+ "generatedAt": "2026-12-22T14:47:35.895Z",
+ "dataUpdatedAt": "2026-12-22T14:47:35.689Z",
  "timezone": "UTC",
  "date": "2026-12-22",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-22",
   "j0": null,
-  "races": 334,
+  "races": 335,
   "coverage": {
    "days": 12,
    "incompleteDays": 1,
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 301,
+    "predicted": 302,
     "counted": 271,
-    "waiting": 12,
+    "waiting": 13,
     "abandoned": 0,
     "excluded": 18,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 19,
+    "predicted": 18,
     "counted": 7,
-    "waiting": 12,
+    "waiting": 11,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 313,
+   "badges": 315,
    "winners": 55,
-   "placed": 140,
-   "expectedWinnersModel": 60.97,
-   "expectedWinnersOdds": 48.66,
-   "stakes": 313,
+   "placed": 141,
+   "expectedWinnersModel": 61.16,
+   "expectedWinnersOdds": 48.79,
+   "stakes": 315,
    "returned": 253.2,
-   "yield": -0.1911
+   "yield": -0.1962
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -2185,7 +2185,7 @@
    "distance": 2400,
    "quinte": false,
    "startTime": "2026-12-22T14:22:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-22T14:07:26.591Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -2437,8 +2437,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    6,
+    10,
+    2,
+    11,
+    5
+   ],
+   "winners": [
+    6
+   ]
   },
   {
    "id": "R1C4",
@@ -2993,84 +3001,20 @@
    "quinte": false,
    "startTime": "2026-12-22T15:15:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-22T01:21:55.605Z",
+   "publishedAt": "2026-12-22T14:47:33.501Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-22T14:45:00.000Z",
    "runners": [
-    {
-     "number": 6,
-     "name": "KARLA JALLERIE",
-     "rank": 1,
-     "pWin": 0.2279,
-     "pPlace": 0.5123,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ déferré des quatre pieds",
-      "+ taux de victoire en carrière"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 4,
-     "name": "KAROLINE CALINE",
-     "rank": 2,
-     "pWin": 0.1495,
-     "pPlace": 0.3954,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ activité du driver ou du jockey",
-      "+ réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 11,
-     "name": "KETTY ANGOT",
-     "rank": 3,
-     "pWin": 0.1327,
-     "pPlace": 0.366,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ activité du driver ou du jockey",
-      "+ réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 10,
-     "name": "KASSIOPEIA",
-     "rank": 4,
-     "pWin": 0.0924,
-     "pPlace": 0.287,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 7,
      "name": "KLASS HAUFOR",
-     "rank": 5,
-     "pWin": 0.0903,
-     "pPlace": 0.2826,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.3368,
+     "pPlace": 0.6504,
+     "pOdds": 0.3608,
+     "odds": 2.3,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -3080,13 +3024,81 @@
      "nonRunner": false
     },
     {
+     "number": 6,
+     "name": "KARLA JALLERIE",
+     "rank": 2,
+     "pWin": 0.1384,
+     "pPlace": 0.3923,
+     "pOdds": 0.1078,
+     "odds": 7.7,
+     "value": {
+      "ratio": 1.2839
+     },
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "+ taux de victoire en carrière"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 11,
+     "name": "KETTY ANGOT",
+     "rank": 3,
+     "pWin": 0.0946,
+     "pPlace": 0.3053,
+     "pOdds": 0.083,
+     "odds": 10,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "+ activité du driver ou du jockey",
+      "+ réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 4,
+     "name": "KAROLINE CALINE",
+     "rank": 4,
+     "pWin": 0.0892,
+     "pPlace": 0.2933,
+     "pOdds": 0.0754,
+     "odds": 11,
+     "value": {
+      "ratio": 1.183
+     },
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "+ activité du driver ou du jockey",
+      "+ réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 8,
+     "name": "KALINE DE COSSE",
+     "rank": 5,
+     "pWin": 0.0684,
+     "pPlace": 0.2445,
+     "pOdds": 0.083,
+     "odds": 10,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ réussite du driver ou du jockey",
+      "− activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 3,
      "name": "KISS ME DOMPIERRE",
      "rank": 6,
-     "pWin": 0.0867,
-     "pPlace": 0.2748,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.058,
+     "pPlace": 0.2182,
+     "pOdds": 0.0553,
+     "odds": 15,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -3099,10 +3111,10 @@
      "number": 2,
      "name": "KAPELLA DAIRPET",
      "rank": 7,
-     "pWin": 0.0599,
-     "pPlace": 0.2125,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0527,
+     "pPlace": 0.2041,
+     "pOdds": 0.0553,
+     "odds": 15,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -3112,29 +3124,13 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "KASSIOPEE DREAM",
+     "number": 10,
+     "name": "KASSIOPEIA",
      "rank": 8,
-     "pWin": 0.0438,
-     "pPlace": 0.1704,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− activité du driver ou du jockey",
-      "− réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 12,
-     "name": "KACEY BELL",
-     "rank": 9,
-     "pWin": 0.0416,
-     "pPlace": 0.1642,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0497,
+     "pPlace": 0.1957,
+     "pOdds": 0.0461,
+     "odds": 18,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -3144,29 +3140,13 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "KALINE DE COSSE",
-     "rank": 10,
-     "pWin": 0.038,
-     "pPlace": 0.1539,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ réussite du driver ou du jockey",
-      "− activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 9,
      "name": "KARA D'OR",
-     "rank": 11,
-     "pWin": 0.0277,
-     "pPlace": 0.1229,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0432,
+     "pPlace": 0.1774,
+     "pOdds": 0.0553,
+     "odds": 15,
      "value": null,
      "reasons": [
       "− réussite du driver ou du jockey",
@@ -3176,13 +3156,45 @@
      "nonRunner": false
     },
     {
+     "number": 12,
+     "name": "KACEY BELL",
+     "rank": 10,
+     "pWin": 0.0385,
+     "pPlace": 0.1636,
+     "pOdds": 0.0437,
+     "odds": 19,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 5,
+     "name": "KASSIOPEE DREAM",
+     "rank": 11,
+     "pWin": 0.0281,
+     "pPlace": 0.131,
+     "pOdds": 0.0307,
+     "odds": 27,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "− activité du driver ou du jockey",
+      "− réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 1,
      "name": "KRISTALE D'ERABLE",
      "rank": 12,
-     "pWin": 0.0095,
-     "pPlace": 0.0578,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0025,
+     "pPlace": 0.0242,
+     "pOdds": 0.0034,
+     "odds": 241,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
