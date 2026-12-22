@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-22T13:47:31.021Z",
- "dataUpdatedAt": "2026-12-22T13:47:30.863Z",
+ "generatedAt": "2026-12-22T14:07:30.974Z",
+ "dataUpdatedAt": "2026-12-22T14:07:30.757Z",
  "timezone": "UTC",
  "date": "2026-12-22",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-22",
   "j0": null,
-  "races": 332,
+  "races": 333,
   "coverage": {
    "days": 12,
    "incompleteDays": 1,
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 298,
+    "predicted": 299,
     "counted": 271,
-    "waiting": 9,
+    "waiting": 10,
     "abandoned": 0,
     "excluded": 18,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 21,
+    "predicted": 20,
     "counted": 7,
-    "waiting": 14,
+    "waiting": 13,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 312,
+   "badges": 313,
    "winners": 55,
    "placed": 140,
-   "expectedWinnersModel": 60.75,
-   "expectedWinnersOdds": 48.46,
-   "stakes": 312,
+   "expectedWinnersModel": 60.97,
+   "expectedWinnersOdds": 48.66,
+   "stakes": 313,
    "returned": 253.2,
-   "yield": -0.1885
+   "yield": -0.1911
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -1709,7 +1709,7 @@
    "distance": 2400,
    "quinte": false,
    "startTime": "2026-12-22T13:47:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-22T13:27:30.537Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -1959,8 +1959,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    16,
+    11,
+    7,
+    13,
+    6
+   ],
+   "winners": [
+    16
+   ]
   },
   {
    "id": "R1C3",
@@ -2170,19 +2178,19 @@
    "quinte": false,
    "startTime": "2026-12-22T14:22:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-22T13:47:28.630Z",
+   "publishedAt": "2026-12-22T14:07:26.591Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-22T13:45:41.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-22T13:52:00.000Z",
    "runners": [
     {
      "number": 6,
      "name": "BEL ARISTO",
      "rank": 1,
-     "pWin": 0.1679,
-     "pPlace": 0.4255,
-     "pOdds": 0.1702,
+     "pWin": 0.1655,
+     "pPlace": 0.4216,
+     "pOdds": 0.1689,
      "odds": 4.9,
      "value": null,
      "reasons": [
@@ -2193,13 +2201,31 @@
      "nonRunner": false
     },
     {
+     "number": 2,
+     "name": "GOUVERNE",
+     "rank": 2,
+     "pWin": 0.1024,
+     "pPlace": 0.2939,
+     "pOdds": 0.0752,
+     "odds": 11,
+     "value": {
+      "ratio": 1.3617
+     },
+     "reasons": [
+      "+ réussite de l'entraîneur",
+      "+ valeur au handicap",
+      "+ dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 16,
      "name": "ELIOTT CHOP",
-     "rank": 2,
-     "pWin": 0.0963,
-     "pPlace": 0.2796,
-     "pOdds": 0.0834,
-     "odds": 10,
+     "rank": 3,
+     "pWin": 0.0957,
+     "pPlace": 0.2785,
+     "pOdds": 0.0836,
+     "odds": 9.9,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -2211,10 +2237,10 @@
     {
      "number": 3,
      "name": "TAMAGHU",
-     "rank": 3,
-     "pWin": 0.092,
-     "pPlace": 0.2696,
-     "pOdds": 0.0834,
+     "rank": 4,
+     "pWin": 0.0907,
+     "pPlace": 0.2669,
+     "pOdds": 0.0828,
      "odds": 10,
      "value": null,
      "reasons": [
@@ -2225,30 +2251,16 @@
      "nonRunner": false
     },
     {
-     "number": 2,
-     "name": "GOUVERNE",
-     "rank": 4,
-     "pWin": 0.0907,
-     "pPlace": 0.2667,
-     "pOdds": 0.0641,
-     "odds": 13,
-     "value": null,
-     "reasons": [
-      "+ réussite de l'entraîneur",
-      "+ valeur au handicap",
-      "+ dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 5,
      "name": "SAM PRESSAO",
      "rank": 5,
-     "pWin": 0.0841,
-     "pPlace": 0.2509,
-     "pOdds": 0.0596,
-     "odds": 14,
-     "value": null,
+     "pWin": 0.088,
+     "pPlace": 0.2606,
+     "pOdds": 0.0637,
+     "odds": 13,
+     "value": {
+      "ratio": 1.3815
+     },
      "reasons": [
       "− victoires récentes",
       "+ mâle",
@@ -2260,9 +2272,9 @@
      "number": 14,
      "name": "PEYRASSOL",
      "rank": 6,
-     "pWin": 0.0816,
-     "pPlace": 0.2449,
-     "pOdds": 0.0758,
+     "pWin": 0.0805,
+     "pPlace": 0.2424,
+     "pOdds": 0.0752,
      "odds": 11,
      "value": null,
      "reasons": [
@@ -2273,29 +2285,13 @@
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "MEXICAN DREAM",
-     "rank": 7,
-     "pWin": 0.0725,
-     "pPlace": 0.2222,
-     "pOdds": 0.1056,
-     "odds": 7.9,
-     "value": null,
-     "reasons": [
-      "− dernière course",
-      "− expérience",
-      "− classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 10,
      "name": "AL ALAALI",
-     "rank": 8,
-     "pWin": 0.072,
-     "pPlace": 0.221,
-     "pOdds": 0.0758,
-     "odds": 11,
+     "rank": 7,
+     "pWin": 0.0767,
+     "pPlace": 0.233,
+     "pOdds": 0.0828,
+     "odds": 10,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -2305,13 +2301,29 @@
      "nonRunner": false
     },
     {
+     "number": 7,
+     "name": "MEXICAN DREAM",
+     "rank": 8,
+     "pWin": 0.0673,
+     "pPlace": 0.2094,
+     "pOdds": 0.0974,
+     "odds": 8.5,
+     "value": null,
+     "reasons": [
+      "− dernière course",
+      "− expérience",
+      "− classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 8,
      "name": "EYE OF THE TIGER",
      "rank": 9,
-     "pWin": 0.0634,
-     "pPlace": 0.199,
-     "pOdds": 0.0641,
-     "odds": 13,
+     "pWin": 0.0589,
+     "pPlace": 0.1873,
+     "pOdds": 0.0591,
+     "odds": 14,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -2324,10 +2336,10 @@
      "number": 1,
      "name": "I STILL DREAM",
      "rank": 10,
-     "pWin": 0.055,
-     "pPlace": 0.1767,
-     "pOdds": 0.0758,
-     "odds": 11,
+     "pWin": 0.0505,
+     "pPlace": 0.1647,
+     "pOdds": 0.069,
+     "odds": 12,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -2340,10 +2352,10 @@
      "number": 15,
      "name": "TEMIRI",
      "rank": 11,
-     "pWin": 0.0418,
-     "pPlace": 0.1399,
-     "pOdds": 0.0463,
-     "odds": 18,
+     "pWin": 0.0431,
+     "pPlace": 0.144,
+     "pOdds": 0.0487,
+     "odds": 17,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -2356,9 +2368,9 @@
      "number": 13,
      "name": "MAGNIFICENT SEVEN",
      "rank": 12,
-     "pWin": 0.0268,
-     "pPlace": 0.0955,
-     "pOdds": 0.0347,
+     "pWin": 0.0264,
+     "pPlace": 0.0945,
+     "pOdds": 0.0345,
      "odds": 24,
      "value": null,
      "reasons": [
@@ -2372,10 +2384,10 @@
      "number": 12,
      "name": "PIANINO",
      "rank": 13,
-     "pWin": 0.0224,
-     "pPlace": 0.0819,
-     "pOdds": 0.0214,
-     "odds": 39,
+     "pWin": 0.0226,
+     "pPlace": 0.0824,
+     "pOdds": 0.0218,
+     "odds": 38,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -2388,10 +2400,10 @@
      "number": 11,
      "name": "ENERGIA TOURISMO",
      "rank": 14,
-     "pWin": 0.0183,
-     "pPlace": 0.0685,
-     "pOdds": 0.0219,
-     "odds": 38,
+     "pWin": 0.017,
+     "pPlace": 0.0642,
+     "pOdds": 0.0202,
+     "odds": 41,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -2404,10 +2416,10 @@
      "number": 9,
      "name": "MORANDI FIRST",
      "rank": 15,
-     "pWin": 0.0152,
-     "pPlace": 0.0582,
-     "pOdds": 0.0177,
-     "odds": 47,
+     "pWin": 0.0147,
+     "pPlace": 0.0567,
+     "pOdds": 0.0172,
+     "odds": 48,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -2431,20 +2443,36 @@
    "quinte": false,
    "startTime": "2026-12-22T14:40:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-22T01:21:51.763Z",
+   "publishedAt": "2026-12-22T14:07:28.761Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "latest_available",
+   "oddsAt": "2026-12-22T14:00:22.000Z",
    "runners": [
+    {
+     "number": 3,
+     "name": "NUMBER DU GERS",
+     "rank": 1,
+     "pWin": 0.1957,
+     "pPlace": 0.4548,
+     "pOdds": 0.1963,
+     "odds": 4.3,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "+ réussite du driver ou du jockey",
+      "+ mâle"
+     ],
+     "nonRunner": false
+    },
     {
      "number": 15,
      "name": "NEFERHOTEP",
-     "rank": 1,
-     "pWin": 0.2033,
-     "pPlace": 0.4516,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.1694,
+     "pPlace": 0.4153,
+     "pOdds": 0.1362,
+     "odds": 6.2,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -2456,11 +2484,11 @@
     {
      "number": 5,
      "name": "NOBEL DU GERS",
-     "rank": 2,
-     "pWin": 0.1287,
-     "pPlace": 0.3347,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.1439,
+     "pPlace": 0.3734,
+     "pOdds": 0.1299,
+     "odds": 6.5,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -2470,77 +2498,13 @@
      "nonRunner": false
     },
     {
-     "number": 3,
-     "name": "NUMBER DU GERS",
-     "rank": 3,
-     "pWin": 0.0953,
-     "pPlace": 0.2721,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "+ réussite du driver ou du jockey",
-      "+ mâle"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 14,
-     "name": "NOBLE DE SOURCE",
-     "rank": 4,
-     "pWin": 0.0927,
-     "pPlace": 0.2668,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ mâle",
-      "+ activité du driver ou du jockey",
-      "+ réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 8,
-     "name": "NASH DU CAMPUS",
-     "rank": 5,
-     "pWin": 0.0748,
-     "pPlace": 0.2293,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "+ réussite de l'entraîneur",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 9,
-     "name": "NINIO DE MALAC",
-     "rank": 6,
-     "pWin": 0.0688,
-     "pPlace": 0.2162,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ mâle",
-      "− classements récents",
-      "+ gains de l'an dernier"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 1,
      "name": "NINO DE TIMBOEUF",
-     "rank": 7,
-     "pWin": 0.0616,
-     "pPlace": 0.1996,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.1188,
+     "pPlace": 0.3286,
+     "pOdds": 0.1299,
+     "odds": 6.5,
      "value": null,
      "reasons": [
       "− mâle",
@@ -2550,45 +2514,13 @@
      "nonRunner": false
     },
     {
-     "number": 2,
-     "name": "NORDET ONE",
-     "rank": 8,
-     "pWin": 0.0582,
-     "pPlace": 0.1918,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ mâle",
-      "+ activité du driver ou du jockey",
-      "− taux de victoire en carrière"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 7,
-     "name": "NEEL AR MOR",
-     "rank": 9,
-     "pWin": 0.0515,
-     "pPlace": 0.1756,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ réussite du driver ou du jockey",
-      "+ activité du driver ou du jockey",
-      "− mâle"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 10,
      "name": "NOBEL DU LEARD",
-     "rank": 10,
-     "pWin": 0.0403,
-     "pPlace": 0.1472,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0653,
+     "pPlace": 0.2167,
+     "pOdds": 0.0767,
+     "odds": 11,
      "value": null,
      "reasons": [
       "− réussite du driver ou du jockey",
@@ -2600,11 +2532,11 @@
     {
      "number": 12,
      "name": "NIERMES DE GUEZ",
-     "rank": 11,
-     "pWin": 0.0364,
-     "pPlace": 0.1367,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0586,
+     "pPlace": 0.2008,
+     "pOdds": 0.0704,
+     "odds": 12,
      "value": null,
      "reasons": [
       "− mâle",
@@ -2614,13 +2546,77 @@
      "nonRunner": false
     },
     {
+     "number": 2,
+     "name": "NORDET ONE",
+     "rank": 7,
+     "pWin": 0.0573,
+     "pPlace": 0.1977,
+     "pOdds": 0.0603,
+     "odds": 14,
+     "value": null,
+     "reasons": [
+      "+ mâle",
+      "+ activité du driver ou du jockey",
+      "− taux de victoire en carrière"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 9,
+     "name": "NINIO DE MALAC",
+     "rank": 8,
+     "pWin": 0.0393,
+     "pPlace": 0.1509,
+     "pOdds": 0.0384,
+     "odds": 22,
+     "value": null,
+     "reasons": [
+      "+ mâle",
+      "− classements récents",
+      "+ gains de l'an dernier"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 7,
+     "name": "NEEL AR MOR",
+     "rank": 9,
+     "pWin": 0.0349,
+     "pPlace": 0.1388,
+     "pOdds": 0.0367,
+     "odds": 23,
+     "value": null,
+     "reasons": [
+      "+ réussite du driver ou du jockey",
+      "+ activité du driver ou du jockey",
+      "− mâle"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 8,
+     "name": "NASH DU CAMPUS",
+     "rank": 10,
+     "pWin": 0.031,
+     "pPlace": 0.1274,
+     "pOdds": 0.0291,
+     "odds": 29,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "+ réussite de l'entraîneur",
+      "+ classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 6,
      "name": "NOTHING COMPARES",
-     "rank": 12,
-     "pWin": 0.0302,
-     "pPlace": 0.1195,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.0305,
+     "pPlace": 0.1257,
+     "pOdds": 0.0367,
+     "odds": 23,
      "value": null,
      "reasons": [
       "− réussite du driver ou du jockey",
@@ -2630,29 +2626,29 @@
      "nonRunner": false
     },
     {
-     "number": 11,
-     "name": "NEW YORK D'OYSE",
-     "rank": 13,
-     "pWin": 0.0232,
-     "pPlace": 0.0988,
-     "pOdds": null,
-     "odds": null,
+     "number": 14,
+     "name": "NOBLE DE SOURCE",
+     "rank": 12,
+     "pWin": 0.0261,
+     "pPlace": 0.1126,
+     "pOdds": 0.0228,
+     "odds": 37,
      "value": null,
      "reasons": [
-      "− classements récents",
-      "− taux de victoire en carrière",
-      "− gains par course"
+      "+ mâle",
+      "+ activité du driver ou du jockey",
+      "+ réussite du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 4,
      "name": "NOTRE SAXO D'AURE",
-     "rank": 14,
-     "pWin": 0.022,
-     "pPlace": 0.0949,
-     "pOdds": null,
-     "odds": null,
+     "rank": 13,
+     "pWin": 0.0206,
+     "pPlace": 0.095,
+     "pOdds": 0.0264,
+     "odds": 32,
      "value": null,
      "reasons": [
       "− taux de victoire en carrière",
@@ -2662,13 +2658,29 @@
      "nonRunner": false
     },
     {
+     "number": 11,
+     "name": "NEW YORK D'OYSE",
+     "rank": 14,
+     "pWin": 0.0055,
+     "pPlace": 0.0375,
+     "pOdds": 0.0063,
+     "odds": 133,
+     "value": null,
+     "reasons": [
+      "− classements récents",
+      "− taux de victoire en carrière",
+      "− gains par course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 13,
      "name": "NAKALOUN",
      "rank": 15,
-     "pWin": 0.013,
-     "pPlace": 0.065,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.003,
+     "pPlace": 0.0246,
+     "pOdds": 0.0039,
+     "odds": 217,
      "value": null,
      "reasons": [
       "− classements récents",
