@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-22T17:47:27.503Z",
- "dataUpdatedAt": "2026-12-22T17:47:27.383Z",
+ "generatedAt": "2026-12-22T18:07:39.894Z",
+ "dataUpdatedAt": "2026-12-22T18:07:39.461Z",
  "timezone": "UTC",
  "date": "2026-12-22",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-22",
   "j0": null,
-  "races": 345,
+  "races": 346,
   "coverage": {
    "days": 12,
    "incompleteDays": 1,
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 310,
+    "predicted": 311,
     "counted": 271,
-    "waiting": 21,
+    "waiting": 22,
     "abandoned": 0,
     "excluded": 18,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 10,
+    "predicted": 9,
     "counted": 7,
-    "waiting": 3,
+    "waiting": 2,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 326,
-   "winners": 58,
-   "placed": 145,
-   "expectedWinnersModel": 63.2,
-   "expectedWinnersOdds": 50.43,
-   "stakes": 326,
-   "returned": 268.6,
-   "yield": -0.1761
+   "badges": 328,
+   "winners": 59,
+   "placed": 146,
+   "expectedWinnersModel": 63.61,
+   "expectedWinnersOdds": 50.75,
+   "stakes": 328,
+   "returned": 277.7,
+   "yield": -0.1534
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -4993,7 +4993,7 @@
    "distance": 1700,
    "quinte": false,
    "startTime": "2026-12-22T17:55:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-22T17:27:26.583Z",
    "publishedBeforeStart": true,
    "passStatus": "anticipe",
@@ -5213,8 +5213,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    4,
+    2,
+    1,
+    6,
+    5
+   ],
+   "winners": [
+    4
+   ]
   },
   {
    "id": "R4C6",
@@ -5227,20 +5235,36 @@
    "quinte": false,
    "startTime": "2026-12-22T18:27:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-22T01:22:13.612Z",
+   "publishedAt": "2026-12-22T18:07:37.294Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-22T17:57:00.000Z",
    "runners": [
+    {
+     "number": 4,
+     "name": "LENDAS",
+     "rank": 1,
+     "pWin": 0.2458,
+     "pPlace": 0.5959,
+     "pOdds": 0.2268,
+     "odds": 3.7,
+     "value": null,
+     "reasons": [
+      "+ mâle",
+      "+ valeur au handicap",
+      "+ classements récents"
+     ],
+     "nonRunner": false
+    },
     {
      "number": 1,
      "name": "GOLDEN RUN",
-     "rank": 1,
-     "pWin": 0.1732,
-     "pPlace": 0.4568,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.2026,
+     "pPlace": 0.5312,
+     "pOdds": 0.1785,
+     "odds": 4.7,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -5250,29 +5274,13 @@
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "LENDAS",
-     "rank": 2,
-     "pWin": 0.1731,
-     "pPlace": 0.4566,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ classements récents",
-      "+ valeur au handicap",
-      "+ mâle"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 9,
      "name": "KARLOVSKY",
      "rank": 3,
-     "pWin": 0.1246,
-     "pPlace": 0.3603,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1344,
+     "pPlace": 0.4019,
+     "pOdds": 0.1271,
+     "odds": 6.6,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -5282,45 +5290,13 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "PEGSPACE FAL",
-     "rank": 4,
-     "pWin": 0.0955,
-     "pPlace": 0.2935,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ réussite du driver ou du jockey",
-      "+ dernière course",
-      "+ mâle"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 5,
-     "name": "OZARK JAMES",
-     "rank": 5,
-     "pWin": 0.092,
-     "pPlace": 0.2851,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ mâle",
-      "+ dernière course",
-      "+ valeur au handicap"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 2,
      "name": "VALIANTUS",
-     "rank": 6,
-     "pWin": 0.0776,
-     "pPlace": 0.2487,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.0936,
+     "pPlace": 0.3053,
+     "pOdds": 0.1036,
+     "odds": 8.1,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -5330,61 +5306,61 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "FLYING FLASH",
-     "rank": 7,
-     "pWin": 0.07,
-     "pPlace": 0.2285,
-     "pOdds": null,
-     "odds": null,
+     "number": 7,
+     "name": "RUN CLEAR",
+     "rank": 5,
+     "pWin": 0.0687,
+     "pPlace": 0.2384,
+     "pOdds": 0.0763,
+     "odds": 11,
      "value": null,
      "reasons": [
-      "− classements récents",
-      "+ mâle",
-      "− dernière course"
+      "− dernière course",
+      "− mâle",
+      "+ expérience"
      ],
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "RUN CLEAR",
-     "rank": 8,
-     "pWin": 0.0669,
-     "pPlace": 0.2203,
-     "pOdds": null,
-     "odds": null,
+     "number": 5,
+     "name": "OZARK JAMES",
+     "rank": 6,
+     "pWin": 0.0684,
+     "pPlace": 0.2376,
+     "pOdds": 0.0645,
+     "odds": 13,
      "value": null,
      "reasons": [
-      "− mâle",
-      "− dernière course",
-      "+ expérience"
+      "+ mâle",
+      "+ dernière course",
+      "+ valeur au handicap"
      ],
      "nonRunner": false
     },
     {
      "number": 3,
      "name": "MAGIEL",
-     "rank": 9,
-     "pWin": 0.0469,
-     "pPlace": 0.1639,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0594,
+     "pPlace": 0.2117,
+     "pOdds": 0.0763,
+     "odds": 11,
      "value": null,
      "reasons": [
       "− dernière course",
       "+ valeur au handicap",
-      "− mâle"
+      "− poids porté"
      ],
      "nonRunner": false
     },
     {
      "number": 10,
      "name": "OBSCURE",
-     "rank": 10,
-     "pWin": 0.0437,
-     "pPlace": 0.1541,
-     "pOdds": null,
-     "odds": null,
+     "rank": 8,
+     "pWin": 0.0473,
+     "pPlace": 0.175,
+     "pOdds": 0.0599,
+     "odds": 14,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -5396,16 +5372,32 @@
     {
      "number": 11,
      "name": "FATHIYYA",
-     "rank": 11,
-     "pWin": 0.0365,
-     "pPlace": 0.1322,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0415,
+     "pPlace": 0.1567,
+     "pOdds": 0.0559,
+     "odds": 15,
      "value": null,
      "reasons": [
       "− valeur au handicap",
       "+ poids porté",
       "− mâle"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 8,
+     "name": "PEGSPACE FAL",
+     "rank": 10,
+     "pWin": 0.0383,
+     "pPlace": 0.1463,
+     "pOdds": 0.0311,
+     "odds": 27,
+     "value": null,
+     "reasons": [
+      "+ réussite du driver ou du jockey",
+      "+ mâle",
+      "+ dernière course"
      ],
      "nonRunner": false
     }
