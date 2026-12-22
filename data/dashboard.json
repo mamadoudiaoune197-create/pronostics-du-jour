@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-22T18:07:39.894Z",
- "dataUpdatedAt": "2026-12-22T18:07:39.461Z",
+ "generatedAt": "2026-12-22T18:27:32.082Z",
+ "dataUpdatedAt": "2026-12-22T18:27:31.993Z",
  "timezone": "UTC",
  "date": "2026-12-22",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -58,23 +58,23 @@
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 30,
+    "predicted": 31,
     "counted": 29,
-    "waiting": 0,
+    "waiting": 1,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
      "passage_matin": 13,
      "ref_absente": 0,
-     "ref_trop_ancienne": 3,
+     "ref_trop_ancienne": 4,
      "ref_incomplete": 0,
      "non_documente": 14
     }
    },
    "fundamentalOnly": {
-    "predicted": 9,
+    "predicted": 8,
     "counted": 7,
-    "waiting": 2,
+    "waiting": 1,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -5233,11 +5233,11 @@
    "name": "PRIX DES MARCHES DE NOEL",
    "distance": 1700,
    "quinte": false,
-   "startTime": "2026-12-22T18:27:00.000Z",
+   "startTime": "2026-12-22T18:28:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-22T18:07:37.294Z",
+   "publishedAt": "2026-12-22T18:27:30.174Z",
    "publishedBeforeStart": true,
-   "passStatus": "nominal",
+   "passStatus": "tardif",
    "oddsSource": "H-30",
    "oddsAt": "2026-12-22T17:57:00.000Z",
    "runners": [
@@ -5416,20 +5416,20 @@
    "quinte": false,
    "startTime": "2026-12-22T18:59:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-22T01:22:15.612Z",
+   "publishedAt": "2026-12-22T18:27:31.993Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "latest_available",
+   "oddsAt": "2026-12-22T18:15:04.000Z",
    "runners": [
     {
      "number": 1,
      "name": "LE FUTUR",
      "rank": 1,
-     "pWin": 0.4166,
-     "pPlace": 0.6704,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.4255,
+     "pPlace": 0.677,
+     "pOdds": 0.3347,
+     "odds": 2.5,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -5439,13 +5439,29 @@
      "nonRunner": false
     },
     {
+     "number": 5,
+     "name": "LAGER",
+     "rank": 2,
+     "pWin": 0.1797,
+     "pPlace": 0.3841,
+     "pOdds": 0.1946,
+     "odds": 4.3,
+     "value": null,
+     "reasons": [
+      "+ dernière course",
+      "+ réussite de l'entraîneur",
+      "− repos depuis la dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 8,
      "name": "RUSH TO WAIT",
-     "rank": 2,
-     "pWin": 0.1922,
-     "pPlace": 0.4049,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.1522,
+     "pPlace": 0.3355,
+     "pOdds": 0.1395,
+     "odds": 6,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -5455,45 +5471,13 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "LAGER",
-     "rank": 3,
-     "pWin": 0.151,
-     "pPlace": 0.3332,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ réussite de l'entraîneur",
-      "+ dernière course",
-      "− repos depuis la dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "MISS HENGE",
-     "rank": 4,
-     "pWin": 0.1099,
-     "pPlace": 0.255,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "− poids porté",
-      "− victoires récentes"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 6,
      "name": "ZELZANA",
-     "rank": 5,
-     "pWin": 0.0649,
-     "pPlace": 0.1614,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.0808,
+     "pPlace": 0.1956,
+     "pOdds": 0.1116,
+     "odds": 7.5,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -5503,13 +5487,29 @@
      "nonRunner": false
     },
     {
+     "number": 2,
+     "name": "MISS HENGE",
+     "rank": 5,
+     "pWin": 0.0797,
+     "pPlace": 0.1935,
+     "pOdds": 0.0837,
+     "odds": 10,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "− poids porté",
+      "− victoires récentes"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 4,
      "name": "MUST BE CRACKERS",
      "rank": 6,
-     "pWin": 0.0392,
-     "pPlace": 0.1033,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0521,
+     "pPlace": 0.1329,
+     "pOdds": 0.0837,
+     "odds": 10,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -5522,10 +5522,10 @@
      "number": 7,
      "name": "REVE DE VIE",
      "rank": 7,
-     "pWin": 0.0261,
-     "pPlace": 0.0719,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.03,
+     "pPlace": 0.0815,
+     "pOdds": 0.0523,
+     "odds": 16,
      "value": null,
      "reasons": [
       "− valeur au handicap",
