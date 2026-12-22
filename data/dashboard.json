@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-22T01:22:17.728Z",
+ "generatedAt": "2026-12-22T08:32:35.526Z",
  "dataUpdatedAt": "2026-12-22T01:22:17.642Z",
  "timezone": "UTC",
  "date": "2026-12-22",
@@ -21,15 +21,15 @@
   "races": 325,
   "coverage": {
    "days": 12,
-   "incompleteDays": 2,
+   "incompleteDays": 1,
    "e0": 372,
    "e1": 350,
-   "e2": 284,
-   "e3": 283,
-   "waiting": 49,
+   "e2": 308,
+   "e3": 307,
+   "waiting": 24,
    "abandoned": 0,
    "waitingByReason": {
-    "jour_non_collecte": 49,
+    "jour_non_collecte": 24,
     "jour_collecte_vide": 0,
     "partants_non_lus": 0,
     "lu_avant_depart": 0,
@@ -39,7 +39,7 @@
     "jamais_predite": 22,
     "publiee_apres_depart": 0,
     "pas_d_arrivee": 0,
-    "arrivee_provisoire": 17,
+    "arrivee_provisoire": 18,
     "statut_partant_inconnu": 0,
     "moins_de_n_partants": 0,
     "sans_gagnant": 0,
@@ -51,16 +51,16 @@
   "strata": {
    "recentRef": {
     "predicted": 289,
-    "counted": 250,
-    "waiting": 22,
+    "counted": 271,
+    "waiting": 0,
     "abandoned": 0,
-    "excluded": 17,
+    "excluded": 18,
     "subcodes": null
    },
    "fallbackDirect": {
     "predicted": 30,
-    "counted": 26,
-    "waiting": 3,
+    "counted": 29,
+    "waiting": 0,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
@@ -81,11 +81,11 @@
    }
   },
   "firstChoice": {
-   "races": 250,
-   "modelWins": 64,
-   "modelRate": 0.256,
-   "favouriteWins": 60,
-   "favouriteRate": 0.24
+   "races": 271,
+   "modelWins": 70,
+   "modelRate": 0.2583,
+   "favouriteWins": 66,
+   "favouriteRate": 0.2435
   },
   "likelihood": {
    "n": 0,
@@ -98,15 +98,15 @@
    "target": 2500
   },
   "beforeD113": {
-   "n": 250,
+   "n": 271,
    "comparator": "final_odds",
-   "meanLogRatio": 0.0218,
+   "meanLogRatio": 0.0197,
    "ci95": {
-    "lower": 0.0005,
-    "upper": 0.0431
+    "lower": -0.0007,
+    "upper": 0.0401
    }
   },
-  "podiumInTop5": 2.028,
+  "podiumInTop5": 2.0185,
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
