@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-22T10:07:27.283Z",
- "dataUpdatedAt": "2026-12-22T01:22:17.642Z",
+ "generatedAt": "2026-12-22T10:27:53.596Z",
+ "dataUpdatedAt": "2026-12-22T10:27:39.742Z",
  "timezone": "UTC",
  "date": "2026-12-22",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 289,
+    "predicted": 290,
     "counted": 271,
-    "waiting": 0,
+    "waiting": 1,
     "abandoned": 0,
     "excluded": 18,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 31,
+    "predicted": 30,
     "counted": 7,
-    "waiting": 24,
+    "waiting": 23,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -141,36 +141,20 @@
    "quinte": false,
    "startTime": "2026-12-22T10:51:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-22T01:21:31.763Z",
+   "publishedAt": "2026-12-22T10:27:39.742Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-22T10:21:00.000Z",
    "runners": [
-    {
-     "number": 6,
-     "name": "MARA DES ARNETS",
-     "rank": 1,
-     "pWin": 0.2696,
-     "pPlace": 0.4883,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− courses récentes",
-      "+ poids porté",
-      "+ dernière course"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 1,
      "name": "AL RIFFAA",
-     "rank": 2,
-     "pWin": 0.2525,
-     "pPlace": 0.4661,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.5456,
+     "pPlace": 0.7891,
+     "pOdds": 0.5609,
+     "odds": 1.5,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -180,29 +164,13 @@
      "nonRunner": false
     },
     {
-     "number": 3,
-     "name": "AGANDJIR",
-     "rank": 3,
-     "pWin": 0.144,
-     "pPlace": 0.2998,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− valeur au handicap",
-      "+ hongre",
-      "+ dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 5,
      "name": "CHAKIFA",
-     "rank": 4,
-     "pWin": 0.1299,
-     "pPlace": 0.2749,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.1329,
+     "pPlace": 0.3329,
+     "pOdds": 0.1379,
+     "odds": 6.1,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -212,13 +180,47 @@
      "nonRunner": false
     },
     {
+     "number": 3,
+     "name": "AGANDJIR",
+     "rank": 3,
+     "pWin": 0.1013,
+     "pPlace": 0.2644,
+     "pOdds": 0.0935,
+     "odds": 9,
+     "value": null,
+     "reasons": [
+      "− valeur au handicap",
+      "+ hongre",
+      "+ dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 6,
+     "name": "MARA DES ARNETS",
+     "rank": 4,
+     "pWin": 0.0825,
+     "pPlace": 0.2214,
+     "pOdds": 0.0526,
+     "odds": 16,
+     "value": {
+      "ratio": 1.5684
+     },
+     "reasons": [
+      "− courses récentes",
+      "+ poids porté",
+      "+ dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 2,
      "name": "ZAKYNA AL ZARAYAN",
      "rank": 5,
-     "pWin": 0.0821,
-     "pPlace": 0.1853,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0749,
+     "pPlace": 0.2036,
+     "pOdds": 0.0859,
+     "odds": 9.8,
      "value": null,
      "reasons": [
       "− victoires récentes",
@@ -228,34 +230,34 @@
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "MONALISA DE TANUES",
-     "rank": 6,
-     "pWin": 0.0638,
-     "pPlace": 0.1486,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− gains par course",
-      "+ expérience",
-      "+ poids porté"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 4,
      "name": "MINEDOR DE BOZOULS",
-     "rank": 7,
-     "pWin": 0.0582,
-     "pPlace": 0.1369,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0362,
+     "pPlace": 0.1072,
+     "pOdds": 0.0421,
+     "odds": 20,
      "value": null,
      "reasons": [
       "− valeur au handicap",
       "− dernière course",
       "− classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 7,
+     "name": "MONALISA DE TANUES",
+     "rank": 7,
+     "pWin": 0.0266,
+     "pPlace": 0.0814,
+     "pOdds": 0.0271,
+     "odds": 31,
+     "value": null,
+     "reasons": [
+      "− gains par course",
+      "+ expérience",
+      "+ poids porté"
      ],
      "nonRunner": false
     }
