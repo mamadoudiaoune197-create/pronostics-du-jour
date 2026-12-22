@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-22T11:07:31.147Z",
- "dataUpdatedAt": "2026-12-22T11:07:30.984Z",
+ "generatedAt": "2026-12-22T11:27:28.942Z",
+ "dataUpdatedAt": "2026-12-22T11:27:27.909Z",
  "timezone": "UTC",
  "date": "2026-12-22",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 291,
+    "predicted": 292,
     "counted": 271,
-    "waiting": 2,
+    "waiting": 3,
     "abandoned": 0,
     "excluded": 18,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 29,
+    "predicted": 28,
     "counted": 7,
-    "waiting": 22,
+    "waiting": 21,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -435,21 +435,23 @@
    "quinte": false,
    "startTime": "2026-12-22T11:55:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-22T01:21:35.763Z",
+   "publishedAt": "2026-12-22T11:27:27.909Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-22T11:25:00.000Z",
    "runners": [
     {
      "number": 8,
      "name": "TROPEZIEN",
      "rank": 1,
-     "pWin": 0.3308,
-     "pPlace": 0.7066,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.3535,
+     "pPlace": 0.7453,
+     "pOdds": 0.2724,
+     "odds": 3.1,
+     "value": {
+      "ratio": 1.2977
+     },
      "reasons": [
       "+ classements récents",
       "+ réussite du driver ou du jockey",
@@ -461,10 +463,10 @@
      "number": 6,
      "name": "EL LAGAR",
      "rank": 2,
-     "pWin": 0.2062,
-     "pPlace": 0.5508,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.2419,
+     "pPlace": 0.6246,
+     "pOdds": 0.2165,
+     "odds": 3.9,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -477,10 +479,10 @@
      "number": 7,
      "name": "ADONIS",
      "rank": 3,
-     "pWin": 0.0952,
-     "pPlace": 0.3196,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.09,
+     "pPlace": 0.3204,
+     "pOdds": 0.0949,
+     "odds": 8.9,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -490,29 +492,13 @@
      "nonRunner": false
     },
     {
-     "number": 2,
-     "name": "SIR DASCH",
-     "rank": 4,
-     "pWin": 0.0752,
-     "pPlace": 0.2653,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ gains par course",
-      "− mâle",
-      "− expérience"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 10,
      "name": "SO MUCH TRAOU LAND",
-     "rank": 5,
-     "pWin": 0.0644,
-     "pPlace": 0.2338,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.072,
+     "pPlace": 0.2684,
+     "pOdds": 0.088,
+     "odds": 9.6,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -524,11 +510,11 @@
     {
      "number": 12,
      "name": "MR POCKET",
-     "rank": 6,
-     "pWin": 0.0515,
-     "pPlace": 0.1946,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0483,
+     "pPlace": 0.1935,
+     "pOdds": 0.0603,
+     "odds": 14,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -538,13 +524,29 @@
      "nonRunner": false
     },
     {
+     "number": 2,
+     "name": "SIR DASCH",
+     "rank": 6,
+     "pWin": 0.0424,
+     "pPlace": 0.1733,
+     "pOdds": 0.0422,
+     "odds": 20,
+     "value": null,
+     "reasons": [
+      "+ gains par course",
+      "− mâle",
+      "− expérience"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 3,
      "name": "LIQUID GOLD",
      "rank": 7,
-     "pWin": 0.0398,
-     "pPlace": 0.1564,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0354,
+     "pPlace": 0.149,
+     "pOdds": 0.0469,
+     "odds": 18,
      "value": null,
      "reasons": [
       "+ mâle",
@@ -554,29 +556,13 @@
      "nonRunner": false
     },
     {
-     "number": 1,
-     "name": "BLUE SEA",
-     "rank": 8,
-     "pWin": 0.0357,
-     "pPlace": 0.1428,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− mâle",
-      "− classements récents",
-      "+ gains par course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 13,
      "name": "SIR GOLD",
-     "rank": 9,
-     "pWin": 0.0337,
-     "pPlace": 0.1359,
-     "pOdds": null,
-     "odds": null,
+     "rank": 8,
+     "pWin": 0.0281,
+     "pPlace": 0.1223,
+     "pOdds": 0.0384,
+     "odds": 22,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -588,11 +574,11 @@
     {
      "number": 5,
      "name": "WISH YOU JOY",
-     "rank": 10,
-     "pWin": 0.032,
-     "pPlace": 0.13,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0266,
+     "pPlace": 0.1164,
+     "pOdds": 0.0367,
+     "odds": 23,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -602,29 +588,29 @@
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "LOVE IN GLORY",
-     "rank": 11,
-     "pWin": 0.0169,
-     "pPlace": 0.0748,
-     "pOdds": null,
-     "odds": null,
+     "number": 1,
+     "name": "BLUE SEA",
+     "rank": 10,
+     "pWin": 0.0252,
+     "pPlace": 0.1111,
+     "pOdds": 0.0325,
+     "odds": 26,
      "value": null,
      "reasons": [
-      "− valeur au handicap",
-      "− réussite de l'entraîneur",
-      "− mâle"
+      "− mâle",
+      "− classements récents",
+      "+ gains par course"
      ],
      "nonRunner": false
     },
     {
      "number": 9,
      "name": "SUBITO",
-     "rank": 12,
-     "pWin": 0.0105,
-     "pPlace": 0.0495,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.0173,
+     "pPlace": 0.0806,
+     "pOdds": 0.0384,
+     "odds": 22,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -634,13 +620,29 @@
      "nonRunner": false
     },
     {
+     "number": 4,
+     "name": "LOVE IN GLORY",
+     "rank": 12,
+     "pWin": 0.0148,
+     "pPlace": 0.0704,
+     "pOdds": 0.0248,
+     "odds": 34,
+     "value": null,
+     "reasons": [
+      "− valeur au handicap",
+      "− réussite de l'entraîneur",
+      "− mâle"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 11,
      "name": "MONSIEUR GUTENBERG",
      "rank": 13,
-     "pWin": 0.0082,
-     "pPlace": 0.0399,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0045,
+     "pPlace": 0.0246,
+     "pOdds": 0.0081,
+     "odds": 104,
      "value": null,
      "reasons": [
       "− gains par course",
