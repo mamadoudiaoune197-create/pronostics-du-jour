@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-22T16:47:28.828Z",
- "dataUpdatedAt": "2026-12-22T16:47:28.112Z",
+ "generatedAt": "2026-12-22T17:07:31.706Z",
+ "dataUpdatedAt": "2026-12-22T17:07:31.450Z",
  "timezone": "UTC",
  "date": "2026-12-22",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-22",
   "j0": null,
-  "races": 342,
+  "races": 343,
   "coverage": {
    "days": 12,
    "incompleteDays": 1,
@@ -50,23 +50,23 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 308,
+    "predicted": 309,
     "counted": 271,
-    "waiting": 19,
+    "waiting": 20,
     "abandoned": 0,
     "excluded": 18,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 31,
+    "predicted": 30,
     "counted": 29,
-    "waiting": 1,
+    "waiting": 0,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
      "passage_matin": 13,
      "ref_absente": 0,
-     "ref_trop_ancienne": 4,
+     "ref_trop_ancienne": 3,
      "ref_incomplete": 0,
      "non_documente": 14
     }
@@ -4244,7 +4244,7 @@
    "distance": 1700,
    "quinte": false,
    "startTime": "2026-12-22T16:42:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-22T16:27:31.208Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -4476,8 +4476,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    1,
+    7,
+    4,
+    9,
+    2
+   ],
+   "winners": [
+    1
+   ]
   },
   {
    "id": "R1C8",
@@ -4719,20 +4727,20 @@
    "quinte": false,
    "startTime": "2026-12-22T17:20:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-22T16:47:28.112Z",
+   "publishedAt": "2026-12-22T17:07:29.455Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-22T16:45:00.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-22T16:50:00.000Z",
    "runners": [
     {
      "number": 11,
      "name": "KIEVSKY",
      "rank": 1,
-     "pWin": 0.1813,
-     "pPlace": 0.4576,
-     "pOdds": 0.2361,
-     "odds": 3.6,
+     "pWin": 0.1755,
+     "pPlace": 0.4475,
+     "pOdds": 0.2277,
+     "odds": 3.7,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -4745,11 +4753,13 @@
      "number": 6,
      "name": "NIPPE DE STAR",
      "rank": 2,
-     "pWin": 0.1474,
-     "pPlace": 0.3955,
-     "pOdds": 0.1232,
-     "odds": 6.9,
-     "value": null,
+     "pWin": 0.1551,
+     "pPlace": 0.4102,
+     "pOdds": 0.1317,
+     "odds": 6.4,
+     "value": {
+      "ratio": 1.1777
+     },
      "reasons": [
       "+ classements récents",
       "+ dernière course",
@@ -4761,10 +4771,10 @@
      "number": 2,
      "name": "CICCIO BOY",
      "rank": 3,
-     "pWin": 0.1178,
-     "pPlace": 0.3344,
-     "pOdds": 0.118,
-     "odds": 7.2,
+     "pWin": 0.1116,
+     "pPlace": 0.3208,
+     "pOdds": 0.1109,
+     "odds": 7.6,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -4777,11 +4787,13 @@
      "number": 5,
      "name": "GREAT ART",
      "rank": 4,
-     "pWin": 0.0942,
-     "pPlace": 0.2809,
-     "pOdds": 0.0708,
-     "odds": 12,
-     "value": null,
+     "pWin": 0.1,
+     "pPlace": 0.2946,
+     "pOdds": 0.0766,
+     "odds": 11,
+     "value": {
+      "ratio": 1.3055
+     },
      "reasons": [
       "+ classements récents",
       "+ valeur au handicap",
@@ -4793,11 +4805,13 @@
      "number": 3,
      "name": "QUIET SEA",
      "rank": 5,
-     "pWin": 0.0892,
-     "pPlace": 0.2688,
-     "pOdds": 0.0773,
+     "pWin": 0.0882,
+     "pPlace": 0.2666,
+     "pOdds": 0.0766,
      "odds": 11,
-     "value": null,
+     "value": {
+      "ratio": 1.1514
+     },
      "reasons": [
       "+ valeur au handicap",
       "− poids porté",
@@ -4806,12 +4820,28 @@
      "nonRunner": false
     },
     {
+     "number": 4,
+     "name": "MY QUEEN",
+     "rank": 6,
+     "pWin": 0.0604,
+     "pPlace": 0.1955,
+     "pOdds": 0.0702,
+     "odds": 12,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "− poids porté",
+      "− hongre"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 9,
      "name": "POMME SURETTE",
-     "rank": 6,
-     "pWin": 0.0573,
-     "pPlace": 0.187,
-     "pOdds": 0.0447,
+     "rank": 7,
+     "pWin": 0.0567,
+     "pPlace": 0.1854,
+     "pOdds": 0.0443,
      "odds": 19,
      "value": null,
      "reasons": [
@@ -4824,10 +4854,10 @@
     {
      "number": 8,
      "name": "MARSIHO",
-     "rank": 7,
-     "pWin": 0.0567,
-     "pPlace": 0.1854,
-     "pOdds": 0.0567,
+     "rank": 8,
+     "pWin": 0.0561,
+     "pPlace": 0.1838,
+     "pOdds": 0.0562,
      "odds": 15,
      "value": null,
      "reasons": [
@@ -4838,29 +4868,13 @@
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "MY QUEEN",
-     "rank": 8,
-     "pWin": 0.0539,
-     "pPlace": 0.1776,
-     "pOdds": 0.0607,
-     "odds": 14,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "− poids porté",
-      "− hongre"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 13,
      "name": "LE CHAT BOTTE",
      "rank": 9,
-     "pWin": 0.0429,
-     "pPlace": 0.1466,
-     "pOdds": 0.0531,
-     "odds": 16,
+     "pWin": 0.0404,
+     "pPlace": 0.1394,
+     "pOdds": 0.0496,
+     "odds": 17,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -4873,10 +4887,10 @@
      "number": 1,
      "name": "GRECIAN STAR",
      "rank": 10,
-     "pWin": 0.0395,
-     "pPlace": 0.1366,
-     "pOdds": 0.0304,
-     "odds": 28,
+     "pWin": 0.038,
+     "pPlace": 0.1322,
+     "pOdds": 0.0291,
+     "odds": 29,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -4889,10 +4903,10 @@
      "number": 14,
      "name": "NIGHT ACTION",
      "rank": 11,
-     "pWin": 0.0357,
-     "pPlace": 0.1251,
-     "pOdds": 0.037,
-     "odds": 23,
+     "pWin": 0.0366,
+     "pPlace": 0.1279,
+     "pOdds": 0.0383,
+     "odds": 22,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -4905,9 +4919,9 @@
      "number": 7,
      "name": "MYBOYFRIEND",
      "rank": 12,
-     "pWin": 0.0334,
-     "pPlace": 0.1182,
-     "pOdds": 0.0354,
+     "pWin": 0.033,
+     "pPlace": 0.1172,
+     "pOdds": 0.0351,
      "odds": 24,
      "value": null,
      "reasons": [
@@ -4921,10 +4935,10 @@
      "number": 10,
      "name": "MISS DAVIER",
      "rank": 13,
-     "pWin": 0.0288,
-     "pPlace": 0.104,
-     "pOdds": 0.0354,
-     "odds": 24,
+     "pWin": 0.0275,
+     "pPlace": 0.1001,
+     "pOdds": 0.0337,
+     "odds": 25,
      "value": null,
      "reasons": [
       "− repos depuis la dernière course",
@@ -4937,10 +4951,10 @@
      "number": 12,
      "name": "LAKES DANCER",
      "rank": 14,
-     "pWin": 0.022,
-     "pPlace": 0.0823,
-     "pOdds": 0.0212,
-     "odds": 40,
+     "pWin": 0.0209,
+     "pPlace": 0.0788,
+     "pOdds": 0.0201,
+     "odds": 42,
      "value": null,
      "reasons": [
       "− valeur au handicap",
