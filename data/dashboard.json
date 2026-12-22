@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-22T14:47:35.895Z",
- "dataUpdatedAt": "2026-12-22T14:47:35.689Z",
+ "generatedAt": "2026-12-22T15:07:34.405Z",
+ "dataUpdatedAt": "2026-12-22T15:07:34.201Z",
  "timezone": "UTC",
  "date": "2026-12-22",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-22",
   "j0": null,
-  "races": 335,
+  "races": 336,
   "coverage": {
    "days": 12,
    "incompleteDays": 1,
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 302,
+    "predicted": 303,
     "counted": 271,
-    "waiting": 13,
+    "waiting": 14,
     "abandoned": 0,
     "excluded": 18,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 18,
+    "predicted": 17,
     "counted": 7,
-    "waiting": 11,
+    "waiting": 10,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 315,
+   "badges": 316,
    "winners": 55,
    "placed": 141,
-   "expectedWinnersModel": 61.16,
-   "expectedWinnersOdds": 48.79,
-   "stakes": 315,
+   "expectedWinnersModel": 61.34,
+   "expectedWinnersOdds": 48.94,
+   "stakes": 316,
    "returned": 253.2,
-   "yield": -0.1962
+   "yield": -0.1987
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -2458,7 +2458,7 @@
    "distance": 2700,
    "quinte": false,
    "startTime": "2026-12-22T14:40:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-22T14:27:31.769Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -2708,8 +2708,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    1,
+    3,
+    12,
+    15,
+    6
+   ],
+   "winners": [
+    1
+   ]
   },
   {
    "id": "R3C8",
@@ -2999,11 +3007,11 @@
    "name": "PRIX DE NEUILLE PONT-PIERRE",
    "distance": 2700,
    "quinte": false,
-   "startTime": "2026-12-22T15:15:00.000Z",
+   "startTime": "2026-12-22T15:17:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-22T14:47:33.501Z",
+   "publishedAt": "2026-12-22T15:07:30.368Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
+   "passStatus": "nominal",
    "oddsSource": "H-30",
    "oddsAt": "2026-12-22T14:45:00.000Z",
    "runners": [
@@ -3218,21 +3226,23 @@
    "quinte": false,
    "startTime": "2026-12-22T15:32:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-22T01:21:57.634Z",
+   "publishedAt": "2026-12-22T15:07:32.367Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-22T15:02:00.000Z",
    "runners": [
     {
      "number": 9,
      "name": "CARAMEL",
      "rank": 1,
-     "pWin": 0.3705,
-     "pPlace": 0.7332,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.5347,
+     "pPlace": 0.8869,
+     "pOdds": 0.4435,
+     "odds": 1.9,
+     "value": {
+      "ratio": 1.2056
+     },
      "reasons": [
       "+ valeur au handicap",
       "+ gains par course",
@@ -3244,10 +3254,10 @@
      "number": 1,
      "name": "NUTALL",
      "rank": 2,
-     "pWin": 0.1168,
-     "pPlace": 0.3671,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1422,
+     "pPlace": 0.5077,
+     "pOdds": 0.156,
+     "odds": 5.4,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -3260,10 +3270,10 @@
      "number": 5,
      "name": "IRADA DES BAMBOUS",
      "rank": 3,
-     "pWin": 0.0958,
-     "pPlace": 0.3157,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0643,
+     "pPlace": 0.2846,
+     "pOdds": 0.0648,
+     "odds": 13,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -3273,18 +3283,18 @@
      "nonRunner": false
     },
     {
-     "number": 11,
-     "name": "WHAT A LOVE",
+     "number": 14,
+     "name": "LIGHT MUST ON",
      "rank": 4,
-     "pWin": 0.0633,
-     "pPlace": 0.2265,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0564,
+     "pPlace": 0.2561,
+     "pOdds": 0.0702,
+     "odds": 12,
      "value": null,
      "reasons": [
       "− gains par course",
-      "+ réussite du driver ou du jockey",
-      "+ poids porté"
+      "+ poids porté",
+      "+ expérience"
      ],
      "nonRunner": false
     },
@@ -3292,10 +3302,10 @@
      "number": 8,
      "name": "MELANIA",
      "rank": 5,
-     "pWin": 0.0631,
-     "pPlace": 0.2258,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0415,
+     "pPlace": 0.1993,
+     "pOdds": 0.0468,
+     "odds": 18,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -3305,18 +3315,18 @@
      "nonRunner": false
     },
     {
-     "number": 14,
-     "name": "LIGHT MUST ON",
+     "number": 11,
+     "name": "WHAT A LOVE",
      "rank": 6,
-     "pWin": 0.0598,
-     "pPlace": 0.2162,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0318,
+     "pPlace": 0.1594,
+     "pOdds": 0.0337,
+     "odds": 25,
      "value": null,
      "reasons": [
       "− gains par course",
-      "+ poids porté",
-      "+ expérience"
+      "+ réussite du driver ou du jockey",
+      "+ poids porté"
      ],
      "nonRunner": false
     },
@@ -3324,58 +3334,26 @@
      "number": 12,
      "name": "MELODINE",
      "rank": 7,
-     "pWin": 0.0482,
-     "pPlace": 0.1805,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0285,
+     "pPlace": 0.1451,
+     "pOdds": 0.0337,
+     "odds": 25,
      "value": null,
      "reasons": [
       "− gains par course",
       "+ poids porté",
       "+ expérience"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 13,
-     "name": "NOBLESSE REBEL",
-     "rank": 8,
-     "pWin": 0.047,
-     "pPlace": 0.1771,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− gains par course",
-      "+ poids porté",
-      "+ expérience"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 10,
-     "name": "MILAAN LISES",
-     "rank": 9,
-     "pWin": 0.0456,
-     "pPlace": 0.1725,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− gains par course",
-      "+ expérience",
-      "+ hongre"
      ],
      "nonRunner": false
     },
     {
      "number": 4,
      "name": "MASTER EMERY",
-     "rank": 10,
-     "pWin": 0.0264,
-     "pPlace": 0.1084,
-     "pOdds": null,
-     "odds": null,
+     "rank": 8,
+     "pWin": 0.0229,
+     "pPlace": 0.1208,
+     "pOdds": 0.0351,
+     "odds": 24,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -3387,11 +3365,11 @@
     {
      "number": 6,
      "name": "UMMAGUMMA",
-     "rank": 11,
-     "pWin": 0.0234,
-     "pPlace": 0.0974,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0177,
+     "pPlace": 0.0968,
+     "pOdds": 0.0272,
+     "odds": 31,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -3401,29 +3379,13 @@
      "nonRunner": false
     },
     {
-     "number": 2,
-     "name": "NELSON DU MESTIVEL",
-     "rank": 12,
-     "pWin": 0.0151,
-     "pPlace": 0.0666,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− gains par course",
-      "− dernière course",
-      "− classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 3,
      "name": "BLACK WHITE EMERY",
-     "rank": 13,
-     "pWin": 0.0137,
-     "pPlace": 0.0612,
-     "pOdds": null,
-     "odds": null,
+     "rank": 10,
+     "pWin": 0.0175,
+     "pPlace": 0.0959,
+     "pOdds": 0.0351,
+     "odds": 24,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -3433,13 +3395,61 @@
      "nonRunner": false
     },
     {
+     "number": 10,
+     "name": "MILAAN LISES",
+     "rank": 11,
+     "pWin": 0.0149,
+     "pPlace": 0.0835,
+     "pOdds": 0.0156,
+     "odds": 54,
+     "value": null,
+     "reasons": [
+      "− gains par course",
+      "+ expérience",
+      "+ hongre"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 13,
+     "name": "NOBLESSE REBEL",
+     "rank": 12,
+     "pWin": 0.0116,
+     "pPlace": 0.0671,
+     "pOdds": 0.0112,
+     "odds": 75,
+     "value": null,
+     "reasons": [
+      "− gains par course",
+      "+ poids porté",
+      "+ expérience"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 2,
+     "name": "NELSON DU MESTIVEL",
+     "rank": 13,
+     "pWin": 0.0094,
+     "pPlace": 0.0562,
+     "pOdds": 0.0156,
+     "odds": 54,
+     "value": null,
+     "reasons": [
+      "− gains par course",
+      "− dernière course",
+      "− classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 7,
      "name": "NEIGE DE JED",
      "rank": 14,
-     "pWin": 0.0113,
-     "pPlace": 0.0518,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0065,
+     "pPlace": 0.0405,
+     "pOdds": 0.0114,
+     "odds": 74,
      "value": null,
      "reasons": [
       "− classements récents",
