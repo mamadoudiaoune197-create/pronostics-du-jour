@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-23T19:07:41.021Z",
- "dataUpdatedAt": "2026-12-23T19:07:26.809Z",
+ "generatedAt": "2026-12-23T19:27:31.312Z",
+ "dataUpdatedAt": "2026-12-23T19:27:28.384Z",
  "timezone": "UTC",
  "date": "2026-12-23",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-23",
   "j0": "2026-12-23",
-  "races": 372,
+  "races": 373,
   "coverage": {
    "days": 13,
    "incompleteDays": 1,
@@ -6050,7 +6050,7 @@
    "distance": 2750,
    "quinte": false,
    "startTime": "2026-12-23T18:59:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-23T18:47:27.885Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -6234,8 +6234,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    11,
+    2,
+    5,
+    8,
+    3
+   ],
+   "winners": [
+    11
+   ]
   },
   {
    "id": "R4C8",
@@ -6246,9 +6254,9 @@
    "name": "PRIX DES SAPINS",
    "distance": 2750,
    "quinte": false,
-   "startTime": "2026-12-23T19:31:00.000Z",
+   "startTime": "2026-12-23T19:35:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-23T19:07:26.809Z",
+   "publishedAt": "2026-12-23T19:27:26.386Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
    "oddsSource": "H-30",
