@@ -82,6 +82,14 @@ details.plus>summary{cursor:pointer;color:var(--mute);font-size:14px;min-height:
 .fab{position:fixed;z-index:6;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));font:700 15px system-ui,sans-serif;min-height:48px;padding:0 18px;border-radius:999px;border:0;background:var(--turf);color:var(--turf-ink);box-shadow:0 4px 14px rgba(0,0,0,.28);cursor:pointer}
 .fab[hidden]{display:none}
 section.bloc{margin-top:26px}
+.d115{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:14px}
+.d115 h2{font-size:20px;line-height:1.2;margin:0}
+.d115-meta{color:var(--mute);font-size:13.5px;margin:5px 0 10px}
+.d115-list{display:grid;gap:10px}
+.d115-course{border-top:1px solid var(--line);padding-top:10px}
+.d115-course h3{font-size:17px;margin:0}
+.d115-line{margin:4px 0;font-size:14px}
+.d115-warning{margin:10px 0 0;border:1px solid color-mix(in srgb,var(--red) 45%,var(--line));border-radius:9px;padding:9px 10px;background:color-mix(in srgb,var(--red) 8%,transparent);font-size:13.5px}
 .discipline{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:0 14px}
 .discipline>summary{font-weight:700;font-size:20px;line-height:1.2;color:var(--ink);padding:14px 0;cursor:pointer}
 .discipline>summary small{display:block;font-weight:400;font-size:13.5px;color:var(--mute)}
@@ -113,7 +121,7 @@ footer{color:var(--mute);font-size:13px;margin-top:26px}
     <h2 class="niveau">Principal</h2>
     <div class="score">
       <div><b id="s-n">–</b><span>courses éligibles / 2 500</span></div>
-      <div><b id="s-d">–</b><span>écart moyen d̄ · IC 95 % <span id="s-ic">–</span></span></div>
+      <div id="s-d-bloc" hidden><b id="s-d">–</b><span>écart moyen d̄ · IC 95 % <span id="s-ic">–</span></span></div>
     </div>
     <p class="stat-detail" id="principal-note"></p>
     <h2 class="niveau">Descriptif</h2>
@@ -143,6 +151,13 @@ footer{color:var(--mute);font-size:13px;margin-top:26px}
     <p class="meta" id="meta"></p>
     <p class="legende"><span><i></i>pronostic (chance de gagner)</span><span><i class="c"></i>cote (chance de gagner)</span></p>
     <div class="liste" id="liste"><div class="vide">Chargement des pronostics…</div></div>
+
+    <section class="bloc d115" aria-labelledby="d115-titre">
+      <h2 id="d115-titre">Pronostic élargi Top 5 / K chevaux (Suivi prospectif D115)</h2>
+      <p class="d115-warning">Indicateur statistique de couverture (suivi prospectif D115). Les paris combinés intégraux ont une espérance négative (−60 % à −94 %).</p>
+      <p class="d115-meta" id="d115-meta" role="status">Chargement du suivi D115…</p>
+      <div class="d115-list" id="d115-courses"><div class="vide">Chargement…</div></div>
+    </section>
 
     <section class="bloc" aria-label="Discipline et garde-fous">
       <details class="discipline" id="discipline">
@@ -346,11 +361,13 @@ function rendreStats(d) {
   const s = d?.statistics, f = s?.firstChoice, v = s?.value, l = s?.likelihood, av = s?.beforeD113;
   const ecart = (x) => (Number.isFinite(x?.meanLogRatio) ? `${virg(x.meanLogRatio, 3)}${Number.isFinite(x.ci95?.lower) && Number.isFinite(x.ci95?.upper) ? ` [${virg(x.ci95.lower, 3)} ; ${virg(x.ci95.upper, 3)}]` : ' (IC non calculable)'}` : 'non calculable');
   $('s-n').textContent = l ? `${Number(l.n).toLocaleString('fr-FR')} / ${Number(l.target).toLocaleString('fr-FR')}` : '–';
+  $('s-d-bloc').hidden = !Number.isFinite(l?.meanLogRatio); // D113 : à l'aveugle tant que le verdict n'est pas écrit
   $('s-d').textContent = Number.isFinite(l?.meanLogRatio) ? virg(l.meanLogRatio, 3) : '–';
   $('s-ic').textContent = Number.isFinite(l?.ci95?.lower) && Number.isFinite(l?.ci95?.upper) ? `[${virg(l.ci95.lower, 3)} ; ${virg(l.ci95.upper, 3)}]` : 'non calculable';
-  $('principal-note').textContent = !s ? '' : s.j0 === null
-    ? 'J0 non fixé : le suivi D113 n\'a pas commencé, aucune course n\'est comptée ici. Mesure prévue : écart moyen de log-vraisemblance du gagnant, modèle moins cote finale (comparateur provisoire), courses éligibles de la strate cote de référence, IC 95 % calculé par course. Verdict à 2 500 courses.'
-    : `Depuis J0 (${esc(s.j0)}) : écart moyen de log-vraisemblance du gagnant, modèle moins cote finale (comparateur provisoire), courses éligibles de la strate cote de référence, IC 95 % calculé par course. Verdict à 2 500 courses ; aucun test statistique n'est affiché d'ici là.`;
+  $('principal-note').textContent = !s ? '' : (s.j0 === null
+    ? 'J0 non fixé : le suivi D113 n\'a pas commencé, aucune course n\'est comptée ici.'
+    : `Depuis J0 (${esc(s.j0)}) : courses éligibles de la strate cote de référence.`)
+    + ' Mesure à l\'aveugle : l\'écart avec la cote de référence finale et son intervalle restent masqués jusqu\'au verdict officiel, à 2 500 courses.';
   const p = [];
   if (s?.races) {
     p.push(`Depuis le ${esc(s.since || '–')}, strate cote de référence (courses éligibles) : premier choix gagnant ${pc(f.modelRate)} contre ${pc(f.favouriteRate)} pour le favori de la cote de référence (${f.races} courses).`);
@@ -535,6 +552,69 @@ $('d-fichier').onchange = async (ev) => {
 
 planifier();
 charger();
+})();
+</script>
+<script>
+(() => {
+'use strict';
+const meta = document.getElementById('d115-meta');
+const liste = document.getElementById('d115-courses');
+const url = './d115-top5.json';
+const nombre = (n) => Number(n).toLocaleString('fr-FR');
+const pourcentage = (p) => `${(p * 100).toFixed(1).replace('.', ',')} %`;
+const ligne = (texte) => {
+  const p = document.createElement('p');
+  p.className = 'd115-line';
+  p.textContent = texte;
+  return p;
+};
+function rendre(documentD115) {
+  if (documentD115?.schemaVersion !== 1 || documentD115?.decision !== 'D115'
+    || !['publie', 'indisponible'].includes(documentD115.statut)
+    || !/^[a-f0-9]{64}$/.test(documentD115.modeleSha256 || '')
+    || !Number.isFinite(Date.parse(documentD115.generatedAt || ''))
+    || !Array.isArray(documentD115.courses)) {
+    throw new Error('format D115 inattendu');
+  }
+  meta.classList.remove('frais', 'alerte');
+  const aujourdHui = new Date().toISOString().slice(0, 10);
+  const statutSource = documentD115.statut === 'indisponible' ? ' · source indisponible' : '';
+  meta.textContent = `Données du ${documentD115.date}, générées le ${new Date(documentD115.generatedAt).toLocaleString('fr-FR', { timeZone: 'UTC', timeZoneName: 'short' })} · modèle ${documentD115.modeleSha256.slice(0, 12)}${documentD115.date !== aujourdHui ? ' · dernière journée disponible' : ''}${statutSource}`;
+  liste.replaceChildren();
+  if (documentD115.courses.length === 0) {
+    const vide = document.createElement('div');
+    vide.className = 'vide';
+    vide.textContent = documentD115.source?.statut === 'indisponible'
+      ? `Aucune prédiction publiée : ${documentD115.source.erreur}`
+      : 'Aucune prédiction D115 archivée pour cette journée.';
+    liste.append(vide);
+    return;
+  }
+  for (const course of documentD115.courses) {
+    const carte = document.createElement('article');
+    carte.className = 'd115-course';
+    const titre = document.createElement('h3');
+    titre.textContent = `${course.heureDepart.slice(11, 16)} · R${course.reunion}C${course.course} · ${course.hippodrome || 'Hippodrome non précisé'}`;
+    carte.append(titre);
+    carte.append(ligne(`${course.discipline} · ${course.fiabilite}`));
+    carte.append(ligne(`Top 5 : ${course.top5.map(nombre).join(' – ')}`));
+    carte.append(ligne(`τ = 0,20 · K = ${course.tau020.K} : ${course.tau020.numeros.map(nombre).join(' – ')}${course.tau020.ajoutesAuTop5.length ? ` (ajouts : ${course.tau020.ajoutesAuTop5.map(nombre).join(' – ')})` : ''} · couverture estimée Top 5 : ${pourcentage(course.tau020.pTop5)} · Top 3 : ${pourcentage(course.tau020.pTop3)}`));
+    carte.append(ligne(`λ = 0,003 · K = ${course.lambda0003.K} : ${course.lambda0003.numeros.map(nombre).join(' – ')}${course.lambda0003.ajoutesAuTop5.length ? ` (ajouts : ${course.lambda0003.ajoutesAuTop5.map(nombre).join(' – ')})` : ''} · couverture estimée Top 5 : ${pourcentage(course.lambda0003.pTop5)} · Top 3 : ${pourcentage(course.lambda0003.pTop3)} · variante exploratoire`));
+    liste.append(carte);
+  }
+}
+async function actualiser() {
+  try {
+    const reponse = await fetch(`${url}?t=${Date.now()}`, { cache: 'no-store' });
+    if (!reponse.ok) throw new Error(`HTTP ${reponse.status}`);
+    rendre(await reponse.json());
+  } catch (erreur) {
+    meta.textContent = `Suivi D115 indisponible : ${erreur.message}`;
+    meta.classList.add('frais', 'alerte');
+  }
+}
+actualiser();
+setInterval(actualiser, 60000);
 })();
 </script>
 </body>

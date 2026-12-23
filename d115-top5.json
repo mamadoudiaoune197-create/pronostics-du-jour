@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "decision": "D115",
+  "statut": "publie",
+  "j0": "2026-12-23",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T01:22:55.985Z",
+  "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526",
+  "source": {
+    "nom": "API turfinfo du PMU",
+    "dateAcces": "2026-12-23T01:22:55.985Z",
+    "statut": "accessible",
+    "restrictions": "Collecte via le client du dépôt; robots.txt respecté, deux secondes au minimum entre requêtes."
+  },
+  "reglesProspectives": {
+    "tau020": {
+      "seuil": 0.2,
+      "selection": "plus petit K dont pTop5 atteint le seuil"
+    },
+    "lambda0003": {
+      "penalite": 0.003,
+      "statut": "exploratoire; variante prospective sans préférence"
+    }
+  },
+  "limite": "pTop3 et pTop5 sont des probabilités de couverture calculées par le modèle, pas des garanties de rapport.",
+  "courses": []
+}
