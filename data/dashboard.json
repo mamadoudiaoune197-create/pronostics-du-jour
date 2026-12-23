@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-23T12:27:46.043Z",
- "dataUpdatedAt": "2026-12-23T12:27:29.164Z",
+ "generatedAt": "2026-12-23T12:47:50.156Z",
+ "dataUpdatedAt": "2026-12-23T12:47:32.026Z",
  "timezone": "UTC",
  "date": "2026-12-23",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-23",
   "j0": "2026-12-23",
-  "races": 352,
+  "races": 353,
   "coverage": {
    "days": 13,
    "incompleteDays": 1,
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 318,
+    "predicted": 319,
     "counted": 295,
-    "waiting": 5,
+    "waiting": 6,
     "abandoned": 0,
     "excluded": 18,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 27,
+    "predicted": 26,
     "counted": 7,
-    "waiting": 20,
+    "waiting": 19,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 332,
+   "badges": 333,
    "winners": 59,
    "placed": 150,
-   "expectedWinnersModel": 64.63,
-   "expectedWinnersOdds": 51.54,
-   "stakes": 332,
+   "expectedWinnersModel": 65.34,
+   "expectedWinnersOdds": 52.15,
+   "stakes": 333,
    "returned": 277.7,
-   "yield": -0.1636
+   "yield": -0.1661
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -885,7 +885,7 @@
    "distance": 2550,
    "quinte": false,
    "startTime": "2026-12-23T12:27:00.000Z",
-   "status": "a_venir",
+   "status": "provisoire",
    "publishedAt": "2026-12-23T12:07:30.705Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -1151,8 +1151,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    6,
+    12,
+    8,
+    3,
+    1
+   ],
+   "winners": [
+    6
+   ]
   },
   {
    "id": "R1C1",
@@ -1163,11 +1171,11 @@
    "name": "PRIX DE LA SUISSE NORMANDE",
    "distance": 1300,
    "quinte": true,
-   "startTime": "2026-12-23T12:55:00.000Z",
+   "startTime": "2026-12-23T12:57:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-23T12:27:27.329Z",
+   "publishedAt": "2026-12-23T12:47:28.025Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
+   "passStatus": "nominal",
    "oddsSource": "H-30",
    "oddsAt": "2026-12-23T12:25:00.000Z",
    "runners": [
@@ -1430,20 +1438,20 @@
    "quinte": false,
    "startTime": "2026-12-23T13:12:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-23T01:22:14.073Z",
+   "publishedAt": "2026-12-23T12:47:30.004Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-23T12:42:00.000Z",
    "runners": [
     {
      "number": 18,
      "name": "KING PRESTIGE",
      "rank": 1,
-     "pWin": 0.2371,
-     "pPlace": 0.5112,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.4946,
+     "pPlace": 0.809,
+     "pOdds": 0.4607,
+     "odds": 1.8,
      "value": null,
      "reasons": [
       "+ taux de victoire en carrière",
@@ -1456,10 +1464,10 @@
      "number": 17,
      "name": "KANGAE DE GUEZ",
      "rank": 2,
-     "pWin": 0.214,
-     "pPlace": 0.4807,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.205,
+     "pPlace": 0.5524,
+     "pOdds": 0.1843,
+     "odds": 4.5,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -1472,10 +1480,10 @@
      "number": 14,
      "name": "KEEPING JYL",
      "rank": 3,
-     "pWin": 0.1171,
-     "pPlace": 0.3251,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0652,
+     "pPlace": 0.2682,
+     "pOdds": 0.0638,
+     "odds": 13,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -1488,10 +1496,10 @@
      "number": 10,
      "name": "KENAVO TUILERIE",
      "rank": 4,
-     "pWin": 0.0908,
-     "pPlace": 0.2728,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.057,
+     "pPlace": 0.2446,
+     "pOdds": 0.0592,
+     "odds": 14,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -1501,29 +1509,13 @@
      "nonRunner": false
     },
     {
-     "number": 12,
-     "name": "KYMJO DE BELFOND",
-     "rank": 5,
-     "pWin": 0.0751,
-     "pPlace": 0.2388,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ déferré des quatre pieds",
-      "+ réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 16,
      "name": "KIFILL CHOISI",
-     "rank": 6,
-     "pWin": 0.057,
-     "pPlace": 0.1965,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0474,
+     "pPlace": 0.2155,
+     "pOdds": 0.0553,
+     "odds": 15,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -1533,45 +1525,29 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "KILT DU RADON",
-     "rank": 7,
-     "pWin": 0.0492,
-     "pPlace": 0.1767,
-     "pOdds": null,
-     "odds": null,
+     "number": 12,
+     "name": "KYMJO DE BELFOND",
+     "rank": 6,
+     "pWin": 0.0237,
+     "pPlace": 0.1332,
+     "pOdds": 0.0244,
+     "odds": 34,
      "value": null,
      "reasons": [
+      "+ activité du driver ou du jockey",
       "+ déferré des quatre pieds",
-      "− classements récents",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 11,
-     "name": "KOUSINE CARISAIE",
-     "rank": 8,
-     "pWin": 0.0221,
-     "pPlace": 0.0994,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ réussite du driver ou du jockey",
-      "+ réussite de l'entraîneur"
+      "+ réussite du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 15,
      "name": "KAMARAN MADRIK",
-     "rank": 9,
-     "pWin": 0.0218,
-     "pPlace": 0.0986,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0188,
+     "pPlace": 0.1132,
+     "pOdds": 0.0267,
+     "odds": 31,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -1583,11 +1559,11 @@
     {
      "number": 5,
      "name": "KOITRO DE QUERY",
-     "rank": 10,
-     "pWin": 0.0216,
-     "pPlace": 0.0978,
-     "pOdds": null,
-     "odds": null,
+     "rank": 8,
+     "pWin": 0.0187,
+     "pPlace": 0.113,
+     "pOdds": 0.0267,
+     "odds": 31,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -1597,13 +1573,45 @@
      "nonRunner": false
     },
     {
+     "number": 8,
+     "name": "KILT DU RADON",
+     "rank": 9,
+     "pWin": 0.0148,
+     "pPlace": 0.0961,
+     "pOdds": 0.0166,
+     "odds": 50,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "− classements récents",
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 11,
+     "name": "KOUSINE CARISAIE",
+     "rank": 10,
+     "pWin": 0.0123,
+     "pPlace": 0.0843,
+     "pOdds": 0.0169,
+     "odds": 49,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ réussite du driver ou du jockey",
+      "+ réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 6,
      "name": "KRAC DE GUIBRAY",
      "rank": 11,
-     "pWin": 0.0201,
-     "pPlace": 0.0931,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0104,
+     "pPlace": 0.0752,
+     "pOdds": 0.0145,
+     "odds": 57,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -1616,10 +1624,10 @@
      "number": 4,
      "name": "KICK DES LANDES",
      "rank": 12,
-     "pWin": 0.0156,
-     "pPlace": 0.0776,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0072,
+     "pPlace": 0.0583,
+     "pOdds": 0.0105,
+     "odds": 79,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -1629,13 +1637,29 @@
      "nonRunner": false
     },
     {
+     "number": 9,
+     "name": "KWICK DU PASSAGE",
+     "rank": 13,
+     "pWin": 0.0066,
+     "pPlace": 0.0548,
+     "pOdds": 0.0114,
+     "odds": 73,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "− déferré des quatre pieds",
+      "− déferré partiellement"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 7,
      "name": "KALINE DE CONNEE",
-     "rank": 13,
-     "pWin": 0.012,
-     "pPlace": 0.0642,
-     "pOdds": null,
-     "odds": null,
+     "rank": 14,
+     "pWin": 0.0048,
+     "pPlace": 0.044,
+     "pOdds": 0.0073,
+     "odds": 114,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -1647,11 +1671,11 @@
     {
      "number": 1,
      "name": "KELLE NANA",
-     "rank": 14,
-     "pWin": 0.0115,
-     "pPlace": 0.0623,
-     "pOdds": null,
-     "odds": null,
+     "rank": 15,
+     "pWin": 0.0044,
+     "pPlace": 0.0418,
+     "pOdds": 0.0068,
+     "odds": 122,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -1661,13 +1685,29 @@
      "nonRunner": false
     },
     {
+     "number": 3,
+     "name": "KRACK DES VIGNES",
+     "rank": 16,
+     "pWin": 0.0041,
+     "pPlace": 0.04,
+     "pOdds": 0.0073,
+     "odds": 114,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "− déferré des quatre pieds",
+      "− taux de victoire en carrière"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 2,
      "name": "KOGNAC DES TOURS",
-     "rank": 15,
-     "pWin": 0.0112,
-     "pPlace": 0.0613,
-     "pOdds": null,
-     "odds": null,
+     "rank": 17,
+     "pWin": 0.0025,
+     "pPlace": 0.0283,
+     "pOdds": 0.0037,
+     "odds": 225,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -1679,48 +1719,16 @@
     {
      "number": 13,
      "name": "KING DE BOUTEAU",
-     "rank": 16,
-     "pWin": 0.0086,
-     "pPlace": 0.0505,
-     "pOdds": null,
-     "odds": null,
+     "rank": 18,
+     "pWin": 0.0025,
+     "pPlace": 0.0282,
+     "pOdds": 0.0039,
+     "odds": 210,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
       "− déferré des quatre pieds",
       "+ repos depuis la dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 9,
-     "name": "KWICK DU PASSAGE",
-     "rank": 17,
-     "pWin": 0.0083,
-     "pPlace": 0.0496,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "− déferré des quatre pieds",
-      "− déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 3,
-     "name": "KRACK DES VIGNES",
-     "rank": 18,
-     "pWin": 0.007,
-     "pPlace": 0.0437,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "− déferré des quatre pieds",
-      "− taux de victoire en carrière"
      ],
      "nonRunner": false
     }
