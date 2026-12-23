@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-23T10:07:28.518Z",
- "dataUpdatedAt": "2026-12-23T01:22:52.256Z",
+ "generatedAt": "2026-12-23T10:27:47.536Z",
+ "dataUpdatedAt": "2026-12-23T10:27:29.022Z",
  "timezone": "UTC",
  "date": "2026-12-23",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 313,
+    "predicted": 314,
     "counted": 295,
-    "waiting": 0,
+    "waiting": 1,
     "abandoned": 0,
     "excluded": 18,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 32,
+    "predicted": 31,
     "counted": 7,
-    "waiting": 25,
+    "waiting": 24,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -141,24 +141,42 @@
    "quinte": false,
    "startTime": "2026-12-23T10:55:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-23T01:21:52.391Z",
+   "publishedAt": "2026-12-23T10:27:29.022Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-23T10:25:00.000Z",
    "runners": [
     {
      "number": 9,
      "name": "KAPEO",
      "rank": 1,
-     "pWin": 0.4213,
-     "pPlace": 0.7211,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.3482,
+     "pPlace": 0.6766,
+     "pOdds": 0.254,
+     "odds": 3.3,
+     "value": {
+      "ratio": 1.3709
+     },
      "reasons": [
       "+ déferré des quatre pieds",
       "+ réussite du driver ou du jockey",
+      "+ classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 15,
+     "name": "KING IMPERIAL",
+     "rank": 2,
+     "pWin": 0.2731,
+     "pPlace": 0.6017,
+     "pOdds": 0.289,
+     "odds": 2.9,
+     "value": null,
+     "reasons": [
+      "+ déferré partiellement",
+      "+ âge",
       "+ classements récents"
      ],
      "nonRunner": false
@@ -166,11 +184,11 @@
     {
      "number": 4,
      "name": "KEVISE BECO",
-     "rank": 2,
-     "pWin": 0.1079,
-     "pPlace": 0.3328,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.0797,
+     "pPlace": 0.2806,
+     "pOdds": 0.0762,
+     "odds": 11,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -180,93 +198,13 @@
      "nonRunner": false
     },
     {
-     "number": 15,
-     "name": "KING IMPERIAL",
-     "rank": 3,
-     "pWin": 0.1034,
-     "pPlace": 0.3233,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré partiellement",
-      "+ âge",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 5,
-     "name": "KINGPIN",
-     "rank": 4,
-     "pWin": 0.0819,
-     "pPlace": 0.2759,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ mâle",
-      "+ âge"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 8,
-     "name": "JASMIN DE COEUR",
-     "rank": 5,
-     "pWin": 0.0506,
-     "pPlace": 0.1973,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ taux de victoire en carrière",
-      "− classements récents",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 6,
-     "name": "KAIROS DU GOUTIER",
-     "rank": 6,
-     "pWin": 0.0422,
-     "pPlace": 0.1735,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré partiellement",
-      "+ âge",
-      "− activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 12,
-     "name": "JAGER BOUMBOUM",
-     "rank": 7,
-     "pWin": 0.0358,
-     "pPlace": 0.1545,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré partiellement",
-      "+ repos depuis la dernière course",
-      "− déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 13,
      "name": "HIDALGO PLANCHETTE",
-     "rank": 8,
-     "pWin": 0.034,
-     "pPlace": 0.1488,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.0591,
+     "pPlace": 0.2284,
+     "pOdds": 0.0762,
+     "odds": 11,
      "value": null,
      "reasons": [
       "− âge",
@@ -276,13 +214,77 @@
      "nonRunner": false
     },
     {
+     "number": 8,
+     "name": "JASMIN DE COEUR",
+     "rank": 5,
+     "pWin": 0.0414,
+     "pPlace": 0.1782,
+     "pOdds": 0.0466,
+     "odds": 18,
+     "value": null,
+     "reasons": [
+      "+ taux de victoire en carrière",
+      "− classements récents",
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 3,
+     "name": "KUPIDON DE CORBERY",
+     "rank": 6,
+     "pWin": 0.04,
+     "pPlace": 0.1738,
+     "pOdds": 0.0645,
+     "odds": 13,
+     "value": null,
+     "reasons": [
+      "+ âge",
+      "− repos depuis la dernière course",
+      "− déferré partiellement"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 5,
+     "name": "KINGPIN",
+     "rank": 7,
+     "pWin": 0.0373,
+     "pPlace": 0.1656,
+     "pOdds": 0.0364,
+     "odds": 23,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "+ mâle",
+      "+ âge"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 6,
+     "name": "KAIROS DU GOUTIER",
+     "rank": 8,
+     "pWin": 0.0302,
+     "pPlace": 0.1427,
+     "pOdds": 0.0349,
+     "odds": 24,
+     "value": null,
+     "reasons": [
+      "+ déferré partiellement",
+      "+ âge",
+      "− activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 11,
      "name": "GAPACHE DE HOUELLE",
      "rank": 9,
-     "pWin": 0.0235,
-     "pPlace": 0.1145,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.027,
+     "pPlace": 0.1319,
+     "pOdds": 0.0364,
+     "odds": 23,
      "value": null,
      "reasons": [
       "− âge",
@@ -292,13 +294,29 @@
      "nonRunner": false
     },
     {
+     "number": 12,
+     "name": "JAGER BOUMBOUM",
+     "rank": 10,
+     "pWin": 0.0184,
+     "pPlace": 0.1007,
+     "pOdds": 0.0215,
+     "odds": 39,
+     "value": null,
+     "reasons": [
+      "+ déferré partiellement",
+      "+ repos depuis la dernière course",
+      "− déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 10,
      "name": "KISS ME JIHEM",
-     "rank": 10,
-     "pWin": 0.0177,
-     "pPlace": 0.0937,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.0119,
+     "pPlace": 0.0744,
+     "pOdds": 0.0164,
+     "odds": 51,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -310,11 +328,11 @@
     {
      "number": 7,
      "name": "HARCADY",
-     "rank": 11,
-     "pWin": 0.0164,
-     "pPlace": 0.0887,
-     "pOdds": null,
-     "odds": null,
+     "rank": 12,
+     "pWin": 0.0106,
+     "pPlace": 0.0682,
+     "pOdds": 0.0147,
+     "odds": 57,
      "value": null,
      "reasons": [
       "− âge",
@@ -324,29 +342,13 @@
      "nonRunner": false
     },
     {
-     "number": 16,
-     "name": "HEZA DE L'ERDRE",
-     "rank": 12,
-     "pWin": 0.0153,
-     "pPlace": 0.0844,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− âge",
-      "+ activité du driver ou du jockey",
-      "− déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 1,
      "name": "JAZZMAN ERDE",
      "rank": 13,
-     "pWin": 0.0153,
-     "pPlace": 0.0843,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0096,
+     "pPlace": 0.0638,
+     "pOdds": 0.0135,
+     "odds": 62,
      "value": null,
      "reasons": [
       "− déferré partiellement",
@@ -356,29 +358,13 @@
      "nonRunner": false
     },
     {
-     "number": 3,
-     "name": "KUPIDON DE CORBERY",
-     "rank": 14,
-     "pWin": 0.0137,
-     "pPlace": 0.0781,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ âge",
-      "− repos depuis la dernière course",
-      "− déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 2,
      "name": "JE SUIS RENKA",
-     "rank": 15,
-     "pWin": 0.011,
-     "pPlace": 0.0669,
-     "pOdds": null,
-     "odds": null,
+     "rank": 14,
+     "pWin": 0.0065,
+     "pPlace": 0.0486,
+     "pOdds": 0.0097,
+     "odds": 86,
      "value": null,
      "reasons": [
       "− repos depuis la dernière course",
@@ -388,13 +374,29 @@
      "nonRunner": false
     },
     {
+     "number": 16,
+     "name": "HEZA DE L'ERDRE",
+     "rank": 15,
+     "pWin": 0.0042,
+     "pPlace": 0.036,
+     "pOdds": 0.0056,
+     "odds": 151,
+     "value": null,
+     "reasons": [
+      "− âge",
+      "+ activité du driver ou du jockey",
+      "− déferré partiellement"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 14,
      "name": "IRELAND TEAM",
      "rank": 16,
-     "pWin": 0.0099,
-     "pPlace": 0.0623,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.003,
+     "pPlace": 0.0287,
+     "pOdds": 0.0044,
+     "odds": 191,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
