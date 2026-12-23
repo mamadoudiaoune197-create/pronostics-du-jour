@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-23T14:27:53.215Z",
- "dataUpdatedAt": "2026-12-23T14:27:34.457Z",
+ "generatedAt": "2026-12-23T14:47:49.638Z",
+ "dataUpdatedAt": "2026-12-23T14:47:34.554Z",
  "timezone": "UTC",
  "date": "2026-12-23",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-23",
   "j0": "2026-12-23",
-  "races": 358,
+  "races": 359,
   "coverage": {
    "days": 13,
    "incompleteDays": 1,
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 325,
+    "predicted": 326,
     "counted": 295,
-    "waiting": 12,
+    "waiting": 13,
     "abandoned": 0,
     "excluded": 18,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 20,
+    "predicted": 19,
     "counted": 7,
-    "waiting": 13,
+    "waiting": 12,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -2393,7 +2393,7 @@
    "distance": 2650,
    "quinte": false,
    "startTime": "2026-12-23T14:22:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-23T14:07:27.587Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -2625,8 +2625,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    7,
+    9,
+    4,
+    3,
+    14
+   ],
+   "winners": [
+    7
+   ]
   },
   {
    "id": "R1C4",
@@ -3151,21 +3159,23 @@
    "quinte": false,
    "startTime": "2026-12-23T15:15:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-23T01:22:28.245Z",
+   "publishedAt": "2026-12-23T14:47:30.579Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-23T14:45:00.000Z",
    "runners": [
     {
      "number": 13,
      "name": "ASTERALE",
      "rank": 1,
-     "pWin": 0.1565,
-     "pPlace": 0.4058,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.1613,
+     "pPlace": 0.4169,
+     "pOdds": 0.1334,
+     "odds": 6.3,
+     "value": {
+      "ratio": 1.2091
+     },
      "reasons": [
       "+ classements récents",
       "+ dernière course",
@@ -3177,10 +3187,10 @@
      "number": 8,
      "name": "LOVELY DREAM",
      "rank": 2,
-     "pWin": 0.1141,
-     "pPlace": 0.3205,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.111,
+     "pPlace": 0.3155,
+     "pOdds": 0.0989,
+     "odds": 8.5,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -3193,10 +3203,10 @@
      "number": 9,
      "name": "PIANO BAR",
      "rank": 3,
-     "pWin": 0.1076,
-     "pPlace": 0.3062,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1104,
+     "pPlace": 0.3143,
+     "pOdds": 0.1013,
+     "odds": 8.3,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -3209,10 +3219,10 @@
      "number": 6,
      "name": "MANUAE",
      "rank": 4,
-     "pWin": 0.0913,
-     "pPlace": 0.2689,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1085,
+     "pPlace": 0.31,
+     "pOdds": 0.1078,
+     "odds": 7.8,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -3225,10 +3235,10 @@
      "number": 2,
      "name": "PAPATEOU",
      "rank": 5,
-     "pWin": 0.0817,
-     "pPlace": 0.2459,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0923,
+     "pPlace": 0.2728,
+     "pOdds": 0.0934,
+     "odds": 9,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -3238,61 +3248,13 @@
      "nonRunner": false
     },
     {
-     "number": 3,
-     "name": "LADY LUCK",
-     "rank": 6,
-     "pWin": 0.0782,
-     "pPlace": 0.2372,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ dernière course",
-      "− cote de ses dernières courses",
-      "+ valeur au handicap"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 4,
-     "name": "WHILAND",
-     "rank": 7,
-     "pWin": 0.0722,
-     "pPlace": 0.2223,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− dernière course",
-      "− classements récents",
-      "+ réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 7,
-     "name": "ADORA",
-     "rank": 8,
-     "pWin": 0.0629,
-     "pPlace": 0.1983,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− dernière course",
-      "+ expérience",
-      "− places récentes"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 12,
      "name": "COPAN",
-     "rank": 9,
-     "pWin": 0.0495,
-     "pPlace": 0.1621,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0637,
+     "pPlace": 0.2017,
+     "pOdds": 0.0764,
+     "odds": 11,
      "value": null,
      "reasons": [
       "+ mâle",
@@ -3302,13 +3264,29 @@
      "nonRunner": false
     },
     {
+     "number": 4,
+     "name": "WHILAND",
+     "rank": 7,
+     "pWin": 0.0613,
+     "pPlace": 0.1953,
+     "pOdds": 0.0601,
+     "odds": 14,
+     "value": null,
+     "reasons": [
+      "− dernière course",
+      "− classements récents",
+      "+ réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 11,
      "name": "RISKI CHOPE",
-     "rank": 10,
-     "pWin": 0.0439,
-     "pPlace": 0.1466,
-     "pOdds": null,
-     "odds": null,
+     "rank": 8,
+     "pWin": 0.0606,
+     "pPlace": 0.1936,
+     "pOdds": 0.0764,
+     "odds": 11,
      "value": null,
      "reasons": [
       "− expérience",
@@ -3318,13 +3296,29 @@
      "nonRunner": false
     },
     {
+     "number": 3,
+     "name": "LADY LUCK",
+     "rank": 9,
+     "pWin": 0.0569,
+     "pPlace": 0.1834,
+     "pOdds": 0.0525,
+     "odds": 16,
+     "value": null,
+     "reasons": [
+      "+ dernière course",
+      "− cote de ses dernières courses",
+      "+ valeur au handicap"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 5,
      "name": "NURTURE",
-     "rank": 11,
-     "pWin": 0.0424,
-     "pPlace": 0.1421,
-     "pOdds": null,
-     "odds": null,
+     "rank": 10,
+     "pWin": 0.0522,
+     "pPlace": 0.1707,
+     "pOdds": 0.0647,
+     "odds": 13,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -3334,13 +3328,29 @@
      "nonRunner": false
     },
     {
+     "number": 7,
+     "name": "ADORA",
+     "rank": 11,
+     "pWin": 0.0472,
+     "pPlace": 0.1569,
+     "pOdds": 0.0467,
+     "odds": 18,
+     "value": null,
+     "reasons": [
+      "− dernière course",
+      "+ expérience",
+      "− places récentes"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 1,
      "name": "TERANGA",
      "rank": 12,
-     "pWin": 0.0421,
-     "pPlace": 0.1413,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0367,
+     "pPlace": 0.1266,
+     "pOdds": 0.042,
+     "odds": 20,
      "value": null,
      "reasons": [
       "− expérience",
@@ -3353,10 +3363,10 @@
      "number": 10,
      "name": "LANDREVIE",
      "rank": 13,
-     "pWin": 0.0365,
-     "pPlace": 0.1251,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.019,
+     "pPlace": 0.0714,
+     "pOdds": 0.02,
+     "odds": 42,
      "value": null,
      "reasons": [
       "+ expérience",
@@ -3369,10 +3379,10 @@
      "number": 14,
      "name": "AUDELADESETOILES",
      "rank": 14,
-     "pWin": 0.0211,
-     "pPlace": 0.0777,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0188,
+     "pPlace": 0.071,
+     "pOdds": 0.0263,
+     "odds": 32,
      "value": null,
      "reasons": [
       "− classements récents",
