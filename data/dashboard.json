@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-23T18:47:48.598Z",
- "dataUpdatedAt": "2026-12-23T18:47:29.717Z",
+ "generatedAt": "2026-12-23T19:07:41.021Z",
+ "dataUpdatedAt": "2026-12-23T19:07:26.809Z",
  "timezone": "UTC",
  "date": "2026-12-23",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 337,
+    "predicted": 338,
     "counted": 295,
-    "waiting": 24,
+    "waiting": 25,
     "abandoned": 0,
     "excluded": 18,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 8,
+    "predicted": 7,
     "counted": 7,
-    "waiting": 1,
+    "waiting": 0,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -6248,21 +6248,23 @@
    "quinte": false,
    "startTime": "2026-12-23T19:31:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-23T01:22:52.256Z",
+   "publishedAt": "2026-12-23T19:07:26.809Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-23T19:01:00.000Z",
    "runners": [
     {
      "number": 13,
      "name": "NAGOYA MESLOISE",
      "rank": 1,
-     "pWin": 0.3344,
-     "pPlace": 0.6282,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.3009,
+     "pPlace": 0.5873,
+     "pOdds": 0.2201,
+     "odds": 3.8,
+     "value": {
+      "ratio": 1.3671
+     },
      "reasons": [
       "+ activité du driver ou du jockey",
       "+ réussite du driver ou du jockey",
@@ -6274,10 +6276,10 @@
      "number": 16,
      "name": "NEWLIFE DE CAHOT",
      "rank": 2,
-     "pWin": 0.1068,
-     "pPlace": 0.3101,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1211,
+     "pPlace": 0.3323,
+     "pOdds": 0.1178,
+     "odds": 7.1,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -6290,10 +6292,10 @@
      "number": 11,
      "name": "NANTAISE",
      "rank": 3,
-     "pWin": 0.0895,
-     "pPlace": 0.274,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0763,
+     "pPlace": 0.24,
+     "pOdds": 0.0697,
+     "odds": 12,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -6303,29 +6305,13 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "NICEEDOR DU VINOIS",
-     "rank": 4,
-     "pWin": 0.0761,
-     "pPlace": 0.2442,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ réussite de l'entraîneur",
-      "+ changement de distance",
-      "+ gains par course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 9,
      "name": "NOUMEA DE TILLARD",
-     "rank": 5,
-     "pWin": 0.0748,
-     "pPlace": 0.2411,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.0711,
+     "pPlace": 0.2283,
+     "pOdds": 0.0697,
+     "odds": 12,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -6335,29 +6321,29 @@
      "nonRunner": false
     },
     {
-     "number": 12,
-     "name": "NIKITA DES ECUS",
-     "rank": 6,
-     "pWin": 0.0426,
-     "pPlace": 0.1605,
-     "pOdds": null,
-     "odds": null,
+     "number": 8,
+     "name": "NICEEDOR DU VINOIS",
+     "rank": 5,
+     "pWin": 0.0638,
+     "pPlace": 0.2111,
+     "pOdds": 0.0597,
+     "odds": 14,
      "value": null,
      "reasons": [
-      "+ gains par course",
-      "− aucune course connue",
-      "+ gains de l'année"
+      "+ réussite de l'entraîneur",
+      "+ changement de distance",
+      "+ gains par course"
      ],
      "nonRunner": false
     },
     {
      "number": 14,
      "name": "NINA D'AUVILLIER",
-     "rank": 7,
-     "pWin": 0.0409,
-     "pPlace": 0.1558,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0602,
+     "pPlace": 0.2023,
+     "pOdds": 0.076,
+     "odds": 11,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -6367,33 +6353,33 @@
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "NACRE BLANCHE",
-     "rank": 8,
-     "pWin": 0.0409,
-     "pPlace": 0.1557,
-     "pOdds": null,
-     "odds": null,
+     "number": 2,
+     "name": "NAYADE VENESI",
+     "rank": 7,
+     "pWin": 0.055,
+     "pPlace": 0.1896,
+     "pOdds": 0.0836,
+     "odds": 10,
      "value": null,
      "reasons": [
-      "− courses au-dessus de sa cote",
-      "− cote de ses dernières courses",
-      "+ réussite du driver ou du jockey"
+      "− gains par course",
+      "+ activité du driver ou du jockey",
+      "− gains de l'année"
      ],
      "nonRunner": false
     },
     {
-     "number": 10,
-     "name": "NO LIMIT",
-     "rank": 9,
-     "pWin": 0.0392,
-     "pPlace": 0.1509,
-     "pOdds": null,
-     "odds": null,
+     "number": 12,
+     "name": "NIKITA DES ECUS",
+     "rank": 8,
+     "pWin": 0.0539,
+     "pPlace": 0.1868,
+     "pOdds": 0.0643,
+     "odds": 13,
      "value": null,
      "reasons": [
-      "− réussite du driver ou du jockey",
       "+ gains par course",
+      "− aucune course connue",
       "+ gains de l'année"
      ],
      "nonRunner": false
@@ -6401,11 +6387,11 @@
     {
      "number": 6,
      "name": "NOUVELLE DU PERCHE",
-     "rank": 10,
-     "pWin": 0.036,
-     "pPlace": 0.1418,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0478,
+     "pPlace": 0.171,
+     "pOdds": 0.0597,
+     "odds": 14,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -6417,11 +6403,11 @@
     {
      "number": 15,
      "name": "NAYA D'AGICE",
-     "rank": 11,
-     "pWin": 0.0342,
-     "pPlace": 0.1366,
-     "pOdds": null,
-     "odds": null,
+     "rank": 10,
+     "pWin": 0.0372,
+     "pPlace": 0.1425,
+     "pOdds": 0.044,
+     "odds": 19,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -6431,29 +6417,13 @@
      "nonRunner": false
     },
     {
-     "number": 2,
-     "name": "NAYADE VENESI",
-     "rank": 12,
-     "pWin": 0.027,
-     "pPlace": 0.1148,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− gains par course",
-      "+ activité du driver ou du jockey",
-      "− gains de l'année"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 1,
      "name": "NAXA DE PLAY",
-     "rank": 13,
-     "pWin": 0.0194,
-     "pPlace": 0.09,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.0288,
+     "pPlace": 0.1179,
+     "pOdds": 0.0418,
+     "odds": 20,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -6463,13 +6433,45 @@
      "nonRunner": false
     },
     {
+     "number": 10,
+     "name": "NO LIMIT",
+     "rank": 12,
+     "pWin": 0.0254,
+     "pPlace": 0.1075,
+     "pOdds": 0.0246,
+     "odds": 34,
+     "value": null,
+     "reasons": [
+      "− réussite du driver ou du jockey",
+      "+ gains par course",
+      "+ gains de l'année"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 7,
+     "name": "NACRE BLANCHE",
+     "rank": 13,
+     "pWin": 0.0237,
+     "pPlace": 0.1023,
+     "pOdds": 0.022,
+     "odds": 38,
+     "value": null,
+     "reasons": [
+      "− courses au-dessus de sa cote",
+      "− cote de ses dernières courses",
+      "+ réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 3,
      "name": "NIKITA MESLOISE",
      "rank": 14,
-     "pWin": 0.0182,
-     "pPlace": 0.0859,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0148,
+     "pPlace": 0.0723,
+     "pOdds": 0.0178,
+     "odds": 47,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -6482,10 +6484,10 @@
      "number": 5,
      "name": "NUIT DES QUERCUS",
      "rank": 15,
-     "pWin": 0.0127,
-     "pPlace": 0.0662,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0121,
+     "pPlace": 0.0625,
+     "pOdds": 0.0164,
+     "odds": 51,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -6498,10 +6500,10 @@
      "number": 4,
      "name": "NINA DES OUBEAUX",
      "rank": 16,
-     "pWin": 0.0073,
-     "pPlace": 0.0443,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.008,
+     "pPlace": 0.0461,
+     "pOdds": 0.0125,
+     "odds": 67,
      "value": null,
      "reasons": [
       "− gains par course",

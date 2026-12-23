@@ -4,11 +4,11 @@
   "statut": "publie",
   "j0": "2026-12-23",
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T18:47:48.464Z",
+  "generatedAt": "2026-12-23T19:07:40.934Z",
   "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526",
   "source": {
     "nom": "API turfinfo du PMU",
-    "dateAcces": "2026-12-23T18:47:48.464Z",
+    "dateAcces": "2026-12-23T19:07:40.934Z",
     "statut": "accessible",
     "restrictions": "Collecte via le client du dépôt; robots.txt respecté, deux secondes au minimum entre requêtes."
   },
@@ -1371,6 +1371,58 @@
         "pTop5": 0.501511
       },
       "publieLe": "2026-12-23T18:47:48.464Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-23",
+      "reunion": 4,
+      "course": 8,
+      "hippodrome": "CABOURG",
+      "heureDepart": "2026-12-23T19:31:00.000Z",
+      "discipline": "MONTE",
+      "nom": "Monté",
+      "fiabilite": "Hors périmètre principal (Monté / Obstacle)",
+      "top5": [
+        13,
+        16,
+        9,
+        14,
+        6
+      ],
+      "tau020": {
+        "K": 8,
+        "numeros": [
+          13,
+          16,
+          9,
+          14,
+          6,
+          15,
+          12,
+          11
+        ],
+        "ajoutesAuTop5": [
+          15,
+          12,
+          11
+        ],
+        "pTop3": 0.365812,
+        "pTop5": 0.112226
+      },
+      "lambda0003": {
+        "K": 5,
+        "numeros": [
+          13,
+          16,
+          9,
+          14,
+          6
+        ],
+        "ajoutesAuTop5": [],
+        "pTop3": 0.099657,
+        "pTop5": 0.003566
+      },
+      "publieLe": "2026-12-23T19:07:40.934Z",
       "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
     }
   ]
