@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-23T19:47:30.883Z",
- "dataUpdatedAt": "2026-12-23T19:47:27.928Z",
+ "generatedAt": "2026-12-23T20:07:33.618Z",
+ "dataUpdatedAt": "2026-12-23T20:07:30.686Z",
  "timezone": "UTC",
  "date": "2026-12-23",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -111,13 +111,13 @@
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
    "badges": 346,
-   "winners": 61,
-   "placed": 155,
+   "winners": 60,
+   "placed": 154,
    "expectedWinnersModel": 67.47,
    "expectedWinnersOdds": 53.82,
    "stakes": 346,
-   "returned": 288.5,
-   "yield": -0.1662
+   "returned": 285.6,
+   "yield": -0.1746
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -6522,14 +6522,14 @@
     }
    ],
    "arrival": [
-    13,
     1,
     12,
     9,
-    6
+    6,
+    5
    ],
    "winners": [
-    13
+    1
    ]
   }
  ]
