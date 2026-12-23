@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-23T11:47:36.841Z",
- "dataUpdatedAt": "2026-12-23T11:47:33.882Z",
+ "generatedAt": "2026-12-23T12:07:48.450Z",
+ "dataUpdatedAt": "2026-12-23T12:07:32.707Z",
  "timezone": "UTC",
  "date": "2026-12-23",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-23",
   "j0": "2026-12-23",
-  "races": 351,
+  "races": 352,
   "coverage": {
    "days": 13,
    "incompleteDays": 1,
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 316,
+    "predicted": 317,
     "counted": 295,
-    "waiting": 3,
+    "waiting": 4,
     "abandoned": 0,
     "excluded": 18,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 29,
+    "predicted": 28,
     "counted": 7,
-    "waiting": 22,
+    "waiting": 21,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -600,7 +600,7 @@
    "distance": 2550,
    "quinte": false,
    "startTime": "2026-12-23T11:55:00.000Z",
-   "status": "a_venir",
+   "status": "provisoire",
    "publishedAt": "2026-12-23T11:27:29.800Z",
    "publishedBeforeStart": true,
    "passStatus": "anticipe",
@@ -864,8 +864,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    7,
+    3,
+    5,
+    2,
+    4
+   ],
+   "winners": [
+    7
+   ]
   },
   {
    "id": "R2C4",
@@ -878,21 +886,23 @@
    "quinte": false,
    "startTime": "2026-12-23T12:27:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-23T01:22:10.072Z",
+   "publishedAt": "2026-12-23T12:07:30.705Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-23T11:57:00.000Z",
    "runners": [
     {
      "number": 3,
      "name": "NAGUERE TURGOT",
      "rank": 1,
-     "pWin": 0.5515,
-     "pPlace": 0.8306,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.7153,
+     "pPlace": 0.9409,
+     "pOdds": 0.6101,
+     "odds": 1.4,
+     "value": {
+      "ratio": 1.1724
+     },
      "reasons": [
       "+ activité du driver ou du jockey",
       "+ réussite du driver ou du jockey",
@@ -901,29 +911,13 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "NELLY DES CHARMES",
-     "rank": 2,
-     "pWin": 0.082,
-     "pPlace": 0.3079,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ réussite du driver ou du jockey",
-      "+ place à la corde"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 16,
      "name": "NOLDO D'ECHAL",
-     "rank": 3,
-     "pWin": 0.0811,
-     "pPlace": 0.3055,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.0889,
+     "pPlace": 0.4387,
+     "pOdds": 0.1109,
+     "odds": 7.7,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -935,11 +929,11 @@
     {
      "number": 5,
      "name": "NOUBA CAILLERIE",
-     "rank": 4,
-     "pWin": 0.0556,
-     "pPlace": 0.2361,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.0462,
+     "pPlace": 0.2898,
+     "pOdds": 0.061,
+     "odds": 14,
      "value": null,
      "reasons": [
       "+ taux de victoire en carrière",
@@ -949,29 +943,29 @@
      "nonRunner": false
     },
     {
-     "number": 1,
-     "name": "NOUIC DI PALBA",
-     "rank": 5,
-     "pWin": 0.0447,
-     "pPlace": 0.203,
-     "pOdds": null,
-     "odds": null,
+     "number": 6,
+     "name": "NELLY DES CHARMES",
+     "rank": 4,
+     "pWin": 0.0426,
+     "pPlace": 0.2749,
+     "pOdds": 0.0502,
+     "odds": 17,
      "value": null,
      "reasons": [
-      "+ place à la corde",
-      "− activité du driver ou du jockey",
-      "+ réussite du driver ou du jockey"
+      "+ activité du driver ou du jockey",
+      "+ réussite du driver ou du jockey",
+      "+ place à la corde"
      ],
      "nonRunner": false
     },
     {
      "number": 11,
      "name": "NEPTUNE MADRIK",
-     "rank": 6,
-     "pWin": 0.0306,
-     "pPlace": 0.1558,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0297,
+     "pPlace": 0.2165,
+     "pOdds": 0.045,
+     "odds": 19,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -983,11 +977,11 @@
     {
      "number": 4,
      "name": "NICOTINE D'ELLE",
-     "rank": 7,
-     "pWin": 0.0206,
-     "pPlace": 0.1181,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0256,
+     "pPlace": 0.1958,
+     "pOdds": 0.0427,
+     "odds": 20,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -997,29 +991,13 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "NINO DE LIGNY",
-     "rank": 8,
-     "pWin": 0.02,
-     "pPlace": 0.1158,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− réussite du driver ou du jockey",
-      "− réussite de l'entraîneur",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 12,
      "name": "NIKE RIVER",
-     "rank": 9,
-     "pWin": 0.0171,
-     "pPlace": 0.1038,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0115,
+     "pPlace": 0.1136,
+     "pOdds": 0.019,
+     "odds": 45,
      "value": null,
      "reasons": [
       "+ hongre",
@@ -1029,29 +1007,29 @@
      "nonRunner": false
     },
     {
-     "number": 14,
-     "name": "NEZHA DU PATURAL",
-     "rank": 10,
-     "pWin": 0.0161,
-     "pPlace": 0.0995,
-     "pOdds": null,
-     "odds": null,
+     "number": 1,
+     "name": "NOUIC DI PALBA",
+     "rank": 8,
+     "pWin": 0.01,
+     "pPlace": 0.1035,
+     "pOdds": 0.0126,
+     "odds": 68,
      "value": null,
      "reasons": [
-      "+ activité du driver ou du jockey",
-      "− réussite du driver ou du jockey",
-      "− place à la corde"
+      "+ place à la corde",
+      "− activité du driver ou du jockey",
+      "+ réussite du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 9,
      "name": "NIKITA DES ILES",
-     "rank": 11,
-     "pWin": 0.0152,
-     "pPlace": 0.0952,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0069,
+     "pPlace": 0.0805,
+     "pOdds": 0.0114,
+     "odds": 75,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -1061,29 +1039,29 @@
      "nonRunner": false
     },
     {
-     "number": 2,
-     "name": "NEW ANNA'S PROJECT",
-     "rank": 12,
-     "pWin": 0.0147,
-     "pPlace": 0.0934,
-     "pOdds": null,
-     "odds": null,
+     "number": 8,
+     "name": "NINO DE LIGNY",
+     "rank": 10,
+     "pWin": 0.0044,
+     "pPlace": 0.0593,
+     "pOdds": 0.0065,
+     "odds": 132,
      "value": null,
      "reasons": [
-      "+ place à la corde",
-      "− gains par course",
-      "− taux de victoire en carrière"
+      "− réussite du driver ou du jockey",
+      "− réussite de l'entraîneur",
+      "+ classements récents"
      ],
      "nonRunner": false
     },
     {
      "number": 13,
      "name": "NAOMIE DUEM",
-     "rank": 13,
-     "pWin": 0.0147,
-     "pPlace": 0.0931,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.0037,
+     "pPlace": 0.0532,
+     "pOdds": 0.0059,
+     "odds": 144,
      "value": null,
      "reasons": [
       "− réussite du driver ou du jockey",
@@ -1093,29 +1071,29 @@
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "NEVIDENCE ROC",
-     "rank": 14,
-     "pWin": 0.013,
-     "pPlace": 0.0857,
-     "pOdds": null,
-     "odds": null,
+     "number": 2,
+     "name": "NEW ANNA'S PROJECT",
+     "rank": 12,
+     "pWin": 0.0034,
+     "pPlace": 0.05,
+     "pOdds": 0.0054,
+     "odds": 159,
      "value": null,
      "reasons": [
-      "− réussite du driver ou du jockey",
-      "− réussite de l'entraîneur",
-      "− activité du driver ou du jockey"
+      "+ place à la corde",
+      "− gains par course",
+      "− taux de victoire en carrière"
      ],
      "nonRunner": false
     },
     {
      "number": 15,
      "name": "NECTAR DU PERCHE",
-     "rank": 15,
-     "pWin": 0.0117,
-     "pPlace": 0.0796,
-     "pOdds": null,
-     "odds": null,
+     "rank": 13,
+     "pWin": 0.0033,
+     "pPlace": 0.0487,
+     "pOdds": 0.0055,
+     "odds": 156,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -1127,16 +1105,48 @@
     {
      "number": 10,
      "name": "NOUBA BAROQUE",
-     "rank": 16,
-     "pWin": 0.0112,
-     "pPlace": 0.0771,
-     "pOdds": null,
-     "odds": null,
+     "rank": 14,
+     "pWin": 0.003,
+     "pPlace": 0.0461,
+     "pOdds": 0.0051,
+     "odds": 168,
      "value": null,
      "reasons": [
       "− classements récents",
       "− activité du driver ou du jockey",
       "− repos depuis la dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 14,
+     "name": "NEZHA DU PATURAL",
+     "rank": 15,
+     "pWin": 0.003,
+     "pPlace": 0.0458,
+     "pOdds": 0.0045,
+     "odds": 188,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "− réussite du driver ou du jockey",
+      "− place à la corde"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 7,
+     "name": "NEVIDENCE ROC",
+     "rank": 16,
+     "pWin": 0.0027,
+     "pPlace": 0.0427,
+     "pOdds": 0.0043,
+     "odds": 198,
+     "value": null,
+     "reasons": [
+      "− réussite du driver ou du jockey",
+      "− réussite de l'entraîneur",
+      "− activité du driver ou du jockey"
      ],
      "nonRunner": false
     }
