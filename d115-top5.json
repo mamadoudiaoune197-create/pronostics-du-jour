@@ -4,11 +4,11 @@
   "statut": "publie",
   "j0": "2026-12-23",
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T14:47:49.543Z",
+  "generatedAt": "2026-12-23T15:07:48.953Z",
   "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526",
   "source": {
     "nom": "API turfinfo du PMU",
-    "dateAcces": "2026-12-23T14:47:49.543Z",
+    "dateAcces": "2026-12-23T15:07:48.953Z",
     "statut": "accessible",
     "restrictions": "Collecte via le client du dépôt; robots.txt respecté, deux secondes au minimum entre requêtes."
   },
@@ -755,6 +755,63 @@
         "pTop5": 0.024831
       },
       "publieLe": "2026-12-23T14:47:49.543Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-23",
+      "reunion": 4,
+      "course": 1,
+      "hippodrome": "CABOURG",
+      "heureDepart": "2026-12-23T15:32:00.000Z",
+      "discipline": "ATTELE",
+      "nom": "Attelé",
+      "fiabilite": "Périmètre principal (Attelé / Plat)",
+      "top5": [
+        3,
+        8,
+        10,
+        9,
+        12
+      ],
+      "tau020": {
+        "K": 8,
+        "numeros": [
+          3,
+          8,
+          10,
+          9,
+          12,
+          1,
+          6,
+          5
+        ],
+        "ajoutesAuTop5": [
+          1,
+          6,
+          5
+        ],
+        "pTop3": 0.490218,
+        "pTop5": 0.165143
+      },
+      "lambda0003": {
+        "K": 7,
+        "numeros": [
+          3,
+          8,
+          10,
+          9,
+          12,
+          1,
+          6
+        ],
+        "ajoutesAuTop5": [
+          1,
+          6
+        ],
+        "pTop3": 0.382322,
+        "pTop5": 0.087854
+      },
+      "publieLe": "2026-12-23T15:07:48.952Z",
       "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
     }
   ]
