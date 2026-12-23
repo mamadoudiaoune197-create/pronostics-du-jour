@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-23T12:47:50.156Z",
- "dataUpdatedAt": "2026-12-23T12:47:32.026Z",
+ "generatedAt": "2026-12-23T13:07:52.844Z",
+ "dataUpdatedAt": "2026-12-23T13:07:34.835Z",
  "timezone": "UTC",
  "date": "2026-12-23",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 319,
+    "predicted": 320,
     "counted": 295,
-    "waiting": 6,
+    "waiting": 7,
     "abandoned": 0,
     "excluded": 18,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 26,
+    "predicted": 25,
     "counted": 7,
-    "waiting": 19,
+    "waiting": 18,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -112,7 +112,7 @@
    "thresholdRatio": 1.15,
    "badges": 333,
    "winners": 59,
-   "placed": 150,
+   "placed": 151,
    "expectedWinnersModel": 65.34,
    "expectedWinnersOdds": 52.15,
    "stakes": 333,
@@ -885,7 +885,7 @@
    "distance": 2550,
    "quinte": false,
    "startTime": "2026-12-23T12:27:00.000Z",
-   "status": "provisoire",
+   "status": "definitive",
    "publishedAt": "2026-12-23T12:07:30.705Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -1152,14 +1152,14 @@
     }
    ],
    "arrival": [
-    6,
     12,
     8,
     3,
-    1
+    1,
+    4
    ],
    "winners": [
-    6
+    12
    ]
   },
   {
@@ -1436,9 +1436,9 @@
    "name": "PRIX TIMOKO",
    "distance": 2650,
    "quinte": false,
-   "startTime": "2026-12-23T13:12:00.000Z",
+   "startTime": "2026-12-23T13:14:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-23T12:47:30.004Z",
+   "publishedAt": "2026-12-23T13:07:30.828Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
    "oddsSource": "H-30",
@@ -1747,20 +1747,20 @@
    "quinte": false,
    "startTime": "2026-12-23T13:30:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-23T01:22:16.099Z",
+   "publishedAt": "2026-12-23T13:07:32.838Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-23T13:00:00.000Z",
    "runners": [
     {
      "number": 4,
      "name": "DO YOU SEA",
      "rank": 1,
-     "pWin": 0.2594,
-     "pPlace": 0.6079,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.334,
+     "pPlace": 0.7236,
+     "pOdds": 0.2909,
+     "odds": 2.9,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -1773,10 +1773,10 @@
      "number": 11,
      "name": "CHAMPAGNE SUNSET",
      "rank": 2,
-     "pWin": 0.177,
-     "pPlace": 0.4813,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.2198,
+     "pPlace": 0.5871,
+     "pOdds": 0.2109,
+     "odds": 4,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -1786,29 +1786,13 @@
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "LADY LUCKY CHARM",
-     "rank": 3,
-     "pWin": 0.1117,
-     "pPlace": 0.3457,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ gains par course",
-      "+ dernière course",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 3,
      "name": "REGAL CHOP",
-     "rank": 4,
-     "pWin": 0.0985,
-     "pPlace": 0.3138,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.1122,
+     "pPlace": 0.3741,
+     "pOdds": 0.1241,
+     "odds": 6.8,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -1818,17 +1802,17 @@
      "nonRunner": false
     },
     {
-     "number": 10,
-     "name": "TROPEA",
-     "rank": 5,
-     "pWin": 0.0785,
-     "pPlace": 0.2621,
-     "pOdds": null,
-     "odds": null,
+     "number": 7,
+     "name": "LADY LUCKY CHARM",
+     "rank": 4,
+     "pWin": 0.0865,
+     "pPlace": 0.3062,
+     "pOdds": 0.0844,
+     "odds": 10,
      "value": null,
      "reasons": [
-      "− gains par course",
-      "+ expérience",
+      "+ gains par course",
+      "+ dernière course",
       "+ classements récents"
      ],
      "nonRunner": false
@@ -1836,11 +1820,11 @@
     {
      "number": 2,
      "name": "GREY MIA",
-     "rank": 6,
-     "pWin": 0.0703,
-     "pPlace": 0.2397,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0577,
+     "pPlace": 0.221,
+     "pOdds": 0.0649,
+     "odds": 13,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -1852,11 +1836,27 @@
     {
      "number": 6,
      "name": "WILLA",
+     "rank": 6,
+     "pWin": 0.0462,
+     "pPlace": 0.1836,
+     "pOdds": 0.0527,
+     "odds": 16,
+     "value": null,
+     "reasons": [
+      "− gains par course",
+      "+ expérience",
+      "+ classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 10,
+     "name": "TROPEA",
      "rank": 7,
-     "pWin": 0.0617,
-     "pPlace": 0.2153,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.041,
+     "pPlace": 0.166,
+     "pOdds": 0.0402,
+     "odds": 21,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -1869,10 +1869,10 @@
      "number": 5,
      "name": "GIO TITAN",
      "rank": 8,
-     "pWin": 0.0529,
-     "pPlace": 0.1895,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0394,
+     "pPlace": 0.1606,
+     "pOdds": 0.0469,
+     "odds": 18,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -1885,10 +1885,10 @@
      "number": 9,
      "name": "ARIZONA'S VICTORIA",
      "rank": 9,
-     "pWin": 0.052,
-     "pPlace": 0.1868,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0359,
+     "pPlace": 0.1485,
+     "pOdds": 0.0422,
+     "odds": 20,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -1901,10 +1901,10 @@
      "number": 8,
      "name": "BLUE STAR",
      "rank": 10,
-     "pWin": 0.0221,
-     "pPlace": 0.0901,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0153,
+     "pPlace": 0.0713,
+     "pOdds": 0.0228,
+     "odds": 37,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -1917,10 +1917,10 @@
      "number": 1,
      "name": "GAJ OF QUALITY",
      "rank": 11,
-     "pWin": 0.0159,
-     "pPlace": 0.0676,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0121,
+     "pPlace": 0.0579,
+     "pOdds": 0.0201,
+     "odds": 42,
      "value": null,
      "reasons": [
       "− gains par course",
