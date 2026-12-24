@@ -4,11 +4,11 @@
   "statut": "publie",
   "j0": "2026-12-23",
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T08:33:32.260Z",
+  "generatedAt": "2026-12-24T10:27:44.031Z",
   "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526",
   "source": {
     "nom": "API turfinfo du PMU",
-    "dateAcces": "2026-12-24T08:33:32.260Z",
+    "dateAcces": "2026-12-24T10:27:44.031Z",
     "statut": "accessible",
     "restrictions": "Collecte via le client du dépôt; robots.txt respecté, deux secondes au minimum entre requêtes."
   },
@@ -23,5 +23,57 @@
     }
   },
   "limite": "pTop3 et pTop5 sont des probabilités de couverture calculées par le modèle, pas des garanties de rapport.",
-  "courses": []
+  "courses": [
+    {
+      "date": "2026-12-24",
+      "reunion": 2,
+      "course": 1,
+      "hippodrome": "PAU",
+      "heureDepart": "2026-12-24T10:53:00.000Z",
+      "discipline": "STEEPLECHASE",
+      "nom": "Obstacle",
+      "fiabilite": "Hors périmètre principal (Monté / Obstacle)",
+      "top5": [
+        8,
+        4,
+        1,
+        5,
+        7
+      ],
+      "tau020": {
+        "K": 6,
+        "numeros": [
+          8,
+          4,
+          1,
+          5,
+          7,
+          2
+        ],
+        "ajoutesAuTop5": [
+          2
+        ],
+        "pTop3": 0.760446,
+        "pTop5": 0.422536
+      },
+      "lambda0003": {
+        "K": 6,
+        "numeros": [
+          8,
+          4,
+          1,
+          5,
+          7,
+          2
+        ],
+        "ajoutesAuTop5": [
+          2
+        ],
+        "pTop3": 0.760446,
+        "pTop5": 0.422536
+      },
+      "publieLe": "2026-12-24T10:27:44.031Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    }
+  ]
 }
