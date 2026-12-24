@@ -4,11 +4,11 @@
   "statut": "publie",
   "j0": "2026-12-23",
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T11:27:50.334Z",
+  "generatedAt": "2026-12-24T12:07:57.442Z",
   "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526",
   "source": {
     "nom": "API turfinfo du PMU",
-    "dateAcces": "2026-12-24T11:27:50.334Z",
+    "dateAcces": "2026-12-24T12:07:57.442Z",
     "statut": "accessible",
     "restrictions": "Collecte via le client du dépôt; robots.txt respecté, deux secondes au minimum entre requêtes."
   },
@@ -242,6 +242,63 @@
         "pTop5": 0.248957
       },
       "publieLe": "2026-12-24T11:27:50.334Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-24",
+      "reunion": 1,
+      "course": 3,
+      "hippodrome": "VINCENNES",
+      "heureDepart": "2026-12-24T12:27:00.000Z",
+      "discipline": "MONTE",
+      "nom": "Monté",
+      "fiabilite": "Hors périmètre principal (Monté / Obstacle)",
+      "top5": [
+        11,
+        7,
+        10,
+        8,
+        9
+      ],
+      "tau020": {
+        "K": 8,
+        "numeros": [
+          11,
+          7,
+          10,
+          8,
+          9,
+          3,
+          12,
+          13
+        ],
+        "ajoutesAuTop5": [
+          3,
+          12,
+          13
+        ],
+        "pTop3": 0.534451,
+        "pTop5": 0.202257
+      },
+      "lambda0003": {
+        "K": 7,
+        "numeros": [
+          11,
+          7,
+          10,
+          8,
+          9,
+          3,
+          12
+        ],
+        "ajoutesAuTop5": [
+          3,
+          12
+        ],
+        "pTop3": 0.404734,
+        "pTop5": 0.103031
+      },
+      "publieLe": "2026-12-24T12:07:55.597Z",
       "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
     }
   ]
