@@ -4,11 +4,11 @@
   "statut": "publie",
   "j0": "2026-12-23",
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T13:27:51.777Z",
+  "generatedAt": "2026-12-24T13:47:46.905Z",
   "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526",
   "source": {
     "nom": "API turfinfo du PMU",
-    "dateAcces": "2026-12-24T13:27:51.777Z",
+    "dateAcces": "2026-12-24T13:47:46.905Z",
     "statut": "accessible",
     "restrictions": "Collecte via le client du dépôt; robots.txt respecté, deux secondes au minimum entre requêtes."
   },
@@ -511,6 +511,63 @@
         "pTop5": 0.342371
       },
       "publieLe": "2026-12-24T13:27:51.776Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-24",
+      "reunion": 1,
+      "course": 6,
+      "hippodrome": "VINCENNES",
+      "heureDepart": "2026-12-24T14:15:00.000Z",
+      "discipline": "ATTELE",
+      "nom": "Attelé",
+      "fiabilite": "Périmètre principal (Attelé / Plat)",
+      "top5": [
+        5,
+        2,
+        11,
+        1,
+        4
+      ],
+      "tau020": {
+        "K": 8,
+        "numeros": [
+          5,
+          2,
+          11,
+          1,
+          4,
+          3,
+          14,
+          8
+        ],
+        "ajoutesAuTop5": [
+          3,
+          14,
+          8
+        ],
+        "pTop3": 0.467859,
+        "pTop5": 0.161702
+      },
+      "lambda0003": {
+        "K": 7,
+        "numeros": [
+          5,
+          2,
+          11,
+          1,
+          4,
+          3,
+          14
+        ],
+        "ajoutesAuTop5": [
+          3,
+          14
+        ],
+        "pTop3": 0.335052,
+        "pTop5": 0.076166
+      },
+      "publieLe": "2026-12-24T13:47:46.905Z",
       "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
     }
   ]
