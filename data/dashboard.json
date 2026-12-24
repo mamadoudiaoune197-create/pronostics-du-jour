@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-24T16:07:50.181Z",
- "dataUpdatedAt": "2026-12-24T15:50:08.624Z",
+ "generatedAt": "2026-12-24T16:25:32.977Z",
+ "dataUpdatedAt": "2026-12-24T16:25:30.607Z",
  "timezone": "UTC",
  "date": "2026-12-24",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-24",
   "j0": "2026-12-23",
-  "races": 390,
+  "races": 391,
   "coverage": {
    "days": 14,
    "incompleteDays": 1,
@@ -3622,7 +3622,7 @@
    "distance": 2700,
    "quinte": false,
    "startTime": "2026-12-24T16:08:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-24T15:50:08.624Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -3838,8 +3838,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    11,
+    3,
+    2,
+    6,
+    1
+   ],
+   "winners": [
+    11
+   ]
   }
  ]
 }
