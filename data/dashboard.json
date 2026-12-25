@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-25T13:27:39.115Z",
- "dataUpdatedAt": "2026-12-25T13:27:28.555Z",
+ "generatedAt": "2026-12-25T13:47:51.885Z",
+ "dataUpdatedAt": "2026-12-25T13:47:35.430Z",
  "timezone": "UTC",
  "date": "2026-12-25",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-25",
   "j0": "2026-12-23",
-  "races": 398,
+  "races": 399,
   "coverage": {
    "days": 15,
    "incompleteDays": 1,
@@ -50,21 +50,21 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 358,
+    "predicted": 359,
     "counted": 331,
-    "waiting": 7,
+    "waiting": 8,
     "abandoned": 0,
     "excluded": 20,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 42,
+    "predicted": 41,
     "counted": 33,
-    "waiting": 8,
+    "waiting": 7,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 18,
+     "passage_matin": 17,
      "ref_absente": 0,
      "ref_trop_ancienne": 10,
      "ref_incomplete": 0,
@@ -1405,7 +1405,7 @@
    "distance": 3400,
    "quinte": false,
    "startTime": "2026-12-25T13:21:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-25T13:07:26.280Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -1573,8 +1573,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    3,
+    1,
+    11,
+    10,
+    5
+   ],
+   "winners": [
+    3
+   ]
   },
   {
    "id": "R1C4",
@@ -1814,9 +1822,9 @@
    "name": "PRIX DE L'ESCOURS",
    "distance": 3800,
    "quinte": false,
-   "startTime": "2026-12-25T13:50:00.000Z",
+   "startTime": "2026-12-25T13:54:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-25T13:27:26.362Z",
+   "publishedAt": "2026-12-25T13:47:31.427Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
    "oddsSource": "H-30",
@@ -1995,23 +2003,25 @@
    "name": "PRIX DU GARD",
    "distance": 2100,
    "quinte": true,
-   "startTime": "2026-12-25T14:15:00.000Z",
+   "startTime": "2026-12-25T14:17:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-25T08:32:48.653Z",
+   "publishedAt": "2026-12-25T13:47:33.428Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-25T08:30:14.000Z",
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-25T13:47:00.000Z",
    "runners": [
     {
      "number": 13,
      "name": "INSERT BOY",
      "rank": 1,
-     "pWin": 0.4004,
-     "pPlace": 0.6971,
-     "pOdds": 0.29,
-     "odds": 2.9,
-     "value": null,
+     "pWin": 0.3779,
+     "pPlace": 0.6759,
+     "pOdds": 0.2701,
+     "odds": 3.1,
+     "value": {
+      "ratio": 1.3991
+     },
      "reasons": [
       "+ taux de victoire en carrière",
       "+ réussite du driver ou du jockey",
@@ -2023,10 +2033,10 @@
      "number": 7,
      "name": "IZIJAL",
      "rank": 2,
-     "pWin": 0.1132,
-     "pPlace": 0.3359,
-     "pOdds": 0.1185,
-     "odds": 7.1,
+     "pWin": 0.129,
+     "pPlace": 0.3637,
+     "pOdds": 0.135,
+     "odds": 6.2,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -2036,61 +2046,13 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "HORACE D'ARTHENAY",
-     "rank": 3,
-     "pWin": 0.0759,
-     "pPlace": 0.2556,
-     "pOdds": 0.0841,
-     "odds": 10,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ activité du driver ou du jockey",
-      "+ réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 9,
-     "name": "HEAVEN D'ECAJEUL",
-     "rank": 4,
-     "pWin": 0.0742,
-     "pPlace": 0.2515,
-     "pOdds": 0.1065,
-     "odds": 7.9,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "− déferré partiellement",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "HILTON DU HOULET",
-     "rank": 5,
-     "pWin": 0.0733,
-     "pPlace": 0.2494,
-     "pOdds": 0.0841,
-     "odds": 10,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "+ réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 18,
      "name": "INDY DE MAI",
-     "rank": 6,
-     "pWin": 0.0595,
-     "pPlace": 0.2154,
-     "pOdds": 0.0701,
-     "odds": 12,
+     "rank": 3,
+     "pWin": 0.0833,
+     "pPlace": 0.2703,
+     "pOdds": 0.0997,
+     "odds": 8.4,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -2100,13 +2062,45 @@
      "nonRunner": false
     },
     {
+     "number": 2,
+     "name": "HILTON DU HOULET",
+     "rank": 4,
+     "pWin": 0.0736,
+     "pPlace": 0.2481,
+     "pOdds": 0.0837,
+     "odds": 10,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "+ réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 9,
+     "name": "HEAVEN D'ECAJEUL",
+     "rank": 5,
+     "pWin": 0.0696,
+     "pPlace": 0.2385,
+     "pOdds": 0.0985,
+     "odds": 8.5,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "− déferré partiellement",
+      "+ classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 4,
      "name": "INDY DE LA FYE",
-     "rank": 7,
-     "pWin": 0.0387,
-     "pPlace": 0.1587,
-     "pOdds": 0.0495,
-     "odds": 17,
+     "rank": 6,
+     "pWin": 0.0499,
+     "pPlace": 0.1885,
+     "pOdds": 0.0644,
+     "odds": 13,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -2116,13 +2110,29 @@
      "nonRunner": false
     },
     {
+     "number": 5,
+     "name": "HORACE D'ARTHENAY",
+     "rank": 7,
+     "pWin": 0.0465,
+     "pPlace": 0.1795,
+     "pOdds": 0.0492,
+     "odds": 17,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "+ activité du driver ou du jockey",
+      "+ réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 3,
      "name": "IASELMA",
      "rank": 8,
-     "pWin": 0.0341,
-     "pPlace": 0.1451,
-     "pOdds": 0.0336,
-     "odds": 25,
+     "pWin": 0.0385,
+     "pPlace": 0.157,
+     "pOdds": 0.0381,
+     "odds": 22,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -2132,29 +2142,13 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "INFIEL",
-     "rank": 9,
-     "pWin": 0.0268,
-     "pPlace": 0.1222,
-     "pOdds": 0.028,
-     "odds": 30,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− déferré partiellement",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 17,
      "name": "IDEAL DE NGANDA",
-     "rank": 10,
-     "pWin": 0.0261,
-     "pPlace": 0.1198,
-     "pOdds": 0.0271,
-     "odds": 31,
+     "rank": 9,
+     "pWin": 0.0332,
+     "pPlace": 0.1413,
+     "pOdds": 0.0349,
+     "odds": 24,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -2166,11 +2160,11 @@
     {
      "number": 1,
      "name": "HIRIUS DE GUEZ",
-     "rank": 11,
-     "pWin": 0.0214,
-     "pPlace": 0.104,
-     "pOdds": 0.0255,
-     "odds": 33,
+     "rank": 10,
+     "pWin": 0.025,
+     "pPlace": 0.1154,
+     "pOdds": 0.0299,
+     "odds": 28,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -2180,12 +2174,28 @@
      "nonRunner": false
     },
     {
+     "number": 6,
+     "name": "INFIEL",
+     "rank": 11,
+     "pWin": 0.0246,
+     "pPlace": 0.114,
+     "pOdds": 0.0254,
+     "odds": 33,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "− déferré partiellement",
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 10,
      "name": "INSTINCTIF",
      "rank": 12,
-     "pWin": 0.0139,
-     "pPlace": 0.0766,
-     "pOdds": 0.021,
+     "pWin": 0.014,
+     "pPlace": 0.0761,
+     "pOdds": 0.0209,
      "odds": 40,
      "value": null,
      "reasons": [
@@ -2199,10 +2209,10 @@
      "number": 11,
      "name": "IVARUN",
      "rank": 13,
-     "pWin": 0.0137,
-     "pPlace": 0.0758,
-     "pOdds": 0.0172,
-     "odds": 49,
+     "pWin": 0.0097,
+     "pPlace": 0.059,
+     "pOdds": 0.0118,
+     "odds": 71,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -2212,29 +2222,13 @@
      "nonRunner": false
     },
     {
-     "number": 12,
-     "name": "GOLD DE CHIMAY",
-     "rank": 14,
-     "pWin": 0.0095,
-     "pPlace": 0.0585,
-     "pOdds": 0.0136,
-     "odds": 62,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− âge",
-      "− déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 15,
      "name": "HELALI DE MONTCEAU",
-     "rank": 15,
-     "pWin": 0.0078,
-     "pPlace": 0.0511,
-     "pOdds": 0.0138,
-     "odds": 61,
+     "rank": 14,
+     "pWin": 0.0084,
+     "pPlace": 0.0531,
+     "pOdds": 0.0147,
+     "odds": 57,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -2246,11 +2240,11 @@
     {
      "number": 14,
      "name": "INEDIT DU PAVILLON",
-     "rank": 16,
-     "pWin": 0.0067,
-     "pPlace": 0.0457,
-     "pOdds": 0.0085,
-     "odds": 99,
+     "rank": 15,
+     "pWin": 0.0065,
+     "pPlace": 0.0445,
+     "pOdds": 0.0082,
+     "odds": 102,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -2260,13 +2254,29 @@
      "nonRunner": false
     },
     {
+     "number": 12,
+     "name": "GOLD DE CHIMAY",
+     "rank": 16,
+     "pWin": 0.0063,
+     "pPlace": 0.0437,
+     "pOdds": 0.0087,
+     "odds": 96,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "− âge",
+      "− déferré partiellement"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 16,
      "name": "GITANO JACK",
      "rank": 17,
-     "pWin": 0.005,
-     "pPlace": 0.0374,
-     "pOdds": 0.0089,
-     "odds": 94,
+     "pWin": 0.0039,
+     "pPlace": 0.0314,
+     "pOdds": 0.0069,
+     "odds": 122,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
