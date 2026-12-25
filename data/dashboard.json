@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-25T15:07:52.433Z",
- "dataUpdatedAt": "2026-12-25T15:07:33.293Z",
+ "generatedAt": "2026-12-25T15:27:34.756Z",
+ "dataUpdatedAt": "2026-12-25T15:27:29.269Z",
  "timezone": "UTC",
  "date": "2026-12-25",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -64,9 +64,9 @@
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 14,
+     "passage_matin": 13,
      "ref_absente": 0,
-     "ref_trop_ancienne": 10,
+     "ref_trop_ancienne": 11,
      "ref_incomplete": 0,
      "non_documente": 14
     }
@@ -3001,20 +3001,20 @@
    "quinte": false,
    "startTime": "2026-12-25T16:02:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-25T08:32:56.661Z",
+   "publishedAt": "2026-12-25T15:27:29.269Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
+   "passStatus": "anticipe",
    "oddsSource": "latest_available",
-   "oddsAt": "2026-12-25T08:30:47.000Z",
+   "oddsAt": "2026-12-25T15:15:47.000Z",
    "runners": [
     {
      "number": 1,
      "name": "KSAR UNICK",
      "rank": 1,
-     "pWin": 0.3578,
-     "pPlace": 0.6475,
-     "pOdds": 0.312,
-     "odds": 2.7,
+     "pWin": 0.2643,
+     "pPlace": 0.54,
+     "pOdds": 0.228,
+     "odds": 3.7,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -3027,10 +3027,10 @@
      "number": 7,
      "name": "KOKTAIL LUDOIS",
      "rank": 2,
-     "pWin": 0.1188,
-     "pPlace": 0.3347,
-     "pOdds": 0.1066,
-     "odds": 7.9,
+     "pWin": 0.157,
+     "pPlace": 0.3917,
+     "pOdds": 0.1454,
+     "odds": 5.8,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -3043,10 +3043,10 @@
      "number": 6,
      "name": "KING STEED",
      "rank": 3,
-     "pWin": 0.0905,
-     "pPlace": 0.2779,
-     "pOdds": 0.0896,
-     "odds": 9.4,
+     "pWin": 0.1165,
+     "pPlace": 0.3209,
+     "pOdds": 0.1188,
+     "odds": 7.1,
      "value": null,
      "reasons": [
       "+ mâle",
@@ -3056,29 +3056,13 @@
      "nonRunner": false
     },
     {
-     "number": 11,
-     "name": "KIWI CHARENTAIS",
-     "rank": 4,
-     "pWin": 0.0664,
-     "pPlace": 0.2237,
-     "pOdds": 0.0766,
-     "odds": 11,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ activité du driver ou du jockey",
-      "− réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 14,
      "name": "KEEP OUT",
-     "rank": 5,
-     "pWin": 0.0565,
-     "pPlace": 0.1995,
-     "pOdds": 0.0495,
-     "odds": 17,
+     "rank": 4,
+     "pWin": 0.084,
+     "pPlace": 0.2559,
+     "pOdds": 0.0767,
+     "odds": 11,
      "value": null,
      "reasons": [
       "+ taux de victoire en carrière",
@@ -3088,29 +3072,13 @@
      "nonRunner": false
     },
     {
-     "number": 15,
-     "name": "KISS YOU PIYA",
-     "rank": 6,
-     "pWin": 0.038,
-     "pPlace": 0.1502,
-     "pOdds": 0.0495,
-     "odds": 17,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "+ mâle",
-      "+ déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 3,
      "name": "KADEAU DE L'AVRE",
-     "rank": 7,
-     "pWin": 0.0369,
-     "pPlace": 0.1471,
-     "pOdds": 0.0312,
-     "odds": 27,
+     "rank": 5,
+     "pWin": 0.0633,
+     "pPlace": 0.2093,
+     "pOdds": 0.0562,
+     "odds": 15,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -3120,45 +3088,29 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "KING OF RACE",
-     "rank": 8,
-     "pWin": 0.0364,
-     "pPlace": 0.1457,
-     "pOdds": 0.0401,
-     "odds": 21,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− gains par course",
-      "− réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 12,
-     "name": "KILLY D'IRATY",
-     "rank": 9,
-     "pWin": 0.036,
-     "pPlace": 0.1447,
+     "number": 11,
+     "name": "KIWI CHARENTAIS",
+     "rank": 6,
+     "pWin": 0.0493,
+     "pPlace": 0.1751,
      "pOdds": 0.0562,
      "odds": 15,
      "value": null,
      "reasons": [
-      "− déferré des quatre pieds",
-      "− taux de victoire en carrière",
-      "− réussite du driver ou du jockey"
+      "+ déferré des quatre pieds",
+      "+ activité du driver ou du jockey",
+      "− réussite de l'entraîneur"
      ],
      "nonRunner": false
     },
     {
      "number": 2,
      "name": "KING EVOLUTION",
-     "rank": 10,
-     "pWin": 0.0353,
-     "pPlace": 0.1424,
-     "pOdds": 0.0401,
-     "odds": 21,
+     "rank": 7,
+     "pWin": 0.0384,
+     "pPlace": 0.1463,
+     "pOdds": 0.0444,
+     "odds": 19,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -3168,29 +3120,13 @@
      "nonRunner": false
     },
     {
-     "number": 9,
-     "name": "KALISCO PLANCHETTE",
-     "rank": 11,
-     "pWin": 0.0302,
-     "pPlace": 0.1275,
-     "pOdds": 0.0337,
-     "odds": 25,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− taux de victoire en carrière",
-      "+ même driver ou jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 16,
      "name": "KARAMEL DES BOSC",
-     "rank": 12,
-     "pWin": 0.0237,
-     "pPlace": 0.107,
-     "pOdds": 0.0281,
-     "odds": 30,
+     "rank": 8,
+     "pWin": 0.0359,
+     "pPlace": 0.1394,
+     "pOdds": 0.0444,
+     "odds": 19,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -3200,11 +3136,75 @@
      "nonRunner": false
     },
     {
+     "number": 8,
+     "name": "KING OF RACE",
+     "rank": 9,
+     "pWin": 0.0345,
+     "pPlace": 0.1356,
+     "pOdds": 0.0383,
+     "odds": 22,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "− gains par course",
+      "− réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 5,
+     "name": "KID DE LA BANIO",
+     "rank": 10,
+     "pWin": 0.0339,
+     "pPlace": 0.1338,
+     "pOdds": 0.0351,
+     "odds": 24,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "+ réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 15,
+     "name": "KISS YOU PIYA",
+     "rank": 11,
+     "pWin": 0.0263,
+     "pPlace": 0.1113,
+     "pOdds": 0.0337,
+     "odds": 25,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "+ mâle",
+      "+ déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 9,
+     "name": "KALISCO PLANCHETTE",
+     "rank": 12,
+     "pWin": 0.0261,
+     "pPlace": 0.1108,
+     "pOdds": 0.0291,
+     "odds": 29,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "− taux de victoire en carrière",
+      "+ même driver ou jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 4,
      "name": "KANEM",
      "rank": 13,
-     "pWin": 0.0234,
-     "pPlace": 0.1061,
+     "pWin": 0.0232,
+     "pPlace": 0.1017,
      "pOdds": 0.0281,
      "odds": 30,
      "value": null,
@@ -3219,10 +3219,10 @@
      "number": 10,
      "name": "KOEUR DE VANILLE",
      "rank": 14,
-     "pWin": 0.0218,
-     "pPlace": 0.1009,
-     "pOdds": 0.0263,
-     "odds": 32,
+     "pWin": 0.0223,
+     "pPlace": 0.0988,
+     "pOdds": 0.0272,
+     "odds": 31,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -3232,18 +3232,18 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "KID DE LA BANIO",
+     "number": 12,
+     "name": "KILLY D'IRATY",
      "rank": 15,
-     "pWin": 0.0208,
-     "pPlace": 0.0974,
-     "pOdds": 0.0205,
-     "odds": 41,
+     "pWin": 0.0176,
+     "pPlace": 0.0836,
+     "pOdds": 0.0264,
+     "odds": 32,
      "value": null,
      "reasons": [
-      "− activité du driver ou du jockey",
-      "+ déferré des quatre pieds",
-      "+ réussite de l'entraîneur"
+      "− déferré des quatre pieds",
+      "− taux de victoire en carrière",
+      "− réussite du driver ou du jockey"
      ],
      "nonRunner": false
     },
@@ -3251,8 +3251,8 @@
      "number": 13,
      "name": "KAPITEN DU MELEUC",
      "rank": 16,
-     "pWin": 0.0076,
-     "pPlace": 0.0477,
+     "pWin": 0.0075,
+     "pPlace": 0.0457,
      "pOdds": 0.0119,
      "odds": 71,
      "value": null,
