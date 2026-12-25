@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-25T10:47:42.041Z",
- "dataUpdatedAt": "2026-12-25T10:47:27.699Z",
+ "generatedAt": "2026-12-25T11:07:47.576Z",
+ "dataUpdatedAt": "2026-12-25T11:07:31.225Z",
  "timezone": "UTC",
  "date": "2026-12-25",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -50,21 +50,21 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 352,
+    "predicted": 353,
     "counted": 331,
-    "waiting": 1,
+    "waiting": 2,
     "abandoned": 0,
     "excluded": 20,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 48,
+    "predicted": 47,
     "counted": 33,
-    "waiting": 14,
+    "waiting": 13,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 27,
+     "passage_matin": 26,
      "ref_absente": 0,
      "ref_trop_ancienne": 7,
      "ref_incomplete": 0,
@@ -258,20 +258,20 @@
    "quinte": false,
    "startTime": "2026-12-25T11:30:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-25T08:32:30.650Z",
+   "publishedAt": "2026-12-25T11:07:31.225Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-25T08:30:56.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-25T11:00:00.000Z",
    "runners": [
     {
      "number": 2,
      "name": "GARDIEN DE MUSEE",
      "rank": 1,
-     "pWin": 0.3436,
-     "pPlace": 0.574,
-     "pOdds": 0.368,
-     "odds": 2.3,
+     "pWin": 0.4989,
+     "pPlace": 0.7347,
+     "pOdds": 0.5506,
+     "odds": 1.5,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -284,11 +284,13 @@
      "number": 7,
      "name": "PROUD LUCY",
      "rank": 2,
-     "pWin": 0.2077,
-     "pPlace": 0.4075,
-     "pOdds": 0.1763,
-     "odds": 4.8,
-     "value": null,
+     "pWin": 0.1539,
+     "pPlace": 0.3538,
+     "pOdds": 0.1251,
+     "odds": 6.6,
+     "value": {
+      "ratio": 1.2302
+     },
      "reasons": [
       "+ activité du driver ou du jockey",
       "− hongre",
@@ -300,10 +302,10 @@
      "number": 5,
      "name": "LIBRE ARBITRE",
      "rank": 3,
-     "pWin": 0.1381,
-     "pPlace": 0.296,
-     "pOdds": 0.1365,
-     "odds": 6.2,
+     "pWin": 0.0984,
+     "pPlace": 0.2461,
+     "pOdds": 0.0928,
+     "odds": 8.9,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -313,29 +315,13 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "L'AZIZA DES PLACES",
-     "rank": 4,
-     "pWin": 0.1367,
-     "pPlace": 0.2936,
-     "pOdds": 0.1628,
-     "odds": 5.2,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "− réussite de l'entraîneur",
-      "+ valeur au handicap"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 3,
      "name": "KACOU",
-     "rank": 5,
-     "pWin": 0.0759,
-     "pPlace": 0.1803,
-     "pOdds": 0.0651,
-     "odds": 13,
+     "rank": 4,
+     "pWin": 0.0949,
+     "pPlace": 0.2388,
+     "pOdds": 0.0826,
+     "odds": 10,
      "value": null,
      "reasons": [
       "+ connaît l'hippodrome",
@@ -347,11 +333,11 @@
     {
      "number": 1,
      "name": "ANOTHER WORLD",
-     "rank": 6,
-     "pWin": 0.0531,
-     "pPlace": 0.1333,
-     "pOdds": 0.0529,
-     "odds": 16,
+     "rank": 5,
+     "pWin": 0.0592,
+     "pPlace": 0.1607,
+     "pOdds": 0.059,
+     "odds": 14,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -363,16 +349,32 @@
     {
      "number": 4,
      "name": "JOLI COUR",
-     "rank": 7,
-     "pWin": 0.0448,
-     "pPlace": 0.1153,
-     "pOdds": 0.0385,
-     "odds": 22,
+     "rank": 6,
+     "pWin": 0.0483,
+     "pPlace": 0.1352,
+     "pOdds": 0.0413,
+     "odds": 20,
      "value": null,
      "reasons": [
       "− valeur au handicap",
       "− activité du driver ou du jockey",
       "− connaît l'hippodrome"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 6,
+     "name": "L'AZIZA DES PLACES",
+     "rank": 7,
+     "pWin": 0.0464,
+     "pPlace": 0.1307,
+     "pOdds": 0.0486,
+     "odds": 17,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "− réussite de l'entraîneur",
+      "+ valeur au handicap"
      ],
      "nonRunner": false
     }
