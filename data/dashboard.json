@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-25T14:07:49.620Z",
- "dataUpdatedAt": "2026-12-25T14:07:34.090Z",
+ "generatedAt": "2026-12-25T14:27:48.756Z",
+ "dataUpdatedAt": "2026-12-25T14:27:29.419Z",
  "timezone": "UTC",
  "date": "2026-12-25",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -50,21 +50,21 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 360,
+    "predicted": 361,
     "counted": 331,
-    "waiting": 9,
+    "waiting": 10,
     "abandoned": 0,
     "excluded": 20,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 40,
+    "predicted": 39,
     "counted": 33,
-    "waiting": 6,
+    "waiting": 5,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 16,
+     "passage_matin": 15,
      "ref_absente": 0,
      "ref_trop_ancienne": 10,
      "ref_incomplete": 0,
@@ -2563,20 +2563,20 @@
    "quinte": false,
    "startTime": "2026-12-25T14:50:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-25T08:32:52.819Z",
+   "publishedAt": "2026-12-25T14:27:29.419Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-25T08:30:31.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-25T14:20:00.000Z",
    "runners": [
     {
      "number": 5,
      "name": "MADISON SEVEN",
      "rank": 1,
-     "pWin": 0.4315,
-     "pPlace": 0.779,
-     "pOdds": 0.4391,
-     "odds": 1.9,
+     "pWin": 0.4814,
+     "pPlace": 0.8189,
+     "pOdds": 0.4909,
+     "odds": 1.7,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -2589,11 +2589,13 @@
      "number": 6,
      "name": "MYSTIC D'YVEL",
      "rank": 2,
-     "pWin": 0.189,
-     "pPlace": 0.5392,
-     "pOdds": 0.149,
-     "odds": 5.6,
-     "value": null,
+     "pWin": 0.1429,
+     "pPlace": 0.4757,
+     "pOdds": 0.1098,
+     "odds": 7.6,
+     "value": {
+      "ratio": 1.3015
+     },
      "reasons": [
       "+ taux de victoire en carrière",
       "+ classements récents",
@@ -2605,10 +2607,10 @@
      "number": 8,
      "name": "MUSCLE DREAM",
      "rank": 3,
-     "pWin": 0.0955,
-     "pPlace": 0.3579,
-     "pOdds": 0.0937,
-     "odds": 8.9,
+     "pWin": 0.1086,
+     "pPlace": 0.4032,
+     "pOdds": 0.107,
+     "odds": 7.8,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -2618,27 +2620,11 @@
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "MAGIC JOHN",
-     "rank": 4,
-     "pWin": 0.0684,
-     "pPlace": 0.2876,
-     "pOdds": 0.0758,
-     "odds": 11,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− déferré partiellement",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 3,
      "name": "MELI MELO DE CHENU",
-     "rank": 5,
-     "pWin": 0.0645,
-     "pPlace": 0.2768,
+     "rank": 4,
+     "pWin": 0.0649,
+     "pPlace": 0.2895,
      "pOdds": 0.0642,
      "odds": 13,
      "value": null,
@@ -2650,29 +2636,29 @@
      "nonRunner": false
     },
     {
-     "number": 10,
-     "name": "MALUMA D'ANGIS",
-     "rank": 6,
-     "pWin": 0.0641,
-     "pPlace": 0.2754,
+     "number": 7,
+     "name": "MAGIC JOHN",
+     "rank": 5,
+     "pWin": 0.0634,
+     "pPlace": 0.285,
      "pOdds": 0.0695,
      "odds": 12,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
       "− déferré partiellement",
-      "+ activité du driver ou du jockey"
+      "+ classements récents"
      ],
      "nonRunner": false
     },
     {
      "number": 4,
      "name": "MORPHEUS DU LOISIR",
-     "rank": 7,
-     "pWin": 0.0544,
-     "pPlace": 0.2467,
-     "pOdds": 0.0596,
-     "odds": 14,
+     "rank": 6,
+     "pWin": 0.0631,
+     "pPlace": 0.2842,
+     "pOdds": 0.0695,
+     "odds": 12,
      "value": null,
      "reasons": [
       "− gains de l'année",
@@ -2682,29 +2668,29 @@
      "nonRunner": false
     },
     {
-     "number": 9,
-     "name": "MAGNOLIADARCHE",
-     "rank": 8,
-     "pWin": 0.0182,
-     "pPlace": 0.1169,
-     "pOdds": 0.0269,
-     "odds": 31,
+     "number": 10,
+     "name": "MALUMA D'ANGIS",
+     "rank": 7,
+     "pWin": 0.0558,
+     "pPlace": 0.2618,
+     "pOdds": 0.0596,
+     "odds": 14,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
       "− déferré partiellement",
-      "− taux de victoire en carrière"
+      "+ activité du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 2,
      "name": "MAESTRO JAMINI",
-     "rank": 9,
-     "pWin": 0.0108,
-     "pPlace": 0.0817,
-     "pOdds": 0.0164,
-     "odds": 51,
+     "rank": 8,
+     "pWin": 0.0099,
+     "pPlace": 0.0811,
+     "pOdds": 0.0149,
+     "odds": 56,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -2714,13 +2700,29 @@
      "nonRunner": false
     },
     {
+     "number": 9,
+     "name": "MAGNOLIADARCHE",
+     "rank": 9,
+     "pWin": 0.006,
+     "pPlace": 0.0574,
+     "pOdds": 0.0081,
+     "odds": 103,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "− déferré partiellement",
+      "− taux de victoire en carrière"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 1,
      "name": "MAXOU DES IFS",
      "rank": 10,
-     "pWin": 0.0036,
-     "pPlace": 0.0389,
-     "pOdds": 0.0059,
-     "odds": 142,
+     "pWin": 0.0039,
+     "pPlace": 0.0432,
+     "pOdds": 0.0064,
+     "odds": 131,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
