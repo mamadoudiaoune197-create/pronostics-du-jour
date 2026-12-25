@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-25T10:27:32.222Z",
- "dataUpdatedAt": "2026-12-25T10:27:26.639Z",
+ "generatedAt": "2026-12-25T10:47:42.041Z",
+ "dataUpdatedAt": "2026-12-25T10:47:27.699Z",
  "timezone": "UTC",
  "date": "2026-12-25",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -50,23 +50,23 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 351,
+    "predicted": 352,
     "counted": 331,
-    "waiting": 0,
+    "waiting": 1,
     "abandoned": 0,
     "excluded": 20,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 49,
+    "predicted": 48,
     "counted": 33,
-    "waiting": 15,
+    "waiting": 14,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
      "passage_matin": 27,
      "ref_absente": 0,
-     "ref_trop_ancienne": 8,
+     "ref_trop_ancienne": 7,
      "ref_incomplete": 0,
      "non_documente": 14
     }
@@ -141,20 +141,20 @@
    "quinte": false,
    "startTime": "2026-12-25T11:00:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-25T10:27:26.639Z",
+   "publishedAt": "2026-12-25T10:47:27.699Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-25T10:15:51.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-25T10:30:00.000Z",
    "runners": [
     {
      "number": 2,
      "name": "WOODS",
      "rank": 1,
-     "pWin": 0.2379,
-     "pPlace": 0.4509,
-     "pOdds": 0.2239,
-     "odds": 3.8,
+     "pWin": 0.2415,
+     "pPlace": 0.4557,
+     "pOdds": 0.2281,
+     "odds": 3.7,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -164,13 +164,29 @@
      "nonRunner": false
     },
     {
+     "number": 1,
+     "name": "PASCIALELLA",
+     "rank": 2,
+     "pWin": 0.2175,
+     "pPlace": 0.4223,
+     "pOdds": 0.2221,
+     "odds": 3.8,
+     "value": null,
+     "reasons": [
+      "− gains de l'an dernier",
+      "+ activité du driver ou du jockey",
+      "− hongre"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 4,
      "name": "MY GEMME",
-     "rank": 2,
-     "pWin": 0.2277,
-     "pPlace": 0.4368,
-     "pOdds": 0.2364,
-     "odds": 3.6,
+     "rank": 3,
+     "pWin": 0.2099,
+     "pPlace": 0.4114,
+     "pOdds": 0.2164,
+     "odds": 3.9,
      "value": null,
      "reasons": [
       "− victoires récentes",
@@ -182,11 +198,11 @@
     {
      "number": 3,
      "name": "FANFARON",
-     "rank": 3,
-     "pWin": 0.2069,
-     "pPlace": 0.4069,
-     "pOdds": 0.1934,
-     "odds": 4.4,
+     "rank": 4,
+     "pWin": 0.2093,
+     "pPlace": 0.4105,
+     "pOdds": 0.1963,
+     "odds": 4.3,
      "value": null,
      "reasons": [
       "− taux de victoire en carrière",
@@ -196,29 +212,13 @@
      "nonRunner": false
     },
     {
-     "number": 1,
-     "name": "PASCIALELLA",
-     "rank": 4,
-     "pWin": 0.2049,
-     "pPlace": 0.404,
-     "pOdds": 0.2076,
-     "odds": 4.1,
-     "value": null,
-     "reasons": [
-      "− gains de l'an dernier",
-      "+ activité du driver ou du jockey",
-      "− hongre"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 5,
      "name": "MIKI BILLY",
      "rank": 5,
-     "pWin": 0.0699,
-     "pPlace": 0.1689,
-     "pOdds": 0.0886,
-     "odds": 9.6,
+     "pWin": 0.0668,
+     "pPlace": 0.1624,
+     "pOdds": 0.0844,
+     "odds": 10,
      "value": null,
      "reasons": [
       "− places récentes",
@@ -231,10 +231,10 @@
      "number": 6,
      "name": "BRUN DE TZAR",
      "rank": 6,
-     "pWin": 0.0525,
-     "pPlace": 0.1324,
-     "pOdds": 0.0501,
-     "odds": 17,
+     "pWin": 0.055,
+     "pPlace": 0.1377,
+     "pOdds": 0.0527,
+     "odds": 16,
      "value": null,
      "reasons": [
       "− valeur au handicap",
