@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-25T10:07:26.580Z",
- "dataUpdatedAt": "2026-12-25T08:32:56.661Z",
+ "generatedAt": "2026-12-25T10:27:32.222Z",
+ "dataUpdatedAt": "2026-12-25T10:27:26.639Z",
  "timezone": "UTC",
  "date": "2026-12-25",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -64,9 +64,9 @@
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 28,
+     "passage_matin": 27,
      "ref_absente": 0,
-     "ref_trop_ancienne": 7,
+     "ref_trop_ancienne": 8,
      "ref_incomplete": 0,
      "non_documente": 14
     }
@@ -141,52 +141,20 @@
    "quinte": false,
    "startTime": "2026-12-25T11:00:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-25T08:32:18.270Z",
+   "publishedAt": "2026-12-25T10:27:26.639Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
+   "passStatus": "anticipe",
    "oddsSource": "latest_available",
-   "oddsAt": "2026-12-25T08:30:51.000Z",
+   "oddsAt": "2026-12-25T10:15:51.000Z",
    "runners": [
-    {
-     "number": 3,
-     "name": "FANFARON",
-     "rank": 1,
-     "pWin": 0.2802,
-     "pPlace": 0.5145,
-     "pOdds": 0.2714,
-     "odds": 3.1,
-     "value": null,
-     "reasons": [
-      "− taux de victoire en carrière",
-      "+ connaît l'hippodrome",
-      "− victoires récentes"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 4,
-     "name": "MY GEMME",
-     "rank": 2,
-     "pWin": 0.2733,
-     "pPlace": 0.506,
-     "pOdds": 0.2901,
-     "odds": 2.9,
-     "value": null,
-     "reasons": [
-      "− victoires récentes",
-      "− œillères",
-      "− hongre"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 2,
      "name": "WOODS",
-     "rank": 3,
-     "pWin": 0.2194,
-     "pPlace": 0.4331,
-     "pOdds": 0.2052,
-     "odds": 4.1,
+     "rank": 1,
+     "pWin": 0.2379,
+     "pPlace": 0.4509,
+     "pOdds": 0.2239,
+     "odds": 3.8,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -196,13 +164,45 @@
      "nonRunner": false
     },
     {
+     "number": 4,
+     "name": "MY GEMME",
+     "rank": 2,
+     "pWin": 0.2277,
+     "pPlace": 0.4368,
+     "pOdds": 0.2364,
+     "odds": 3.6,
+     "value": null,
+     "reasons": [
+      "− victoires récentes",
+      "− œillères",
+      "− hongre"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 3,
+     "name": "FANFARON",
+     "rank": 3,
+     "pWin": 0.2069,
+     "pPlace": 0.4069,
+     "pOdds": 0.1934,
+     "odds": 4.4,
+     "value": null,
+     "reasons": [
+      "− taux de victoire en carrière",
+      "+ connaît l'hippodrome",
+      "− victoires récentes"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 1,
      "name": "PASCIALELLA",
      "rank": 4,
-     "pWin": 0.116,
-     "pPlace": 0.2626,
-     "pOdds": 0.1107,
-     "odds": 7.6,
+     "pWin": 0.2049,
+     "pPlace": 0.404,
+     "pOdds": 0.2076,
+     "odds": 4.1,
      "value": null,
      "reasons": [
       "− gains de l'an dernier",
@@ -215,10 +215,10 @@
      "number": 5,
      "name": "MIKI BILLY",
      "rank": 5,
-     "pWin": 0.0565,
-     "pPlace": 0.1437,
-     "pOdds": 0.0701,
-     "odds": 12,
+     "pWin": 0.0699,
+     "pPlace": 0.1689,
+     "pOdds": 0.0886,
+     "odds": 9.6,
      "value": null,
      "reasons": [
       "− places récentes",
@@ -231,10 +231,10 @@
      "number": 6,
      "name": "BRUN DE TZAR",
      "rank": 6,
-     "pWin": 0.0548,
-     "pPlace": 0.1401,
-     "pOdds": 0.0526,
-     "odds": 16,
+     "pWin": 0.0525,
+     "pPlace": 0.1324,
+     "pOdds": 0.0501,
+     "odds": 17,
      "value": null,
      "reasons": [
       "− valeur au handicap",
