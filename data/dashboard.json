@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-25T14:27:48.756Z",
- "dataUpdatedAt": "2026-12-25T14:27:29.419Z",
+ "generatedAt": "2026-12-25T14:47:34.122Z",
+ "dataUpdatedAt": "2026-12-25T14:47:31.277Z",
  "timezone": "UTC",
  "date": "2026-12-25",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-25",
   "j0": "2026-12-23",
-  "races": 401,
+  "races": 403,
   "coverage": {
    "days": 15,
    "incompleteDays": 1,
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 362,
-   "winners": 64,
-   "placed": 161,
-   "expectedWinnersModel": 70.61,
-   "expectedWinnersOdds": 56.48,
-   "stakes": 362,
-   "returned": 303.1,
-   "yield": -0.1627
+   "badges": 364,
+   "winners": 65,
+   "placed": 162,
+   "expectedWinnersModel": 71.09,
+   "expectedWinnersOdds": 56.83,
+   "stakes": 364,
+   "returned": 305.6,
+   "yield": -0.1604
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -2020,7 +2020,7 @@
    "distance": 2100,
    "quinte": true,
    "startTime": "2026-12-25T14:17:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-25T13:47:33.428Z",
    "publishedBeforeStart": true,
    "passStatus": "anticipe",
@@ -2302,8 +2302,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    13,
+    2,
+    6,
+    1,
+    4
+   ],
+   "winners": [
+    13
+   ]
   },
   {
    "id": "R2C7",
@@ -2315,7 +2323,7 @@
    "distance": 3300,
    "quinte": false,
    "startTime": "2026-12-25T14:34:00.000Z",
-   "status": "a_venir",
+   "status": "provisoire",
    "publishedAt": "2026-12-25T14:07:30.093Z",
    "publishedBeforeStart": true,
    "passStatus": "anticipe",
@@ -2549,8 +2557,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    11,
+    10,
+    4,
+    9,
+    2
+   ],
+   "winners": [
+    11
+   ]
   },
   {
    "id": "R1C6",
@@ -2561,9 +2577,9 @@
    "name": "PRIX DE LUYNES",
    "distance": 2175,
    "quinte": false,
-   "startTime": "2026-12-25T14:50:00.000Z",
+   "startTime": "2026-12-25T14:52:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-25T14:27:29.419Z",
+   "publishedAt": "2026-12-25T14:47:27.276Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
    "oddsSource": "H-30",
