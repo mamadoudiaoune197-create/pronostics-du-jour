@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-25T12:07:50.763Z",
- "dataUpdatedAt": "2026-12-25T12:07:33.110Z",
+ "generatedAt": "2026-12-25T12:27:46.610Z",
+ "dataUpdatedAt": "2026-12-25T12:27:32.390Z",
  "timezone": "UTC",
  "date": "2026-12-25",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-25",
   "j0": "2026-12-23",
-  "races": 394,
+  "races": 395,
   "coverage": {
    "days": 15,
    "incompleteDays": 1,
@@ -50,21 +50,21 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 356,
+    "predicted": 357,
     "counted": 331,
-    "waiting": 5,
+    "waiting": 6,
     "abandoned": 0,
     "excluded": 20,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 44,
+    "predicted": 43,
     "counted": 33,
-    "waiting": 10,
+    "waiting": 9,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 22,
+     "passage_matin": 21,
      "ref_absente": 0,
      "ref_trop_ancienne": 8,
      "ref_incomplete": 0,
@@ -647,7 +647,7 @@
    "distance": 3700,
    "quinte": false,
    "startTime": "2026-12-25T12:05:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-25T11:47:32.719Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -767,8 +767,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    5,
+    1,
+    7,
+    6,
+    3
+   ],
+   "winners": [
+    5
+   ]
   },
   {
    "id": "R1C2",
@@ -1026,21 +1034,21 @@
    "name": "PRIX DU BREIL",
    "distance": 4000,
    "quinte": false,
-   "startTime": "2026-12-25T12:40:00.000Z",
+   "startTime": "2026-12-25T12:43:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-25T12:07:31.296Z",
+   "publishedAt": "2026-12-25T12:27:28.433Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-25T12:00:55.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-25T12:10:00.000Z",
    "runners": [
     {
      "number": 8,
      "name": "MADISON ROQUE",
      "rank": 1,
-     "pWin": 0.2953,
-     "pPlace": 0.6464,
-     "pOdds": 0.2722,
+     "pWin": 0.2949,
+     "pPlace": 0.647,
+     "pOdds": 0.2723,
      "odds": 3.1,
      "value": null,
      "reasons": [
@@ -1054,10 +1062,10 @@
      "number": 2,
      "name": "ASTORIUS",
      "rank": 2,
-     "pWin": 0.1835,
-     "pPlace": 0.5006,
-     "pOdds": 0.1654,
-     "odds": 5.1,
+     "pWin": 0.1935,
+     "pPlace": 0.5175,
+     "pOdds": 0.1759,
+     "odds": 4.8,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -1070,10 +1078,10 @@
      "number": 3,
      "name": "ANGE PITOU",
      "rank": 3,
-     "pWin": 0.1428,
-     "pPlace": 0.4289,
-     "pOdds": 0.1562,
-     "odds": 5.4,
+     "pWin": 0.1403,
+     "pPlace": 0.4249,
+     "pOdds": 0.1535,
+     "odds": 5.5,
      "value": null,
      "reasons": [
       "+ connaît l'hippodrome",
@@ -1086,10 +1094,10 @@
      "number": 1,
      "name": "ROCK AND ROLL",
      "rank": 4,
-     "pWin": 0.111,
-     "pPlace": 0.3635,
-     "pOdds": 0.1004,
-     "odds": 8.4,
+     "pWin": 0.1074,
+     "pPlace": 0.3563,
+     "pOdds": 0.097,
+     "odds": 8.7,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -1102,9 +1110,9 @@
      "number": 7,
      "name": "BROOKS",
      "rank": 5,
-     "pWin": 0.0943,
-     "pPlace": 0.3254,
-     "pOdds": 0.0852,
+     "pWin": 0.0942,
+     "pPlace": 0.3258,
+     "pOdds": 0.0853,
      "odds": 9.9,
      "value": null,
      "reasons": [
@@ -1118,10 +1126,10 @@
      "number": 9,
      "name": "JIGORO",
      "rank": 6,
-     "pWin": 0.069,
-     "pPlace": 0.2614,
-     "pOdds": 0.0844,
-     "odds": 10,
+     "pWin": 0.0633,
+     "pPlace": 0.2462,
+     "pOdds": 0.0767,
+     "odds": 11,
      "value": null,
      "reasons": [
       "− connaît l'hippodrome",
@@ -1134,10 +1142,10 @@
      "number": 5,
      "name": "DUNSTALL STAR",
      "rank": 7,
-     "pWin": 0.0434,
-     "pPlace": 0.1871,
-     "pOdds": 0.0496,
-     "odds": 17,
+     "pWin": 0.0458,
+     "pPlace": 0.195,
+     "pOdds": 0.0528,
+     "odds": 16,
      "value": null,
      "reasons": [
       "− gains de l'an dernier",
@@ -1150,9 +1158,9 @@
      "number": 6,
      "name": "GALIWAY D'ANGE",
      "rank": 8,
-     "pWin": 0.034,
-     "pPlace": 0.1561,
-     "pOdds": 0.0527,
+     "pWin": 0.0339,
+     "pPlace": 0.1564,
+     "pOdds": 0.0528,
      "odds": 16,
      "value": null,
      "reasons": [
@@ -1167,8 +1175,8 @@
      "name": "SOPRAN MISTERY",
      "rank": 9,
      "pWin": 0.0267,
-     "pPlace": 0.1307,
-     "pOdds": 0.0337,
+     "pPlace": 0.1309,
+     "pOdds": 0.0338,
      "odds": 25,
      "value": null,
      "reasons": [
@@ -1193,52 +1201,20 @@
    "quinte": false,
    "startTime": "2026-12-25T12:58:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-25T08:32:40.648Z",
+   "publishedAt": "2026-12-25T12:27:30.672Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
+   "passStatus": "anticipe",
    "oddsSource": "latest_available",
-   "oddsAt": "2026-12-25T08:30:26.000Z",
+   "oddsAt": "2026-12-25T12:15:26.000Z",
    "runners": [
-    {
-     "number": 7,
-     "name": "OASIS SIBEY",
-     "rank": 1,
-     "pWin": 0.2833,
-     "pPlace": 0.6253,
-     "pOdds": 0.2823,
-     "odds": 3,
-     "value": null,
-     "reasons": [
-      "+ réussite du driver ou du jockey",
-      "+ activité du driver ou du jockey",
-      "+ gains par course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 8,
-     "name": "ONELLE LANDING",
-     "rank": 2,
-     "pWin": 0.1956,
-     "pPlace": 0.5141,
-     "pOdds": 0.1764,
-     "odds": 4.8,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ réussite du driver ou du jockey",
-      "− classements récents"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 10,
      "name": "OSTREA",
-     "rank": 3,
-     "pWin": 0.1522,
-     "pPlace": 0.4434,
-     "pOdds": 0.1629,
-     "odds": 5.2,
+     "rank": 1,
+     "pWin": 0.3021,
+     "pPlace": 0.657,
+     "pOdds": 0.3351,
+     "odds": 2.5,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -1248,13 +1224,29 @@
      "nonRunner": false
     },
     {
+     "number": 7,
+     "name": "OASIS SIBEY",
+     "rank": 2,
+     "pWin": 0.2172,
+     "pPlace": 0.5575,
+     "pOdds": 0.2094,
+     "odds": 4,
+     "value": null,
+     "reasons": [
+      "+ réussite du driver ou du jockey",
+      "+ activité du driver ou du jockey",
+      "+ gains par course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 5,
      "name": "OLA LIBERTA",
-     "rank": 4,
-     "pWin": 0.1386,
-     "pPlace": 0.4188,
-     "pOdds": 0.1283,
-     "odds": 6.6,
+     "rank": 3,
+     "pWin": 0.1568,
+     "pPlace": 0.4634,
+     "pOdds": 0.1444,
+     "odds": 5.8,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -1266,11 +1258,11 @@
     {
      "number": 9,
      "name": "OLBIA SPEED",
-     "rank": 5,
-     "pWin": 0.0986,
-     "pPlace": 0.3368,
-     "pOdds": 0.092,
-     "odds": 9.2,
+     "rank": 4,
+     "pWin": 0.1088,
+     "pPlace": 0.3694,
+     "pOdds": 0.1009,
+     "odds": 8.3,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -1280,13 +1272,29 @@
      "nonRunner": false
     },
     {
+     "number": 8,
+     "name": "ONELLE LANDING",
+     "rank": 5,
+     "pWin": 0.0989,
+     "pPlace": 0.3474,
+     "pOdds": 0.0838,
+     "odds": 10,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ réussite du driver ou du jockey",
+      "− classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 3,
      "name": "OTTAWA DU PLESSIS",
      "rank": 6,
-     "pWin": 0.0454,
-     "pPlace": 0.1995,
-     "pOdds": 0.047,
-     "odds": 18,
+     "pWin": 0.0575,
+     "pPlace": 0.2423,
+     "pOdds": 0.0598,
+     "odds": 14,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -1296,29 +1304,13 @@
      "nonRunner": false
     },
     {
-     "number": 1,
-     "name": "OMBREE MADRIK",
-     "rank": 7,
-     "pWin": 0.0325,
-     "pPlace": 0.1584,
-     "pOdds": 0.0446,
-     "odds": 19,
-     "value": null,
-     "reasons": [
-      "− gains par course",
-      "− réussite du driver ou du jockey",
-      "− gains de l'année"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 2,
      "name": "ORENZA",
-     "rank": 8,
-     "pWin": 0.025,
-     "pPlace": 0.1319,
-     "pOdds": 0.0229,
-     "odds": 37,
+     "rank": 7,
+     "pWin": 0.0296,
+     "pPlace": 0.1534,
+     "pOdds": 0.027,
+     "odds": 31,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -1328,13 +1320,29 @@
      "nonRunner": false
     },
     {
+     "number": 1,
+     "name": "OMBREE MADRIK",
+     "rank": 8,
+     "pWin": 0.0149,
+     "pPlace": 0.0957,
+     "pOdds": 0.019,
+     "odds": 44,
+     "value": null,
+     "reasons": [
+      "− gains par course",
+      "− réussite du driver ou du jockey",
+      "− gains de l'année"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 6,
      "name": "OLYMPE HOUR",
      "rank": 9,
-     "pWin": 0.0235,
-     "pPlace": 0.1264,
-     "pOdds": 0.0353,
-     "odds": 24,
+     "pWin": 0.0093,
+     "pPlace": 0.0692,
+     "pOdds": 0.0129,
+     "odds": 65,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -1347,10 +1355,10 @@
      "number": 4,
      "name": "ONALISA",
      "rank": 10,
-     "pWin": 0.0053,
-     "pPlace": 0.0454,
-     "pOdds": 0.0083,
-     "odds": 102,
+     "pWin": 0.0049,
+     "pPlace": 0.0446,
+     "pOdds": 0.0075,
+     "odds": 112,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",

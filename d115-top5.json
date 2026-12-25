@@ -4,11 +4,11 @@
   "statut": "publie",
   "j0": "2026-12-23",
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T12:07:50.600Z",
+  "generatedAt": "2026-12-25T12:27:46.523Z",
   "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526",
   "source": {
     "nom": "API turfinfo du PMU",
-    "dateAcces": "2026-12-25T12:07:50.600Z",
+    "dateAcces": "2026-12-25T12:27:46.523Z",
     "statut": "accessible",
     "restrictions": "Collecte via le client du dépôt; robots.txt respecté, deux secondes au minimum entre requêtes."
   },
@@ -226,6 +226,59 @@
         "pTop5": 0.124043
       },
       "publieLe": "2026-12-25T12:07:50.292Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-25",
+      "reunion": 2,
+      "course": 4,
+      "hippodrome": "CAGNES/MER",
+      "heureDepart": "2026-12-25T12:43:00.000Z",
+      "discipline": "HAIE",
+      "nom": "Obstacle",
+      "fiabilite": "Hors périmètre principal (Monté / Obstacle)",
+      "top5": [
+        8,
+        2,
+        3,
+        1,
+        7
+      ],
+      "tau020": {
+        "K": 6,
+        "numeros": [
+          8,
+          2,
+          3,
+          1,
+          7,
+          9
+        ],
+        "ajoutesAuTop5": [
+          9
+        ],
+        "pTop3": 0.58884,
+        "pTop5": 0.245297
+      },
+      "lambda0003": {
+        "K": 7,
+        "numeros": [
+          8,
+          2,
+          3,
+          1,
+          7,
+          9,
+          5
+        ],
+        "ajoutesAuTop5": [
+          9,
+          5
+        ],
+        "pTop3": 0.735003,
+        "pTop5": 0.443527
+      },
+      "publieLe": "2026-12-25T12:27:46.347Z",
       "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
     }
   ]
