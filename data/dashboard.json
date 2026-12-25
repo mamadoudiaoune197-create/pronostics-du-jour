@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-25T15:27:34.756Z",
- "dataUpdatedAt": "2026-12-25T15:27:29.269Z",
+ "generatedAt": "2026-12-25T15:47:47.101Z",
+ "dataUpdatedAt": "2026-12-25T15:47:29.877Z",
  "timezone": "UTC",
  "date": "2026-12-25",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-25",
   "j0": "2026-12-23",
-  "races": 404,
+  "races": 405,
   "coverage": {
    "days": 15,
    "incompleteDays": 1,
@@ -50,23 +50,23 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 362,
+    "predicted": 363,
     "counted": 331,
-    "waiting": 11,
+    "waiting": 12,
     "abandoned": 0,
     "excluded": 20,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 38,
+    "predicted": 37,
     "counted": 33,
-    "waiting": 4,
+    "waiting": 3,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
      "passage_matin": 13,
      "ref_absente": 0,
-     "ref_trop_ancienne": 11,
+     "ref_trop_ancienne": 10,
      "ref_incomplete": 0,
      "non_documente": 14
     }
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 365,
+   "badges": 366,
    "winners": 65,
-   "placed": 162,
-   "expectedWinnersModel": 71.23,
-   "expectedWinnersOdds": 56.94,
-   "stakes": 365,
+   "placed": 163,
+   "expectedWinnersModel": 71.37,
+   "expectedWinnersOdds": 57.05,
+   "stakes": 366,
    "returned": 305.6,
-   "yield": -0.1627
+   "yield": -0.165
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -2769,7 +2769,7 @@
    "distance": 2700,
    "quinte": false,
    "startTime": "2026-12-25T15:25:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-25T15:07:29.538Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -2987,8 +2987,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    12,
+    8,
+    5,
+    3,
+    10
+   ],
+   "winners": [
+    12
+   ]
   },
   {
    "id": "R1C8",
@@ -3001,21 +3009,23 @@
    "quinte": false,
    "startTime": "2026-12-25T16:02:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-25T15:27:29.269Z",
+   "publishedAt": "2026-12-25T15:47:28.089Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-25T15:15:47.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-25T15:32:00.000Z",
    "runners": [
     {
      "number": 1,
      "name": "KSAR UNICK",
      "rank": 1,
-     "pWin": 0.2643,
-     "pPlace": 0.54,
-     "pOdds": 0.228,
-     "odds": 3.7,
-     "value": null,
+     "pWin": 0.2529,
+     "pPlace": 0.5251,
+     "pOdds": 0.2171,
+     "odds": 3.9,
+     "value": {
+      "ratio": 1.1649
+     },
      "reasons": [
       "+ réussite du driver ou du jockey",
       "+ déferré des quatre pieds",
@@ -3027,9 +3037,9 @@
      "number": 7,
      "name": "KOKTAIL LUDOIS",
      "rank": 2,
-     "pWin": 0.157,
-     "pPlace": 0.3917,
-     "pOdds": 0.1454,
+     "pWin": 0.1577,
+     "pPlace": 0.3918,
+     "pOdds": 0.146,
      "odds": 5.8,
      "value": null,
      "reasons": [
@@ -3043,10 +3053,10 @@
      "number": 6,
      "name": "KING STEED",
      "rank": 3,
-     "pWin": 0.1165,
-     "pPlace": 0.3209,
-     "pOdds": 0.1188,
-     "odds": 7.1,
+     "pWin": 0.1156,
+     "pPlace": 0.3181,
+     "pOdds": 0.1176,
+     "odds": 7.2,
      "value": null,
      "reasons": [
       "+ mâle",
@@ -3059,10 +3069,10 @@
      "number": 14,
      "name": "KEEP OUT",
      "rank": 4,
-     "pWin": 0.084,
-     "pPlace": 0.2559,
-     "pOdds": 0.0767,
-     "odds": 11,
+     "pWin": 0.0923,
+     "pPlace": 0.2723,
+     "pOdds": 0.0847,
+     "odds": 10,
      "value": null,
      "reasons": [
       "+ taux de victoire en carrière",
@@ -3075,9 +3085,9 @@
      "number": 3,
      "name": "KADEAU DE L'AVRE",
      "rank": 5,
-     "pWin": 0.0633,
+     "pWin": 0.0636,
      "pPlace": 0.2093,
-     "pOdds": 0.0562,
+     "pOdds": 0.0565,
      "odds": 15,
      "value": null,
      "reasons": [
@@ -3091,10 +3101,10 @@
      "number": 11,
      "name": "KIWI CHARENTAIS",
      "rank": 6,
-     "pWin": 0.0493,
-     "pPlace": 0.1751,
-     "pOdds": 0.0562,
-     "odds": 15,
+     "pWin": 0.0528,
+     "pPlace": 0.1834,
+     "pOdds": 0.0605,
+     "odds": 14,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -3107,10 +3117,10 @@
      "number": 2,
      "name": "KING EVOLUTION",
      "rank": 7,
-     "pWin": 0.0384,
-     "pPlace": 0.1463,
-     "pOdds": 0.0444,
-     "odds": 19,
+     "pWin": 0.0405,
+     "pPlace": 0.1516,
+     "pOdds": 0.047,
+     "odds": 18,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -3120,12 +3130,28 @@
      "nonRunner": false
     },
     {
+     "number": 8,
+     "name": "KING OF RACE",
+     "rank": 8,
+     "pWin": 0.0362,
+     "pPlace": 0.1399,
+     "pOdds": 0.0403,
+     "odds": 21,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "− gains par course",
+      "− réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 16,
      "name": "KARAMEL DES BOSC",
-     "rank": 8,
-     "pWin": 0.0359,
+     "rank": 9,
+     "pWin": 0.0361,
      "pPlace": 0.1394,
-     "pOdds": 0.0444,
+     "pOdds": 0.0446,
      "odds": 19,
      "value": null,
      "reasons": [
@@ -3136,29 +3162,13 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "KING OF RACE",
-     "rank": 9,
-     "pWin": 0.0345,
-     "pPlace": 0.1356,
-     "pOdds": 0.0383,
-     "odds": 22,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− gains par course",
-      "− réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 5,
      "name": "KID DE LA BANIO",
      "rank": 10,
-     "pWin": 0.0339,
-     "pPlace": 0.1338,
-     "pOdds": 0.0351,
-     "odds": 24,
+     "pWin": 0.0328,
+     "pPlace": 0.1301,
+     "pOdds": 0.0339,
+     "odds": 25,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -3171,9 +3181,9 @@
      "number": 15,
      "name": "KISS YOU PIYA",
      "rank": 11,
-     "pWin": 0.0263,
+     "pWin": 0.0264,
      "pPlace": 0.1113,
-     "pOdds": 0.0337,
+     "pOdds": 0.0339,
      "odds": 25,
      "value": null,
      "reasons": [
@@ -3187,10 +3197,10 @@
      "number": 9,
      "name": "KALISCO PLANCHETTE",
      "rank": 12,
-     "pWin": 0.0261,
-     "pPlace": 0.1108,
-     "pOdds": 0.0291,
-     "odds": 29,
+     "pWin": 0.0254,
+     "pPlace": 0.1083,
+     "pOdds": 0.0282,
+     "odds": 30,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -3203,10 +3213,10 @@
      "number": 4,
      "name": "KANEM",
      "rank": 13,
-     "pWin": 0.0232,
-     "pPlace": 0.1017,
-     "pOdds": 0.0281,
-     "odds": 30,
+     "pWin": 0.0219,
+     "pPlace": 0.0974,
+     "pOdds": 0.0265,
+     "odds": 32,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -3219,10 +3229,10 @@
      "number": 10,
      "name": "KOEUR DE VANILLE",
      "rank": 14,
-     "pWin": 0.0223,
-     "pPlace": 0.0988,
-     "pOdds": 0.0272,
-     "odds": 31,
+     "pWin": 0.0211,
+     "pPlace": 0.0947,
+     "pOdds": 0.0257,
+     "odds": 33,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -3235,10 +3245,10 @@
      "number": 12,
      "name": "KILLY D'IRATY",
      "rank": 15,
-     "pWin": 0.0176,
-     "pPlace": 0.0836,
-     "pOdds": 0.0264,
-     "odds": 32,
+     "pWin": 0.0172,
+     "pPlace": 0.0818,
+     "pOdds": 0.0257,
+     "odds": 33,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -3251,8 +3261,8 @@
      "number": 13,
      "name": "KAPITEN DU MELEUC",
      "rank": 16,
-     "pWin": 0.0075,
-     "pPlace": 0.0457,
+     "pWin": 0.0076,
+     "pPlace": 0.0456,
      "pOdds": 0.0119,
      "odds": 71,
      "value": null,
