@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-26T17:47:45.808Z",
- "dataUpdatedAt": "2026-12-26T17:47:30.153Z",
+ "generatedAt": "2026-12-26T18:07:40.629Z",
+ "dataUpdatedAt": "2026-12-26T18:07:26.769Z",
  "timezone": "UTC",
  "date": "2026-12-26",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -50,21 +50,21 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 385,
+    "predicted": 386,
     "counted": 343,
-    "waiting": 22,
+    "waiting": 23,
     "abandoned": 0,
     "excluded": 20,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 40,
+    "predicted": 39,
     "counted": 36,
-    "waiting": 3,
+    "waiting": 2,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 16,
+     "passage_matin": 15,
      "ref_absente": 0,
      "ref_trop_ancienne": 10,
      "ref_incomplete": 0,
@@ -5133,21 +5133,23 @@
    "quinte": false,
    "startTime": "2026-12-26T18:34:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-26T08:33:16.925Z",
+   "publishedAt": "2026-12-26T18:07:26.769Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-26T08:30:52.000Z",
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-26T18:04:00.000Z",
    "runners": [
     {
      "number": 4,
      "name": "LOVAK DE HOUELLE",
      "rank": 1,
-     "pWin": 0.1694,
-     "pPlace": 0.4136,
-     "pOdds": 0.1215,
-     "odds": 6.9,
-     "value": null,
+     "pWin": 0.2386,
+     "pPlace": 0.5252,
+     "pOdds": 0.2056,
+     "odds": 4.1,
+     "value": {
+      "ratio": 1.1605
+     },
      "reasons": [
       "+ activité du driver ou du jockey",
       "+ déferré des quatre pieds",
@@ -5156,29 +5158,13 @@
      "nonRunner": false
     },
     {
-     "number": 1,
-     "name": "KELLY D'ACADIE",
-     "rank": 2,
-     "pWin": 0.1188,
-     "pPlace": 0.3263,
-     "pOdds": 0.1374,
-     "odds": 6.1,
-     "value": null,
-     "reasons": [
-      "+ déferré partiellement",
-      "− déferré des quatre pieds",
-      "− gains de l'année"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 10,
      "name": "LUCIANO VET",
-     "rank": 3,
-     "pWin": 0.1021,
-     "pPlace": 0.2938,
-     "pOdds": 0.0762,
-     "odds": 11,
+     "rank": 2,
+     "pWin": 0.1461,
+     "pPlace": 0.3872,
+     "pOdds": 0.1317,
+     "odds": 6.4,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -5188,45 +5174,13 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "LADY DRY",
-     "rank": 4,
-     "pWin": 0.0879,
-     "pPlace": 0.2644,
-     "pOdds": 0.129,
-     "odds": 6.5,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "− poids porté",
-      "− déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 6,
-     "name": "KODAC DE FIERVILLE",
-     "rank": 5,
-     "pWin": 0.0818,
-     "pPlace": 0.2514,
-     "pOdds": 0.0599,
-     "odds": 14,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ taux de victoire en carrière",
-      "− déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 9,
      "name": "KALYPSO DU CAUX",
-     "rank": 6,
-     "pWin": 0.0804,
-     "pPlace": 0.2482,
-     "pOdds": 0.0699,
-     "odds": 12,
+     "rank": 3,
+     "pWin": 0.1243,
+     "pPlace": 0.3476,
+     "pOdds": 0.1338,
+     "odds": 6.3,
      "value": null,
      "reasons": [
       "+ même driver ou jockey",
@@ -5236,13 +5190,47 @@
      "nonRunner": false
     },
     {
+     "number": 6,
+     "name": "KODAC DE FIERVILLE",
+     "rank": 4,
+     "pWin": 0.0876,
+     "pPlace": 0.273,
+     "pOdds": 0.0702,
+     "odds": 12,
+     "value": {
+      "ratio": 1.2479
+     },
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ taux de victoire en carrière",
+      "− déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 8,
+     "name": "LADY DRY",
+     "rank": 5,
+     "pWin": 0.0723,
+     "pPlace": 0.2385,
+     "pOdds": 0.1067,
+     "odds": 7.9,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "− poids porté",
+      "− déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 5,
      "name": "LADY MAURE",
-     "rank": 7,
-     "pWin": 0.0752,
-     "pPlace": 0.2366,
-     "pOdds": 0.0838,
-     "odds": 10,
+     "rank": 6,
+     "pWin": 0.0588,
+     "pPlace": 0.2058,
+     "pOdds": 0.0648,
+     "odds": 13,
      "value": null,
      "reasons": [
       "− réussite de l'entraîneur",
@@ -5254,11 +5242,11 @@
     {
      "number": 11,
      "name": "KATE DE LA MOTTE",
-     "rank": 8,
-     "pWin": 0.0653,
-     "pPlace": 0.2139,
-     "pOdds": 0.0645,
-     "odds": 13,
+     "rank": 7,
+     "pWin": 0.0532,
+     "pPlace": 0.1916,
+     "pOdds": 0.0527,
+     "odds": 16,
      "value": null,
      "reasons": [
       "+ victoires récentes",
@@ -5268,18 +5256,34 @@
      "nonRunner": false
     },
     {
-     "number": 2,
-     "name": "KIWI DU BISSON",
-     "rank": 9,
-     "pWin": 0.0649,
-     "pPlace": 0.213,
-     "pOdds": 0.0762,
-     "odds": 11,
+     "number": 1,
+     "name": "KELLY D'ACADIE",
+     "rank": 8,
+     "pWin": 0.0502,
+     "pPlace": 0.1837,
+     "pOdds": 0.0468,
+     "odds": 18,
      "value": null,
      "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ déferré des quatre pieds",
+      "+ déferré partiellement",
+      "− déferré des quatre pieds",
       "− gains de l'année"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 7,
+     "name": "KALA DES RACQUES",
+     "rank": 9,
+     "pWin": 0.0455,
+     "pPlace": 0.1709,
+     "pOdds": 0.0383,
+     "odds": 22,
+     "value": null,
+     "reasons": [
+      "+ déferré partiellement",
+      "− déferré des quatre pieds",
+      "+ activité du driver ou du jockey"
      ],
      "nonRunner": false
     },
@@ -5287,10 +5291,10 @@
      "number": 12,
      "name": "KERRA UP STAR",
      "rank": 10,
-     "pWin": 0.0589,
-     "pPlace": 0.1986,
-     "pOdds": 0.0975,
-     "odds": 8.6,
+     "pWin": 0.0412,
+     "pPlace": 0.159,
+     "pOdds": 0.0648,
+     "odds": 13,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -5303,10 +5307,10 @@
      "number": 3,
      "name": "KRALL DE CORDAY",
      "rank": 11,
-     "pWin": 0.0506,
-     "pPlace": 0.1777,
-     "pOdds": 0.0493,
-     "odds": 17,
+     "pWin": 0.0411,
+     "pPlace": 0.1589,
+     "pOdds": 0.0401,
+     "odds": 21,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -5316,18 +5320,18 @@
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "KALA DES RACQUES",
+     "number": 2,
+     "name": "KIWI DU BISSON",
      "rank": 12,
-     "pWin": 0.0447,
-     "pPlace": 0.1625,
-     "pOdds": 0.0349,
-     "odds": 24,
+     "pWin": 0.0411,
+     "pPlace": 0.1587,
+     "pOdds": 0.0444,
+     "odds": 19,
      "value": null,
      "reasons": [
-      "+ déferré partiellement",
-      "− déferré des quatre pieds",
-      "+ activité du driver ou du jockey"
+      "+ activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "− gains de l'année"
      ],
      "nonRunner": false
     }

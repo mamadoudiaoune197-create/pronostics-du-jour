@@ -4,11 +4,11 @@
   "statut": "publie",
   "j0": "2026-12-23",
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T17:47:45.662Z",
+  "generatedAt": "2026-12-26T18:07:40.539Z",
   "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526",
   "source": {
     "nom": "API turfinfo du PMU",
-    "dateAcces": "2026-12-26T17:47:45.662Z",
+    "dateAcces": "2026-12-26T18:07:40.539Z",
     "statut": "accessible",
     "restrictions": "Collecte via le client du dépôt; robots.txt respecté, deux secondes au minimum entre requêtes."
   },
@@ -1246,6 +1246,63 @@
         "pTop5": 0.272087
       },
       "publieLe": "2026-12-26T17:47:45.662Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-26",
+      "reunion": 4,
+      "course": 6,
+      "hippodrome": "GRAIGNES",
+      "heureDepart": "2026-12-26T18:34:00.000Z",
+      "discipline": "MONTE",
+      "nom": "Monté",
+      "fiabilite": "Hors périmètre principal (Monté / Obstacle)",
+      "top5": [
+        4,
+        10,
+        9,
+        5,
+        6
+      ],
+      "tau020": {
+        "K": 8,
+        "numeros": [
+          4,
+          10,
+          9,
+          5,
+          6,
+          8,
+          12,
+          2
+        ],
+        "ajoutesAuTop5": [
+          8,
+          12,
+          2
+        ],
+        "pTop3": 0.497138,
+        "pTop5": 0.21164
+      },
+      "lambda0003": {
+        "K": 7,
+        "numeros": [
+          4,
+          10,
+          9,
+          5,
+          6,
+          8,
+          12
+        ],
+        "ajoutesAuTop5": [
+          8,
+          12
+        ],
+        "pTop3": 0.393878,
+        "pTop5": 0.116109
+      },
+      "publieLe": "2026-12-26T18:07:40.539Z",
       "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
     }
   ]
