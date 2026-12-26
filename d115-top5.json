@@ -4,11 +4,11 @@
   "statut": "publie",
   "j0": "2026-12-23",
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T18:07:40.539Z",
+  "generatedAt": "2026-12-26T18:47:40.866Z",
   "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526",
   "source": {
     "nom": "API turfinfo du PMU",
-    "dateAcces": "2026-12-26T18:07:40.539Z",
+    "dateAcces": "2026-12-26T18:47:40.866Z",
     "statut": "accessible",
     "restrictions": "Collecte via le client du dépôt; robots.txt respecté, deux secondes au minimum entre requêtes."
   },
@@ -1303,6 +1303,63 @@
         "pTop5": 0.116109
       },
       "publieLe": "2026-12-26T18:07:40.539Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-26",
+      "reunion": 4,
+      "course": 7,
+      "hippodrome": "GRAIGNES",
+      "heureDepart": "2026-12-26T19:06:00.000Z",
+      "discipline": "ATTELE",
+      "nom": "Attelé",
+      "fiabilite": "Périmètre principal (Attelé / Plat)",
+      "top5": [
+        11,
+        10,
+        9,
+        3,
+        5
+      ],
+      "tau020": {
+        "K": 7,
+        "numeros": [
+          11,
+          10,
+          9,
+          3,
+          5,
+          7,
+          4
+        ],
+        "ajoutesAuTop5": [
+          7,
+          4
+        ],
+        "pTop3": 0.707121,
+        "pTop5": 0.3627
+      },
+      "lambda0003": {
+        "K": 8,
+        "numeros": [
+          11,
+          10,
+          9,
+          3,
+          5,
+          7,
+          4,
+          6
+        ],
+        "ajoutesAuTop5": [
+          7,
+          4,
+          6
+        ],
+        "pTop3": 0.818881,
+        "pTop5": 0.567801
+      },
+      "publieLe": "2026-12-26T18:47:40.866Z",
       "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
     }
   ]

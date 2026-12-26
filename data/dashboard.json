@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-26T18:27:30.637Z",
- "dataUpdatedAt": "2026-12-26T18:27:27.795Z",
+ "generatedAt": "2026-12-26T18:47:41.036Z",
+ "dataUpdatedAt": "2026-12-26T18:47:26.447Z",
  "timezone": "UTC",
  "date": "2026-12-26",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -50,21 +50,21 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 386,
+    "predicted": 387,
     "counted": 343,
-    "waiting": 23,
+    "waiting": 24,
     "abandoned": 0,
     "excluded": 20,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 39,
+    "predicted": 38,
     "counted": 36,
-    "waiting": 2,
+    "waiting": 1,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 15,
+     "passage_matin": 14,
      "ref_absente": 0,
      "ref_trop_ancienne": 10,
      "ref_incomplete": 0,
@@ -5326,19 +5326,19 @@
    "quinte": false,
    "startTime": "2026-12-26T19:06:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-26T08:33:18.882Z",
+   "publishedAt": "2026-12-26T18:47:26.447Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-26T08:30:53.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-26T18:36:00.000Z",
    "runners": [
     {
      "number": 11,
      "name": "NAZKO BELLO",
      "rank": 1,
-     "pWin": 0.6422,
-     "pPlace": 0.9157,
-     "pOdds": 0.5886,
+     "pWin": 0.6583,
+     "pPlace": 0.9169,
+     "pOdds": 0.5983,
      "odds": 1.4,
      "value": null,
      "reasons": [
@@ -5352,10 +5352,10 @@
      "number": 10,
      "name": "NAPOLEON DU CAUX",
      "rank": 2,
-     "pWin": 0.1047,
-     "pPlace": 0.4593,
-     "pOdds": 0.1099,
-     "odds": 7.5,
+     "pWin": 0.0751,
+     "pPlace": 0.3701,
+     "pOdds": 0.0761,
+     "odds": 11,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -5368,10 +5368,10 @@
      "number": 9,
      "name": "NACHO SOUVERAIN",
      "rank": 3,
-     "pWin": 0.075,
-     "pPlace": 0.3749,
-     "pOdds": 0.0824,
-     "odds": 10,
+     "pWin": 0.0561,
+     "pPlace": 0.3072,
+     "pOdds": 0.0598,
+     "odds": 14,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -5381,61 +5381,13 @@
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "NAGLO DES CHARMES",
-     "rank": 4,
-     "pWin": 0.0623,
-     "pPlace": 0.3335,
-     "pOdds": 0.0634,
-     "odds": 13,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "− classements récents",
-      "+ réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 7,
-     "name": "NOE DES MONTS",
-     "rank": 5,
-     "pWin": 0.0388,
-     "pPlace": 0.2449,
-     "pOdds": 0.0515,
-     "odds": 16,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "− classements récents",
-      "− réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "NIKYSTAR D'AUVRECY",
-     "rank": 6,
-     "pWin": 0.0253,
-     "pPlace": 0.184,
-     "pOdds": 0.0358,
-     "odds": 23,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "+ mâle",
-      "− repos depuis la dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 3,
      "name": "NALPACINO DREAM",
-     "rank": 7,
-     "pWin": 0.0182,
-     "pPlace": 0.1475,
-     "pOdds": 0.0235,
-     "odds": 35,
+     "rank": 4,
+     "pWin": 0.0507,
+     "pPlace": 0.2874,
+     "pOdds": 0.0698,
+     "odds": 12,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -5447,11 +5399,11 @@
     {
      "number": 5,
      "name": "NO TIME TO DIE",
-     "rank": 8,
-     "pWin": 0.014,
-     "pPlace": 0.1235,
-     "pOdds": 0.015,
-     "odds": 55,
+     "rank": 5,
+     "pWin": 0.0429,
+     "pPlace": 0.2575,
+     "pOdds": 0.0493,
+     "odds": 17,
      "value": null,
      "reasons": [
       "+ mâle",
@@ -5461,13 +5413,45 @@
      "nonRunner": false
     },
     {
+     "number": 7,
+     "name": "NOE DES MONTS",
+     "rank": 6,
+     "pWin": 0.0376,
+     "pPlace": 0.236,
+     "pOdds": 0.0493,
+     "odds": 17,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "− classements récents",
+      "− réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 4,
+     "name": "NAGLO DES CHARMES",
+     "rank": 7,
+     "pWin": 0.0375,
+     "pPlace": 0.2356,
+     "pOdds": 0.0364,
+     "odds": 23,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "− classements récents",
+      "+ réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 6,
      "name": "NUALLAN MAYBE",
-     "rank": 9,
-     "pWin": 0.01,
-     "pPlace": 0.0985,
-     "pOdds": 0.0133,
-     "odds": 62,
+     "rank": 8,
+     "pWin": 0.0166,
+     "pPlace": 0.1359,
+     "pOdds": 0.0226,
+     "odds": 37,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -5477,13 +5461,29 @@
      "nonRunner": false
     },
     {
+     "number": 2,
+     "name": "NIKYSTAR D'AUVRECY",
+     "rank": 9,
+     "pWin": 0.0115,
+     "pPlace": 0.106,
+     "pOdds": 0.0152,
+     "odds": 55,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "+ mâle",
+      "− repos depuis la dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 8,
      "name": "NICO DE CLAGA",
      "rank": 10,
-     "pWin": 0.0048,
-     "pPlace": 0.06,
-     "pOdds": 0.0066,
-     "odds": 125,
+     "pWin": 0.0086,
+     "pPlace": 0.0874,
+     "pOdds": 0.0123,
+     "odds": 68,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -5496,10 +5496,10 @@
      "number": 1,
      "name": "NEWMAN DE BANVILLE",
      "rank": 11,
-     "pWin": 0.0046,
-     "pPlace": 0.0581,
-     "pOdds": 0.0099,
-     "odds": 83,
+     "pWin": 0.005,
+     "pPlace": 0.0601,
+     "pOdds": 0.0107,
+     "odds": 78,
      "value": null,
      "reasons": [
       "− gains par course",
