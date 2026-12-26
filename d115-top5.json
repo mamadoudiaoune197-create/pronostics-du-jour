@@ -4,11 +4,11 @@
   "statut": "publie",
   "j0": "2026-12-23",
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T12:07:40.009Z",
+  "generatedAt": "2026-12-26T12:27:52.076Z",
   "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526",
   "source": {
     "nom": "API turfinfo du PMU",
-    "dateAcces": "2026-12-26T12:07:40.009Z",
+    "dateAcces": "2026-12-26T12:27:52.076Z",
     "statut": "accessible",
     "restrictions": "Collecte via le client du dépôt; robots.txt respecté, deux secondes au minimum entre requêtes."
   },
@@ -232,6 +232,63 @@
         "pTop5": 0.348185
       },
       "publieLe": "2026-12-26T12:07:39.700Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-26",
+      "reunion": 3,
+      "course": 4,
+      "hippodrome": "CHANTILLY",
+      "heureDepart": "2026-12-26T12:40:00.000Z",
+      "discipline": "PLAT",
+      "nom": "Plat",
+      "fiabilite": "Périmètre principal (Attelé / Plat)",
+      "top5": [
+        8,
+        4,
+        5,
+        6,
+        10
+      ],
+      "tau020": {
+        "K": 7,
+        "numeros": [
+          8,
+          4,
+          5,
+          6,
+          10,
+          3,
+          7
+        ],
+        "ajoutesAuTop5": [
+          3,
+          7
+        ],
+        "pTop3": 0.543361,
+        "pTop5": 0.245556
+      },
+      "lambda0003": {
+        "K": 8,
+        "numeros": [
+          8,
+          4,
+          5,
+          6,
+          10,
+          3,
+          7,
+          2
+        ],
+        "ajoutesAuTop5": [
+          3,
+          7,
+          2
+        ],
+        "pTop3": 0.696671,
+        "pTop5": 0.442223
+      },
+      "publieLe": "2026-12-26T12:27:51.646Z",
       "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
     }
   ]
