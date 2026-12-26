@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-26T19:07:32.895Z",
- "dataUpdatedAt": "2026-12-26T19:07:28.432Z",
+ "generatedAt": "2026-12-26T19:27:51.719Z",
+ "dataUpdatedAt": "2026-12-26T19:27:33.284Z",
  "timezone": "UTC",
  "date": "2026-12-26",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-26",
   "j0": "2026-12-23",
-  "races": 429,
+  "races": 430,
   "coverage": {
    "days": 16,
    "incompleteDays": 1,
@@ -50,23 +50,23 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 387,
+    "predicted": 388,
     "counted": 343,
-    "waiting": 24,
+    "waiting": 25,
     "abandoned": 0,
     "excluded": 20,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 38,
+    "predicted": 37,
     "counted": 36,
-    "waiting": 1,
+    "waiting": 0,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
      "passage_matin": 13,
      "ref_absente": 0,
-     "ref_trop_ancienne": 11,
+     "ref_trop_ancienne": 10,
      "ref_incomplete": 0,
      "non_documente": 14
     }
@@ -5333,7 +5333,7 @@
    "distance": 2700,
    "quinte": false,
    "startTime": "2026-12-26T19:06:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-26T18:47:26.447Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -5517,8 +5517,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    10,
+    6,
+    9,
+    2,
+    3
+   ],
+   "winners": [
+    10
+   ]
   },
   {
    "id": "R4C8",
@@ -5531,20 +5539,20 @@
    "quinte": false,
    "startTime": "2026-12-26T19:38:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-26T19:07:26.591Z",
+   "publishedAt": "2026-12-26T19:27:29.114Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-26T19:00:08.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-26T19:08:00.000Z",
    "runners": [
     {
      "number": 5,
      "name": "NIKITA WIT",
      "rank": 1,
-     "pWin": 0.2075,
-     "pPlace": 0.4826,
-     "pOdds": 0.2277,
-     "odds": 3.7,
+     "pWin": 0.2038,
+     "pPlace": 0.4777,
+     "pOdds": 0.223,
+     "odds": 3.8,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -5557,10 +5565,10 @@
      "number": 11,
      "name": "NACRE DE FIERVILLE",
      "rank": 2,
-     "pWin": 0.1343,
-     "pPlace": 0.367,
-     "pOdds": 0.1296,
-     "odds": 6.5,
+     "pWin": 0.1413,
+     "pPlace": 0.3796,
+     "pOdds": 0.1367,
+     "odds": 6.2,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -5573,11 +5581,13 @@
      "number": 12,
      "name": "NINIA DALAMEDA",
      "rank": 3,
-     "pWin": 0.1341,
-     "pPlace": 0.3666,
-     "pOdds": 0.1094,
-     "odds": 7.7,
-     "value": null,
+     "pWin": 0.1318,
+     "pPlace": 0.3627,
+     "pOdds": 0.1073,
+     "odds": 7.9,
+     "value": {
+      "ratio": 1.2283
+     },
      "reasons": [
       "+ classements récents",
       "+ gains par course",
@@ -5589,10 +5599,10 @@
      "number": 3,
      "name": "NAIROBI D'HERFRAIE",
      "rank": 4,
-     "pWin": 0.1173,
-     "pPlace": 0.3355,
-     "pOdds": 0.1204,
-     "odds": 7,
+     "pWin": 0.1197,
+     "pPlace": 0.3402,
+     "pOdds": 0.1228,
+     "odds": 6.9,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -5605,10 +5615,10 @@
      "number": 7,
      "name": "NIGHT PIYA",
      "rank": 5,
-     "pWin": 0.1082,
-     "pPlace": 0.3177,
-     "pOdds": 0.104,
-     "odds": 8.1,
+     "pWin": 0.1115,
+     "pPlace": 0.3244,
+     "pOdds": 0.1073,
+     "odds": 7.9,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -5621,10 +5631,10 @@
      "number": 9,
      "name": "NAVIGA DU RIB",
      "rank": 6,
-     "pWin": 0.0817,
-     "pPlace": 0.2622,
-     "pOdds": 0.0648,
-     "odds": 13,
+     "pWin": 0.0768,
+     "pPlace": 0.2513,
+     "pOdds": 0.0605,
+     "odds": 14,
      "value": null,
      "reasons": [
       "+ courses au-dessus de sa cote",
@@ -5634,29 +5644,13 @@
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "NEFLE D'ERABLE",
-     "rank": 7,
-     "pWin": 0.0485,
-     "pPlace": 0.182,
-     "pOdds": 0.0527,
-     "odds": 16,
-     "value": null,
-     "reasons": [
-      "− classements récents",
-      "+ courses au-dessus de sa cote",
-      "+ gains par course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 8,
      "name": "NARANJA D'AVRAN",
-     "rank": 8,
-     "pWin": 0.0464,
-     "pPlace": 0.1763,
-     "pOdds": 0.0562,
-     "odds": 15,
+     "rank": 7,
+     "pWin": 0.0498,
+     "pPlace": 0.1855,
+     "pOdds": 0.0605,
+     "odds": 14,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -5666,13 +5660,29 @@
      "nonRunner": false
     },
     {
+     "number": 4,
+     "name": "NEFLE D'ERABLE",
+     "rank": 8,
+     "pWin": 0.0461,
+     "pPlace": 0.1758,
+     "pOdds": 0.0498,
+     "odds": 17,
+     "value": null,
+     "reasons": [
+      "− classements récents",
+      "+ courses au-dessus de sa cote",
+      "+ gains par course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 6,
      "name": "NINA DES MONTS",
      "rank": 9,
-     "pWin": 0.0435,
-     "pPlace": 0.1686,
-     "pOdds": 0.0421,
-     "odds": 20,
+     "pWin": 0.0419,
+     "pPlace": 0.1641,
+     "pOdds": 0.0404,
+     "odds": 21,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -5685,10 +5695,10 @@
      "number": 2,
      "name": "NEMESIS VICI",
      "rank": 10,
-     "pWin": 0.0367,
-     "pPlace": 0.1492,
-     "pOdds": 0.0383,
-     "odds": 22,
+     "pWin": 0.0354,
+     "pPlace": 0.1457,
+     "pOdds": 0.0368,
+     "odds": 23,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -5701,9 +5711,9 @@
      "number": 10,
      "name": "NEIGE DES LANDES",
      "rank": 11,
-     "pWin": 0.0333,
-     "pPlace": 0.1394,
-     "pOdds": 0.0421,
+     "pWin": 0.0335,
+     "pPlace": 0.1402,
+     "pOdds": 0.0424,
      "odds": 20,
      "value": null,
      "reasons": [
@@ -5717,10 +5727,10 @@
      "number": 1,
      "name": "NOGARA DES GLENAN",
      "rank": 12,
-     "pWin": 0.0085,
-     "pPlace": 0.0528,
-     "pOdds": 0.0126,
-     "odds": 67,
+     "pWin": 0.0084,
+     "pPlace": 0.0526,
+     "pOdds": 0.0125,
+     "odds": 68,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
