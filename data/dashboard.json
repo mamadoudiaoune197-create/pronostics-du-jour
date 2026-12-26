@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-26T11:47:43.899Z",
- "dataUpdatedAt": "2026-12-26T11:47:28.451Z",
+ "generatedAt": "2026-12-26T12:07:40.147Z",
+ "dataUpdatedAt": "2026-12-26T12:07:27.746Z",
  "timezone": "UTC",
  "date": "2026-12-26",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -50,23 +50,23 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 366,
+    "predicted": 367,
     "counted": 343,
-    "waiting": 3,
+    "waiting": 4,
     "abandoned": 0,
     "excluded": 20,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 58,
+    "predicted": 57,
     "counted": 36,
-    "waiting": 21,
+    "waiting": 20,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 34,
+     "passage_matin": 32,
      "ref_absente": 0,
-     "ref_trop_ancienne": 10,
+     "ref_trop_ancienne": 11,
      "ref_incomplete": 0,
      "non_documente": 14
     }
@@ -628,21 +628,23 @@
    "quinte": false,
    "startTime": "2026-12-26T12:23:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-26T08:32:38.862Z",
+   "publishedAt": "2026-12-26T12:07:25.747Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-26T08:30:16.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-26T11:53:00.000Z",
    "runners": [
     {
      "number": 3,
      "name": "LEGO DES BROUETS",
      "rank": 1,
-     "pWin": 0.1753,
-     "pPlace": 0.4384,
-     "pOdds": 0.1402,
-     "odds": 6,
-     "value": null,
+     "pWin": 0.1789,
+     "pPlace": 0.4492,
+     "pOdds": 0.1462,
+     "odds": 5.8,
+     "value": {
+      "ratio": 1.2237
+     },
      "reasons": [
       "+ déferré partiellement",
       "− déferré des quatre pieds",
@@ -651,29 +653,13 @@
      "nonRunner": false
     },
     {
-     "number": 10,
-     "name": "LINDOR DE L'AVRE",
-     "rank": 2,
-     "pWin": 0.1711,
-     "pPlace": 0.4316,
-     "pOdds": 0.1829,
-     "odds": 4.6,
-     "value": null,
-     "reasons": [
-      "+ changement de distance",
-      "+ taux de victoire en carrière",
-      "+ déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 6,
      "name": "LADISLAS DU CANET",
-     "rank": 3,
-     "pWin": 0.1539,
-     "pPlace": 0.4033,
-     "pOdds": 0.145,
-     "odds": 5.8,
+     "rank": 2,
+     "pWin": 0.1765,
+     "pPlace": 0.4454,
+     "pOdds": 0.1766,
+     "odds": 4.8,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -683,13 +669,29 @@
      "nonRunner": false
     },
     {
+     "number": 10,
+     "name": "LINDOR DE L'AVRE",
+     "rank": 3,
+     "pWin": 0.1759,
+     "pPlace": 0.4446,
+     "pOdds": 0.1927,
+     "odds": 4.4,
+     "value": null,
+     "reasons": [
+      "+ changement de distance",
+      "+ taux de victoire en carrière",
+      "+ déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 4,
      "name": "LARPENT CELESTE",
      "rank": 4,
-     "pWin": 0.1187,
-     "pPlace": 0.3394,
-     "pOdds": 0.1402,
-     "odds": 6,
+     "pWin": 0.1063,
+     "pPlace": 0.3192,
+     "pOdds": 0.1229,
+     "odds": 6.9,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -702,11 +704,13 @@
      "number": 2,
      "name": "LE DIABLE BLANC",
      "rank": 5,
-     "pWin": 0.0827,
-     "pPlace": 0.2644,
-     "pOdds": 0.0601,
-     "odds": 14,
-     "value": null,
+     "pWin": 0.0869,
+     "pPlace": 0.2778,
+     "pOdds": 0.0652,
+     "odds": 13,
+     "value": {
+      "ratio": 1.3328
+     },
      "reasons": [
       "+ victoires récentes",
       "+ même driver ou jockey",
@@ -718,10 +722,10 @@
      "number": 8,
      "name": "LABRAX DU SKY",
      "rank": 6,
-     "pWin": 0.0702,
-     "pPlace": 0.2355,
-     "pOdds": 0.0701,
-     "odds": 12,
+     "pWin": 0.0745,
+     "pPlace": 0.2494,
+     "pOdds": 0.0771,
+     "odds": 11,
      "value": null,
      "reasons": [
       "+ même driver ou jockey",
@@ -731,29 +735,13 @@
      "nonRunner": false
     },
     {
-     "number": 11,
-     "name": "LOOKING DU CAIEU",
-     "rank": 7,
-     "pWin": 0.0685,
-     "pPlace": 0.2315,
-     "pOdds": 0.0841,
-     "odds": 10,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "− réussite du driver ou du jockey",
-      "+ même driver ou jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 9,
      "name": "LOVIOU JOSSELYN",
-     "rank": 8,
-     "pWin": 0.0563,
-     "pPlace": 0.2011,
-     "pOdds": 0.0495,
-     "odds": 17,
+     "rank": 7,
+     "pWin": 0.0648,
+     "pPlace": 0.2257,
+     "pOdds": 0.0605,
+     "odds": 14,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -763,13 +751,45 @@
      "nonRunner": false
     },
     {
+     "number": 11,
+     "name": "LOOKING DU CAIEU",
+     "rank": 8,
+     "pWin": 0.0529,
+     "pPlace": 0.1955,
+     "pOdds": 0.0605,
+     "odds": 14,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "− réussite du driver ou du jockey",
+      "+ même driver ou jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 5,
+     "name": "L'AIGLE PASS",
+     "rank": 9,
+     "pWin": 0.0326,
+     "pPlace": 0.1378,
+     "pOdds": 0.0424,
+     "odds": 20,
+     "value": null,
+     "reasons": [
+      "− activité de l'entraîneur",
+      "+ déferré des quatre pieds",
+      "− victoires récentes"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 12,
      "name": "LACLOS",
-     "rank": 9,
-     "pWin": 0.0368,
-     "pPlace": 0.148,
-     "pOdds": 0.0495,
-     "odds": 17,
+     "rank": 10,
+     "pWin": 0.0228,
+     "pPlace": 0.1062,
+     "pOdds": 0.0265,
+     "odds": 32,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -781,11 +801,11 @@
     {
      "number": 7,
      "name": "LE GRAND MASSIF",
-     "rank": 10,
-     "pWin": 0.0276,
-     "pPlace": 0.1202,
-     "pOdds": 0.0324,
-     "odds": 26,
+     "rank": 11,
+     "pWin": 0.0152,
+     "pPlace": 0.0795,
+     "pOdds": 0.0149,
+     "odds": 57,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -795,29 +815,13 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "L'AIGLE PASS",
-     "rank": 11,
-     "pWin": 0.0211,
-     "pPlace": 0.0987,
-     "pOdds": 0.0234,
-     "odds": 36,
-     "value": null,
-     "reasons": [
-      "− activité de l'entraîneur",
-      "+ déferré des quatre pieds",
-      "− victoires récentes"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 1,
      "name": "LUCKY DE POMMERAY",
      "rank": 12,
-     "pWin": 0.0179,
-     "pPlace": 0.0878,
-     "pOdds": 0.0227,
-     "odds": 37,
+     "pWin": 0.0127,
+     "pPlace": 0.0697,
+     "pOdds": 0.0146,
+     "odds": 58,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -841,20 +845,20 @@
    "quinte": false,
    "startTime": "2026-12-26T12:40:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-26T08:32:40.865Z",
+   "publishedAt": "2026-12-26T12:07:27.746Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
+   "passStatus": "anticipe",
    "oddsSource": "latest_available",
-   "oddsAt": "2026-12-26T08:30:21.000Z",
+   "oddsAt": "2026-12-26T12:00:21.000Z",
    "runners": [
     {
      "number": 8,
      "name": "MURZIM",
      "rank": 1,
-     "pWin": 0.2409,
-     "pPlace": 0.5811,
-     "pOdds": 0.2403,
-     "odds": 3.5,
+     "pWin": 0.2537,
+     "pPlace": 0.6082,
+     "pOdds": 0.2557,
+     "odds": 3.3,
      "value": null,
      "reasons": [
       "+ réussite de l'entraîneur",
@@ -867,10 +871,10 @@
      "number": 4,
      "name": "MADE BY VICTOR",
      "rank": 2,
-     "pWin": 0.1619,
-     "pPlace": 0.4513,
-     "pOdds": 0.1716,
-     "odds": 4.9,
+     "pWin": 0.2136,
+     "pPlace": 0.5505,
+     "pOdds": 0.2411,
+     "odds": 3.5,
      "value": null,
      "reasons": [
       "+ activité de l'entraîneur"
@@ -878,29 +882,13 @@
      "nonRunner": false
     },
     {
-     "number": 3,
-     "name": "THE FIRST TIME",
-     "rank": 3,
-     "pWin": 0.121,
-     "pPlace": 0.3656,
-     "pOdds": 0.1379,
-     "odds": 6.1,
-     "value": null,
-     "reasons": [
-      "− réussite de l'entraîneur",
-      "+ activité du driver ou du jockey",
-      "− réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 5,
      "name": "RED WAY",
-     "rank": 4,
-     "pWin": 0.1066,
-     "pPlace": 0.3322,
-     "pOdds": 0.0967,
-     "odds": 8.7,
+     "rank": 3,
+     "pWin": 0.1061,
+     "pPlace": 0.3381,
+     "pOdds": 0.0959,
+     "odds": 8.8,
      "value": null,
      "reasons": [
       "+ réussite de l'entraîneur",
@@ -912,10 +900,10 @@
     {
      "number": 6,
      "name": "IXIA JODE",
-     "rank": 5,
-     "pWin": 0.0888,
-     "pPlace": 0.2879,
-     "pOdds": 0.0967,
+     "rank": 4,
+     "pWin": 0.0892,
+     "pPlace": 0.2952,
+     "pOdds": 0.097,
      "odds": 8.7,
      "value": null,
      "reasons": [
@@ -925,28 +913,13 @@
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "TELA MARINERA",
-     "rank": 6,
-     "pWin": 0.0874,
-     "pPlace": 0.2843,
-     "pOdds": 0.0765,
-     "odds": 11,
-     "value": null,
-     "reasons": [
-      "+ réussite de l'entraîneur",
-      "+ activité de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 10,
      "name": "AVALIGHT",
-     "rank": 7,
-     "pWin": 0.0621,
-     "pPlace": 0.2156,
-     "pOdds": 0.0601,
-     "odds": 14,
+     "rank": 5,
+     "pWin": 0.0759,
+     "pPlace": 0.2595,
+     "pOdds": 0.0767,
+     "odds": 11,
      "value": null,
      "reasons": [
       "− réussite de l'entraîneur",
@@ -955,29 +928,44 @@
      "nonRunner": false
     },
     {
-     "number": 9,
-     "name": "GOLDI",
-     "rank": 8,
-     "pWin": 0.0502,
-     "pPlace": 0.1804,
-     "pOdds": 0.0526,
-     "odds": 16,
+     "number": 7,
+     "name": "TELA MARINERA",
+     "rank": 6,
+     "pWin": 0.0722,
+     "pPlace": 0.2493,
+     "pOdds": 0.0603,
+     "odds": 14,
      "value": null,
      "reasons": [
-      "− réussite du driver ou du jockey",
+      "+ réussite de l'entraîneur",
+      "+ activité de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 3,
+     "name": "THE FIRST TIME",
+     "rank": 7,
+     "pWin": 0.0659,
+     "pPlace": 0.2313,
+     "pOdds": 0.0649,
+     "odds": 13,
+     "value": null,
+     "reasons": [
       "− réussite de l'entraîneur",
-      "− activité de l'entraîneur"
+      "+ activité du driver ou du jockey",
+      "− réussite du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 2,
      "name": "CRAKOTTE",
-     "rank": 9,
-     "pWin": 0.0427,
-     "pPlace": 0.1575,
-     "pOdds": 0.0366,
-     "odds": 23,
+     "rank": 8,
+     "pWin": 0.048,
+     "pPlace": 0.1779,
+     "pOdds": 0.0422,
+     "odds": 20,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -989,16 +977,32 @@
     {
      "number": 1,
      "name": "MY LITTLE DARLING",
-     "rank": 10,
-     "pWin": 0.0384,
-     "pPlace": 0.1441,
-     "pOdds": 0.0312,
-     "odds": 27,
+     "rank": 9,
+     "pWin": 0.0425,
+     "pPlace": 0.1605,
+     "pOdds": 0.0352,
+     "odds": 24,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
       "+ réussite du driver ou du jockey",
       "+ réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 9,
+     "name": "GOLDI",
+     "rank": 10,
+     "pWin": 0.033,
+     "pPlace": 0.1294,
+     "pOdds": 0.0312,
+     "odds": 27,
+     "value": null,
+     "reasons": [
+      "− réussite du driver ou du jockey",
+      "− réussite de l'entraîneur",
+      "− activité de l'entraîneur"
      ],
      "nonRunner": false
     }
