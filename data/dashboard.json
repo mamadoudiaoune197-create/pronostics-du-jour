@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-26T14:47:54.425Z",
- "dataUpdatedAt": "2026-12-26T14:47:35.541Z",
+ "generatedAt": "2026-12-26T15:04:28.540Z",
+ "dataUpdatedAt": "2026-12-26T15:04:13.276Z",
  "timezone": "UTC",
  "date": "2026-12-26",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-26",
   "j0": "2026-12-23",
-  "races": 417,
+  "races": 418,
   "coverage": {
    "days": 16,
    "incompleteDays": 1,
@@ -50,21 +50,21 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 376,
+    "predicted": 377,
     "counted": 343,
-    "waiting": 13,
+    "waiting": 14,
     "abandoned": 0,
     "excluded": 20,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 48,
+    "predicted": 47,
     "counted": 36,
-    "waiting": 11,
+    "waiting": 10,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 24,
+     "passage_matin": 23,
      "ref_absente": 0,
      "ref_trop_ancienne": 10,
      "ref_incomplete": 0,
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 379,
+   "badges": 381,
    "winners": 68,
    "placed": 169,
-   "expectedWinnersModel": 73.14,
-   "expectedWinnersOdds": 58.68,
-   "stakes": 379,
+   "expectedWinnersModel": 73.63,
+   "expectedWinnersOdds": 59.07,
+   "stakes": 381,
    "returned": 320.7,
-   "yield": -0.1538
+   "yield": -0.1583
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -2415,7 +2415,7 @@
    "distance": 2850,
    "quinte": false,
    "startTime": "2026-12-26T14:51:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-26T14:47:31.103Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -2683,8 +2683,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    16,
+    10,
+    4,
+    9,
+    3
+   ],
+   "winners": [
+    16
+   ]
   },
   {
    "id": "R3C8",
@@ -2946,20 +2954,20 @@
    "quinte": false,
    "startTime": "2026-12-26T15:25:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-26T08:32:58.874Z",
+   "publishedAt": "2026-12-26T15:04:11.462Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-26T08:30:54.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-26T14:55:00.000Z",
    "runners": [
     {
      "number": 9,
      "name": "IMPALA DE VAL",
      "rank": 1,
-     "pWin": 0.9136,
-     "pPlace": 0.9963,
-     "pOdds": 0.9162,
-     "odds": 1.1,
+     "pWin": 0.7721,
+     "pPlace": 0.9697,
+     "pOdds": 0.7065,
+     "odds": 1.2,
      "value": null,
      "reasons": [
       "+ victoires récentes",
@@ -2972,10 +2980,10 @@
      "number": 2,
      "name": "IDYLLE EXPRESS",
      "rank": 2,
-     "pWin": 0.024,
-     "pPlace": 0.4194,
-     "pOdds": 0.0206,
-     "odds": 49,
+     "pWin": 0.0586,
+     "pPlace": 0.4151,
+     "pOdds": 0.0652,
+     "odds": 13,
      "value": null,
      "reasons": [
       "+ victoires récentes",
@@ -2988,10 +2996,10 @@
      "number": 11,
      "name": "IDEALE DU CHENE",
      "rank": 3,
-     "pWin": 0.0194,
-     "pPlace": 0.3691,
-     "pOdds": 0.019,
-     "odds": 53,
+     "pWin": 0.057,
+     "pPlace": 0.4083,
+     "pOdds": 0.0771,
+     "odds": 11,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -3004,10 +3012,10 @@
      "number": 1,
      "name": "JOSHUA PEJI",
      "rank": 4,
-     "pWin": 0.0092,
-     "pPlace": 0.2283,
-     "pOdds": 0.0073,
-     "odds": 138,
+     "pWin": 0.0353,
+     "pPlace": 0.3011,
+     "pOdds": 0.0424,
+     "odds": 20,
      "value": null,
      "reasons": [
       "− déferré partiellement",
@@ -3017,29 +3025,13 @@
      "nonRunner": false
     },
     {
-     "number": 3,
-     "name": "INVICTUS MADIBA",
-     "rank": 5,
-     "pWin": 0.0074,
-     "pPlace": 0.1986,
-     "pOdds": 0.0086,
-     "odds": 117,
-     "value": null,
-     "reasons": [
-      "− taux de victoire en carrière",
-      "− même driver ou jockey",
-      "+ déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 6,
      "name": "KAPAULA DE L'EPINE",
-     "rank": 6,
-     "pWin": 0.0065,
-     "pPlace": 0.1815,
-     "pOdds": 0.0084,
-     "odds": 120,
+     "rank": 5,
+     "pWin": 0.0196,
+     "pPlace": 0.2037,
+     "pOdds": 0.0353,
+     "odds": 24,
      "value": null,
      "reasons": [
       "− taux de victoire en carrière",
@@ -3051,11 +3043,11 @@
     {
      "number": 7,
      "name": "HORCHESTRO",
-     "rank": 7,
-     "pWin": 0.0062,
-     "pPlace": 0.1761,
-     "pOdds": 0.0065,
-     "odds": 156,
+     "rank": 6,
+     "pWin": 0.0176,
+     "pPlace": 0.1891,
+     "pOdds": 0.0249,
+     "odds": 34,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -3065,29 +3057,13 @@
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "HORATIUS D'ELA",
-     "rank": 8,
-     "pWin": 0.005,
-     "pPlace": 0.1529,
-     "pOdds": 0.0039,
-     "odds": 259,
-     "value": null,
-     "reasons": [
-      "+ déferré partiellement",
-      "− victoires récentes",
-      "+ même driver ou jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 5,
      "name": "JANGO VICI",
-     "rank": 9,
-     "pWin": 0.0045,
-     "pPlace": 0.1417,
-     "pOdds": 0.0036,
-     "odds": 277,
+     "rank": 7,
+     "pWin": 0.0123,
+     "pPlace": 0.1485,
+     "pOdds": 0.0135,
+     "odds": 63,
      "value": null,
      "reasons": [
       "− même driver ou jockey",
@@ -3097,13 +3073,45 @@
      "nonRunner": false
     },
     {
+     "number": 3,
+     "name": "INVICTUS MADIBA",
+     "rank": 8,
+     "pWin": 0.0107,
+     "pPlace": 0.1349,
+     "pOdds": 0.0135,
+     "odds": 63,
+     "value": null,
+     "reasons": [
+      "− taux de victoire en carrière",
+      "− même driver ou jockey",
+      "+ déferré partiellement"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 4,
+     "name": "HORATIUS D'ELA",
+     "rank": 9,
+     "pWin": 0.0087,
+     "pPlace": 0.1171,
+     "pOdds": 0.0078,
+     "odds": 109,
+     "value": null,
+     "reasons": [
+      "+ déferré partiellement",
+      "− victoires récentes",
+      "+ même driver ou jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 8,
      "name": "JEAN BALTHAZAR",
      "rank": 10,
-     "pWin": 0.0042,
-     "pPlace": 0.1359,
-     "pOdds": 0.006,
-     "odds": 169,
+     "pWin": 0.0082,
+     "pPlace": 0.1124,
+     "pOdds": 0.0139,
+     "odds": 61,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
