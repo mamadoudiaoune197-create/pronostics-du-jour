@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-26T17:07:56.629Z",
- "dataUpdatedAt": "2026-12-26T17:07:41.888Z",
+ "generatedAt": "2026-12-26T17:27:33.564Z",
+ "dataUpdatedAt": "2026-12-26T17:27:28.788Z",
  "timezone": "UTC",
  "date": "2026-12-26",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-26",
   "j0": "2026-12-23",
-  "races": 425,
+  "races": 426,
   "coverage": {
    "days": 16,
    "incompleteDays": 1,
@@ -64,9 +64,9 @@
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 17,
+     "passage_matin": 16,
      "ref_absente": 0,
-     "ref_trop_ancienne": 10,
+     "ref_trop_ancienne": 11,
      "ref_incomplete": 0,
      "non_documente": 14
     }
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 387,
+   "badges": 388,
    "winners": 68,
-   "placed": 169,
-   "expectedWinnersModel": 74.43,
-   "expectedWinnersOdds": 59.72,
-   "stakes": 387,
+   "placed": 170,
+   "expectedWinnersModel": 74.58,
+   "expectedWinnersOdds": 59.83,
+   "stakes": 388,
    "returned": 320.7,
-   "yield": -0.1713
+   "yield": -0.1735
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -4359,7 +4359,7 @@
    "distance": 2700,
    "quinte": false,
    "startTime": "2026-12-26T17:10:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-26T16:47:30.669Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -4609,8 +4609,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    2,
+    9,
+    15,
+    7,
+    11
+   ],
+   "winners": [
+    2
+   ]
   },
   {
    "id": "R4C4",
@@ -4870,20 +4878,20 @@
    "quinte": false,
    "startTime": "2026-12-26T18:02:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-26T08:33:14.880Z",
+   "publishedAt": "2026-12-26T17:27:26.782Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
+   "passStatus": "anticipe",
    "oddsSource": "latest_available",
-   "oddsAt": "2026-12-26T08:30:02.000Z",
+   "oddsAt": "2026-12-26T17:15:02.000Z",
    "runners": [
     {
      "number": 7,
      "name": "KING OF THE WORLD",
      "rank": 1,
-     "pWin": 0.2676,
-     "pPlace": 0.5753,
-     "pOdds": 0.1794,
-     "odds": 4.7,
+     "pWin": 0.3754,
+     "pPlace": 0.6917,
+     "pOdds": 0.2729,
+     "odds": 3.1,
      "value": null,
      "reasons": [
       "+ réussite de l'entraîneur",
@@ -4893,29 +4901,13 @@
      "nonRunner": false
     },
     {
-     "number": 11,
-     "name": "KAISER LUDOIS",
-     "rank": 2,
-     "pWin": 0.2057,
-     "pPlace": 0.4961,
-     "pOdds": 0.2163,
-     "odds": 3.9,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ déferré des quatre pieds",
-      "+ gains de l'année"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 14,
      "name": "KING MAJANO",
-     "rank": 3,
-     "pWin": 0.1725,
-     "pPlace": 0.4461,
-     "pOdds": 0.1757,
-     "odds": 4.8,
+     "rank": 2,
+     "pWin": 0.1524,
+     "pPlace": 0.4237,
+     "pOdds": 0.1627,
+     "odds": 5.2,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -4925,13 +4917,29 @@
      "nonRunner": false
     },
     {
+     "number": 11,
+     "name": "KAISER LUDOIS",
+     "rank": 3,
+     "pWin": 0.1234,
+     "pPlace": 0.3701,
+     "pOdds": 0.1322,
+     "odds": 6.4,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "+ gains de l'année"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 9,
      "name": "KING DE CHAMPIGNY",
      "rank": 4,
-     "pWin": 0.0694,
-     "pPlace": 0.2437,
-     "pOdds": 0.0703,
-     "odds": 12,
+     "pWin": 0.0837,
+     "pPlace": 0.2857,
+     "pOdds": 0.091,
+     "odds": 9.3,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -4941,29 +4949,13 @@
      "nonRunner": false
     },
     {
-     "number": 13,
-     "name": "KAPRICE D'EVAILLES",
-     "rank": 5,
-     "pWin": 0.0669,
-     "pPlace": 0.2376,
-     "pOdds": 0.0767,
-     "odds": 11,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− activité du driver ou du jockey",
-      "− classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 6,
      "name": "KING DE LA COTE",
-     "rank": 6,
-     "pWin": 0.0442,
-     "pPlace": 0.1777,
-     "pOdds": 0.0422,
-     "odds": 20,
+     "rank": 5,
+     "pWin": 0.055,
+     "pPlace": 0.2138,
+     "pOdds": 0.0564,
+     "odds": 15,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -4973,77 +4965,29 @@
      "nonRunner": false
     },
     {
-     "number": 3,
-     "name": "KISS YOU DU VERGER",
-     "rank": 7,
-     "pWin": 0.0404,
-     "pPlace": 0.1669,
-     "pOdds": 0.0496,
-     "odds": 17,
-     "value": null,
-     "reasons": [
-      "+ déferré partiellement",
-      "− déferré des quatre pieds",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 12,
-     "name": "KADOR DU RABUTIN",
-     "rank": 8,
-     "pWin": 0.04,
-     "pPlace": 0.1657,
-     "pOdds": 0.0422,
-     "odds": 20,
+     "number": 13,
+     "name": "KAPRICE D'EVAILLES",
+     "rank": 6,
+     "pWin": 0.0449,
+     "pPlace": 0.1855,
+     "pOdds": 0.0529,
+     "odds": 16,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
       "− activité du driver ou du jockey",
-      "+ taux de victoire en carrière"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 5,
-     "name": "KOPEK BOURBON",
-     "rank": 9,
-     "pWin": 0.0354,
-     "pPlace": 0.1519,
-     "pOdds": 0.0649,
-     "odds": 13,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "− déferré des quatre pieds",
-      "− réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 8,
-     "name": "KIR DU BOULAY",
-     "rank": 10,
-     "pWin": 0.0169,
-     "pPlace": 0.0902,
-     "pOdds": 0.0256,
-     "odds": 33,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "− classements récents",
-      "− repos depuis la dernière course"
+      "− classements récents"
      ],
      "nonRunner": false
     },
     {
      "number": 2,
      "name": "KERYVON FARM",
-     "rank": 11,
-     "pWin": 0.0168,
-     "pPlace": 0.0898,
-     "pOdds": 0.0159,
-     "odds": 53,
+     "rank": 7,
+     "pWin": 0.0349,
+     "pPlace": 0.1553,
+     "pOdds": 0.0368,
+     "odds": 23,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -5053,13 +4997,61 @@
      "nonRunner": false
     },
     {
+     "number": 12,
+     "name": "KADOR DU RABUTIN",
+     "rank": 8,
+     "pWin": 0.0321,
+     "pPlace": 0.1466,
+     "pOdds": 0.0353,
+     "odds": 24,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "− activité du driver ou du jockey",
+      "+ taux de victoire en carrière"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 8,
+     "name": "KIR DU BOULAY",
+     "rank": 9,
+     "pWin": 0.0284,
+     "pPlace": 0.1343,
+     "pOdds": 0.047,
+     "odds": 18,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "− classements récents",
+      "− repos depuis la dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 3,
+     "name": "KISS YOU DU VERGER",
+     "rank": 10,
+     "pWin": 0.025,
+     "pPlace": 0.1228,
+     "pOdds": 0.0313,
+     "odds": 27,
+     "value": null,
+     "reasons": [
+      "+ déferré partiellement",
+      "− déferré des quatre pieds",
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 4,
      "name": "KAPRICE D'AVRIL",
-     "rank": 12,
-     "pWin": 0.0107,
-     "pPlace": 0.0654,
-     "pOdds": 0.0183,
-     "odds": 46,
+     "rank": 11,
+     "pWin": 0.0168,
+     "pPlace": 0.0927,
+     "pOdds": 0.0313,
+     "odds": 27,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -5069,13 +5061,29 @@
      "nonRunner": false
     },
     {
+     "number": 5,
+     "name": "KOPEK BOURBON",
+     "rank": 12,
+     "pWin": 0.015,
+     "pPlace": 0.0856,
+     "pOdds": 0.0273,
+     "odds": 31,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "− déferré des quatre pieds",
+      "− réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 10,
      "name": "KOMELE",
      "rank": 13,
-     "pWin": 0.0088,
-     "pPlace": 0.0572,
-     "pOdds": 0.0138,
-     "odds": 61,
+     "pWin": 0.0109,
+     "pPlace": 0.0688,
+     "pOdds": 0.0184,
+     "odds": 46,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -5088,10 +5096,10 @@
      "number": 1,
      "name": "KIRA DE CHARENCEY",
      "rank": 14,
-     "pWin": 0.0046,
-     "pPlace": 0.0365,
-     "pOdds": 0.0092,
-     "odds": 92,
+     "pWin": 0.0023,
+     "pPlace": 0.0233,
+     "pOdds": 0.0045,
+     "odds": 187,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
