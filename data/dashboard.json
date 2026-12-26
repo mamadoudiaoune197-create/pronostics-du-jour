@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-26T16:27:46.461Z",
- "dataUpdatedAt": "2026-12-26T16:27:31.685Z",
+ "generatedAt": "2026-12-26T16:47:50.615Z",
+ "dataUpdatedAt": "2026-12-26T16:47:34.624Z",
  "timezone": "UTC",
  "date": "2026-12-26",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-26",
   "j0": "2026-12-23",
-  "races": 422,
+  "races": 424,
   "coverage": {
    "days": 16,
    "incompleteDays": 1,
@@ -50,21 +50,21 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 382,
+    "predicted": 383,
     "counted": 343,
-    "waiting": 19,
+    "waiting": 20,
     "abandoned": 0,
     "excluded": 20,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 43,
+    "predicted": 42,
     "counted": 36,
-    "waiting": 6,
+    "waiting": 5,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 19,
+     "passage_matin": 18,
      "ref_absente": 0,
      "ref_trop_ancienne": 10,
      "ref_incomplete": 0,
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 384,
+   "badges": 387,
    "winners": 68,
    "placed": 169,
-   "expectedWinnersModel": 73.97,
-   "expectedWinnersOdds": 59.33,
-   "stakes": 384,
+   "expectedWinnersModel": 74.43,
+   "expectedWinnersOdds": 59.72,
+   "stakes": 387,
    "returned": 320.7,
-   "yield": -0.1648
+   "yield": -0.1713
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -3690,7 +3690,7 @@
    "distance": 2700,
    "quinte": false,
    "startTime": "2026-12-26T16:17:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-26T16:07:25.321Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -3908,8 +3908,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    5,
+    10,
+    7,
+    14,
+    9
+   ],
+   "winners": [
+    5
+   ]
   },
   {
    "id": "R1C8",
@@ -3921,7 +3929,7 @@
    "distance": 2175,
    "quinte": false,
    "startTime": "2026-12-26T16:35:00.000Z",
-   "status": "a_venir",
+   "status": "provisoire",
    "publishedAt": "2026-12-26T16:07:27.320Z",
    "publishedBeforeStart": true,
    "passStatus": "anticipe",
@@ -4077,8 +4085,15 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    8,
+    9,
+    4,
+    1
+   ],
+   "winners": [
+    8
+   ]
   },
   {
    "id": "R4C3",
@@ -4336,21 +4351,23 @@
    "quinte": false,
    "startTime": "2026-12-26T17:10:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-26T08:33:10.876Z",
+   "publishedAt": "2026-12-26T16:47:30.669Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-26T08:30:29.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-26T16:40:00.000Z",
    "runners": [
     {
      "number": 15,
      "name": "LOLLY STAR",
      "rank": 1,
-     "pWin": 0.1576,
-     "pPlace": 0.3849,
-     "pOdds": 0.123,
-     "odds": 6.9,
-     "value": null,
+     "pWin": 0.1474,
+     "pPlace": 0.3741,
+     "pOdds": 0.114,
+     "odds": 7.4,
+     "value": {
+      "ratio": 1.293
+     },
      "reasons": [
       "+ réussite du driver ou du jockey",
       "+ activité du driver ou du jockey",
@@ -4359,13 +4376,45 @@
      "nonRunner": false
     },
     {
+     "number": 2,
+     "name": "L'ILE D'HAUFOR",
+     "rank": 2,
+     "pWin": 0.1472,
+     "pPlace": 0.3737,
+     "pOdds": 0.1592,
+     "odds": 5.3,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 9,
+     "name": "LA JOCONDE",
+     "rank": 3,
+     "pWin": 0.135,
+     "pPlace": 0.3527,
+     "pOdds": 0.1383,
+     "odds": 6.1,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 5,
      "name": "LUCRECE HAUFOR",
-     "rank": 2,
-     "pWin": 0.1205,
-     "pPlace": 0.3214,
-     "pOdds": 0.1212,
-     "odds": 7,
+     "rank": 4,
+     "pWin": 0.1142,
+     "pPlace": 0.3151,
+     "pOdds": 0.114,
+     "odds": 7.4,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -4375,29 +4424,13 @@
      "nonRunner": false
     },
     {
-     "number": 9,
-     "name": "LA JOCONDE",
-     "rank": 3,
-     "pWin": 0.1129,
-     "pPlace": 0.3074,
-     "pOdds": 0.1147,
-     "odds": 7.4,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 13,
      "name": "L'IDOLE DRY",
-     "rank": 4,
-     "pWin": 0.0946,
-     "pPlace": 0.2719,
-     "pOdds": 0.0975,
-     "odds": 8.7,
+     "rank": 5,
+     "pWin": 0.1009,
+     "pPlace": 0.2895,
+     "pOdds": 0.1042,
+     "odds": 8.1,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -4407,45 +4440,13 @@
      "nonRunner": false
     },
     {
-     "number": 3,
-     "name": "LAURA DE TOUCHYVON",
-     "rank": 5,
-     "pWin": 0.0842,
-     "pPlace": 0.2505,
-     "pOdds": 0.0912,
-     "odds": 9.3,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− réussite du driver ou du jockey",
-      "− activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "L'ILE D'HAUFOR",
-     "rank": 6,
-     "pWin": 0.0831,
-     "pPlace": 0.2484,
-     "pOdds": 0.0866,
-     "odds": 9.8,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 7,
      "name": "LIGUE MESLOISE",
-     "rank": 7,
-     "pWin": 0.0784,
-     "pPlace": 0.2384,
-     "pOdds": 0.0857,
-     "odds": 9.9,
+     "rank": 6,
+     "pWin": 0.071,
+     "pPlace": 0.2263,
+     "pOdds": 0.0767,
+     "odds": 11,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -4457,11 +4458,11 @@
     {
      "number": 14,
      "name": "LADY STARLIGHT",
-     "rank": 8,
-     "pWin": 0.0718,
-     "pPlace": 0.224,
-     "pOdds": 0.0653,
-     "odds": 13,
+     "rank": 7,
+     "pWin": 0.0628,
+     "pPlace": 0.2073,
+     "pOdds": 0.0563,
+     "odds": 15,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -4471,29 +4472,29 @@
      "nonRunner": false
     },
     {
-     "number": 11,
-     "name": "LADY DUCALE",
-     "rank": 9,
-     "pWin": 0.0717,
-     "pPlace": 0.2237,
-     "pOdds": 0.0707,
-     "odds": 12,
+     "number": 3,
+     "name": "LAURA DE TOUCHYVON",
+     "rank": 8,
+     "pWin": 0.0615,
+     "pPlace": 0.2043,
+     "pOdds": 0.0649,
+     "odds": 13,
      "value": null,
      "reasons": [
-      "− déferré des quatre pieds",
-      "+ réussite du driver ou du jockey",
-      "+ taux de victoire en carrière"
+      "+ déferré des quatre pieds",
+      "− réussite du driver ou du jockey",
+      "− activité du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 4,
      "name": "LILY POM MIX",
-     "rank": 10,
-     "pWin": 0.0465,
-     "pPlace": 0.1641,
-     "pOdds": 0.0424,
-     "odds": 20,
+     "rank": 9,
+     "pWin": 0.0487,
+     "pPlace": 0.173,
+     "pOdds": 0.0444,
+     "odds": 19,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -4503,13 +4504,29 @@
      "nonRunner": false
     },
     {
+     "number": 11,
+     "name": "LADY DUCALE",
+     "rank": 10,
+     "pWin": 0.0407,
+     "pPlace": 0.152,
+     "pOdds": 0.0384,
+     "odds": 22,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ réussite du driver ou du jockey",
+      "+ taux de victoire en carrière"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 8,
      "name": "LADIES MOIRE",
      "rank": 11,
-     "pWin": 0.03,
-     "pPlace": 0.1195,
-     "pOdds": 0.0386,
-     "odds": 22,
+     "pWin": 0.038,
+     "pPlace": 0.1449,
+     "pOdds": 0.0496,
+     "odds": 17,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -4522,10 +4539,10 @@
      "number": 10,
      "name": "LAZULITE GEDE",
      "rank": 12,
-     "pWin": 0.0198,
-     "pPlace": 0.0888,
-     "pOdds": 0.0218,
-     "odds": 39,
+     "pWin": 0.0166,
+     "pPlace": 0.08,
+     "pOdds": 0.018,
+     "odds": 47,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -4538,10 +4555,10 @@
      "number": 6,
      "name": "LOVELY DES BROUETS",
      "rank": 13,
-     "pWin": 0.0142,
-     "pPlace": 0.0698,
-     "pOdds": 0.0197,
-     "odds": 43,
+     "pWin": 0.0066,
+     "pPlace": 0.0417,
+     "pOdds": 0.0087,
+     "odds": 97,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -4554,10 +4571,10 @@
      "number": 12,
      "name": "LINKIA DES APRES",
      "rank": 14,
-     "pWin": 0.0088,
-     "pPlace": 0.0496,
-     "pOdds": 0.0139,
-     "odds": 61,
+     "pWin": 0.0053,
+     "pPlace": 0.0356,
+     "pOdds": 0.008,
+     "odds": 105,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -4570,10 +4587,10 @@
      "number": 1,
      "name": "LOUNA D'OR",
      "rank": 15,
-     "pWin": 0.0059,
-     "pPlace": 0.0375,
-     "pOdds": 0.0076,
-     "odds": 111,
+     "pWin": 0.0041,
+     "pPlace": 0.0298,
+     "pOdds": 0.0051,
+     "odds": 164,
      "value": null,
      "reasons": [
       "− réussite du driver ou du jockey",
