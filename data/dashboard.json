@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-26T15:04:28.540Z",
- "dataUpdatedAt": "2026-12-26T15:04:13.276Z",
+ "generatedAt": "2026-12-26T15:07:38.348Z",
+ "dataUpdatedAt": "2026-12-26T15:07:32.925Z",
  "timezone": "UTC",
  "date": "2026-12-26",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -64,9 +64,9 @@
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 23,
+     "passage_matin": 22,
      "ref_absente": 0,
-     "ref_trop_ancienne": 10,
+     "ref_trop_ancienne": 11,
      "ref_incomplete": 0,
      "non_documente": 14
     }
@@ -3135,20 +3135,20 @@
    "quinte": false,
    "startTime": "2026-12-26T15:42:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-26T08:33:00.902Z",
+   "publishedAt": "2026-12-26T15:07:32.925Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
+   "passStatus": "anticipe",
    "oddsSource": "latest_available",
-   "oddsAt": "2026-12-26T08:30:46.000Z",
+   "oddsAt": "2026-12-26T15:00:46.000Z",
    "runners": [
     {
      "number": 4,
      "name": "MYFELLITO",
      "rank": 1,
-     "pWin": 0.1947,
-     "pPlace": 0.4516,
-     "pOdds": 0.1526,
-     "odds": 5.5,
+     "pWin": 0.3409,
+     "pPlace": 0.6462,
+     "pOdds": 0.2996,
+     "odds": 2.8,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -3158,13 +3158,29 @@
      "nonRunner": false
     },
     {
+     "number": 13,
+     "name": "MAHARAJA TOUSSAC",
+     "rank": 2,
+     "pWin": 0.1344,
+     "pPlace": 0.377,
+     "pOdds": 0.0999,
+     "odds": 8.4,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ classements récents",
+      "+ déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 6,
      "name": "MONTANA DE THABE",
-     "rank": 2,
-     "pWin": 0.1445,
-     "pPlace": 0.373,
-     "pOdds": 0.1216,
-     "odds": 6.9,
+     "rank": 3,
+     "pWin": 0.101,
+     "pPlace": 0.3117,
+     "pOdds": 0.0892,
+     "odds": 9.4,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -3176,11 +3192,11 @@
     {
      "number": 3,
      "name": "MALICIOSO",
-     "rank": 3,
-     "pWin": 0.128,
-     "pPlace": 0.3441,
-     "pOdds": 0.1554,
-     "odds": 5.4,
+     "rank": 4,
+     "pWin": 0.0868,
+     "pPlace": 0.2812,
+     "pOdds": 0.1104,
+     "odds": 7.6,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -3190,77 +3206,13 @@
      "nonRunner": false
     },
     {
-     "number": 13,
-     "name": "MAHARAJA TOUSSAC",
-     "rank": 4,
-     "pWin": 0.1034,
-     "pPlace": 0.2976,
-     "pOdds": 0.0699,
-     "odds": 12,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ classements récents",
-      "+ déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 11,
-     "name": "MERCANTOUR",
-     "rank": 5,
-     "pWin": 0.083,
-     "pPlace": 0.2555,
-     "pOdds": 0.1011,
-     "odds": 8.3,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ gains par course",
-      "− gains de l'année"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 9,
-     "name": "MIDNIGHT WAY",
-     "rank": 6,
-     "pWin": 0.0826,
-     "pPlace": 0.2547,
-     "pOdds": 0.0763,
-     "odds": 11,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ gains par course",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 8,
-     "name": "MAESTRO DU COQ",
-     "rank": 7,
-     "pWin": 0.0748,
-     "pPlace": 0.2376,
-     "pOdds": 0.0839,
-     "odds": 10,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ gains par course",
-      "− gains de l'an dernier"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 12,
      "name": "MUFASA DU MAXFRAN",
-     "rank": 8,
-     "pWin": 0.0547,
-     "pPlace": 0.1903,
-     "pOdds": 0.0494,
-     "odds": 17,
+     "rank": 5,
+     "pWin": 0.0765,
+     "pPlace": 0.2577,
+     "pOdds": 0.0763,
+     "odds": 11,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -3270,29 +3222,93 @@
      "nonRunner": false
     },
     {
-     "number": 2,
-     "name": "MAGNUM D'AVRIL",
-     "rank": 9,
-     "pWin": 0.0336,
-     "pPlace": 0.1344,
-     "pOdds": 0.042,
+     "number": 8,
+     "name": "MAESTRO DU COQ",
+     "rank": 6,
+     "pWin": 0.0638,
+     "pPlace": 0.2272,
+     "pOdds": 0.0763,
+     "odds": 11,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "+ gains par course",
+      "− gains de l'an dernier"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 9,
+     "name": "MIDNIGHT WAY",
+     "rank": 7,
+     "pWin": 0.0543,
+     "pPlace": 0.2028,
+     "pOdds": 0.0524,
+     "odds": 16,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "+ gains par course",
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 11,
+     "name": "MERCANTOUR",
+     "rank": 8,
+     "pWin": 0.0341,
+     "pPlace": 0.1459,
+     "pOdds": 0.0419,
      "odds": 20,
      "value": null,
      "reasons": [
-      "− gains par course",
+      "− déferré des quatre pieds",
+      "+ gains par course",
+      "− gains de l'année"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 10,
+     "name": "MARQUIS DES LANDES",
+     "rank": 9,
+     "pWin": 0.0276,
+     "pPlace": 0.1255,
+     "pOdds": 0.0381,
+     "odds": 22,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "− réussite de l'entraîneur",
+      "− taux de victoire en carrière"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 7,
+     "name": "MAO DU PARC",
+     "rank": 10,
+     "pWin": 0.0239,
+     "pPlace": 0.1133,
+     "pOdds": 0.0311,
+     "odds": 27,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
       "− activité du driver ou du jockey",
-      "+ déferré des quatre pieds"
+      "− repos depuis la dernière course"
      ],
      "nonRunner": false
     },
     {
      "number": 5,
      "name": "MAESTRO DU GUIBEL",
-     "rank": 10,
-     "pWin": 0.0262,
-     "pPlace": 0.1123,
-     "pOdds": 0.0365,
-     "odds": 23,
+     "rank": 11,
+     "pWin": 0.0174,
+     "pPlace": 0.0907,
+     "pOdds": 0.0254,
+     "odds": 33,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -3304,64 +3320,48 @@
     {
      "number": 14,
      "name": "MEILLEUR KURYS",
-     "rank": 11,
-     "pWin": 0.0244,
-     "pPlace": 0.1069,
-     "pOdds": 0.0323,
-     "odds": 26,
+     "rank": 12,
+     "pWin": 0.0173,
+     "pPlace": 0.09,
+     "pOdds": 0.024,
+     "odds": 35,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
       "+ déferré des quatre pieds",
       "− repos depuis la dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 2,
+     "name": "MAGNUM D'AVRIL",
+     "rank": 13,
+     "pWin": 0.0131,
+     "pPlace": 0.0741,
+     "pOdds": 0.0164,
+     "odds": 51,
+     "value": null,
+     "reasons": [
+      "− gains par course",
+      "− activité du driver ou du jockey",
+      "+ déferré des quatre pieds"
      ],
      "nonRunner": false
     },
     {
      "number": 1,
      "name": "MAGMA",
-     "rank": 12,
-     "pWin": 0.021,
-     "pPlace": 0.0958,
-     "pOdds": 0.0442,
-     "odds": 19,
+     "rank": 14,
+     "pWin": 0.0089,
+     "pPlace": 0.0566,
+     "pOdds": 0.0191,
+     "odds": 44,
      "value": null,
      "reasons": [
       "− gains par course",
       "− déferré des quatre pieds",
       "− gains de l'année"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 7,
-     "name": "MAO DU PARC",
-     "rank": 13,
-     "pWin": 0.0196,
-     "pPlace": 0.0912,
-     "pOdds": 0.0233,
-     "odds": 36,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− activité du driver ou du jockey",
-      "− repos depuis la dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 10,
-     "name": "MARQUIS DES LANDES",
-     "rank": 14,
-     "pWin": 0.0097,
-     "pPlace": 0.0552,
-     "pOdds": 0.0115,
-     "odds": 73,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "− réussite de l'entraîneur",
-      "− taux de victoire en carrière"
      ],
      "nonRunner": false
     }
