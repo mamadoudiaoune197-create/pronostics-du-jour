@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-26T13:47:46.236Z",
- "dataUpdatedAt": "2026-12-26T13:47:31.624Z",
+ "generatedAt": "2026-12-26T14:07:53.312Z",
+ "dataUpdatedAt": "2026-12-26T14:07:36.460Z",
  "timezone": "UTC",
  "date": "2026-12-26",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-26",
   "j0": "2026-12-23",
-  "races": 413,
+  "races": 415,
   "coverage": {
    "days": 16,
    "incompleteDays": 1,
@@ -50,21 +50,21 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 373,
+    "predicted": 374,
     "counted": 343,
-    "waiting": 10,
+    "waiting": 11,
     "abandoned": 0,
     "excluded": 20,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 51,
+    "predicted": 50,
     "counted": 36,
-    "waiting": 14,
+    "waiting": 13,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 27,
+     "passage_matin": 26,
      "ref_absente": 0,
      "ref_trop_ancienne": 10,
      "ref_incomplete": 0,
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 375,
-   "winners": 67,
-   "placed": 167,
-   "expectedWinnersModel": 72.63,
-   "expectedWinnersOdds": 58.29,
-   "stakes": 375,
-   "returned": 316.5,
-   "yield": -0.156
+   "badges": 377,
+   "winners": 68,
+   "placed": 169,
+   "expectedWinnersModel": 72.95,
+   "expectedWinnersOdds": 58.53,
+   "stakes": 377,
+   "returned": 320.7,
+   "yield": -0.1493
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -1506,7 +1506,7 @@
    "distance": 2700,
    "quinte": false,
    "startTime": "2026-12-26T13:37:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-26T13:27:46.673Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -1658,8 +1658,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    2,
+    7,
+    6,
+    3,
+    4
+   ],
+   "winners": [
+    2
+   ]
   },
   {
    "id": "R3C6",
@@ -1671,7 +1679,7 @@
    "distance": 1900,
    "quinte": false,
    "startTime": "2026-12-26T13:53:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-26T13:47:27.808Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -1875,8 +1883,17 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    2,
+    8,
+    6,
+    14,
+    5,
+    10
+   ],
+   "winners": [
+    2
+   ]
   },
   {
    "id": "R1C4",
@@ -2136,20 +2153,20 @@
    "quinte": false,
    "startTime": "2026-12-26T14:32:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-26T08:32:52.868Z",
+   "publishedAt": "2026-12-26T14:07:32.557Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-26T08:30:29.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-26T14:02:00.000Z",
    "runners": [
     {
      "number": 11,
      "name": "HARTWOOD MAN",
      "rank": 1,
-     "pWin": 0.1541,
-     "pPlace": 0.4001,
-     "pOdds": 0.1497,
-     "odds": 5.6,
+     "pWin": 0.1393,
+     "pPlace": 0.3709,
+     "pOdds": 0.1329,
+     "odds": 6.3,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -2159,45 +2176,13 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "ORANGE VIF",
-     "rank": 2,
-     "pWin": 0.0979,
-     "pPlace": 0.2834,
-     "pOdds": 0.131,
-     "odds": 6.4,
-     "value": null,
-     "reasons": [
-      "− dernière course",
-      "− expérience",
-      "− victoires récentes"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 5,
-     "name": "ANTICO",
-     "rank": 3,
-     "pWin": 0.0953,
-     "pPlace": 0.2775,
-     "pOdds": 0.0864,
-     "odds": 9.7,
-     "value": null,
-     "reasons": [
-      "+ dernière course",
-      "− victoires récentes",
-      "+ taux de victoire en carrière"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 10,
      "name": "TATOO",
-     "rank": 4,
-     "pWin": 0.092,
-     "pPlace": 0.2697,
-     "pOdds": 0.0901,
-     "odds": 9.3,
+     "rank": 2,
+     "pWin": 0.1151,
+     "pPlace": 0.3211,
+     "pOdds": 0.1196,
+     "odds": 7,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -2209,12 +2194,14 @@
     {
      "number": 3,
      "name": "JUDICIOUS GAME",
-     "rank": 5,
-     "pWin": 0.0857,
-     "pPlace": 0.2548,
-     "pOdds": 0.0698,
-     "odds": 12,
-     "value": null,
+     "rank": 3,
+     "pWin": 0.0915,
+     "pPlace": 0.2679,
+     "pOdds": 0.0761,
+     "odds": 11,
+     "value": {
+      "ratio": 1.2024
+     },
      "reasons": [
       "+ dernière course",
       "+ valeur au handicap",
@@ -2223,12 +2210,44 @@
      "nonRunner": false
     },
     {
+     "number": 6,
+     "name": "AMOUAGE",
+     "rank": 4,
+     "pWin": 0.0889,
+     "pPlace": 0.2618,
+     "pOdds": 0.0974,
+     "odds": 8.6,
+     "value": null,
+     "reasons": [
+      "− dernière course",
+      "− classements récents",
+      "+ cinq dernières courses"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 14,
+     "name": "ANIELSKA",
+     "rank": 5,
+     "pWin": 0.0825,
+     "pPlace": 0.2465,
+     "pOdds": 0.0838,
+     "odds": 10,
+     "value": null,
+     "reasons": [
+      "+ dernière course",
+      "− hongre",
+      "− valeur au handicap"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 9,
      "name": "CAREGIVER",
      "rank": 6,
-     "pWin": 0.0796,
-     "pPlace": 0.24,
-     "pOdds": 0.0762,
+     "pWin": 0.0791,
+     "pPlace": 0.2384,
+     "pOdds": 0.0761,
      "odds": 11,
      "value": null,
      "reasons": [
@@ -2239,77 +2258,13 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "AMOUAGE",
-     "rank": 7,
-     "pWin": 0.0682,
-     "pPlace": 0.2115,
-     "pOdds": 0.0698,
-     "odds": 12,
-     "value": null,
-     "reasons": [
-      "− dernière course",
-      "− classements récents",
-      "+ cinq dernières courses"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 12,
-     "name": "IFFROCTA FAL",
-     "rank": 8,
-     "pWin": 0.0643,
-     "pPlace": 0.2013,
-     "pOdds": 0.0599,
-     "odds": 14,
-     "value": null,
-     "reasons": [
-      "+ réussite du driver ou du jockey",
-      "− dernière course",
-      "− hongre"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 14,
-     "name": "ANIELSKA",
-     "rank": 9,
-     "pWin": 0.0597,
-     "pPlace": 0.1893,
-     "pOdds": 0.0559,
-     "odds": 15,
-     "value": null,
-     "reasons": [
-      "+ dernière course",
-      "− hongre",
-      "− valeur au handicap"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 13,
-     "name": "JACK OF TRADES",
-     "rank": 10,
-     "pWin": 0.0595,
-     "pPlace": 0.1887,
-     "pOdds": 0.0599,
-     "odds": 14,
-     "value": null,
-     "reasons": [
-      "− dernière course",
-      "− valeur au handicap",
-      "− activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 7,
      "name": "FURY BOXING",
-     "rank": 11,
-     "pWin": 0.0588,
-     "pPlace": 0.1868,
-     "pOdds": 0.0524,
-     "odds": 16,
+     "rank": 7,
+     "pWin": 0.0791,
+     "pPlace": 0.2383,
+     "pOdds": 0.0761,
+     "odds": 11,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -2319,11 +2274,75 @@
      "nonRunner": false
     },
     {
+     "number": 8,
+     "name": "ORANGE VIF",
+     "rank": 8,
+     "pWin": 0.0679,
+     "pPlace": 0.2101,
+     "pOdds": 0.0838,
+     "odds": 10,
+     "value": null,
+     "reasons": [
+      "− dernière course",
+      "− expérience",
+      "− victoires récentes"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 5,
+     "name": "ANTICO",
+     "rank": 9,
+     "pWin": 0.0666,
+     "pPlace": 0.2069,
+     "pOdds": 0.0558,
+     "odds": 15,
+     "value": null,
+     "reasons": [
+      "+ dernière course",
+      "− victoires récentes",
+      "+ taux de victoire en carrière"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 12,
+     "name": "IFFROCTA FAL",
+     "rank": 10,
+     "pWin": 0.0522,
+     "pPlace": 0.1686,
+     "pOdds": 0.0465,
+     "odds": 18,
+     "value": null,
+     "reasons": [
+      "+ réussite du driver ou du jockey",
+      "− dernière course",
+      "− hongre"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 13,
+     "name": "JACK OF TRADES",
+     "rank": 11,
+     "pWin": 0.0505,
+     "pPlace": 0.1642,
+     "pOdds": 0.0493,
+     "odds": 17,
+     "value": null,
+     "reasons": [
+      "− dernière course",
+      "− valeur au handicap",
+      "− activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 4,
      "name": "LAKE NAIVASHA",
      "rank": 12,
-     "pWin": 0.0406,
-     "pPlace": 0.1365,
+     "pWin": 0.0403,
+     "pPlace": 0.1355,
      "pOdds": 0.0441,
      "odds": 19,
      "value": null,
@@ -2338,10 +2357,10 @@
      "number": 1,
      "name": "ANTINEA",
      "rank": 13,
-     "pWin": 0.0308,
-     "pPlace": 0.1076,
-     "pOdds": 0.0399,
-     "odds": 21,
+     "pWin": 0.0257,
+     "pPlace": 0.092,
+     "pOdds": 0.0322,
+     "odds": 26,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -2354,10 +2373,10 @@
      "number": 2,
      "name": "DSCHINGIS POWER",
      "rank": 14,
-     "pWin": 0.0136,
-     "pPlace": 0.0528,
-     "pOdds": 0.015,
-     "odds": 56,
+     "pWin": 0.0213,
+     "pPlace": 0.078,
+     "pOdds": 0.0262,
+     "odds": 32,
      "value": null,
      "reasons": [
       "− dernière course",
