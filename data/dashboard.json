@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-26T13:28:05.287Z",
- "dataUpdatedAt": "2026-12-26T13:27:50.426Z",
+ "generatedAt": "2026-12-26T13:47:46.236Z",
+ "dataUpdatedAt": "2026-12-26T13:47:31.624Z",
  "timezone": "UTC",
  "date": "2026-12-26",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-26",
   "j0": "2026-12-23",
-  "races": 412,
+  "races": 413,
   "coverage": {
    "days": 16,
    "incompleteDays": 1,
@@ -50,21 +50,21 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 372,
+    "predicted": 373,
     "counted": 343,
-    "waiting": 9,
+    "waiting": 10,
     "abandoned": 0,
     "excluded": 20,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 52,
+    "predicted": 51,
     "counted": 36,
-    "waiting": 15,
+    "waiting": 14,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 28,
+     "passage_matin": 27,
      "ref_absente": 0,
      "ref_trop_ancienne": 10,
      "ref_incomplete": 0,
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 373,
-   "winners": 66,
-   "placed": 166,
-   "expectedWinnersModel": 72.43,
-   "expectedWinnersOdds": 58.12,
-   "stakes": 373,
-   "returned": 311.4,
-   "yield": -0.1651
+   "badges": 375,
+   "winners": 67,
+   "placed": 167,
+   "expectedWinnersModel": 72.63,
+   "expectedWinnersOdds": 58.29,
+   "stakes": 375,
+   "returned": 316.5,
+   "yield": -0.156
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -1249,7 +1249,7 @@
    "distance": 1900,
    "quinte": false,
    "startTime": "2026-12-26T13:20:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-26T13:07:27.361Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -1485,8 +1485,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    12,
+    2,
+    10,
+    14,
+    7
+   ],
+   "winners": [
+    12
+   ]
   },
   {
    "id": "R1C3",
@@ -1662,9 +1670,9 @@
    "name": "PRIX DE WATERMAEL-BOITSFORT",
    "distance": 1900,
    "quinte": false,
-   "startTime": "2026-12-26T13:50:00.000Z",
+   "startTime": "2026-12-26T13:53:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-26T13:27:48.386Z",
+   "publishedAt": "2026-12-26T13:47:27.808Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
    "oddsSource": "H-30",
@@ -1881,20 +1889,20 @@
    "quinte": true,
    "startTime": "2026-12-26T14:15:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-26T08:32:50.917Z",
+   "publishedAt": "2026-12-26T13:47:29.807Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-26T08:30:44.000Z",
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-26T13:45:00.000Z",
    "runners": [
     {
      "number": 12,
      "name": "IRON DU GERS",
      "rank": 1,
-     "pWin": 0.2571,
-     "pPlace": 0.5463,
-     "pOdds": 0.2414,
-     "odds": 3.5,
+     "pWin": 0.275,
+     "pPlace": 0.5718,
+     "pOdds": 0.2639,
+     "odds": 3.2,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -1907,26 +1915,60 @@
      "number": 8,
      "name": "ILEO PIERJI",
      "rank": 2,
-     "pWin": 0.1241,
-     "pPlace": 0.3478,
-     "pOdds": 0.1158,
-     "odds": 7.3,
+     "pWin": 0.1489,
+     "pPlace": 0.3963,
+     "pOdds": 0.1431,
+     "odds": 5.9,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
       "+ classements récents",
-      "+ activité du driver ou du jockey"
+      "+ âge"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 2,
+     "name": "I STILL LOVING YOU",
+     "rank": 3,
+     "pWin": 0.0972,
+     "pPlace": 0.2985,
+     "pOdds": 0.0704,
+     "odds": 12,
+     "value": {
+      "ratio": 1.3807
+     },
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "+ mâle"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 10,
+     "name": "HEADSCOTT",
+     "rank": 4,
+     "pWin": 0.0914,
+     "pPlace": 0.2863,
+     "pOdds": 0.088,
+     "odds": 9.6,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "+ réussite du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 14,
      "name": "HAMILTON DU HAM",
-     "rank": 3,
-     "pWin": 0.1225,
-     "pPlace": 0.3447,
-     "pOdds": 0.1457,
-     "odds": 5.8,
+     "rank": 5,
+     "pWin": 0.0893,
+     "pPlace": 0.2816,
+     "pOdds": 0.1056,
+     "odds": 8,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -1938,11 +1980,11 @@
     {
      "number": 9,
      "name": "IN RED",
-     "rank": 4,
-     "pWin": 0.0935,
-     "pPlace": 0.2873,
-     "pOdds": 0.0994,
-     "odds": 8.5,
+     "rank": 6,
+     "pWin": 0.0791,
+     "pPlace": 0.259,
+     "pOdds": 0.0845,
+     "odds": 10,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -1952,45 +1994,13 @@
      "nonRunner": false
     },
     {
-     "number": 10,
-     "name": "HEADSCOTT",
-     "rank": 5,
-     "pWin": 0.092,
-     "pPlace": 0.2841,
-     "pOdds": 0.0871,
-     "odds": 9.7,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "I STILL LOVING YOU",
-     "rank": 6,
-     "pWin": 0.0856,
-     "pPlace": 0.2703,
-     "pOdds": 0.0604,
-     "odds": 14,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "+ mâle"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 3,
      "name": "HEUREUX DE FLEUR",
      "rank": 7,
-     "pWin": 0.0677,
-     "pPlace": 0.2296,
-     "pOdds": 0.0563,
-     "odds": 15,
+     "pWin": 0.0761,
+     "pPlace": 0.2523,
+     "pOdds": 0.065,
+     "odds": 13,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -2003,10 +2013,10 @@
      "number": 7,
      "name": "ILLUSION JIPAD",
      "rank": 8,
-     "pWin": 0.0549,
-     "pPlace": 0.1981,
-     "pOdds": 0.0604,
-     "odds": 14,
+     "pWin": 0.0506,
+     "pPlace": 0.1896,
+     "pOdds": 0.0563,
+     "odds": 15,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -2019,10 +2029,10 @@
      "number": 5,
      "name": "IMPERATOR D'ELA",
      "rank": 9,
-     "pWin": 0.0485,
-     "pPlace": 0.1815,
-     "pOdds": 0.0528,
-     "odds": 16,
+     "pWin": 0.0428,
+     "pPlace": 0.1683,
+     "pOdds": 0.0469,
+     "odds": 18,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -2032,13 +2042,13 @@
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "GUERRIER CASTELETS",
+     "number": 6,
+     "name": "GINO VIVA",
      "rank": 10,
-     "pWin": 0.0147,
-     "pPlace": 0.0776,
-     "pOdds": 0.0201,
-     "odds": 42,
+     "pWin": 0.0135,
+     "pPlace": 0.0742,
+     "pOdds": 0.0211,
+     "odds": 40,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -2048,29 +2058,45 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "GINO VIVA",
+     "number": 4,
+     "name": "GUERRIER CASTELETS",
      "rank": 11,
-     "pWin": 0.0128,
-     "pPlace": 0.0705,
-     "pOdds": 0.0197,
-     "odds": 43,
+     "pWin": 0.0119,
+     "pPlace": 0.0677,
+     "pOdds": 0.0162,
+     "odds": 52,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
       "− âge",
       "+ déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 13,
+     "name": "GALA DE CRENNES",
+     "rank": 12,
+     "pWin": 0.0099,
+     "pPlace": 0.0595,
+     "pOdds": 0.0188,
+     "odds": 45,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "− âge",
+      "− taux de victoire en carrière"
      ],
      "nonRunner": false
     },
     {
      "number": 1,
      "name": "IOUPY TOLLEVILLE",
-     "rank": 12,
-     "pWin": 0.0095,
-     "pPlace": 0.057,
-     "pOdds": 0.0134,
-     "odds": 63,
+     "rank": 13,
+     "pWin": 0.0077,
+     "pPlace": 0.0502,
+     "pOdds": 0.011,
+     "odds": 77,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -2080,34 +2106,18 @@
      "nonRunner": false
     },
     {
-     "number": 13,
-     "name": "GALA DE CRENNES",
-     "rank": 13,
-     "pWin": 0.0093,
-     "pPlace": 0.056,
-     "pOdds": 0.0172,
-     "odds": 49,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "− âge",
-      "− réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 11,
      "name": "HANNAH",
      "rank": 14,
-     "pWin": 0.0077,
-     "pPlace": 0.0492,
-     "pOdds": 0.0103,
-     "odds": 82,
+     "pWin": 0.0066,
+     "pPlace": 0.0447,
+     "pOdds": 0.0093,
+     "odds": 91,
      "value": null,
      "reasons": [
       "− taux de victoire en carrière",
-      "+ déferré des quatre pieds",
-      "− activité du driver ou du jockey"
+      "− changement de driver ou de jockey",
+      "+ déferré des quatre pieds"
      ],
      "nonRunner": false
     }
