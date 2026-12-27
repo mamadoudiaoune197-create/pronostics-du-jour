@@ -4,11 +4,11 @@
   "statut": "publie",
   "j0": "2026-12-23",
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T08:33:48.114Z",
+  "generatedAt": "2026-12-27T10:47:44.079Z",
   "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526",
   "source": {
     "nom": "API turfinfo du PMU",
-    "dateAcces": "2026-12-27T08:33:48.114Z",
+    "dateAcces": "2026-12-27T10:47:44.079Z",
     "statut": "accessible",
     "restrictions": "Collecte via le client du dépôt; robots.txt respecté, deux secondes au minimum entre requêtes."
   },
@@ -23,5 +23,59 @@
     }
   },
   "limite": "pTop3 et pTop5 sont des probabilités de couverture calculées par le modèle, pas des garanties de rapport.",
-  "courses": []
+  "courses": [
+    {
+      "date": "2026-12-27",
+      "reunion": 3,
+      "course": 2,
+      "hippodrome": "PAU",
+      "heureDepart": "2026-12-27T10:59:00.000Z",
+      "discipline": "PLAT",
+      "nom": "Plat",
+      "fiabilite": "Périmètre principal (Attelé / Plat)",
+      "top5": [
+        1,
+        7,
+        2,
+        8,
+        9
+      ],
+      "tau020": {
+        "K": 6,
+        "numeros": [
+          1,
+          7,
+          2,
+          8,
+          9,
+          5
+        ],
+        "ajoutesAuTop5": [
+          5
+        ],
+        "pTop3": 0.54637,
+        "pTop5": 0.209853
+      },
+      "lambda0003": {
+        "K": 7,
+        "numeros": [
+          1,
+          7,
+          2,
+          8,
+          9,
+          5,
+          6
+        ],
+        "ajoutesAuTop5": [
+          5,
+          6
+        ],
+        "pTop3": 0.693791,
+        "pTop5": 0.401974
+      },
+      "publieLe": "2026-12-27T10:47:44.079Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    }
+  ]
 }
