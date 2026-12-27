@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-27T10:47:44.190Z",
- "dataUpdatedAt": "2026-12-27T10:47:28.126Z",
+ "generatedAt": "2026-12-27T11:07:39.887Z",
+ "dataUpdatedAt": "2026-12-27T11:07:25.347Z",
  "timezone": "UTC",
  "date": "2026-12-27",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -50,21 +50,21 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 390,
+    "predicted": 391,
     "counted": 367,
-    "waiting": 2,
+    "waiting": 3,
     "abandoned": 0,
     "excluded": 21,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 59,
+    "predicted": 58,
     "counted": 36,
-    "waiting": 22,
+    "waiting": 21,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 35,
+     "passage_matin": 34,
      "ref_absente": 0,
      "ref_trop_ancienne": 10,
      "ref_incomplete": 0,
@@ -419,21 +419,23 @@
    "quinte": false,
    "startTime": "2026-12-27T11:31:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-27T08:32:59.826Z",
+   "publishedAt": "2026-12-27T11:07:25.347Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-27T08:30:50.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-27T11:01:00.000Z",
    "runners": [
     {
      "number": 11,
      "name": "AUSPICIOUS",
      "rank": 1,
-     "pWin": 0.2772,
-     "pPlace": 0.6288,
-     "pOdds": 0.2277,
-     "odds": 3.7,
-     "value": null,
+     "pWin": 0.2574,
+     "pPlace": 0.5887,
+     "pOdds": 0.2047,
+     "odds": 4.1,
+     "value": {
+      "ratio": 1.2574
+     },
      "reasons": [
       "+ valeur au handicap",
       "+ classements récents",
@@ -445,11 +447,13 @@
      "number": 15,
      "name": "LEIA ORGANA",
      "rank": 2,
-     "pWin": 0.2173,
-     "pPlace": 0.5473,
-     "pOdds": 0.2006,
-     "odds": 4.2,
-     "value": null,
+     "pWin": 0.1643,
+     "pPlace": 0.4425,
+     "pOdds": 0.1399,
+     "odds": 6,
+     "value": {
+      "ratio": 1.1744
+     },
      "reasons": [
       "+ valeur au handicap",
       "+ gains par course",
@@ -461,11 +465,13 @@
      "number": 6,
      "name": "NARCO NISED",
      "rank": 3,
-     "pWin": 0.1035,
-     "pPlace": 0.3251,
-     "pOdds": 0.0842,
-     "odds": 10,
-     "value": null,
+     "pWin": 0.1191,
+     "pPlace": 0.35,
+     "pOdds": 0.0987,
+     "odds": 8.5,
+     "value": {
+      "ratio": 1.2067
+     },
      "reasons": [
       "+ classements récents",
       "+ réussite du driver ou du jockey",
@@ -474,13 +480,29 @@
      "nonRunner": false
     },
     {
+     "number": 13,
+     "name": "SIMPLY GAME",
+     "rank": 4,
+     "pWin": 0.0754,
+     "pPlace": 0.2442,
+     "pOdds": 0.0893,
+     "odds": 9.4,
+     "value": null,
+     "reasons": [
+      "+ gains par course",
+      "+ dernière course",
+      "− hongre"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 14,
      "name": "LA SAYNIORITA",
-     "rank": 4,
-     "pWin": 0.0759,
-     "pPlace": 0.2544,
-     "pOdds": 0.0842,
-     "odds": 10,
+     "rank": 5,
+     "pWin": 0.0709,
+     "pPlace": 0.2323,
+     "pOdds": 0.0763,
+     "odds": 11,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -490,28 +512,28 @@
      "nonRunner": false
     },
     {
-     "number": 13,
-     "name": "SIMPLY GAME",
-     "rank": 5,
-     "pWin": 0.0729,
-     "pPlace": 0.246,
-     "pOdds": 0.0868,
-     "odds": 9.7,
+     "number": 10,
+     "name": "ENBAKIRUN",
+     "rank": 6,
+     "pWin": 0.063,
+     "pPlace": 0.2107,
+     "pOdds": 0.0646,
+     "odds": 13,
      "value": null,
      "reasons": [
-      "+ gains par course",
-      "+ dernière course",
-      "− hongre"
+      "+ mâle",
+      "+ valeur au handicap",
+      "− dernière course"
      ],
      "nonRunner": false
     },
     {
      "number": 12,
      "name": "BLOOMERALL",
-     "rank": 6,
-     "pWin": 0.0547,
-     "pPlace": 0.1942,
-     "pOdds": 0.0602,
+     "rank": 7,
+     "pWin": 0.0552,
+     "pPlace": 0.1887,
+     "pOdds": 0.06,
      "odds": 14,
      "value": null,
      "reasons": [
@@ -522,29 +544,13 @@
      "nonRunner": false
     },
     {
-     "number": 10,
-     "name": "ENBAKIRUN",
-     "rank": 7,
-     "pWin": 0.0326,
-     "pPlace": 0.1254,
-     "pOdds": 0.029,
-     "odds": 29,
-     "value": null,
-     "reasons": [
-      "+ mâle",
-      "+ valeur au handicap",
-      "− dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 8,
      "name": "POWER GOLD",
      "rank": 8,
-     "pWin": 0.032,
-     "pPlace": 0.1232,
-     "pOdds": 0.0324,
-     "odds": 26,
+     "pWin": 0.0532,
+     "pPlace": 0.1831,
+     "pOdds": 0.06,
+     "odds": 14,
      "value": null,
      "reasons": [
       "+ mâle",
@@ -557,10 +563,10 @@
      "number": 4,
      "name": "ARVEN GLAZ",
      "rank": 9,
-     "pWin": 0.0283,
-     "pPlace": 0.111,
-     "pOdds": 0.0401,
-     "odds": 21,
+     "pWin": 0.0339,
+     "pPlace": 0.1249,
+     "pOdds": 0.0494,
+     "odds": 17,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -573,10 +579,10 @@
      "number": 2,
      "name": "SPELONCATO",
      "rank": 10,
-     "pWin": 0.0283,
-     "pPlace": 0.111,
-     "pOdds": 0.0383,
-     "odds": 22,
+     "pWin": 0.0235,
+     "pPlace": 0.091,
+     "pOdds": 0.03,
+     "odds": 28,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -586,29 +592,13 @@
      "nonRunner": false
     },
     {
-     "number": 3,
-     "name": "MARMOUZ",
-     "rank": 11,
-     "pWin": 0.0184,
-     "pPlace": 0.0763,
-     "pOdds": 0.0263,
-     "odds": 32,
-     "value": null,
-     "reasons": [
-      "− gains par course",
-      "+ cinq dernières courses",
-      "+ expérience"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 5,
      "name": "WOOD STORM",
-     "rank": 12,
-     "pWin": 0.0183,
-     "pPlace": 0.0761,
-     "pOdds": 0.0312,
-     "odds": 27,
+     "rank": 11,
+     "pWin": 0.021,
+     "pPlace": 0.0827,
+     "pOdds": 0.0365,
+     "odds": 23,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -618,13 +608,45 @@
      "nonRunner": false
     },
     {
+     "number": 3,
+     "name": "MARMOUZ",
+     "rank": 12,
+     "pWin": 0.0176,
+     "pPlace": 0.0709,
+     "pOdds": 0.0247,
+     "odds": 34,
+     "value": null,
+     "reasons": [
+      "− gains par course",
+      "+ cinq dernières courses",
+      "+ expérience"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 9,
+     "name": "SILVERO",
+     "rank": 13,
+     "pWin": 0.0165,
+     "pPlace": 0.0669,
+     "pOdds": 0.028,
+     "odds": 30,
+     "value": null,
+     "reasons": [
+      "− classements récents",
+      "− dernière course",
+      "− valeur au handicap"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 16,
      "name": "CANDINETTE",
-     "rank": 13,
-     "pWin": 0.016,
-     "pPlace": 0.0678,
-     "pOdds": 0.0179,
-     "odds": 47,
+     "rank": 14,
+     "pWin": 0.0159,
+     "pPlace": 0.0648,
+     "pOdds": 0.0175,
+     "odds": 48,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -636,11 +658,11 @@
     {
      "number": 7,
      "name": "LIGHT MARC",
-     "rank": 14,
-     "pWin": 0.0093,
-     "pPlace": 0.0419,
-     "pOdds": 0.0175,
-     "odds": 48,
+     "rank": 15,
+     "pWin": 0.0067,
+     "pPlace": 0.0301,
+     "pOdds": 0.0115,
+     "odds": 73,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -652,32 +674,16 @@
     {
      "number": 1,
      "name": "GUJANAIS",
-     "rank": 15,
-     "pWin": 0.0091,
-     "pPlace": 0.0415,
-     "pOdds": 0.0148,
-     "odds": 57,
+     "rank": 16,
+     "pWin": 0.0063,
+     "pPlace": 0.0286,
+     "pOdds": 0.0091,
+     "odds": 92,
      "value": null,
      "reasons": [
       "− valeur au handicap",
       "− classements récents",
       "− réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 9,
-     "name": "SILVERO",
-     "rank": 16,
-     "pWin": 0.0063,
-     "pPlace": 0.03,
-     "pOdds": 0.0087,
-     "odds": 97,
-     "value": null,
-     "reasons": [
-      "− classements récents",
-      "− dernière course",
-      "− valeur au handicap"
      ],
      "nonRunner": false
     }
