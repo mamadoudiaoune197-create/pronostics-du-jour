@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-27T10:07:48.591Z",
- "dataUpdatedAt": "2026-12-27T10:07:27.738Z",
+ "generatedAt": "2026-12-27T10:27:46.678Z",
+ "dataUpdatedAt": "2026-12-27T10:27:32.062Z",
  "timezone": "UTC",
  "date": "2026-12-27",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -64,9 +64,9 @@
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 36,
+     "passage_matin": 35,
      "ref_absente": 0,
-     "ref_trop_ancienne": 10,
+     "ref_trop_ancienne": 11,
      "ref_incomplete": 0,
      "non_documente": 14
     }
@@ -139,11 +139,11 @@
    "name": "PRIX DU BOULEVARD DES PYRENEES",
    "distance": 2000,
    "quinte": false,
-   "startTime": "2026-12-27T10:27:00.000Z",
+   "startTime": "2026-12-27T10:29:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-27T10:07:27.738Z",
+   "publishedAt": "2026-12-27T10:27:30.058Z",
    "publishedBeforeStart": true,
-   "passStatus": "nominal",
+   "passStatus": "tardif",
    "oddsSource": "H-30",
    "oddsAt": "2026-12-27T09:57:00.000Z",
    "runners": [
@@ -244,20 +244,20 @@
    "quinte": false,
    "startTime": "2026-12-27T10:59:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-27T08:32:58.000Z",
+   "publishedAt": "2026-12-27T10:27:32.062Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
+   "passStatus": "anticipe",
    "oddsSource": "latest_available",
-   "oddsAt": "2026-12-27T08:30:07.000Z",
+   "oddsAt": "2026-12-27T10:15:07.000Z",
    "runners": [
     {
      "number": 7,
      "name": "SAINT URIEL",
      "rank": 1,
-     "pWin": 0.2251,
-     "pPlace": 0.5783,
-     "pOdds": 0.2567,
-     "odds": 3.3,
+     "pWin": 0.2131,
+     "pPlace": 0.562,
+     "pOdds": 0.2414,
+     "odds": 3.5,
      "value": null,
      "reasons": [
       "+ mâle",
@@ -267,12 +267,28 @@
      "nonRunner": false
     },
     {
+     "number": 2,
+     "name": "PERSIANA",
+     "rank": 2,
+     "pWin": 0.2103,
+     "pPlace": 0.5576,
+     "pOdds": 0.1877,
+     "odds": 4.5,
+     "value": null,
+     "reasons": [
+      "+ réussite du driver ou du jockey",
+      "+ valeur au handicap",
+      "+ dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 1,
      "name": "MODELE ABSOLU",
-     "rank": 2,
-     "pWin": 0.1899,
-     "pPlace": 0.5212,
-     "pOdds": 0.1436,
+     "rank": 3,
+     "pWin": 0.1885,
+     "pPlace": 0.521,
+     "pOdds": 0.1432,
      "odds": 5.9,
      "value": null,
      "reasons": [
@@ -285,11 +301,11 @@
     {
      "number": 8,
      "name": "ZAGALA",
-     "rank": 3,
-     "pWin": 0.1718,
-     "pPlace": 0.4883,
-     "pOdds": 0.1598,
-     "odds": 5.3,
+     "rank": 4,
+     "pWin": 0.1362,
+     "pPlace": 0.4173,
+     "pOdds": 0.1207,
+     "odds": 7,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -299,29 +315,13 @@
      "nonRunner": false
     },
     {
-     "number": 2,
-     "name": "PERSIANA",
-     "rank": 4,
-     "pWin": 0.1535,
-     "pPlace": 0.4523,
-     "pOdds": 0.1264,
-     "odds": 6.7,
-     "value": null,
-     "reasons": [
-      "+ réussite du driver ou du jockey",
-      "+ valeur au handicap",
-      "+ dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 9,
      "name": "SARI MAN",
      "rank": 5,
-     "pWin": 0.083,
-     "pPlace": 0.2848,
-     "pOdds": 0.116,
-     "odds": 7.3,
+     "pWin": 0.0833,
+     "pPlace": 0.2871,
+     "pOdds": 0.1173,
+     "odds": 7.2,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -334,10 +334,10 @@
      "number": 6,
      "name": "FREJULFE",
      "rank": 6,
-     "pWin": 0.0582,
-     "pPlace": 0.2134,
-     "pOdds": 0.0652,
-     "odds": 13,
+     "pWin": 0.0465,
+     "pPlace": 0.1779,
+     "pOdds": 0.0497,
+     "odds": 17,
      "value": null,
      "reasons": [
       "− victoires récentes",
@@ -347,29 +347,13 @@
      "nonRunner": false
     },
     {
-     "number": 3,
-     "name": "FINEPAL FAL",
-     "rank": 7,
-     "pWin": 0.0473,
-     "pPlace": 0.1796,
-     "pOdds": 0.0471,
-     "odds": 18,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "− poids porté",
-      "− dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 5,
      "name": "FONROMY",
-     "rank": 8,
-     "pWin": 0.0406,
-     "pPlace": 0.1578,
-     "pOdds": 0.0498,
-     "odds": 17,
+     "rank": 7,
+     "pWin": 0.0423,
+     "pPlace": 0.1643,
+     "pOdds": 0.0528,
+     "odds": 16,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -379,13 +363,29 @@
      "nonRunner": false
     },
     {
+     "number": 3,
+     "name": "FINEPAL FAL",
+     "rank": 8,
+     "pWin": 0.0415,
+     "pPlace": 0.1615,
+     "pOdds": 0.0402,
+     "odds": 21,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "− poids porté",
+      "− dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 4,
      "name": "ANODIAC",
      "rank": 9,
-     "pWin": 0.0306,
-     "pPlace": 0.1242,
-     "pOdds": 0.0353,
-     "odds": 24,
+     "pWin": 0.0384,
+     "pPlace": 0.1512,
+     "pOdds": 0.0469,
+     "odds": 18,
      "value": null,
      "reasons": [
       "− dernière course",
