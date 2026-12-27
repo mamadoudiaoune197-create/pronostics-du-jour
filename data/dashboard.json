@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-27T18:07:48.407Z",
- "dataUpdatedAt": "2026-12-27T18:07:31.060Z",
+ "generatedAt": "2026-12-27T18:27:32.222Z",
+ "dataUpdatedAt": "2026-12-27T18:27:29.296Z",
  "timezone": "UTC",
  "date": "2026-12-27",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-27",
   "j0": "2026-12-23",
-  "races": 453,
+  "races": 454,
   "coverage": {
    "days": 17,
    "incompleteDays": 1,
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 421,
+   "badges": 422,
    "winners": 75,
-   "placed": 186,
-   "expectedWinnersModel": 80.77,
-   "expectedWinnersOdds": 64.81,
-   "stakes": 421,
+   "placed": 187,
+   "expectedWinnersModel": 81.2,
+   "expectedWinnersOdds": 65.13,
+   "stakes": 422,
    "returned": 357.8,
-   "yield": -0.1501
+   "yield": -0.1521
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -5425,7 +5425,7 @@
    "distance": 2925,
    "quinte": false,
    "startTime": "2026-12-27T18:02:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-27T17:47:31.141Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -5659,8 +5659,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    10,
+    4,
+    13,
+    14,
+    5
+   ],
+   "winners": [
+    10
+   ]
   },
   {
    "id": "R4C7",
