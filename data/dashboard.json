@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-27T16:27:49.578Z",
- "dataUpdatedAt": "2026-12-27T16:27:32.813Z",
+ "generatedAt": "2026-12-27T16:47:51.140Z",
+ "dataUpdatedAt": "2026-12-27T16:47:33.412Z",
  "timezone": "UTC",
  "date": "2026-12-27",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-27",
   "j0": "2026-12-23",
-  "races": 448,
+  "races": 449,
   "coverage": {
    "days": 17,
    "incompleteDays": 1,
@@ -50,21 +50,21 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 408,
+    "predicted": 409,
     "counted": 367,
-    "waiting": 20,
+    "waiting": 21,
     "abandoned": 0,
     "excluded": 21,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 41,
+    "predicted": 40,
     "counted": 36,
-    "waiting": 4,
+    "waiting": 3,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 17,
+     "passage_matin": 16,
      "ref_absente": 0,
      "ref_trop_ancienne": 10,
      "ref_incomplete": 0,
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 416,
+   "badges": 417,
    "winners": 75,
-   "placed": 184,
-   "expectedWinnersModel": 79.66,
-   "expectedWinnersOdds": 63.93,
-   "stakes": 416,
+   "placed": 185,
+   "expectedWinnersModel": 79.87,
+   "expectedWinnersOdds": 64.11,
+   "stakes": 417,
    "returned": 357.8,
-   "yield": -0.1399
+   "yield": -0.142
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -4246,7 +4246,7 @@
    "distance": 2150,
    "quinte": false,
    "startTime": "2026-12-27T16:18:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-27T16:03:46.869Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -4512,8 +4512,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    6,
+    2,
+    1,
+    9,
+    8
+   ],
+   "winners": [
+    6
+   ]
   },
   {
    "id": "R1C8",
@@ -4988,21 +4996,23 @@
    "quinte": false,
    "startTime": "2026-12-27T17:10:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-27T08:33:35.848Z",
+   "publishedAt": "2026-12-27T16:47:29.407Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-27T08:30:58.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-27T16:40:00.000Z",
    "runners": [
     {
      "number": 8,
      "name": "MISS DE BAILLE",
      "rank": 1,
-     "pWin": 0.232,
-     "pPlace": 0.5496,
-     "pOdds": 0.1438,
-     "odds": 5.9,
-     "value": null,
+     "pWin": 0.3023,
+     "pPlace": 0.6543,
+     "pOdds": 0.2167,
+     "odds": 3.9,
+     "value": {
+      "ratio": 1.395
+     },
      "reasons": [
       "+ victoires récentes",
       "+ réussite de l'entraîneur",
@@ -5011,29 +5021,13 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "MELODY LUDOISE",
-     "rank": 2,
-     "pWin": 0.2162,
-     "pPlace": 0.5284,
-     "pOdds": 0.2292,
-     "odds": 3.7,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ réussite du driver ou du jockey",
-      "+ déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 10,
      "name": "MAMMA MIA DE LOU",
-     "rank": 3,
-     "pWin": 0.1339,
-     "pPlace": 0.3942,
-     "pOdds": 0.139,
-     "odds": 6.1,
+     "rank": 2,
+     "pWin": 0.1939,
+     "pPlace": 0.5192,
+     "pOdds": 0.2415,
+     "odds": 3.5,
      "value": null,
      "reasons": [
       "− même driver ou jockey",
@@ -5045,11 +5039,11 @@
     {
      "number": 4,
      "name": "MA AM CHENU",
-     "rank": 4,
-     "pWin": 0.1255,
-     "pPlace": 0.3781,
-     "pOdds": 0.1146,
-     "odds": 7.4,
+     "rank": 3,
+     "pWin": 0.154,
+     "pPlace": 0.4528,
+     "pOdds": 0.1595,
+     "odds": 5.3,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -5059,13 +5053,29 @@
      "nonRunner": false
     },
     {
+     "number": 6,
+     "name": "MELODY LUDOISE",
+     "rank": 4,
+     "pWin": 0.1384,
+     "pPlace": 0.4239,
+     "pOdds": 0.1342,
+     "odds": 6.3,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ réussite du driver ou du jockey",
+      "+ déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 9,
      "name": "MYGIRL DES FORGES",
      "rank": 5,
-     "pWin": 0.0796,
-     "pPlace": 0.2783,
-     "pOdds": 0.0771,
-     "odds": 11,
+     "pWin": 0.0817,
+     "pPlace": 0.2998,
+     "pOdds": 0.0845,
+     "odds": 10,
      "value": null,
      "reasons": [
       "+ réussite de l'entraîneur",
@@ -5075,29 +5085,13 @@
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "MAYA GERBEHAYE",
-     "rank": 6,
-     "pWin": 0.075,
-     "pPlace": 0.2671,
-     "pOdds": 0.0865,
-     "odds": 9.8,
-     "value": null,
-     "reasons": [
-      "+ déferré partiellement",
-      "− déferré des quatre pieds",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 5,
      "name": "MARIANNE",
-     "rank": 7,
-     "pWin": 0.0587,
-     "pPlace": 0.225,
-     "pOdds": 0.0857,
-     "odds": 9.9,
+     "rank": 6,
+     "pWin": 0.0485,
+     "pPlace": 0.2092,
+     "pOdds": 0.0704,
+     "odds": 12,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -5107,29 +5101,29 @@
      "nonRunner": false
     },
     {
-     "number": 2,
-     "name": "MY BLACK CADENCE",
-     "rank": 8,
-     "pWin": 0.0353,
-     "pPlace": 0.1569,
-     "pOdds": 0.0652,
-     "odds": 13,
+     "number": 7,
+     "name": "MAYA GERBEHAYE",
+     "rank": 7,
+     "pWin": 0.0378,
+     "pPlace": 0.1754,
+     "pOdds": 0.0367,
+     "odds": 23,
      "value": null,
      "reasons": [
+      "+ déferré partiellement",
       "− déferré des quatre pieds",
-      "− même driver ou jockey",
-      "− réussite du driver ou du jockey"
+      "+ activité du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 1,
      "name": "MAYA DES GENETS",
-     "rank": 9,
-     "pWin": 0.0248,
-     "pPlace": 0.1217,
-     "pOdds": 0.0314,
-     "odds": 27,
+     "rank": 8,
+     "pWin": 0.019,
+     "pPlace": 0.108,
+     "pOdds": 0.0235,
+     "odds": 36,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -5139,13 +5133,29 @@
      "nonRunner": false
     },
     {
+     "number": 2,
+     "name": "MY BLACK CADENCE",
+     "rank": 9,
+     "pWin": 0.0126,
+     "pPlace": 0.0808,
+     "pOdds": 0.0176,
+     "odds": 48,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "− même driver ou jockey",
+      "− réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 3,
      "name": "MUSE DE MONTCEAU",
      "rank": 10,
-     "pWin": 0.019,
-     "pPlace": 0.1005,
-     "pOdds": 0.0274,
-     "odds": 31,
+     "pWin": 0.0118,
+     "pPlace": 0.0768,
+     "pOdds": 0.0154,
+     "odds": 55,
      "value": null,
      "reasons": [
       "− réussite de l'entraîneur",
