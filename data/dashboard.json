@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-28T12:28:09.233Z",
- "dataUpdatedAt": "2026-12-28T12:27:54.810Z",
+ "generatedAt": "2026-12-28T12:47:54.632Z",
+ "dataUpdatedAt": "2026-12-28T12:47:34.349Z",
  "timezone": "UTC",
  "date": "2026-12-28",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-28",
   "j0": "2026-12-23",
-  "races": 463,
+  "races": 464,
   "coverage": {
    "days": 18,
    "incompleteDays": 1,
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 422,
+    "predicted": 423,
     "counted": 390,
-    "waiting": 9,
+    "waiting": 10,
     "abandoned": 0,
     "excluded": 23,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 32,
+    "predicted": 31,
     "counted": 7,
-    "waiting": 25,
+    "waiting": 24,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 427,
-   "winners": 75,
-   "placed": 188,
-   "expectedWinnersModel": 82.88,
-   "expectedWinnersOdds": 66.51,
-   "stakes": 427,
-   "returned": 357.8,
-   "yield": -0.1621
+   "badges": 428,
+   "winners": 76,
+   "placed": 189,
+   "expectedWinnersModel": 83.13,
+   "expectedWinnersOdds": 66.73,
+   "stakes": 428,
+   "returned": 360.3,
+   "yield": -0.1582
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -1565,7 +1565,7 @@
    "distance": 2550,
    "quinte": false,
    "startTime": "2026-12-28T12:27:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-28T12:07:31.546Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -1783,8 +1783,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    6,
+    1,
+    4,
+    3,
+    11
+   ],
+   "winners": [
+    6
+   ]
   },
   {
    "id": "R1C5",
@@ -2110,36 +2118,20 @@
    "quinte": false,
    "startTime": "2026-12-28T13:12:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-28T00:58:26.984Z",
+   "publishedAt": "2026-12-28T12:47:30.318Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-28T12:42:00.000Z",
    "runners": [
-    {
-     "number": 5,
-     "name": "KAPORAL CARISAIE",
-     "rank": 1,
-     "pWin": 0.3227,
-     "pPlace": 0.674,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ âge",
-      "+ déferré des quatre pieds",
-      "+ réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 11,
      "name": "KOTKIE",
-     "rank": 2,
-     "pWin": 0.2647,
-     "pPlace": 0.614,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.5374,
+     "pPlace": 0.8915,
+     "pOdds": 0.5286,
+     "odds": 1.6,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -2149,13 +2141,29 @@
      "nonRunner": false
     },
     {
+     "number": 5,
+     "name": "KAPORAL CARISAIE",
+     "rank": 2,
+     "pWin": 0.2522,
+     "pPlace": 0.7197,
+     "pOdds": 0.2226,
+     "odds": 3.8,
+     "value": null,
+     "reasons": [
+      "+ âge",
+      "+ déferré des quatre pieds",
+      "+ réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 9,
      "name": "JAZZ PAT",
      "rank": 3,
-     "pWin": 0.151,
-     "pPlace": 0.4493,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1127,
+     "pPlace": 0.4862,
+     "pOdds": 0.1159,
+     "odds": 7.3,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -2165,29 +2173,13 @@
      "nonRunner": false
     },
     {
-     "number": 1,
-     "name": "INCA DE MONE",
-     "rank": 4,
-     "pWin": 0.0633,
-     "pPlace": 0.2555,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "+ réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 4,
      "name": "HASPARNE DUEM",
-     "rank": 5,
-     "pWin": 0.0463,
-     "pPlace": 0.2063,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.0222,
+     "pPlace": 0.1715,
+     "pOdds": 0.0282,
+     "odds": 30,
      "value": null,
      "reasons": [
       "+ mâle",
@@ -2197,29 +2189,13 @@
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "JEU INTERDIT",
-     "rank": 6,
-     "pWin": 0.0415,
-     "pPlace": 0.1912,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ taux de victoire en carrière",
-      "− classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 10,
      "name": "IRON D'ESPOIR",
-     "rank": 7,
-     "pWin": 0.0338,
-     "pPlace": 0.1659,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0173,
+     "pPlace": 0.145,
+     "pOdds": 0.0235,
+     "odds": 36,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -2229,45 +2205,45 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "HARONA D'OLIVERIE",
-     "rank": 8,
-     "pWin": 0.0274,
-     "pPlace": 0.1436,
-     "pOdds": null,
-     "odds": null,
+     "number": 7,
+     "name": "JEU INTERDIT",
+     "rank": 6,
+     "pWin": 0.0127,
+     "pPlace": 0.1181,
+     "pOdds": 0.016,
+     "odds": 53,
      "value": null,
      "reasons": [
-      "+ déferré des quatre pieds",
-      "− âge",
-      "− hongre"
+      "− déferré des quatre pieds",
+      "+ taux de victoire en carrière",
+      "− classements récents"
      ],
      "nonRunner": false
     },
     {
-     "number": 2,
-     "name": "ILTON DU BRAY",
-     "rank": 9,
-     "pWin": 0.0216,
-     "pPlace": 0.1216,
-     "pOdds": null,
-     "odds": null,
+     "number": 1,
+     "name": "INCA DE MONE",
+     "rank": 7,
+     "pWin": 0.0123,
+     "pPlace": 0.1152,
+     "pOdds": 0.0136,
+     "odds": 62,
      "value": null,
      "reasons": [
-      "− activité du driver ou du jockey",
-      "− taux de victoire en carrière",
-      "+ déferré des quatre pieds"
+      "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "+ réussite de l'entraîneur"
      ],
      "nonRunner": false
     },
     {
      "number": 8,
      "name": "GALIBOT DE L'ISOP",
-     "rank": 10,
-     "pWin": 0.0155,
-     "pPlace": 0.0965,
-     "pOdds": null,
-     "odds": null,
+     "rank": 8,
+     "pWin": 0.0108,
+     "pPlace": 0.1059,
+     "pOdds": 0.0176,
+     "odds": 48,
      "value": null,
      "reasons": [
       "− âge",
@@ -2279,16 +2255,48 @@
     {
      "number": 3,
      "name": "HADES DE SUCE",
-     "rank": 11,
-     "pWin": 0.0122,
-     "pPlace": 0.0821,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0091,
+     "pPlace": 0.0946,
+     "pOdds": 0.0157,
+     "odds": 54,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
       "− âge",
       "− activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 6,
+     "name": "HARONA D'OLIVERIE",
+     "rank": 10,
+     "pWin": 0.0083,
+     "pPlace": 0.0886,
+     "pOdds": 0.0113,
+     "odds": 75,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "− âge",
+      "− hongre"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 2,
+     "name": "ILTON DU BRAY",
+     "rank": 11,
+     "pWin": 0.005,
+     "pPlace": 0.0636,
+     "pOdds": 0.007,
+     "odds": 120,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "− taux de victoire en carrière",
+      "+ déferré des quatre pieds"
      ],
      "nonRunner": false
     }
