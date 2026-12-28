@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-28T15:27:42.642Z",
- "dataUpdatedAt": "2026-12-28T15:27:29.598Z",
+ "generatedAt": "2026-12-28T15:47:55.315Z",
+ "dataUpdatedAt": "2026-12-28T15:47:37.655Z",
  "timezone": "UTC",
  "date": "2026-12-28",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-28",
   "j0": "2026-12-23",
-  "races": 472,
+  "races": 473,
   "coverage": {
    "days": 18,
    "incompleteDays": 1,
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 432,
+    "predicted": 433,
     "counted": 390,
-    "waiting": 19,
+    "waiting": 20,
     "abandoned": 0,
     "excluded": 23,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 22,
+    "predicted": 21,
     "counted": 7,
-    "waiting": 15,
+    "waiting": 14,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -3680,7 +3680,7 @@
    "distance": 3500,
    "quinte": false,
    "startTime": "2026-12-28T15:20:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-28T15:07:31.425Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -3880,8 +3880,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    6,
+    8,
+    7,
+    4,
+    10
+   ],
+   "winners": [
+    6
+   ]
   },
   {
    "id": "R3C1",
@@ -4137,9 +4145,9 @@
    "name": "PRIX DE LA SAINT SYLVESTRE",
    "distance": 2400,
    "quinte": false,
-   "startTime": "2026-12-28T15:52:00.000Z",
+   "startTime": "2026-12-28T15:54:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-28T15:27:27.601Z",
+   "publishedAt": "2026-12-28T15:47:33.503Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
    "oddsSource": "H-30",
@@ -4416,22 +4424,22 @@
    "name": "PRIX DU REVEILLON DU 31 DECEMBRE 2026",
    "distance": 2400,
    "quinte": false,
-   "startTime": "2026-12-28T16:09:00.000Z",
+   "startTime": "2026-12-28T16:10:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-28T00:58:46.954Z",
+   "publishedAt": "2026-12-28T15:47:35.652Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-28T15:39:00.000Z",
    "runners": [
     {
      "number": 6,
      "name": "JAGUAR DE DALINE",
      "rank": 1,
-     "pWin": 0.1391,
-     "pPlace": 0.3499,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.2345,
+     "pPlace": 0.5121,
+     "pOdds": 0.2166,
+     "odds": 3.9,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -4444,10 +4452,10 @@
      "number": 2,
      "name": "JADE FOR EVER",
      "rank": 2,
-     "pWin": 0.1317,
-     "pPlace": 0.3373,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.2111,
+     "pPlace": 0.4811,
+     "pOdds": 0.1965,
+     "odds": 4.3,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -4457,125 +4465,13 @@
      "nonRunner": false
     },
     {
-     "number": 3,
-     "name": "JACADI D'ARGILIN",
-     "rank": 3,
-     "pWin": 0.0918,
-     "pPlace": 0.2627,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− taux de victoire en carrière",
-      "+ déferré des quatre pieds",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 1,
-     "name": "IVAJALE",
-     "rank": 4,
-     "pWin": 0.0908,
-     "pPlace": 0.2607,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ place à la corde",
-      "+ déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 12,
-     "name": "JEEN LOVER",
-     "rank": 5,
-     "pWin": 0.0843,
-     "pPlace": 0.2474,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ déferré des quatre pieds",
-      "− place à la corde"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 13,
-     "name": "JAHIA DU TRIO",
-     "rank": 6,
-     "pWin": 0.0778,
-     "pPlace": 0.2337,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− place à la corde",
-      "+ taux de victoire en carrière"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 8,
-     "name": "INFERNO POURPRE",
-     "rank": 7,
-     "pWin": 0.0691,
-     "pPlace": 0.2149,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ déferré des quatre pieds",
-      "− âge"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 7,
-     "name": "JERICHO VEDAQUAIS",
-     "rank": 8,
-     "pWin": 0.0621,
-     "pPlace": 0.1991,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ taux de victoire en carrière",
-      "− repos depuis la dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 11,
-     "name": "JACK QUICK",
-     "rank": 9,
-     "pWin": 0.0594,
-     "pPlace": 0.1927,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "+ déferré des quatre pieds",
-      "− place à la corde"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 14,
      "name": "IO DOMENICO",
-     "rank": 10,
-     "pWin": 0.0535,
-     "pPlace": 0.1788,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.0876,
+     "pPlace": 0.2697,
+     "pOdds": 0.0982,
+     "odds": 8.6,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -4585,29 +4481,93 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "ILESLOR DES KECHES",
-     "rank": 11,
-     "pWin": 0.0524,
-     "pPlace": 0.1763,
-     "pOdds": null,
-     "odds": null,
+     "number": 1,
+     "name": "IVAJALE",
+     "rank": 4,
+     "pWin": 0.0736,
+     "pPlace": 0.2389,
+     "pOdds": 0.0704,
+     "odds": 12,
      "value": null,
      "reasons": [
-      "− activité du driver ou du jockey",
+      "+ activité du driver ou du jockey",
+      "+ place à la corde",
+      "+ déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 7,
+     "name": "JERICHO VEDAQUAIS",
+     "rank": 5,
+     "pWin": 0.0724,
+     "pPlace": 0.2362,
+     "pOdds": 0.0768,
+     "odds": 11,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ taux de victoire en carrière",
+      "− repos depuis la dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 3,
+     "name": "JACADI D'ARGILIN",
+     "rank": 6,
+     "pWin": 0.064,
+     "pPlace": 0.2164,
+     "pOdds": 0.0603,
+     "odds": 14,
+     "value": null,
+     "reasons": [
+      "− taux de victoire en carrière",
       "+ déferré des quatre pieds",
-      "− âge"
+      "+ classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 10,
+     "name": "JENUFA",
+     "rank": 7,
+     "pWin": 0.0519,
+     "pPlace": 0.1867,
+     "pOdds": 0.0704,
+     "odds": 12,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "− hongre",
+      "− place à la corde"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 13,
+     "name": "JAHIA DU TRIO",
+     "rank": 8,
+     "pWin": 0.0402,
+     "pPlace": 0.1556,
+     "pOdds": 0.0384,
+     "odds": 22,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "− place à la corde",
+      "+ taux de victoire en carrière"
      ],
      "nonRunner": false
     },
     {
      "number": 4,
      "name": "IL MIO",
-     "rank": 12,
-     "pWin": 0.0332,
-     "pPlace": 0.1268,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0389,
+     "pPlace": 0.152,
+     "pOdds": 0.0469,
+     "odds": 18,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -4617,34 +4577,82 @@
      "nonRunner": false
     },
     {
+     "number": 11,
+     "name": "JACK QUICK",
+     "rank": 10,
+     "pWin": 0.032,
+     "pPlace": 0.1322,
+     "pOdds": 0.0325,
+     "odds": 26,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "− place à la corde"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 8,
+     "name": "INFERNO POURPRE",
+     "rank": 11,
+     "pWin": 0.0311,
+     "pPlace": 0.1296,
+     "pOdds": 0.0302,
+     "odds": 28,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "− âge"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 5,
+     "name": "ILESLOR DES KECHES",
+     "rank": 12,
+     "pWin": 0.0256,
+     "pPlace": 0.1126,
+     "pOdds": 0.0264,
+     "odds": 32,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "− âge"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 12,
+     "name": "JEEN LOVER",
+     "rank": 13,
+     "pWin": 0.0247,
+     "pPlace": 0.1096,
+     "pOdds": 0.0222,
+     "odds": 38,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "− place à la corde"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 9,
      "name": "JIDEO STREET",
-     "rank": 13,
-     "pWin": 0.0312,
-     "pPlace": 0.1212,
-     "pOdds": null,
-     "odds": null,
+     "rank": 14,
+     "pWin": 0.0125,
+     "pPlace": 0.0674,
+     "pOdds": 0.0141,
+     "odds": 60,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
       "+ mâle",
       "+ déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 10,
-     "name": "JENUFA",
-     "rank": 14,
-     "pWin": 0.0235,
-     "pPlace": 0.0986,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "− hongre",
-      "− place à la corde"
      ],
      "nonRunner": false
     }
