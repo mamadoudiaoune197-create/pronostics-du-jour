@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-28T17:07:48.417Z",
- "dataUpdatedAt": "2026-12-28T17:07:31.115Z",
+ "generatedAt": "2026-12-28T17:27:49.202Z",
+ "dataUpdatedAt": "2026-12-28T17:27:32.706Z",
  "timezone": "UTC",
  "date": "2026-12-28",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-28",
   "j0": "2026-12-23",
-  "races": 478,
+  "races": 479,
   "coverage": {
    "days": 18,
    "incompleteDays": 1,
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 438,
+    "predicted": 439,
     "counted": 390,
-    "waiting": 25,
+    "waiting": 26,
     "abandoned": 0,
     "excluded": 23,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 16,
+    "predicted": 15,
     "counted": 7,
-    "waiting": 9,
+    "waiting": 8,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 436,
+   "badges": 438,
    "winners": 77,
    "placed": 191,
-   "expectedWinnersModel": 84.48,
-   "expectedWinnersOdds": 67.82,
-   "stakes": 436,
+   "expectedWinnersModel": 84.7,
+   "expectedWinnersOdds": 68,
+   "stakes": 438,
    "returned": 362.6,
-   "yield": -0.1683
+   "yield": -0.1721
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -5266,7 +5266,7 @@
    "distance": 2400,
    "quinte": false,
    "startTime": "2026-12-28T17:04:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-28T16:47:25.667Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -5534,8 +5534,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    1,
+    16,
+    10,
+    7,
+    4
+   ],
+   "winners": [
+    1
+   ]
   },
   {
    "id": "R3C4",
@@ -5793,11 +5801,11 @@
    "name": "PRIX ASSOCIATION PORNICHET PETANQUE",
    "distance": 2100,
    "quinte": false,
-   "startTime": "2026-12-28T17:37:00.000Z",
+   "startTime": "2026-12-28T17:39:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-28T17:07:29.112Z",
+   "publishedAt": "2026-12-28T17:27:28.365Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
+   "passStatus": "nominal",
    "oddsSource": "H-30",
    "oddsAt": "2026-12-28T17:07:00.000Z",
    "runners": [
@@ -6076,84 +6084,38 @@
    "quinte": false,
    "startTime": "2026-12-28T17:54:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-28T00:58:58.988Z",
+   "publishedAt": "2026-12-28T17:27:30.366Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-28T17:24:00.000Z",
    "runners": [
     {
      "number": 3,
      "name": "MENTIONNAL",
      "rank": 1,
-     "pWin": 0.228,
-     "pPlace": 0.5082,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.4109,
+     "pPlace": 0.7251,
+     "pOdds": 0.3494,
+     "odds": 2.4,
+     "value": {
+      "ratio": 1.176
+     },
      "reasons": [
-      "+ déferré des quatre pieds",
       "+ activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
       "+ mâle"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 6,
-     "name": "MEGA DJOB",
-     "rank": 2,
-     "pWin": 0.152,
-     "pPlace": 0.3956,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ déferré partiellement",
-      "− déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 11,
-     "name": "MARQUIS D'ARM",
-     "rank": 3,
-     "pWin": 0.1313,
-     "pPlace": 0.3596,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ activité du driver ou du jockey",
-      "− place à la corde"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 13,
-     "name": "MARCELLO DOLUCIO",
-     "rank": 4,
-     "pWin": 0.1201,
-     "pPlace": 0.3388,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ classements récents",
-      "+ gains par course"
      ],
      "nonRunner": false
     },
     {
      "number": 5,
      "name": "MAXIMUS VILLAM",
-     "rank": 5,
-     "pWin": 0.1021,
-     "pPlace": 0.3036,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.1124,
+     "pPlace": 0.3544,
+     "pOdds": 0.1089,
+     "odds": 7.7,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -6163,13 +6125,29 @@
      "nonRunner": false
     },
     {
+     "number": 13,
+     "name": "MARCELLO DOLUCIO",
+     "rank": 3,
+     "pWin": 0.1111,
+     "pPlace": 0.3516,
+     "pOdds": 0.1035,
+     "odds": 8.1,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "+ classements récents",
+      "+ gains par course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 1,
      "name": "MANHATTAN BEAT",
-     "rank": 6,
-     "pWin": 0.0656,
-     "pPlace": 0.2234,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.0722,
+     "pPlace": 0.2631,
+     "pOdds": 0.0762,
+     "odds": 11,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -6181,11 +6159,11 @@
     {
      "number": 7,
      "name": "MIKONOS DU ROSAY",
-     "rank": 7,
-     "pWin": 0.0654,
-     "pPlace": 0.223,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0717,
+     "pPlace": 0.262,
+     "pOdds": 0.0762,
+     "odds": 11,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -6197,16 +6175,48 @@
     {
      "number": 4,
      "name": "MOGALDO DU PARC",
-     "rank": 8,
-     "pWin": 0.0303,
-     "pPlace": 0.129,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0589,
+     "pPlace": 0.2288,
+     "pOdds": 0.0762,
+     "odds": 11,
      "value": null,
      "reasons": [
-      "− activité du driver ou du jockey",
       "− déferré des quatre pieds",
-      "− gains de l'année"
+      "− activité du driver ou du jockey",
+      "+ réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 11,
+     "name": "MARQUIS D'ARM",
+     "rank": 7,
+     "pWin": 0.043,
+     "pPlace": 0.1839,
+     "pOdds": 0.0365,
+     "odds": 23,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "− place à la corde"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 9,
+     "name": "MENINO",
+     "rank": 8,
+     "pWin": 0.0298,
+     "pPlace": 0.142,
+     "pOdds": 0.0466,
+     "odds": 18,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "− réussite de l'entraîneur",
+      "− taux de victoire en carrière"
      ],
      "nonRunner": false
     },
@@ -6214,10 +6224,10 @@
      "number": 14,
      "name": "MACCHIATO ABSOLUTE",
      "rank": 9,
-     "pWin": 0.0266,
-     "pPlace": 0.1175,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0284,
+     "pPlace": 0.1373,
+     "pOdds": 0.0365,
+     "odds": 23,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -6227,13 +6237,29 @@
      "nonRunner": false
     },
     {
+     "number": 2,
+     "name": "MYSTERIOUS LOVE",
+     "rank": 10,
+     "pWin": 0.026,
+     "pPlace": 0.1289,
+     "pOdds": 0.0419,
+     "odds": 20,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "− activité du driver ou du jockey",
+      "+ place à la corde"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 10,
      "name": "MISTER ELJI",
-     "rank": 10,
-     "pWin": 0.0218,
-     "pPlace": 0.1019,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.0145,
+     "pPlace": 0.0855,
+     "pOdds": 0.0186,
+     "odds": 45,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -6243,29 +6269,13 @@
      "nonRunner": false
     },
     {
-     "number": 12,
-     "name": "MICA DE FARCHAT",
-     "rank": 11,
-     "pWin": 0.0195,
-     "pPlace": 0.0944,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré partiellement",
-      "− déferré des quatre pieds",
-      "− place à la corde"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 8,
      "name": "MISTER PAUL",
      "rank": 12,
-     "pWin": 0.0133,
-     "pPlace": 0.0719,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0128,
+     "pPlace": 0.0783,
+     "pOdds": 0.0186,
+     "odds": 45,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -6275,34 +6285,18 @@
      "nonRunner": false
     },
     {
-     "number": 9,
-     "name": "MENINO",
+     "number": 12,
+     "name": "MICA DE FARCHAT",
      "rank": 13,
-     "pWin": 0.013,
-     "pPlace": 0.0706,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0085,
+     "pPlace": 0.0591,
+     "pOdds": 0.0109,
+     "odds": 77,
      "value": null,
      "reasons": [
+      "+ déferré partiellement",
       "− déferré des quatre pieds",
-      "− réussite de l'entraîneur",
-      "− activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "MYSTERIOUS LOVE",
-     "rank": 14,
-     "pWin": 0.0109,
-     "pPlace": 0.0624,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "− activité du driver ou du jockey",
-      "+ place à la corde"
+      "− place à la corde"
      ],
      "nonRunner": false
     }
