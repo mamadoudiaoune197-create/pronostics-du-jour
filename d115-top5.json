@@ -4,11 +4,11 @@
   "statut": "publie",
   "j0": "2026-12-23",
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T14:07:50.984Z",
+  "generatedAt": "2026-12-28T14:27:48.535Z",
   "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526",
   "source": {
     "nom": "API turfinfo du PMU",
-    "dateAcces": "2026-12-28T14:07:50.984Z",
+    "dateAcces": "2026-12-28T14:27:48.535Z",
     "statut": "accessible",
     "restrictions": "Collecte via le client du dépôt; robots.txt respecté, deux secondes au minimum entre requêtes."
   },
@@ -748,6 +748,116 @@
         "pTop5": 0.546385
       },
       "publieLe": "2026-12-28T14:07:50.854Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-28",
+      "reunion": 1,
+      "course": 8,
+      "hippodrome": "PAU",
+      "heureDepart": "2026-12-28T14:40:00.000Z",
+      "discipline": "HAIE",
+      "nom": "Obstacle",
+      "fiabilite": "Hors périmètre principal (Monté / Obstacle)",
+      "top5": [
+        1,
+        2,
+        6,
+        9,
+        5
+      ],
+      "tau020": {
+        "K": 8,
+        "numeros": [
+          1,
+          2,
+          6,
+          9,
+          5,
+          13,
+          11,
+          7
+        ],
+        "ajoutesAuTop5": [
+          13,
+          11,
+          7
+        ],
+        "pTop3": 0.394562,
+        "pTop5": 0.134193
+      },
+      "lambda0003": {
+        "K": 6,
+        "numeros": [
+          1,
+          2,
+          6,
+          9,
+          5,
+          13
+        ],
+        "ajoutesAuTop5": [
+          13
+        ],
+        "pTop3": 0.212825,
+        "pTop5": 0.030303
+      },
+      "publieLe": "2026-12-28T14:27:48.405Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-28",
+      "reunion": 2,
+      "course": 8,
+      "hippodrome": "LE BOUSCAT",
+      "heureDepart": "2026-12-28T14:57:00.000Z",
+      "discipline": "ATTELE",
+      "nom": "Attelé",
+      "fiabilite": "Périmètre principal (Attelé / Plat)",
+      "top5": [
+        11,
+        10,
+        7,
+        1,
+        5
+      ],
+      "tau020": {
+        "K": 6,
+        "numeros": [
+          11,
+          10,
+          7,
+          1,
+          5,
+          6
+        ],
+        "ajoutesAuTop5": [
+          6
+        ],
+        "pTop3": 0.758178,
+        "pTop5": 0.250953
+      },
+      "lambda0003": {
+        "K": 8,
+        "numeros": [
+          11,
+          10,
+          7,
+          1,
+          5,
+          6,
+          3,
+          9
+        ],
+        "ajoutesAuTop5": [
+          6,
+          3,
+          9
+        ],
+        "pTop3": 0.877796,
+        "pTop5": 0.548726
+      },
+      "publieLe": "2026-12-28T14:27:48.535Z",
       "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
     }
   ]
