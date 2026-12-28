@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-28T13:07:51.239Z",
- "dataUpdatedAt": "2026-12-28T13:07:35.589Z",
+ "generatedAt": "2026-12-28T13:27:50.634Z",
+ "dataUpdatedAt": "2026-12-28T13:27:35.037Z",
  "timezone": "UTC",
  "date": "2026-12-28",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-28",
   "j0": "2026-12-23",
-  "races": 465,
+  "races": 466,
   "coverage": {
    "days": 18,
    "incompleteDays": 1,
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 424,
+    "predicted": 425,
     "counted": 390,
-    "waiting": 11,
+    "waiting": 12,
     "abandoned": 0,
     "excluded": 23,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 30,
+    "predicted": 29,
     "counted": 7,
-    "waiting": 23,
+    "waiting": 22,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -1804,7 +1804,7 @@
    "distance": 3500,
    "quinte": true,
    "startTime": "2026-12-28T12:55:00.000Z",
-   "status": "provisoire",
+   "status": "definitive",
    "publishedAt": "2026-12-28T12:27:48.809Z",
    "publishedBeforeStart": true,
    "passStatus": "anticipe",
@@ -2125,7 +2125,7 @@
    "distance": 2650,
    "quinte": false,
    "startTime": "2026-12-28T13:12:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-28T12:47:30.318Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -2309,8 +2309,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    11,
+    9,
+    10,
+    1,
+    2
+   ],
+   "winners": [
+    11
+   ]
   },
   {
    "id": "R1C6",
@@ -2506,21 +2514,23 @@
    "quinte": false,
    "startTime": "2026-12-28T13:47:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-28T00:58:30.953Z",
+   "publishedAt": "2026-12-28T13:27:31.187Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-28T13:17:00.000Z",
    "runners": [
     {
      "number": 3,
      "name": "KIRIKOU DU DROPT",
      "rank": 1,
-     "pWin": 0.3554,
-     "pPlace": 0.6778,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.3625,
+     "pPlace": 0.6981,
+     "pOdds": 0.2932,
+     "odds": 2.9,
+     "value": {
+      "ratio": 1.2364
+     },
      "reasons": [
       "+ activité du driver ou du jockey",
       "+ réussite du driver ou du jockey",
@@ -2532,10 +2542,10 @@
      "number": 6,
      "name": "KEOPS BEGONIA",
      "rank": 2,
-     "pWin": 0.1821,
-     "pPlace": 0.4733,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1839,
+     "pPlace": 0.4909,
+     "pOdds": 0.1667,
+     "odds": 5.1,
      "value": null,
      "reasons": [
       "+ victoires récentes",
@@ -2548,10 +2558,10 @@
      "number": 8,
      "name": "JUDICIEUSE PRIOR",
      "rank": 3,
-     "pWin": 0.0962,
-     "pPlace": 0.3123,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1659,
+     "pPlace": 0.4611,
+     "pOdds": 0.2025,
+     "odds": 4.2,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -2564,10 +2574,10 @@
      "number": 5,
      "name": "ISIS DU LEARD",
      "rank": 4,
-     "pWin": 0.0868,
-     "pPlace": 0.291,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0513,
+     "pPlace": 0.2092,
+     "pOdds": 0.0448,
+     "odds": 19,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -2580,10 +2590,10 @@
      "number": 10,
      "name": "JAGUAR DE VILLETOT",
      "rank": 5,
-     "pWin": 0.0547,
-     "pPlace": 0.2105,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0513,
+     "pPlace": 0.2092,
+     "pOdds": 0.0567,
+     "odds": 15,
      "value": null,
      "reasons": [
       "− réussite du driver ou du jockey",
@@ -2593,93 +2603,13 @@
      "nonRunner": false
     },
     {
-     "number": 1,
-     "name": "HOLLYWOOD TRICK",
-     "rank": 6,
-     "pWin": 0.0398,
-     "pPlace": 0.1677,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ gains par course",
-      "− activité de l'entraîneur",
-      "+ déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "HASARD BLOND",
-     "rank": 7,
-     "pWin": 0.0352,
-     "pPlace": 0.1535,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ même driver ou jockey",
-      "+ déferré des quatre pieds",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 7,
-     "name": "KIANNICK OF NOUIC",
-     "rank": 8,
-     "pWin": 0.0323,
-     "pPlace": 0.1444,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "+ déferré partiellement",
-      "− déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 4,
-     "name": "INSTANT DU BOIS",
-     "rank": 9,
-     "pWin": 0.0316,
-     "pPlace": 0.142,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré partiellement",
-      "− déferré des quatre pieds",
-      "− réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 9,
-     "name": "JULIE DU CLOS",
-     "rank": 10,
-     "pWin": 0.0277,
-     "pPlace": 0.1292,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "+ déferré des quatre pieds",
-      "− déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 13,
      "name": "HARLEY DELTO",
-     "rank": 11,
-     "pWin": 0.0237,
-     "pPlace": 0.1154,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0439,
+     "pPlace": 0.1873,
+     "pOdds": 0.0709,
+     "odds": 12,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -2689,34 +2619,114 @@
      "nonRunner": false
     },
     {
-     "number": 11,
-     "name": "JEROCASH DE PHYT'S",
-     "rank": 12,
-     "pWin": 0.0175,
-     "pPlace": 0.0928,
-     "pOdds": null,
-     "odds": null,
+     "number": 2,
+     "name": "HASARD BLOND",
+     "rank": 7,
+     "pWin": 0.0349,
+     "pPlace": 0.1589,
+     "pOdds": 0.0425,
+     "odds": 20,
      "value": null,
      "reasons": [
-      "− gains de l'année",
-      "− déferré des quatre pieds",
-      "− classements récents"
+      "+ même driver ou jockey",
+      "+ déferré des quatre pieds",
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 9,
+     "name": "JULIE DU CLOS",
+     "rank": 8,
+     "pWin": 0.0218,
+     "pPlace": 0.1136,
+     "pOdds": 0.0258,
+     "odds": 33,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "− déferré partiellement"
      ],
      "nonRunner": false
     },
     {
      "number": 12,
      "name": "IDEAL DE BANNES",
-     "rank": 13,
-     "pWin": 0.0168,
-     "pPlace": 0.0901,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0209,
+     "pPlace": 0.1102,
+     "pOdds": 0.0315,
+     "odds": 27,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
       "+ même driver ou jockey",
       "+ déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 7,
+     "name": "KIANNICK OF NOUIC",
+     "rank": 10,
+     "pWin": 0.018,
+     "pPlace": 0.0992,
+     "pOdds": 0.0185,
+     "odds": 46,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "+ déferré partiellement",
+      "− déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 1,
+     "name": "HOLLYWOOD TRICK",
+     "rank": 11,
+     "pWin": 0.0169,
+     "pPlace": 0.0945,
+     "pOdds": 0.0152,
+     "odds": 56,
+     "value": null,
+     "reasons": [
+      "+ gains par course",
+      "− activité de l'entraîneur",
+      "+ déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 4,
+     "name": "INSTANT DU BOIS",
+     "rank": 12,
+     "pWin": 0.0154,
+     "pPlace": 0.0886,
+     "pOdds": 0.0152,
+     "odds": 56,
+     "value": null,
+     "reasons": [
+      "+ déferré partiellement",
+      "− déferré des quatre pieds",
+      "− réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 11,
+     "name": "JEROCASH DE PHYT'S",
+     "rank": 13,
+     "pWin": 0.0132,
+     "pPlace": 0.0792,
+     "pOdds": 0.0167,
+     "odds": 51,
+     "value": null,
+     "reasons": [
+      "− gains de l'année",
+      "− déferré des quatre pieds",
+      "− classements récents"
      ],
      "nonRunner": false
     }

@@ -4,11 +4,11 @@
   "statut": "publie",
   "j0": "2026-12-23",
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T13:07:51.136Z",
+  "generatedAt": "2026-12-28T13:27:50.489Z",
   "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526",
   "source": {
     "nom": "API turfinfo du PMU",
-    "dateAcces": "2026-12-28T13:07:51.136Z",
+    "dateAcces": "2026-12-28T13:27:50.489Z",
     "statut": "accessible",
     "restrictions": "Collecte via le client du dépôt; robots.txt respecté, deux secondes au minimum entre requêtes."
   },
@@ -573,6 +573,65 @@
         "pTop5": 0.482456
       },
       "publieLe": "2026-12-28T13:07:51.136Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-28",
+      "reunion": 2,
+      "course": 6,
+      "hippodrome": "LE BOUSCAT",
+      "heureDepart": "2026-12-28T13:47:00.000Z",
+      "discipline": "MONTE",
+      "nom": "Monté",
+      "fiabilite": "Hors périmètre principal (Monté / Obstacle)",
+      "top5": [
+        3,
+        8,
+        6,
+        10,
+        13
+      ],
+      "tau020": {
+        "K": 8,
+        "numeros": [
+          3,
+          8,
+          6,
+          10,
+          13,
+          2,
+          12,
+          5
+        ],
+        "ajoutesAuTop5": [
+          2,
+          12,
+          5
+        ],
+        "pTop3": 0.630691,
+        "pTop5": 0.290892
+      },
+      "lambda0003": {
+        "K": 8,
+        "numeros": [
+          3,
+          8,
+          6,
+          10,
+          13,
+          2,
+          12,
+          5
+        ],
+        "ajoutesAuTop5": [
+          2,
+          12,
+          5
+        ],
+        "pTop3": 0.630691,
+        "pTop5": 0.290892
+      },
+      "publieLe": "2026-12-28T13:27:50.489Z",
       "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
     }
   ]
