@@ -4,11 +4,11 @@
   "statut": "publie",
   "j0": "2026-12-23",
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T14:47:41.310Z",
+  "generatedAt": "2026-12-28T15:07:47.482Z",
   "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526",
   "source": {
     "nom": "API turfinfo du PMU",
-    "dateAcces": "2026-12-28T14:47:41.310Z",
+    "dateAcces": "2026-12-28T15:07:47.482Z",
     "statut": "accessible",
     "restrictions": "Collecte via le client du dépôt; robots.txt respecté, deux secondes au minimum entre requêtes."
   },
@@ -917,6 +917,63 @@
         "pTop5": 0.273508
       },
       "publieLe": "2026-12-28T14:47:41.310Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-28",
+      "reunion": 3,
+      "course": 1,
+      "hippodrome": "AMIENS",
+      "heureDepart": "2026-12-28T15:34:00.000Z",
+      "discipline": "ATTELE",
+      "nom": "Attelé",
+      "fiabilite": "Périmètre principal (Attelé / Plat)",
+      "top5": [
+        4,
+        6,
+        13,
+        5,
+        2
+      ],
+      "tau020": {
+        "K": 8,
+        "numeros": [
+          4,
+          6,
+          13,
+          5,
+          2,
+          14,
+          3,
+          7
+        ],
+        "ajoutesAuTop5": [
+          14,
+          3,
+          7
+        ],
+        "pTop3": 0.43474,
+        "pTop5": 0.174426
+      },
+      "lambda0003": {
+        "K": 7,
+        "numeros": [
+          4,
+          6,
+          13,
+          5,
+          2,
+          14,
+          3
+        ],
+        "ajoutesAuTop5": [
+          14,
+          3
+        ],
+        "pTop3": 0.314697,
+        "pTop5": 0.080961
+      },
+      "publieLe": "2026-12-28T15:07:47.482Z",
       "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
     }
   ]
