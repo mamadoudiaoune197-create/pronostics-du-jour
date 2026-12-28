@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-28T12:47:54.632Z",
- "dataUpdatedAt": "2026-12-28T12:47:34.349Z",
+ "generatedAt": "2026-12-28T13:07:51.239Z",
+ "dataUpdatedAt": "2026-12-28T13:07:35.589Z",
  "timezone": "UTC",
  "date": "2026-12-28",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-28",
   "j0": "2026-12-23",
-  "races": 464,
+  "races": 465,
   "coverage": {
    "days": 18,
    "incompleteDays": 1,
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 423,
+    "predicted": 424,
     "counted": 390,
-    "waiting": 10,
+    "waiting": 11,
     "abandoned": 0,
     "excluded": 23,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 31,
+    "predicted": 30,
     "counted": 7,
-    "waiting": 24,
+    "waiting": 23,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 428,
+   "badges": 430,
    "winners": 76,
    "placed": 189,
-   "expectedWinnersModel": 83.13,
-   "expectedWinnersOdds": 66.73,
-   "stakes": 428,
+   "expectedWinnersModel": 83.37,
+   "expectedWinnersOdds": 66.93,
+   "stakes": 430,
    "returned": 360.3,
-   "yield": -0.1582
+   "yield": -0.1621
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -1804,7 +1804,7 @@
    "distance": 3500,
    "quinte": true,
    "startTime": "2026-12-28T12:55:00.000Z",
-   "status": "a_venir",
+   "status": "provisoire",
    "publishedAt": "2026-12-28T12:27:48.809Z",
    "publishedBeforeStart": true,
    "passStatus": "anticipe",
@@ -2104,8 +2104,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    13,
+    8,
+    17,
+    16,
+    1
+   ],
+   "winners": [
+    13
+   ]
   },
   {
    "id": "R2C5",
@@ -2315,36 +2323,20 @@
    "quinte": false,
    "startTime": "2026-12-28T13:30:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-28T00:58:28.957Z",
+   "publishedAt": "2026-12-28T13:07:31.434Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-28T13:00:00.000Z",
    "runners": [
-    {
-     "number": 4,
-     "name": "KANDY PARK",
-     "rank": 1,
-     "pWin": 0.2264,
-     "pPlace": 0.5414,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ taux de victoire en carrière",
-      "+ valeur au handicap",
-      "+ réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 2,
      "name": "LAGON BLEU",
-     "rank": 2,
-     "pWin": 0.189,
-     "pPlace": 0.487,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.3222,
+     "pPlace": 0.6596,
+     "pOdds": 0.3011,
+     "odds": 2.8,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -2354,29 +2346,31 @@
      "nonRunner": false
     },
     {
-     "number": 9,
-     "name": "KIND LOVELY",
-     "rank": 3,
-     "pWin": 0.1698,
-     "pPlace": 0.456,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "number": 4,
+     "name": "KANDY PARK",
+     "rank": 2,
+     "pWin": 0.1652,
+     "pPlace": 0.4565,
+     "pOdds": 0.136,
+     "odds": 6.2,
+     "value": {
+      "ratio": 1.2147
+     },
      "reasons": [
-      "+ réussite de l'entraîneur",
       "+ taux de victoire en carrière",
-      "− hongre"
+      "+ valeur au handicap",
+      "+ réussite de l'entraîneur"
      ],
      "nonRunner": false
     },
     {
      "number": 3,
      "name": "MAGIC MARVEL",
-     "rank": 4,
-     "pWin": 0.0959,
-     "pPlace": 0.3118,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.113,
+     "pPlace": 0.3563,
+     "pOdds": 0.1155,
+     "odds": 7.3,
      "value": null,
      "reasons": [
       "+ réussite de l'entraîneur",
@@ -2386,13 +2380,29 @@
      "nonRunner": false
     },
     {
+     "number": 8,
+     "name": "JOIE INTERIEURE",
+     "rank": 4,
+     "pWin": 0.075,
+     "pPlace": 0.2679,
+     "pOdds": 0.1109,
+     "odds": 7.6,
+     "value": null,
+     "reasons": [
+      "− gains de l'an dernier",
+      "− connaît l'hippodrome",
+      "− taux de victoire en carrière"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 7,
      "name": "UN CHIC CHEVAL",
      "rank": 5,
-     "pWin": 0.0825,
-     "pPlace": 0.2805,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0749,
+     "pPlace": 0.2677,
+     "pOdds": 0.0766,
+     "odds": 11,
      "value": null,
      "reasons": [
       "− taux de victoire en carrière",
@@ -2402,45 +2412,29 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "LAPSUS",
+     "number": 9,
+     "name": "KIND LOVELY",
      "rank": 6,
-     "pWin": 0.0728,
-     "pPlace": 0.2567,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0689,
+     "pPlace": 0.2521,
+     "pOdds": 0.0562,
+     "odds": 15,
      "value": null,
      "reasons": [
-      "− valeur au handicap",
-      "+ places récentes",
-      "− réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 6,
-     "name": "GARDONS LE SOURIRE",
-     "rank": 7,
-     "pWin": 0.0575,
-     "pPlace": 0.2163,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− dernière course",
-      "− taux de victoire en carrière",
-      "+ activité du driver ou du jockey"
+      "+ réussite de l'entraîneur",
+      "+ taux de victoire en carrière",
+      "− hongre"
      ],
      "nonRunner": false
     },
     {
      "number": 1,
      "name": "JAGUAR DU BERLAIS",
-     "rank": 8,
-     "pWin": 0.0466,
-     "pPlace": 0.1854,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0516,
+     "pPlace": 0.2046,
+     "pOdds": 0.0602,
+     "odds": 14,
      "value": null,
      "reasons": [
       "− réussite du driver ou du jockey",
@@ -2450,13 +2444,29 @@
      "nonRunner": false
     },
     {
+     "number": 5,
+     "name": "LAPSUS",
+     "rank": 8,
+     "pWin": 0.0489,
+     "pPlace": 0.1967,
+     "pOdds": 0.0496,
+     "odds": 17,
+     "value": null,
+     "reasons": [
+      "− valeur au handicap",
+      "+ places récentes",
+      "− réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 10,
      "name": "JUMPING CHARLIE",
      "rank": 9,
-     "pWin": 0.0353,
-     "pPlace": 0.1511,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0479,
+     "pPlace": 0.1937,
+     "pOdds": 0.0602,
+     "odds": 14,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -2466,18 +2476,18 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "JOIE INTERIEURE",
+     "number": 6,
+     "name": "GARDONS LE SOURIRE",
      "rank": 10,
-     "pWin": 0.0241,
-     "pPlace": 0.1137,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0324,
+     "pPlace": 0.1451,
+     "pOdds": 0.0337,
+     "odds": 25,
      "value": null,
      "reasons": [
-      "− gains de l'an dernier",
-      "− connaît l'hippodrome",
-      "− taux de victoire en carrière"
+      "− dernière course",
+      "− taux de victoire en carrière",
+      "+ activité du driver ou du jockey"
      ],
      "nonRunner": false
     }
