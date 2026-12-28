@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-28T17:27:49.202Z",
- "dataUpdatedAt": "2026-12-28T17:27:32.706Z",
+ "generatedAt": "2026-12-28T17:47:50.968Z",
+ "dataUpdatedAt": "2026-12-28T17:47:32.081Z",
  "timezone": "UTC",
  "date": "2026-12-28",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-28",
   "j0": "2026-12-23",
-  "races": 479,
+  "races": 480,
   "coverage": {
    "days": 18,
    "incompleteDays": 1,
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 439,
+    "predicted": 440,
     "counted": 390,
-    "waiting": 26,
+    "waiting": 27,
     "abandoned": 0,
     "excluded": 23,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 15,
+    "predicted": 14,
     "counted": 7,
-    "waiting": 8,
+    "waiting": 7,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 438,
-   "winners": 77,
-   "placed": 191,
-   "expectedWinnersModel": 84.7,
-   "expectedWinnersOdds": 68,
-   "stakes": 438,
-   "returned": 362.6,
-   "yield": -0.1721
+   "badges": 439,
+   "winners": 78,
+   "placed": 192,
+   "expectedWinnersModel": 85,
+   "expectedWinnersOdds": 68.24,
+   "stakes": 439,
+   "returned": 366,
+   "yield": -0.1663
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -5555,7 +5555,7 @@
    "distance": 2400,
    "quinte": false,
    "startTime": "2026-12-28T17:22:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-28T17:07:27.113Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -5789,8 +5789,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    1,
+    5,
+    6,
+    13,
+    8
+   ],
+   "winners": [
+    1
+   ]
   },
   {
    "id": "R4C4",
@@ -6082,11 +6090,11 @@
    "name": "PRIX DU COLISEUM",
    "distance": 2400,
    "quinte": false,
-   "startTime": "2026-12-28T17:54:00.000Z",
+   "startTime": "2026-12-28T17:55:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-28T17:27:30.366Z",
+   "publishedAt": "2026-12-28T17:47:28.077Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
+   "passStatus": "nominal",
    "oddsSource": "H-30",
    "oddsAt": "2026-12-28T17:24:00.000Z",
    "runners": [
@@ -6315,52 +6323,20 @@
    "quinte": false,
    "startTime": "2026-12-28T18:11:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-28T00:59:00.991Z",
+   "publishedAt": "2026-12-28T17:47:30.082Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-28T17:41:00.000Z",
    "runners": [
-    {
-     "number": 4,
-     "name": "RUE RECAMIER",
-     "rank": 1,
-     "pWin": 0.1205,
-     "pPlace": 0.3404,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "− poids porté",
-      "+ réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 3,
-     "name": "AMILA",
-     "rank": 2,
-     "pWin": 0.1187,
-     "pPlace": 0.3364,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "− poids porté",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 11,
      "name": "CIRCION CHOP",
-     "rank": 3,
-     "pWin": 0.1084,
-     "pPlace": 0.3137,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.1614,
+     "pPlace": 0.4312,
+     "pOdds": 0.1663,
+     "odds": 5.1,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -6372,11 +6348,11 @@
     {
      "number": 6,
      "name": "FILLETTE DU HOULEY",
-     "rank": 4,
-     "pWin": 0.104,
-     "pPlace": 0.3037,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.1514,
+     "pPlace": 0.4121,
+     "pOdds": 0.1571,
+     "odds": 5.4,
      "value": null,
      "reasons": [
       "+ cote de ses dernières courses",
@@ -6386,13 +6362,29 @@
      "nonRunner": false
     },
     {
+     "number": 3,
+     "name": "AMILA",
+     "rank": 3,
+     "pWin": 0.1449,
+     "pPlace": 0.3994,
+     "pOdds": 0.1391,
+     "odds": 6.1,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "− poids porté",
+      "+ classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 7,
      "name": "MARIA JOANA",
-     "rank": 5,
-     "pWin": 0.0978,
-     "pPlace": 0.2893,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.121,
+     "pPlace": 0.3494,
+     "pOdds": 0.123,
+     "odds": 6.9,
      "value": null,
      "reasons": [
       "− victoires récentes",
@@ -6402,29 +6394,13 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "TARQUINI",
-     "rank": 6,
-     "pWin": 0.0937,
-     "pPlace": 0.2797,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "+ classements récents",
-      "− dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 1,
      "name": "YZYA",
-     "rank": 7,
-     "pWin": 0.0932,
-     "pPlace": 0.2786,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0758,
+     "pPlace": 0.2417,
+     "pOdds": 0.0707,
+     "odds": 12,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -6436,11 +6412,11 @@
     {
      "number": 2,
      "name": "DIVO",
-     "rank": 8,
-     "pWin": 0.0737,
-     "pPlace": 0.2305,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0738,
+     "pPlace": 0.2364,
+     "pOdds": 0.0771,
+     "odds": 11,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -6450,13 +6426,61 @@
      "nonRunner": false
     },
     {
+     "number": 4,
+     "name": "RUE RECAMIER",
+     "rank": 7,
+     "pWin": 0.0668,
+     "pPlace": 0.2179,
+     "pOdds": 0.053,
+     "odds": 16,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "− poids porté",
+      "+ réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 5,
+     "name": "TARQUINI",
+     "rank": 8,
+     "pWin": 0.0634,
+     "pPlace": 0.2085,
+     "pOdds": 0.0566,
+     "odds": 15,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "+ classements récents",
+      "− dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 12,
+     "name": "FAZAYAH",
+     "rank": 9,
+     "pWin": 0.058,
+     "pPlace": 0.1938,
+     "pOdds": 0.0606,
+     "odds": 14,
+     "value": null,
+     "reasons": [
+      "− valeur au handicap",
+      "+ poids porté",
+      "− gains par course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 10,
      "name": "CHRISJONH",
-     "rank": 9,
-     "pWin": 0.071,
-     "pPlace": 0.2237,
-     "pOdds": null,
-     "odds": null,
+     "rank": 10,
+     "pWin": 0.0374,
+     "pPlace": 0.1338,
+     "pOdds": 0.0339,
+     "odds": 25,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -6466,50 +6490,34 @@
      "nonRunner": false
     },
     {
-     "number": 12,
-     "name": "FAZAYAH",
-     "rank": 10,
-     "pWin": 0.066,
-     "pPlace": 0.2105,
-     "pOdds": null,
-     "odds": null,
+     "number": 9,
+     "name": "NUENCE'K",
+     "rank": 11,
+     "pWin": 0.0253,
+     "pPlace": 0.0955,
+     "pOdds": 0.0369,
+     "odds": 23,
      "value": null,
      "reasons": [
-      "− valeur au handicap",
-      "+ poids porté",
-      "− gains par course"
+      "− classements récents",
+      "− dernière course",
+      "− valeur au handicap"
      ],
      "nonRunner": false
     },
     {
      "number": 8,
      "name": "TAYLOR",
-     "rank": 11,
-     "pWin": 0.0295,
-     "pPlace": 0.1062,
-     "pOdds": null,
-     "odds": null,
+     "rank": 12,
+     "pWin": 0.0207,
+     "pPlace": 0.0804,
+     "pOdds": 0.0257,
+     "odds": 33,
      "value": null,
      "reasons": [
       "− classements récents",
       "− valeur au handicap",
       "− gains par course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 9,
-     "name": "NUENCE'K",
-     "rank": 12,
-     "pWin": 0.0235,
-     "pPlace": 0.0872,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− classements récents",
-      "− dernière course",
-      "− valeur au handicap"
      ],
      "nonRunner": false
     }
