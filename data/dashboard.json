@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-28T15:07:47.579Z",
- "dataUpdatedAt": "2026-12-28T15:07:35.132Z",
+ "generatedAt": "2026-12-28T15:27:42.642Z",
+ "dataUpdatedAt": "2026-12-28T15:27:29.598Z",
  "timezone": "UTC",
  "date": "2026-12-28",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-28",
   "j0": "2026-12-23",
-  "races": 471,
+  "races": 472,
   "coverage": {
    "days": 18,
    "incompleteDays": 1,
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 431,
+    "predicted": 432,
     "counted": 390,
-    "waiting": 18,
+    "waiting": 19,
     "abandoned": 0,
     "excluded": 23,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 23,
+    "predicted": 22,
     "counted": 7,
-    "waiting": 16,
+    "waiting": 15,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 433,
+   "badges": 434,
    "winners": 77,
    "placed": 191,
-   "expectedWinnersModel": 84.03,
-   "expectedWinnersOdds": 67.47,
-   "stakes": 433,
+   "expectedWinnersModel": 84.12,
+   "expectedWinnersOdds": 67.55,
+   "stakes": 434,
    "returned": 362.6,
-   "yield": -0.1626
+   "yield": -0.1645
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -3473,7 +3473,7 @@
    "distance": 2650,
    "quinte": false,
    "startTime": "2026-12-28T14:57:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-28T14:27:30.660Z",
    "publishedBeforeStart": true,
    "passStatus": "anticipe",
@@ -3659,8 +3659,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    11,
+    6,
+    10,
+    7,
+    8
+   ],
+   "winners": [
+    11
+   ]
   },
   {
    "id": "R1C9",
@@ -3884,11 +3892,11 @@
    "name": "PRIX DES ILLUMINATIONS DE LA CATHEDRALE",
    "distance": 2400,
    "quinte": false,
-   "startTime": "2026-12-28T15:34:00.000Z",
+   "startTime": "2026-12-28T15:38:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-28T15:07:33.400Z",
+   "publishedAt": "2026-12-28T15:27:25.805Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
+   "passStatus": "nominal",
    "oddsSource": "H-30",
    "oddsAt": "2026-12-28T15:04:00.000Z",
    "runners": [
@@ -4131,100 +4139,20 @@
    "quinte": false,
    "startTime": "2026-12-28T15:52:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-28T00:58:44.954Z",
+   "publishedAt": "2026-12-28T15:27:27.601Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-28T15:22:00.000Z",
    "runners": [
-    {
-     "number": 2,
-     "name": "MATCH BALL",
-     "rank": 1,
-     "pWin": 0.142,
-     "pPlace": 0.3697,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ dernière course",
-      "+ classements récents",
-      "+ valeur au handicap"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 7,
-     "name": "SPINNING MIST",
-     "rank": 2,
-     "pWin": 0.1072,
-     "pPlace": 0.2981,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ classements récents",
-      "− expérience",
-      "+ cote de ses dernières courses"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 8,
-     "name": "COMTESSE VERA",
-     "rank": 3,
-     "pWin": 0.0875,
-     "pPlace": 0.2535,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ classements récents",
-      "+ réussite du driver ou du jockey",
-      "− expérience"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 10,
-     "name": "MONTE CINTO",
-     "rank": 4,
-     "pWin": 0.0833,
-     "pPlace": 0.2436,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− expérience",
-      "+ réussite de l'entraîneur",
-      "+ hongre"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 9,
-     "name": "JACK'S SON",
-     "rank": 5,
-     "pWin": 0.0749,
-     "pPlace": 0.2235,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ dernière course",
-      "− expérience",
-      "+ hongre"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 6,
      "name": "RIVER DAVEN",
-     "rank": 6,
-     "pWin": 0.0645,
-     "pPlace": 0.1975,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.1278,
+     "pPlace": 0.3467,
+     "pOdds": 0.1505,
+     "odds": 5.6,
      "value": null,
      "reasons": [
       "+ réussite de l'entraîneur",
@@ -4234,13 +4162,47 @@
      "nonRunner": false
     },
     {
+     "number": 7,
+     "name": "SPINNING MIST",
+     "rank": 2,
+     "pWin": 0.1259,
+     "pPlace": 0.3428,
+     "pOdds": 0.1139,
+     "odds": 7.4,
+     "value": null,
+     "reasons": [
+      "+ classements récents",
+      "− expérience",
+      "+ cote de ses dernières courses"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 2,
+     "name": "MATCH BALL",
+     "rank": 3,
+     "pWin": 0.1109,
+     "pPlace": 0.3109,
+     "pOdds": 0.0843,
+     "odds": 10,
+     "value": {
+      "ratio": 1.3155
+     },
+     "reasons": [
+      "+ dernière course",
+      "+ classements récents",
+      "+ valeur au handicap"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 12,
      "name": "PENNYWELL",
-     "rank": 7,
-     "pWin": 0.061,
-     "pPlace": 0.1885,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.0997,
+     "pPlace": 0.2859,
+     "pOdds": 0.1139,
+     "odds": 7.4,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -4250,29 +4212,61 @@
      "nonRunner": false
     },
     {
-     "number": 13,
-     "name": "DEPENDE",
-     "rank": 8,
-     "pWin": 0.0569,
-     "pPlace": 0.1779,
-     "pOdds": null,
-     "odds": null,
+     "number": 9,
+     "name": "JACK'S SON",
+     "rank": 5,
+     "pWin": 0.0935,
+     "pPlace": 0.2717,
+     "pOdds": 0.0947,
+     "odds": 8.9,
      "value": null,
      "reasons": [
-      "− dernière course",
-      "− valeur au handicap",
-      "+ poids porté"
+      "+ dernière course",
+      "− expérience",
+      "+ hongre"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 10,
+     "name": "MONTE CINTO",
+     "rank": 6,
+     "pWin": 0.0823,
+     "pPlace": 0.2451,
+     "pOdds": 0.0766,
+     "odds": 11,
+     "value": null,
+     "reasons": [
+      "− expérience",
+      "+ réussite de l'entraîneur",
+      "+ hongre"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 8,
+     "name": "COMTESSE VERA",
+     "rank": 7,
+     "pWin": 0.0691,
+     "pPlace": 0.2124,
+     "pOdds": 0.0602,
+     "odds": 14,
+     "value": null,
+     "reasons": [
+      "+ classements récents",
+      "+ réussite du driver ou du jockey",
+      "− expérience"
      ],
      "nonRunner": false
     },
     {
      "number": 4,
      "name": "NATH SHOW",
-     "rank": 9,
-     "pWin": 0.0551,
-     "pPlace": 0.1731,
-     "pOdds": null,
-     "odds": null,
+     "rank": 8,
+     "pWin": 0.057,
+     "pPlace": 0.181,
+     "pOdds": 0.0602,
+     "odds": 14,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -4282,45 +4276,13 @@
      "nonRunner": false
     },
     {
-     "number": 1,
-     "name": "RAYO DE LUZ",
-     "rank": 10,
-     "pWin": 0.0551,
-     "pPlace": 0.1731,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "− poids porté",
-      "− dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 14,
-     "name": "QUEEN LADY GOLD",
-     "rank": 11,
-     "pWin": 0.0509,
-     "pPlace": 0.1618,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− réussite du driver ou du jockey",
-      "− valeur au handicap",
-      "+ poids porté"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 16,
      "name": "MR GOODNIGHT",
-     "rank": 12,
-     "pWin": 0.0488,
-     "pPlace": 0.1563,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0543,
+     "pPlace": 0.1737,
+     "pOdds": 0.0602,
+     "odds": 14,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -4330,13 +4292,29 @@
      "nonRunner": false
     },
     {
+     "number": 1,
+     "name": "RAYO DE LUZ",
+     "rank": 10,
+     "pWin": 0.0465,
+     "pPlace": 0.1524,
+     "pOdds": 0.0468,
+     "odds": 18,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "− poids porté",
+      "− dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 5,
      "name": "PLUIE D'ARAIZE",
-     "rank": 13,
-     "pWin": 0.0474,
-     "pPlace": 0.1523,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.0346,
+     "pPlace": 0.1185,
+     "pOdds": 0.0351,
+     "odds": 24,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -4346,13 +4324,29 @@
      "nonRunner": false
     },
     {
+     "number": 13,
+     "name": "DEPENDE",
+     "rank": 12,
+     "pWin": 0.033,
+     "pPlace": 0.1135,
+     "pOdds": 0.0301,
+     "odds": 28,
+     "value": null,
+     "reasons": [
+      "− dernière course",
+      "− valeur au handicap",
+      "+ poids porté"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 15,
      "name": "BRAMANTE",
-     "rank": 14,
-     "pWin": 0.032,
-     "pPlace": 0.1088,
-     "pOdds": null,
-     "odds": null,
+     "rank": 13,
+     "pWin": 0.0222,
+     "pPlace": 0.0806,
+     "pOdds": 0.0248,
+     "odds": 34,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -4362,13 +4356,29 @@
      "nonRunner": false
     },
     {
+     "number": 14,
+     "name": "QUEEN LADY GOLD",
+     "rank": 14,
+     "pWin": 0.0191,
+     "pPlace": 0.0706,
+     "pOdds": 0.0162,
+     "odds": 52,
+     "value": null,
+     "reasons": [
+      "− réussite du driver ou du jockey",
+      "− valeur au handicap",
+      "+ poids porté"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 3,
      "name": "KNIGHTOFTHEFOREST",
      "rank": 15,
-     "pWin": 0.0235,
-     "pPlace": 0.0832,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0161,
+     "pPlace": 0.061,
+     "pOdds": 0.0196,
+     "odds": 43,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -4381,10 +4391,10 @@
      "number": 11,
      "name": "GOLD CURTAIN",
      "rank": 16,
-     "pWin": 0.01,
-     "pPlace": 0.0393,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0081,
+     "pPlace": 0.0333,
+     "pOdds": 0.013,
+     "odds": 65,
      "value": null,
      "reasons": [
       "− gains par course",
