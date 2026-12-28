@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-28T19:27:41.558Z",
- "dataUpdatedAt": "2026-12-28T19:27:38.629Z",
+ "generatedAt": "2026-12-28T19:47:47.876Z",
+ "dataUpdatedAt": "2026-12-28T19:47:30.484Z",
  "timezone": "UTC",
  "date": "2026-12-28",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-28",
   "j0": "2026-12-23",
-  "races": 487,
+  "races": 488,
   "coverage": {
    "days": 18,
    "incompleteDays": 1,
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 446,
+    "predicted": 447,
     "counted": 390,
-    "waiting": 33,
+    "waiting": 34,
     "abandoned": 0,
     "excluded": 23,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 8,
+    "predicted": 7,
     "counted": 7,
-    "waiting": 1,
+    "waiting": 0,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 445,
+   "badges": 447,
    "winners": 80,
-   "placed": 198,
-   "expectedWinnersModel": 86.63,
-   "expectedWinnersOdds": 69.58,
-   "stakes": 445,
+   "placed": 199,
+   "expectedWinnersModel": 86.97,
+   "expectedWinnersOdds": 69.87,
+   "stakes": 447,
    "returned": 377.3,
-   "yield": -0.1521
+   "yield": -0.1559
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -7289,7 +7289,7 @@
    "distance": 2900,
    "quinte": false,
    "startTime": "2026-12-28T19:31:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-28T19:07:30.701Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -7477,8 +7477,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    4,
+    3,
+    11,
+    9,
+    1
+   ],
+   "winners": [
+    4
+   ]
   },
   {
    "id": "R4C8",
@@ -7489,23 +7497,25 @@
    "name": "PRIX ASSOCIATION KARATE DO PORNICHET",
    "distance": 3100,
    "quinte": false,
-   "startTime": "2026-12-28T19:47:00.000Z",
+   "startTime": "2026-12-28T19:49:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-28T19:19:40.172Z",
+   "publishedAt": "2026-12-28T19:47:26.649Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
+   "passStatus": "tardif",
    "oddsSource": "H-30",
-   "oddsAt": "2026-12-28T19:17:00.000Z",
+   "oddsAt": "2026-12-28T19:41:14.000Z",
    "runners": [
     {
      "number": 14,
      "name": "VENTOSILLA",
      "rank": 1,
-     "pWin": 0.2913,
-     "pPlace": 0.6275,
-     "pOdds": 0.2566,
-     "odds": 3.3,
-     "value": null,
+     "pWin": 0.3128,
+     "pPlace": 0.662,
+     "pOdds": 0.2715,
+     "odds": 3.1,
+     "value": {
+      "ratio": 1.1521
+     },
      "reasons": [
       "+ valeur au handicap",
       "+ classements récents",
@@ -7517,15 +7527,15 @@
      "number": 11,
      "name": "LA GUERCHE",
      "rank": 2,
-     "pWin": 0.1194,
-     "pPlace": 0.3491,
-     "pOdds": 0.1245,
-     "odds": 6.8,
+     "pWin": 0.1265,
+     "pPlace": 0.3736,
+     "pOdds": 0.1295,
+     "odds": 6.5,
      "value": null,
      "reasons": [
       "− expérience",
       "+ repos depuis la dernière course",
-      "− taux de victoire en carrière"
+      "+ gains par course"
      ],
      "nonRunner": false
     },
@@ -7533,10 +7543,10 @@
      "number": 9,
      "name": "KALEO CAESAR",
      "rank": 3,
-     "pWin": 0.0871,
-     "pPlace": 0.273,
-     "pOdds": 0.0882,
-     "odds": 9.6,
+     "pWin": 0.0921,
+     "pPlace": 0.2927,
+     "pOdds": 0.0915,
+     "odds": 9.2,
      "value": null,
      "reasons": [
       "+ taux de victoire en carrière",
@@ -7549,9 +7559,9 @@
      "number": 1,
      "name": "AROWN",
      "rank": 4,
-     "pWin": 0.0736,
-     "pPlace": 0.2382,
-     "pOdds": 0.077,
+     "pWin": 0.0751,
+     "pPlace": 0.2487,
+     "pOdds": 0.0765,
      "odds": 11,
      "value": null,
      "reasons": [
@@ -7565,15 +7575,15 @@
      "number": 13,
      "name": "MADEMOISELLE TINE",
      "rank": 5,
-     "pWin": 0.0661,
-     "pPlace": 0.2183,
-     "pOdds": 0.0605,
-     "odds": 14,
+     "pWin": 0.0717,
+     "pPlace": 0.2394,
+     "pOdds": 0.0647,
+     "odds": 13,
      "value": null,
      "reasons": [
       "+ dernière course",
-      "+ réussite de l'entraîneur",
-      "+ expérience"
+      "+ expérience",
+      "+ réussite de l'entraîneur"
      ],
      "nonRunner": false
     },
@@ -7581,9 +7591,9 @@
      "number": 7,
      "name": "DER SHTERN",
      "rank": 6,
-     "pWin": 0.0629,
-     "pPlace": 0.2093,
-     "pOdds": 0.0565,
+     "pWin": 0.0642,
+     "pPlace": 0.2187,
+     "pOdds": 0.0561,
      "odds": 15,
      "value": null,
      "reasons": [
@@ -7594,29 +7604,13 @@
      "nonRunner": false
     },
     {
-     "number": 10,
-     "name": "STEWIE DES BOIS",
-     "rank": 7,
-     "pWin": 0.0564,
-     "pPlace": 0.1913,
-     "pOdds": 0.0385,
-     "odds": 22,
-     "value": null,
-     "reasons": [
-      "+ dernière course",
-      "+ expérience",
-      "− courses récentes"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 2,
      "name": "LEMPIRA",
-     "rank": 8,
-     "pWin": 0.0556,
-     "pPlace": 0.1891,
-     "pOdds": 0.0847,
-     "odds": 10,
+     "rank": 7,
+     "pWin": 0.0587,
+     "pPlace": 0.2032,
+     "pOdds": 0.0877,
+     "odds": 9.6,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -7628,15 +7622,15 @@
     {
      "number": 16,
      "name": "BLACK DU MORVAN",
-     "rank": 9,
-     "pWin": 0.049,
-     "pPlace": 0.17,
-     "pOdds": 0.0529,
-     "odds": 16,
+     "rank": 8,
+     "pWin": 0.0527,
+     "pPlace": 0.1856,
+     "pOdds": 0.0561,
+     "odds": 15,
      "value": null,
      "reasons": [
       "+ classements récents",
-      "− hongre",
+      "+ dernière course",
       "+ poids porté"
      ],
      "nonRunner": false
@@ -7644,11 +7638,11 @@
     {
      "number": 12,
      "name": "LADY ANGE WIN",
-     "rank": 10,
-     "pWin": 0.0428,
-     "pPlace": 0.1516,
-     "pOdds": 0.0339,
-     "odds": 25,
+     "rank": 9,
+     "pWin": 0.0451,
+     "pPlace": 0.1631,
+     "pOdds": 0.0351,
+     "odds": 24,
      "value": null,
      "reasons": [
       "+ expérience",
@@ -7660,11 +7654,11 @@
     {
      "number": 4,
      "name": "GRAND LEON",
-     "rank": 11,
-     "pWin": 0.0312,
-     "pPlace": 0.1158,
-     "pOdds": 0.0423,
-     "odds": 20,
+     "rank": 10,
+     "pWin": 0.0332,
+     "pPlace": 0.1256,
+     "pOdds": 0.0443,
+     "odds": 19,
      "value": null,
      "reasons": [
       "− victoires récentes",
@@ -7676,11 +7670,11 @@
     {
      "number": 6,
      "name": "OPLONTIS",
-     "rank": 12,
-     "pWin": 0.0224,
-     "pPlace": 0.0869,
-     "pOdds": 0.0326,
-     "odds": 26,
+     "rank": 11,
+     "pWin": 0.0236,
+     "pPlace": 0.0935,
+     "pOdds": 0.0337,
+     "odds": 25,
      "value": null,
      "reasons": [
       "− repos depuis la dernière course",
@@ -7692,31 +7686,31 @@
     {
      "number": 15,
      "name": "MONA LISA GREY",
-     "rank": 13,
-     "pWin": 0.011,
-     "pPlace": 0.0467,
-     "pOdds": 0.0141,
-     "odds": 60,
+     "rank": 12,
+     "pWin": 0.0115,
+     "pPlace": 0.0502,
+     "pOdds": 0.0145,
+     "odds": 58,
      "value": null,
      "reasons": [
       "− gains par course",
       "− dernière course",
-      "− classements récents"
+      "+ expérience"
      ],
      "nonRunner": false
     },
     {
      "number": 5,
      "name": "FALIMAX",
-     "rank": 14,
-     "pWin": 0.0107,
-     "pPlace": 0.0455,
-     "pOdds": 0.0157,
-     "odds": 54,
+     "rank": 13,
+     "pWin": 0.0112,
+     "pPlace": 0.049,
+     "pOdds": 0.0162,
+     "odds": 52,
      "value": null,
      "reasons": [
-      "− expérience",
       "− classements récents",
+      "− expérience",
       "− activité du driver ou du jockey"
      ],
      "nonRunner": false
@@ -7724,11 +7718,11 @@
     {
      "number": 3,
      "name": "MISTER DE BEAUM",
-     "rank": 15,
-     "pWin": 0.0105,
-     "pPlace": 0.0446,
-     "pOdds": 0.0111,
-     "odds": 76,
+     "rank": 14,
+     "pWin": 0.011,
+     "pPlace": 0.0482,
+     "pOdds": 0.0115,
+     "odds": 73,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -7740,11 +7734,11 @@
     {
      "number": 8,
      "name": "MIAMI DE GREE",
-     "rank": 16,
-     "pWin": 0.01,
-     "pPlace": 0.0431,
-     "pOdds": 0.0109,
-     "odds": 78,
+     "rank": 15,
+     "pWin": 0.0106,
+     "pPlace": 0.0464,
+     "pOdds": 0.0112,
+     "odds": 75,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -7768,20 +7762,20 @@
    "quinte": false,
    "startTime": "2026-12-28T20:17:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-28T00:59:14.987Z",
+   "publishedAt": "2026-12-28T19:47:28.538Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-28T19:47:00.000Z",
    "runners": [
     {
      "number": 4,
      "name": "NOUVELLE REGLE",
      "rank": 1,
-     "pWin": 0.3091,
-     "pPlace": 0.5458,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.53,
+     "pPlace": 0.7869,
+     "pOdds": 0.5255,
+     "odds": 1.6,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -7794,10 +7788,10 @@
      "number": 5,
      "name": "NOSTALGIE GAUGAIN",
      "rank": 2,
-     "pWin": 0.2121,
-     "pPlace": 0.418,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1746,
+     "pPlace": 0.4182,
+     "pOdds": 0.1617,
+     "odds": 5.2,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -7810,10 +7804,10 @@
      "number": 1,
      "name": "NEMO KALEO",
      "rank": 3,
-     "pWin": 0.1515,
-     "pPlace": 0.3196,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1335,
+     "pPlace": 0.3352,
+     "pOdds": 0.1378,
+     "odds": 6.1,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -7823,13 +7817,29 @@
      "nonRunner": false
     },
     {
+     "number": 2,
+     "name": "NODIN DE LENZAC",
+     "rank": 4,
+     "pWin": 0.0574,
+     "pPlace": 0.1619,
+     "pOdds": 0.0841,
+     "odds": 10,
+     "value": null,
+     "reasons": [
+      "− gains par course",
+      "− classements récents",
+      "+ mâle"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 6,
      "name": "NATURALLY DORRELLS",
-     "rank": 4,
-     "pWin": 0.1457,
-     "pPlace": 0.3093,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0523,
+     "pPlace": 0.1492,
+     "pOdds": 0.0442,
+     "odds": 19,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -7841,32 +7851,16 @@
     {
      "number": 3,
      "name": "NO RISK D OR",
-     "rank": 5,
-     "pWin": 0.1295,
-     "pPlace": 0.2804,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0521,
+     "pPlace": 0.1486,
+     "pOdds": 0.0467,
+     "odds": 18,
      "value": null,
      "reasons": [
       "− gains par course",
       "+ classements récents",
       "+ musique absente"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "NODIN DE LENZAC",
-     "rank": 6,
-     "pWin": 0.0521,
-     "pPlace": 0.127,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− gains par course",
-      "− classements récents",
-      "+ mâle"
      ],
      "nonRunner": false
     }
