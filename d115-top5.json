@@ -4,11 +4,11 @@
   "statut": "publie",
   "j0": "2026-12-23",
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T00:59:17.540Z",
+  "generatedAt": "2026-12-28T10:27:40.324Z",
   "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526",
   "source": {
     "nom": "API turfinfo du PMU",
-    "dateAcces": "2026-12-28T00:59:17.540Z",
+    "dateAcces": "2026-12-28T10:27:40.324Z",
     "statut": "accessible",
     "restrictions": "Collecte via le client du dépôt; robots.txt respecté, deux secondes au minimum entre requêtes."
   },
@@ -23,5 +23,63 @@
     }
   },
   "limite": "pTop3 et pTop5 sont des probabilités de couverture calculées par le modèle, pas des garanties de rapport.",
-  "courses": []
+  "courses": [
+    {
+      "date": "2026-12-28",
+      "reunion": 2,
+      "course": 1,
+      "hippodrome": "LE BOUSCAT",
+      "heureDepart": "2026-12-28T10:42:00.000Z",
+      "discipline": "ATTELE",
+      "nom": "Attelé",
+      "fiabilite": "Périmètre principal (Attelé / Plat)",
+      "top5": [
+        1,
+        16,
+        15,
+        8,
+        10
+      ],
+      "tau020": {
+        "K": 8,
+        "numeros": [
+          1,
+          16,
+          15,
+          8,
+          10,
+          9,
+          11,
+          5
+        ],
+        "ajoutesAuTop5": [
+          9,
+          11,
+          5
+        ],
+        "pTop3": 0.486443,
+        "pTop5": 0.172201
+      },
+      "lambda0003": {
+        "K": 7,
+        "numeros": [
+          1,
+          16,
+          15,
+          8,
+          10,
+          9,
+          11
+        ],
+        "ajoutesAuTop5": [
+          9,
+          11
+        ],
+        "pTop3": 0.371802,
+        "pTop5": 0.091663
+      },
+      "publieLe": "2026-12-28T10:27:39.949Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    }
+  ]
 }
