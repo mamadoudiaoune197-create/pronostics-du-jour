@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-28T11:47:51.998Z",
- "dataUpdatedAt": "2026-12-28T11:47:33.537Z",
+ "generatedAt": "2026-12-28T12:07:49.674Z",
+ "dataUpdatedAt": "2026-12-28T12:07:37.289Z",
  "timezone": "UTC",
  "date": "2026-12-28",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-28",
   "j0": "2026-12-23",
-  "races": 461,
+  "races": 462,
   "coverage": {
    "days": 18,
    "incompleteDays": 1,
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 420,
+    "predicted": 421,
     "counted": 390,
-    "waiting": 7,
+    "waiting": 8,
     "abandoned": 0,
     "excluded": 23,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 34,
+    "predicted": 33,
     "counted": 7,
-    "waiting": 27,
+    "waiting": 26,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 426,
+   "badges": 427,
    "winners": 75,
    "placed": 188,
-   "expectedWinnersModel": 82.46,
-   "expectedWinnersOdds": 66.16,
-   "stakes": 426,
+   "expectedWinnersModel": 82.88,
+   "expectedWinnersOdds": 66.51,
+   "stakes": 427,
    "returned": 357.8,
-   "yield": -0.1601
+   "yield": -0.1621
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -916,7 +916,7 @@
    "distance": 3500,
    "quinte": false,
    "startTime": "2026-12-28T11:35:00.000Z",
-   "status": "provisoire",
+   "status": "definitive",
    "publishedAt": "2026-12-28T11:07:28.918Z",
    "publishedBeforeStart": true,
    "passStatus": "anticipe",
@@ -1088,7 +1088,8 @@
     5,
     9,
     10,
-    8
+    8,
+    2
    ],
    "winners": [
     5
@@ -1104,7 +1105,7 @@
    "distance": 2550,
    "quinte": false,
    "startTime": "2026-12-28T11:52:00.000Z",
-   "status": "a_venir",
+   "status": "provisoire",
    "publishedAt": "2026-12-28T11:27:32.244Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -1338,8 +1339,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    10,
+    7,
+    9,
+    1,
+    5
+   ],
+   "winners": [
+    10
+   ]
   },
   {
    "id": "R1C4",
@@ -1549,21 +1558,39 @@
    "quinte": false,
    "startTime": "2026-12-28T12:27:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-28T00:58:22.951Z",
+   "publishedAt": "2026-12-28T12:07:31.546Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-28T11:57:00.000Z",
    "runners": [
+    {
+     "number": 4,
+     "name": "MISTER JENILOU",
+     "rank": 1,
+     "pWin": 0.2858,
+     "pPlace": 0.6382,
+     "pOdds": 0.2731,
+     "odds": 3.1,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ déferré des quatre pieds",
+      "+ réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
     {
      "number": 6,
      "name": "MEGA D'UZE",
-     "rank": 1,
-     "pWin": 0.2563,
-     "pPlace": 0.5707,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "rank": 2,
+     "pWin": 0.2513,
+     "pPlace": 0.599,
+     "pOdds": 0.2171,
+     "odds": 3.9,
+     "value": {
+      "ratio": 1.1575
+     },
      "reasons": [
       "+ activité du driver ou du jockey",
       "+ réussite du driver ou du jockey",
@@ -1574,32 +1601,16 @@
     {
      "number": 1,
      "name": "METSUYANE ERA",
-     "rank": 2,
-     "pWin": 0.1885,
-     "pPlace": 0.4794,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.1884,
+     "pPlace": 0.5126,
+     "pOdds": 0.1728,
+     "odds": 4.9,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
       "+ activité du driver ou du jockey",
       "+ place à la corde"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 4,
-     "name": "MISTER JENILOU",
-     "rank": 3,
-     "pWin": 0.1822,
-     "pPlace": 0.4698,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ déferré des quatre pieds",
-      "+ réussite du driver ou du jockey"
      ],
      "nonRunner": false
     },
@@ -1607,10 +1618,10 @@
      "number": 2,
      "name": "MYLEY ELDE",
      "rank": 4,
-     "pWin": 0.1152,
-     "pPlace": 0.3516,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.099,
+     "pPlace": 0.3446,
+     "pOdds": 0.0996,
+     "odds": 8.5,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -1620,29 +1631,13 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "MERRY CHRISTMAS",
-     "rank": 5,
-     "pWin": 0.075,
-     "pPlace": 0.2634,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ mâle",
-      "+ réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 3,
      "name": "MISTER SOLO",
-     "rank": 6,
-     "pWin": 0.0697,
-     "pPlace": 0.2506,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.085,
+     "pPlace": 0.3118,
+     "pOdds": 0.0973,
+     "odds": 8.7,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -1652,29 +1647,29 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "MOODY DE VIVE",
-     "rank": 7,
-     "pWin": 0.0276,
-     "pPlace": 0.131,
-     "pOdds": null,
-     "odds": null,
+     "number": 11,
+     "name": "MICKEY DE CRENNES",
+     "rank": 6,
+     "pWin": 0.0267,
+     "pPlace": 0.1413,
+     "pOdds": 0.0564,
+     "odds": 15,
      "value": null,
      "reasons": [
-      "+ déferré partiellement",
       "− déferré des quatre pieds",
-      "+ mâle"
+      "− activité du driver ou du jockey",
+      "− taux de victoire en carrière"
      ],
      "nonRunner": false
     },
     {
      "number": 7,
      "name": "MISS DE LA COTE",
-     "rank": 8,
-     "pWin": 0.0266,
-     "pPlace": 0.1278,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0163,
+     "pPlace": 0.1005,
+     "pOdds": 0.0217,
+     "odds": 39,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -1684,13 +1679,61 @@
      "nonRunner": false
     },
     {
+     "number": 10,
+     "name": "MONEY AIMEF",
+     "rank": 8,
+     "pWin": 0.0143,
+     "pPlace": 0.0915,
+     "pOdds": 0.0217,
+     "odds": 39,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "− réussite du driver ou du jockey",
+      "− classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 8,
+     "name": "MERRY CHRISTMAS",
+     "rank": 9,
+     "pWin": 0.0129,
+     "pPlace": 0.0854,
+     "pOdds": 0.0126,
+     "odds": 67,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "+ mâle",
+      "+ réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 5,
+     "name": "MOODY DE VIVE",
+     "rank": 10,
+     "pWin": 0.0096,
+     "pPlace": 0.0695,
+     "pOdds": 0.0121,
+     "odds": 70,
+     "value": null,
+     "reasons": [
+      "+ déferré partiellement",
+      "− déferré des quatre pieds",
+      "+ mâle"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 13,
      "name": "MAVERICK ELLIS",
-     "rank": 9,
-     "pWin": 0.0178,
-     "pPlace": 0.0962,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.0053,
+     "pPlace": 0.0463,
+     "pOdds": 0.0072,
+     "odds": 117,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -1700,29 +1743,13 @@
      "nonRunner": false
     },
     {
-     "number": 10,
-     "name": "MONEY AIMEF",
-     "rank": 10,
-     "pWin": 0.0157,
-     "pPlace": 0.0883,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− classements récents",
-      "− réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 12,
      "name": "MILLE MERCIS",
-     "rank": 11,
-     "pWin": 0.0101,
-     "pPlace": 0.0647,
-     "pOdds": null,
-     "odds": null,
+     "rank": 12,
+     "pWin": 0.0029,
+     "pPlace": 0.0307,
+     "pOdds": 0.0044,
+     "odds": 193,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -1734,32 +1761,16 @@
     {
      "number": 9,
      "name": "MARAVILLA DU METZ",
-     "rank": 12,
-     "pWin": 0.0097,
-     "pPlace": 0.0628,
-     "pOdds": null,
-     "odds": null,
+     "rank": 13,
+     "pWin": 0.0026,
+     "pPlace": 0.0286,
+     "pOdds": 0.004,
+     "odds": 213,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
       "− activité du driver ou du jockey",
       "− réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 11,
-     "name": "MICKEY DE CRENNES",
-     "rank": 13,
-     "pWin": 0.0057,
-     "pPlace": 0.0434,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "− activité du driver ou du jockey",
-      "− taux de victoire en carrière"
      ],
      "nonRunner": false
     }
