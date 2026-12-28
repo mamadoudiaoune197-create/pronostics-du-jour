@@ -4,11 +4,11 @@
   "statut": "publie",
   "j0": "2026-12-23",
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T18:07:45.449Z",
+  "generatedAt": "2026-12-28T18:27:54.383Z",
   "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526",
   "source": {
     "nom": "API turfinfo du PMU",
-    "dateAcces": "2026-12-28T18:07:45.449Z",
+    "dateAcces": "2026-12-28T18:27:54.383Z",
     "statut": "accessible",
     "restrictions": "Collecte via le client du dépôt; robots.txt respecté, deux secondes au minimum entre requêtes."
   },
@@ -1532,6 +1532,63 @@
         "pTop5": 0.601948
       },
       "publieLe": "2026-12-28T18:07:45.449Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-28",
+      "reunion": 4,
+      "course": 6,
+      "hippodrome": "PORNICHET",
+      "heureDepart": "2026-12-28T18:43:00.000Z",
+      "discipline": "PLAT",
+      "nom": "Plat",
+      "fiabilite": "Périmètre principal (Attelé / Plat)",
+      "top5": [
+        7,
+        1,
+        3,
+        9,
+        6
+      ],
+      "tau020": {
+        "K": 7,
+        "numeros": [
+          7,
+          1,
+          3,
+          9,
+          6,
+          10,
+          2
+        ],
+        "ajoutesAuTop5": [
+          10,
+          2
+        ],
+        "pTop3": 0.583878,
+        "pTop5": 0.286854
+      },
+      "lambda0003": {
+        "K": 8,
+        "numeros": [
+          7,
+          1,
+          3,
+          9,
+          6,
+          10,
+          2,
+          8
+        ],
+        "ajoutesAuTop5": [
+          10,
+          2,
+          8
+        ],
+        "pTop3": 0.743293,
+        "pTop5": 0.504193
+      },
+      "publieLe": "2026-12-28T18:27:54.239Z",
       "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
     }
   ]
