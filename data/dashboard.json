@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-28T15:47:55.315Z",
- "dataUpdatedAt": "2026-12-28T15:47:37.655Z",
+ "generatedAt": "2026-12-28T16:07:48.712Z",
+ "dataUpdatedAt": "2026-12-28T16:07:33.955Z",
  "timezone": "UTC",
  "date": "2026-12-28",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-28",
   "j0": "2026-12-23",
-  "races": 473,
+  "races": 475,
   "coverage": {
    "days": 18,
    "incompleteDays": 1,
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 433,
+    "predicted": 434,
     "counted": 390,
-    "waiting": 20,
+    "waiting": 21,
     "abandoned": 0,
     "excluded": 23,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 21,
+    "predicted": 20,
     "counted": 7,
-    "waiting": 14,
+    "waiting": 13,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 434,
+   "badges": 435,
    "winners": 77,
    "placed": 191,
-   "expectedWinnersModel": 84.12,
-   "expectedWinnersOdds": 67.55,
-   "stakes": 434,
+   "expectedWinnersModel": 84.23,
+   "expectedWinnersOdds": 67.64,
+   "stakes": 435,
    "returned": 362.6,
-   "yield": -0.1645
+   "yield": -0.1664
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -3901,7 +3901,7 @@
    "distance": 2400,
    "quinte": false,
    "startTime": "2026-12-28T15:38:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-28T15:27:25.805Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -4133,8 +4133,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    6,
+    1,
+    14,
+    5,
+    10
+   ],
+   "winners": [
+    6
+   ]
   },
   {
    "id": "R4C1",
@@ -4146,7 +4154,7 @@
    "distance": 2400,
    "quinte": false,
    "startTime": "2026-12-28T15:54:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-28T15:47:33.503Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -4412,8 +4420,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    6,
+    12,
+    8,
+    2,
+    16
+   ],
+   "winners": [
+    6
+   ]
   },
   {
    "id": "R3C2",
@@ -4671,20 +4687,20 @@
    "quinte": false,
    "startTime": "2026-12-28T16:27:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-28T00:58:48.958Z",
+   "publishedAt": "2026-12-28T16:07:29.954Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-28T15:57:00.000Z",
    "runners": [
     {
      "number": 3,
      "name": "MAVILLA TROIS",
      "rank": 1,
-     "pWin": 0.156,
-     "pPlace": 0.3949,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.2411,
+     "pPlace": 0.5436,
+     "pOdds": 0.2112,
+     "odds": 4,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -4694,29 +4710,13 @@
      "nonRunner": false
     },
     {
-     "number": 1,
-     "name": "LELLA DESJY",
-     "rank": 2,
-     "pWin": 0.0946,
-     "pPlace": 0.2692,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ dernière course",
-      "+ valeur au handicap",
-      "− poids porté"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 14,
      "name": "AMKAR",
-     "rank": 3,
-     "pWin": 0.0876,
-     "pPlace": 0.2531,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.0926,
+     "pPlace": 0.2732,
+     "pOdds": 0.0871,
+     "odds": 9.7,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -4726,109 +4726,13 @@
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "SEDITION",
-     "rank": 4,
-     "pWin": 0.0807,
-     "pPlace": 0.2367,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ dernière course",
-      "+ réussite du driver ou du jockey",
-      "− hongre"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 9,
-     "name": "TOP DAAY",
-     "rank": 5,
-     "pWin": 0.0664,
-     "pPlace": 0.2015,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− connaît l'hippodrome",
-      "+ réussite du driver ou du jockey",
-      "− cote de ses dernières courses"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 13,
-     "name": "LADY DU SAPHIR",
-     "rank": 6,
-     "pWin": 0.0654,
-     "pPlace": 0.199,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− valeur au handicap",
-      "+ poids porté",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 8,
-     "name": "MA BARBIE'K",
-     "rank": 7,
-     "pWin": 0.0591,
-     "pPlace": 0.1829,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ dernière course",
-      "− victoires récentes",
-      "− réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "SPRINGBOKS",
-     "rank": 8,
-     "pWin": 0.0573,
-     "pPlace": 0.1782,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "+ classements récents",
-      "− réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 6,
-     "name": "SAINTE JENNY",
-     "rank": 9,
-     "pWin": 0.0545,
-     "pPlace": 0.1709,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− dernière course",
-      "+ classements récents",
-      "− victoires récentes"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 16,
      "name": "AGAMEMNON",
-     "rank": 10,
-     "pWin": 0.0486,
-     "pPlace": 0.1552,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.075,
+     "pPlace": 0.2302,
+     "pOdds": 0.0908,
+     "odds": 9.3,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -4838,45 +4742,93 @@
      "nonRunner": false
     },
     {
-     "number": 10,
-     "name": "MAGIC DAVIER",
-     "rank": 11,
-     "pWin": 0.0456,
-     "pPlace": 0.147,
-     "pOdds": null,
-     "odds": null,
+     "number": 1,
+     "name": "LELLA DESJY",
+     "rank": 4,
+     "pWin": 0.0711,
+     "pPlace": 0.2203,
+     "pOdds": 0.0603,
+     "odds": 14,
      "value": null,
      "reasons": [
-      "− changement de distance",
-      "+ expérience",
-      "+ hongre"
+      "+ dernière course",
+      "+ valeur au handicap",
+      "− poids porté"
      ],
      "nonRunner": false
     },
     {
-     "number": 11,
-     "name": "SPIRIT OF DANCE",
-     "rank": 12,
-     "pWin": 0.0419,
-     "pPlace": 0.1367,
-     "pOdds": null,
-     "odds": null,
+     "number": 13,
+     "name": "LADY DU SAPHIR",
+     "rank": 5,
+     "pWin": 0.0691,
+     "pPlace": 0.2152,
+     "pOdds": 0.0704,
+     "odds": 12,
      "value": null,
      "reasons": [
-      "− expérience",
+      "− valeur au handicap",
+      "+ poids porté",
+      "+ classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 7,
+     "name": "SEDITION",
+     "rank": 6,
+     "pWin": 0.0665,
+     "pPlace": 0.2086,
+     "pOdds": 0.0603,
+     "odds": 14,
+     "value": null,
+     "reasons": [
+      "+ dernière course",
+      "+ réussite du driver ou du jockey",
+      "− hongre"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 6,
+     "name": "SAINTE JENNY",
+     "rank": 7,
+     "pWin": 0.0565,
+     "pPlace": 0.1822,
+     "pOdds": 0.0603,
+     "odds": 14,
+     "value": null,
+     "reasons": [
       "− dernière course",
-      "− classements récents"
+      "+ classements récents",
+      "− victoires récentes"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 2,
+     "name": "SPRINGBOKS",
+     "rank": 8,
+     "pWin": 0.0471,
+     "pPlace": 0.1562,
+     "pOdds": 0.0469,
+     "odds": 18,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "+ classements récents",
+      "− réussite du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 4,
      "name": "YOR",
-     "rank": 13,
-     "pWin": 0.0393,
-     "pPlace": 0.1295,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0443,
+     "pPlace": 0.1484,
+     "pOdds": 0.0528,
+     "odds": 16,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -4886,13 +4838,45 @@
      "nonRunner": false
     },
     {
+     "number": 15,
+     "name": "PANAY",
+     "rank": 10,
+     "pWin": 0.0423,
+     "pPlace": 0.1426,
+     "pOdds": 0.0563,
+     "odds": 15,
+     "value": null,
+     "reasons": [
+      "− valeur au handicap",
+      "− gains par course",
+      "− activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 11,
+     "name": "SPIRIT OF DANCE",
+     "rank": 11,
+     "pWin": 0.0365,
+     "pPlace": 0.1257,
+     "pOdds": 0.0402,
+     "odds": 21,
+     "value": null,
+     "reasons": [
+      "− expérience",
+      "− dernière course",
+      "− classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 5,
      "name": "MAESTRAL",
-     "rank": 14,
-     "pWin": 0.0367,
-     "pPlace": 0.1219,
-     "pOdds": null,
-     "odds": null,
+     "rank": 12,
+     "pWin": 0.0359,
+     "pPlace": 0.124,
+     "pOdds": 0.0422,
+     "odds": 20,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -4902,13 +4886,29 @@
      "nonRunner": false
     },
     {
+     "number": 10,
+     "name": "MAGIC DAVIER",
+     "rank": 13,
+     "pWin": 0.0351,
+     "pPlace": 0.1216,
+     "pOdds": 0.0367,
+     "odds": 23,
+     "value": null,
+     "reasons": [
+      "− changement de distance",
+      "+ expérience",
+      "+ hongre"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 12,
      "name": "LA ROSE NOIRE",
-     "rank": 15,
-     "pWin": 0.0352,
-     "pPlace": 0.1177,
-     "pOdds": null,
-     "odds": null,
+     "rank": 14,
+     "pWin": 0.0327,
+     "pPlace": 0.1144,
+     "pOdds": 0.0384,
+     "odds": 22,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -4918,18 +4918,34 @@
      "nonRunner": false
     },
     {
-     "number": 15,
-     "name": "PANAY",
-     "rank": 16,
-     "pWin": 0.031,
-     "pPlace": 0.1055,
-     "pOdds": null,
-     "odds": null,
+     "number": 8,
+     "name": "MA BARBIE'K",
+     "rank": 15,
+     "pWin": 0.0315,
+     "pPlace": 0.1108,
+     "pOdds": 0.0282,
+     "odds": 30,
      "value": null,
      "reasons": [
-      "− valeur au handicap",
-      "− gains par course",
-      "− activité du driver ou du jockey"
+      "+ dernière course",
+      "− victoires récentes",
+      "− réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 9,
+     "name": "TOP DAAY",
+     "rank": 16,
+     "pWin": 0.0226,
+     "pPlace": 0.0831,
+     "pOdds": 0.0176,
+     "odds": 48,
+     "value": null,
+     "reasons": [
+      "− connaît l'hippodrome",
+      "+ réussite du driver ou du jockey",
+      "− cote de ses dernières courses"
      ],
      "nonRunner": false
     }
