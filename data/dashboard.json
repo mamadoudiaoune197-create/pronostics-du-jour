@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-28T19:58:43.090Z",
- "dataUpdatedAt": "2026-12-28T19:47:30.484Z",
+ "generatedAt": "2026-12-28T20:07:41.175Z",
+ "dataUpdatedAt": "2026-12-28T20:07:29.210Z",
  "timezone": "UTC",
  "date": "2026-12-28",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-28",
   "j0": "2026-12-23",
-  "races": 488,
+  "races": 489,
   "coverage": {
    "days": 18,
    "incompleteDays": 1,
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 447,
+   "badges": 448,
    "winners": 80,
    "placed": 199,
-   "expectedWinnersModel": 86.97,
-   "expectedWinnersOdds": 69.87,
-   "stakes": 447,
+   "expectedWinnersModel": 87.28,
+   "expectedWinnersOdds": 70.14,
+   "stakes": 448,
    "returned": 377.3,
-   "yield": -0.1559
+   "yield": -0.1578
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -7498,7 +7498,7 @@
    "distance": 3100,
    "quinte": false,
    "startTime": "2026-12-28T19:49:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-28T19:47:26.649Z",
    "publishedBeforeStart": true,
    "passStatus": "tardif",
@@ -7748,8 +7748,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    2,
+    1,
+    11,
+    9,
+    14
+   ],
+   "winners": [
+    2
+   ]
   },
   {
    "id": "R4C9",
@@ -7760,11 +7768,11 @@
    "name": "PRIX UP2PLAY (PRIX DU NOUVEL AN)",
    "distance": 2400,
    "quinte": false,
-   "startTime": "2026-12-28T20:17:00.000Z",
+   "startTime": "2026-12-28T20:19:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-28T19:47:28.538Z",
+   "publishedAt": "2026-12-28T20:07:27.380Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
+   "passStatus": "nominal",
    "oddsSource": "H-30",
    "oddsAt": "2026-12-28T19:47:00.000Z",
    "runners": [
