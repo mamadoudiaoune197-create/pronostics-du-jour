@@ -4,11 +4,11 @@
   "statut": "publie",
   "j0": "2026-12-23",
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T16:47:41.671Z",
+  "generatedAt": "2026-12-28T17:07:48.232Z",
   "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526",
   "source": {
     "nom": "API turfinfo du PMU",
-    "dateAcces": "2026-12-28T16:47:41.671Z",
+    "dateAcces": "2026-12-28T17:07:48.232Z",
     "statut": "accessible",
     "restrictions": "Collecte via le client du dépôt; robots.txt respecté, deux secondes au minimum entre requêtes."
   },
@@ -1245,6 +1245,122 @@
         "pTop5": 0.003671
       },
       "publieLe": "2026-12-28T16:47:41.357Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-28",
+      "reunion": 3,
+      "course": 4,
+      "hippodrome": "AMIENS",
+      "heureDepart": "2026-12-28T17:22:00.000Z",
+      "discipline": "ATTELE",
+      "nom": "Attelé",
+      "fiabilite": "Périmètre principal (Attelé / Plat)",
+      "top5": [
+        1,
+        2,
+        6,
+        9,
+        4
+      ],
+      "tau020": {
+        "K": 8,
+        "numeros": [
+          1,
+          2,
+          6,
+          9,
+          4,
+          12,
+          7,
+          13
+        ],
+        "ajoutesAuTop5": [
+          12,
+          7,
+          13
+        ],
+        "pTop3": 0.520482,
+        "pTop5": 0.214756
+      },
+      "lambda0003": {
+        "K": 7,
+        "numeros": [
+          1,
+          2,
+          6,
+          9,
+          4,
+          12,
+          7
+        ],
+        "ajoutesAuTop5": [
+          12,
+          7
+        ],
+        "pTop3": 0.398171,
+        "pTop5": 0.109994
+      },
+      "publieLe": "2026-12-28T17:07:48.118Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-28",
+      "reunion": 4,
+      "course": 4,
+      "hippodrome": "PORNICHET",
+      "heureDepart": "2026-12-28T17:37:00.000Z",
+      "discipline": "PLAT",
+      "nom": "Plat",
+      "fiabilite": "Périmètre principal (Attelé / Plat)",
+      "top5": [
+        14,
+        10,
+        6,
+        7,
+        8
+      ],
+      "tau020": {
+        "K": 8,
+        "numeros": [
+          14,
+          10,
+          6,
+          7,
+          8,
+          15,
+          4,
+          13
+        ],
+        "ajoutesAuTop5": [
+          15,
+          4,
+          13
+        ],
+        "pTop3": 0.57909,
+        "pTop5": 0.283732
+      },
+      "lambda0003": {
+        "K": 8,
+        "numeros": [
+          14,
+          10,
+          6,
+          7,
+          8,
+          15,
+          4,
+          13
+        ],
+        "ajoutesAuTop5": [
+          15,
+          4,
+          13
+        ],
+        "pTop3": 0.57909,
+        "pTop5": 0.283732
+      },
+      "publieLe": "2026-12-28T17:07:48.231Z",
       "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
     }
   ]
