@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-28T16:27:47.775Z",
- "dataUpdatedAt": "2026-12-28T16:27:30.827Z",
+ "generatedAt": "2026-12-28T16:47:41.748Z",
+ "dataUpdatedAt": "2026-12-28T16:47:29.477Z",
  "timezone": "UTC",
  "date": "2026-12-28",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-28",
   "j0": "2026-12-23",
-  "races": 476,
+  "races": 477,
   "coverage": {
    "days": 18,
    "incompleteDays": 1,
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 435,
+    "predicted": 436,
     "counted": 390,
-    "waiting": 22,
+    "waiting": 23,
     "abandoned": 0,
     "excluded": 23,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 18,
+    "predicted": 17,
     "counted": 7,
-    "waiting": 11,
+    "waiting": 10,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -4694,7 +4694,7 @@
    "distance": 2400,
    "quinte": false,
    "startTime": "2026-12-28T16:27:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-28T16:07:29.954Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -4958,8 +4958,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    1,
+    15,
+    3,
+    4,
+    8
+   ],
+   "winners": [
+    1
+   ]
   },
   {
    "id": "R3C3",
@@ -5249,22 +5257,22 @@
    "name": "PRIX ASSOCIATION ES PORNICHET BASKET",
    "distance": 2400,
    "quinte": false,
-   "startTime": "2026-12-28T17:02:00.000Z",
+   "startTime": "2026-12-28T17:04:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-28T16:27:29.012Z",
+   "publishedAt": "2026-12-28T16:47:25.667Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-28T16:15:51.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-28T16:32:00.000Z",
    "runners": [
     {
      "number": 7,
      "name": "MY SECRET LIGHT",
      "rank": 1,
-     "pWin": 0.1503,
-     "pPlace": 0.389,
-     "pOdds": 0.1616,
-     "odds": 5.2,
+     "pWin": 0.1476,
+     "pPlace": 0.384,
+     "pOdds": 0.1574,
+     "odds": 5.3,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -5277,11 +5285,13 @@
      "number": 5,
      "name": "RIGEL",
      "rank": 2,
-     "pWin": 0.1133,
-     "pPlace": 0.3143,
-     "pOdds": 0.0924,
-     "odds": 9.1,
-     "value": null,
+     "pWin": 0.1218,
+     "pPlace": 0.3324,
+     "pOdds": 0.1005,
+     "odds": 8.3,
+     "value": {
+      "ratio": 1.2119
+     },
      "reasons": [
       "− victoires récentes",
       "+ classements récents",
@@ -5293,11 +5303,13 @@
      "number": 11,
      "name": "DRIP",
      "rank": 3,
-     "pWin": 0.1064,
-     "pPlace": 0.2993,
-     "pOdds": 0.0841,
-     "odds": 10,
-     "value": null,
+     "pWin": 0.0983,
+     "pPlace": 0.2811,
+     "pOdds": 0.0758,
+     "odds": 11,
+     "value": {
+      "ratio": 1.2968
+     },
      "reasons": [
       "+ mâle",
       "+ dernière course",
@@ -5309,9 +5321,9 @@
      "number": 8,
      "name": "EXTRAPOL",
      "rank": 4,
-     "pWin": 0.0897,
-     "pPlace": 0.2613,
-     "pOdds": 0.0841,
+     "pWin": 0.0895,
+     "pPlace": 0.2608,
+     "pOdds": 0.0834,
      "odds": 10,
      "value": null,
      "reasons": [
@@ -5325,10 +5337,10 @@
      "number": 10,
      "name": "BLANCHE EPINE",
      "rank": 5,
-     "pWin": 0.0879,
-     "pPlace": 0.2572,
-     "pOdds": 0.0867,
-     "odds": 9.7,
+     "pWin": 0.0856,
+     "pPlace": 0.2517,
+     "pOdds": 0.0834,
+     "odds": 10,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -5341,9 +5353,9 @@
      "number": 1,
      "name": "KINGORI",
      "rank": 6,
-     "pWin": 0.0853,
-     "pPlace": 0.251,
-     "pOdds": 0.0841,
+     "pWin": 0.0851,
+     "pPlace": 0.2505,
+     "pOdds": 0.0834,
      "odds": 10,
      "value": null,
      "reasons": [
@@ -5354,29 +5366,13 @@
      "nonRunner": false
     },
     {
-     "number": 9,
-     "name": "DENISJONH",
-     "rank": 7,
-     "pWin": 0.0547,
-     "pPlace": 0.1739,
-     "pOdds": 0.056,
-     "odds": 15,
-     "value": null,
-     "reasons": [
-      "− classements récents",
-      "+ victoires récentes",
-      "+ hongre"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 2,
      "name": "SHALOHA",
-     "rank": 8,
-     "pWin": 0.0524,
-     "pPlace": 0.1676,
-     "pOdds": 0.07,
-     "odds": 12,
+     "rank": 7,
+     "pWin": 0.0606,
+     "pPlace": 0.1894,
+     "pOdds": 0.0834,
+     "odds": 10,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -5388,10 +5384,10 @@
     {
      "number": 4,
      "name": "GOGUEN SPAISE",
-     "rank": 9,
-     "pWin": 0.0503,
-     "pPlace": 0.1618,
-     "pOdds": 0.04,
+     "rank": 8,
+     "pWin": 0.0501,
+     "pPlace": 0.1615,
+     "pOdds": 0.0397,
      "odds": 21,
      "value": null,
      "reasons": [
@@ -5402,13 +5398,29 @@
      "nonRunner": false
     },
     {
+     "number": 9,
+     "name": "DENISJONH",
+     "rank": 9,
+     "pWin": 0.0493,
+     "pPlace": 0.1593,
+     "pOdds": 0.0491,
+     "odds": 17,
+     "value": null,
+     "reasons": [
+      "− classements récents",
+      "+ victoires récentes",
+      "+ hongre"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 16,
      "name": "GABYLOU",
      "rank": 10,
-     "pWin": 0.0399,
-     "pPlace": 0.1329,
-     "pOdds": 0.0467,
-     "odds": 18,
+     "pWin": 0.0488,
+     "pPlace": 0.1578,
+     "pOdds": 0.0596,
+     "odds": 14,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -5421,9 +5433,9 @@
      "number": 12,
      "name": "BELLA CIAO",
      "rank": 11,
-     "pWin": 0.0376,
-     "pPlace": 0.1263,
-     "pOdds": 0.042,
+     "pWin": 0.0375,
+     "pPlace": 0.126,
+     "pOdds": 0.0417,
      "odds": 20,
      "value": null,
      "reasons": [
@@ -5437,10 +5449,10 @@
      "number": 3,
      "name": "TIMBER LIGHT",
      "rank": 12,
-     "pWin": 0.0328,
-     "pPlace": 0.1123,
-     "pOdds": 0.0311,
-     "odds": 27,
+     "pWin": 0.0317,
+     "pPlace": 0.1092,
+     "pOdds": 0.0298,
+     "odds": 28,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -5453,10 +5465,10 @@
      "number": 14,
      "name": "IN THE ARMY NOW",
      "rank": 13,
-     "pWin": 0.0326,
-     "pPlace": 0.1118,
-     "pOdds": 0.0442,
-     "odds": 19,
+     "pWin": 0.0312,
+     "pPlace": 0.1077,
+     "pOdds": 0.0417,
+     "odds": 20,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -5469,10 +5481,10 @@
      "number": 6,
      "name": "MILENA",
      "rank": 14,
-     "pWin": 0.0238,
-     "pPlace": 0.085,
-     "pOdds": 0.028,
-     "odds": 30,
+     "pWin": 0.0225,
+     "pPlace": 0.0811,
+     "pOdds": 0.0261,
+     "odds": 32,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -5485,10 +5497,10 @@
      "number": 13,
      "name": "RHIPPER",
      "rank": 15,
-     "pWin": 0.023,
-     "pPlace": 0.0825,
-     "pOdds": 0.0263,
-     "odds": 32,
+     "pWin": 0.0218,
+     "pPlace": 0.0789,
+     "pOdds": 0.0245,
+     "odds": 34,
      "value": null,
      "reasons": [
       "+ mâle",
@@ -5501,10 +5513,10 @@
      "number": 15,
      "name": "BAIKAL",
      "rank": 16,
-     "pWin": 0.0202,
-     "pPlace": 0.0738,
-     "pOdds": 0.0227,
-     "odds": 37,
+     "pWin": 0.0186,
+     "pPlace": 0.0685,
+     "pOdds": 0.0203,
+     "odds": 41,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -5528,20 +5540,20 @@
    "quinte": false,
    "startTime": "2026-12-28T17:19:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-28T00:58:54.960Z",
+   "publishedAt": "2026-12-28T16:47:27.690Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "latest_available",
+   "oddsAt": "2026-12-28T16:45:23.000Z",
    "runners": [
     {
      "number": 1,
      "name": "LORD EOLE",
      "rank": 1,
-     "pWin": 0.2304,
-     "pPlace": 0.5016,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.3076,
+     "pPlace": 0.6024,
+     "pOdds": 0.2562,
+     "odds": 3.3,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -5551,45 +5563,13 @@
      "nonRunner": false
     },
     {
-     "number": 12,
-     "name": "LUCKY BELLAY",
-     "rank": 2,
-     "pWin": 0.1452,
-     "pPlace": 0.3753,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ mâle",
-      "+ déferré des quatre pieds"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "LORD DU BUHOT",
-     "rank": 3,
-     "pWin": 0.126,
-     "pPlace": 0.3415,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "+ déferré des quatre pieds",
-      "+ place à la corde"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 6,
      "name": "LE BIG JANJAN",
-     "rank": 4,
-     "pWin": 0.1147,
-     "pPlace": 0.3205,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.1075,
+     "pPlace": 0.3159,
+     "pOdds": 0.1007,
+     "odds": 8.4,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -5599,61 +5579,29 @@
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "LETS GO DE MONCHEL",
-     "rank": 5,
-     "pWin": 0.0567,
-     "pPlace": 0.1961,
-     "pOdds": null,
-     "odds": null,
+     "number": 2,
+     "name": "LORD DU BUHOT",
+     "rank": 3,
+     "pWin": 0.0936,
+     "pPlace": 0.2875,
+     "pOdds": 0.0846,
+     "odds": 10,
      "value": null,
      "reasons": [
+      "− activité du driver ou du jockey",
       "+ déferré des quatre pieds",
-      "+ activité du driver ou du jockey",
-      "− réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 8,
-     "name": "LITTLEKING FOXGLEN",
-     "rank": 6,
-     "pWin": 0.0515,
-     "pPlace": 0.1831,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ activité du driver ou du jockey",
-      "− classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 14,
-     "name": "LEXUS DE GUIBRAY",
-     "rank": 7,
-     "pWin": 0.0478,
-     "pPlace": 0.1735,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− place à la corde",
-      "+ déferré des quatre pieds",
-      "− activité du driver ou du jockey"
+      "+ place à la corde"
      ],
      "nonRunner": false
     },
     {
      "number": 9,
      "name": "LEOLIO",
-     "rank": 8,
-     "pWin": 0.0415,
-     "pPlace": 0.1568,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.093,
+     "pPlace": 0.2862,
+     "pOdds": 0.1143,
+     "odds": 7.4,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -5665,11 +5613,11 @@
     {
      "number": 4,
      "name": "LE PETIT JEU",
-     "rank": 9,
-     "pWin": 0.0403,
-     "pPlace": 0.1537,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0849,
+     "pPlace": 0.2687,
+     "pOdds": 0.1044,
+     "odds": 8.1,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -5679,61 +5627,45 @@
      "nonRunner": false
     },
     {
-     "number": 10,
-     "name": "LENNY D'EP",
-     "rank": 10,
-     "pWin": 0.0392,
-     "pPlace": 0.1505,
-     "pOdds": null,
-     "odds": null,
+     "number": 12,
+     "name": "LUCKY BELLAY",
+     "rank": 6,
+     "pWin": 0.076,
+     "pPlace": 0.2489,
+     "pOdds": 0.065,
+     "odds": 13,
      "value": null,
      "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "+ réussite du driver ou du jockey"
+      "+ activité du driver ou du jockey",
+      "+ mâle",
+      "+ déferré des quatre pieds"
      ],
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "LAGON D'ORIENT",
-     "rank": 11,
-     "pWin": 0.0371,
-     "pPlace": 0.1447,
-     "pOdds": null,
-     "odds": null,
+     "number": 7,
+     "name": "LETS GO DE MONCHEL",
+     "rank": 7,
+     "pWin": 0.0522,
+     "pPlace": 0.191,
+     "pOdds": 0.0564,
+     "odds": 15,
      "value": null,
      "reasons": [
-      "− activité du driver ou du jockey",
-      "− déferré des quatre pieds",
-      "+ déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 3,
-     "name": "LOZANO",
-     "rank": 12,
-     "pWin": 0.0338,
-     "pPlace": 0.1352,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "+ place à la corde",
-      "+ taux de victoire en carrière"
+      "+ déferré des quatre pieds",
+      "+ activité du driver ou du jockey",
+      "− réussite du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 13,
      "name": "LATINO LA MAZURE",
-     "rank": 13,
-     "pWin": 0.0265,
-     "pPlace": 0.1137,
-     "pOdds": null,
-     "odds": null,
+     "rank": 8,
+     "pWin": 0.049,
+     "pPlace": 0.1826,
+     "pOdds": 0.065,
+     "odds": 13,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -5743,13 +5675,93 @@
      "nonRunner": false
     },
     {
+     "number": 8,
+     "name": "LITTLEKING FOXGLEN",
+     "rank": 9,
+     "pWin": 0.0372,
+     "pPlace": 0.1501,
+     "pOdds": 0.0403,
+     "odds": 21,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "+ activité du driver ou du jockey",
+      "− classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 14,
+     "name": "LEXUS DE GUIBRAY",
+     "rank": 10,
+     "pWin": 0.031,
+     "pPlace": 0.1319,
+     "pOdds": 0.0338,
+     "odds": 25,
+     "value": null,
+     "reasons": [
+      "− place à la corde",
+      "+ déferré des quatre pieds",
+      "− activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 3,
+     "name": "LOZANO",
+     "rank": 11,
+     "pWin": 0.0219,
+     "pPlace": 0.1028,
+     "pOdds": 0.0256,
+     "odds": 33,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ place à la corde",
+      "+ taux de victoire en carrière"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 5,
+     "name": "LAGON D'ORIENT",
+     "rank": 12,
+     "pWin": 0.0218,
+     "pPlace": 0.1026,
+     "pOdds": 0.0249,
+     "odds": 34,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "− déferré des quatre pieds",
+      "+ déferré partiellement"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 10,
+     "name": "LENNY D'EP",
+     "rank": 13,
+     "pWin": 0.0204,
+     "pPlace": 0.0979,
+     "pOdds": 0.0229,
+     "odds": 37,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "+ réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 11,
      "name": "L'ONCLE JET",
      "rank": 14,
-     "pWin": 0.0092,
-     "pPlace": 0.0536,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0041,
+     "pPlace": 0.0315,
+     "pOdds": 0.006,
+     "odds": 140,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
