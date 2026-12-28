@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-28T14:27:48.647Z",
- "dataUpdatedAt": "2026-12-28T14:27:32.643Z",
+ "generatedAt": "2026-12-28T14:47:41.402Z",
+ "dataUpdatedAt": "2026-12-28T14:47:29.887Z",
  "timezone": "UTC",
  "date": "2026-12-28",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-28",
   "j0": "2026-12-23",
-  "races": 469,
+  "races": 470,
   "coverage": {
    "days": 18,
    "incompleteDays": 1,
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 429,
+    "predicted": 430,
     "counted": 390,
-    "waiting": 16,
+    "waiting": 17,
     "abandoned": 0,
     "excluded": 23,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 25,
+    "predicted": 24,
     "counted": 7,
-    "waiting": 18,
+    "waiting": 17,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 432,
+   "badges": 433,
    "winners": 77,
-   "placed": 190,
-   "expectedWinnersModel": 83.89,
-   "expectedWinnersOdds": 67.36,
-   "stakes": 432,
+   "placed": 191,
+   "expectedWinnersModel": 84.03,
+   "expectedWinnersOdds": 67.47,
+   "stakes": 433,
    "returned": 362.6,
-   "yield": -0.1606
+   "yield": -0.1626
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -2981,7 +2981,7 @@
    "distance": 2650,
    "quinte": false,
    "startTime": "2026-12-28T14:22:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-28T14:07:29.154Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -3183,8 +3183,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    11,
+    10,
+    8,
+    3,
+    9
+   ],
+   "winners": [
+    11
+   ]
   },
   {
    "id": "R1C8",
@@ -3657,36 +3665,52 @@
    "quinte": false,
    "startTime": "2026-12-28T15:15:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-28T00:58:40.954Z",
+   "publishedAt": "2026-12-28T14:47:27.891Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-28T14:45:00.000Z",
    "runners": [
     {
      "number": 7,
      "name": "BAR TENDER",
      "rank": 1,
-     "pWin": 0.1641,
-     "pPlace": 0.4129,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1897,
+     "pPlace": 0.4629,
+     "pOdds": 0.1693,
+     "odds": 5,
      "value": null,
      "reasons": [
       "+ réussite de l'entraîneur",
-      "− activité du driver ou du jockey",
-      "+ réussite du driver ou du jockey"
+      "+ réussite du driver ou du jockey",
+      "− œillères"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 12,
+     "name": "LOUP DU LARGE",
+     "rank": 2,
+     "pWin": 0.1549,
+     "pPlace": 0.4065,
+     "pOdds": 0.1881,
+     "odds": 4.5,
+     "value": null,
+     "reasons": [
+      "− valeur au handicap",
+      "− dernière course",
+      "+ activité du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 1,
      "name": "ZAOCHEN ENKI",
-     "rank": 2,
-     "pWin": 0.1376,
-     "pPlace": 0.3671,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.1427,
+     "pPlace": 0.3851,
+     "pOdds": 0.1302,
+     "odds": 6.5,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -3698,11 +3722,11 @@
     {
      "number": 3,
      "name": "LYRE D'OUDAIRIES",
-     "rank": 3,
-     "pWin": 0.1219,
-     "pPlace": 0.3378,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.1096,
+     "pPlace": 0.3214,
+     "pOdds": 0.1008,
+     "odds": 8.4,
      "value": null,
      "reasons": [
       "+ connaît l'hippodrome",
@@ -3712,29 +3736,13 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "LORELEY DES PLACES",
-     "rank": 4,
-     "pWin": 0.1108,
-     "pPlace": 0.3161,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ réussite de l'entraîneur",
-      "+ activité du driver ou du jockey",
-      "+ dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 8,
      "name": "QUEEN SISTER",
      "rank": 5,
-     "pWin": 0.1024,
-     "pPlace": 0.2991,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0893,
+     "pPlace": 0.2782,
+     "pOdds": 0.0846,
+     "odds": 10,
      "value": null,
      "reasons": [
       "+ taux de victoire en carrière",
@@ -3744,33 +3752,33 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "DARSHAM",
-     "rank": 6,
-     "pWin": 0.0717,
-     "pPlace": 0.2313,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− dernière course",
-      "+ connaît l'hippodrome",
-      "+ réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 4,
      "name": "AMARNA",
-     "rank": 7,
-     "pWin": 0.0602,
-     "pPlace": 0.2032,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0774,
+     "pPlace": 0.2508,
+     "pOdds": 0.0846,
+     "odds": 10,
      "value": null,
      "reasons": [
       "− connaît l'hippodrome",
       "+ réussite de l'entraîneur",
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 2,
+     "name": "CHOUCHOU D'ANJOU",
+     "rank": 7,
+     "pWin": 0.0576,
+     "pPlace": 0.2023,
+     "pOdds": 0.0651,
+     "odds": 13,
+     "value": null,
+     "reasons": [
+      "+ changement de driver ou de jockey",
+      "− activité du driver ou du jockey",
       "− places récentes"
      ],
      "nonRunner": false
@@ -3779,10 +3787,10 @@
      "number": 9,
      "name": "CLOTH OF SEA",
      "rank": 8,
-     "pWin": 0.0573,
-     "pPlace": 0.1959,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0563,
+     "pPlace": 0.1989,
+     "pOdds": 0.0605,
+     "odds": 14,
      "value": null,
      "reasons": [
       "− connaît l'hippodrome",
@@ -3792,33 +3800,33 @@
      "nonRunner": false
     },
     {
-     "number": 12,
-     "name": "LOUP DU LARGE",
+     "number": 5,
+     "name": "DARSHAM",
      "rank": 9,
-     "pWin": 0.0547,
-     "pPlace": 0.1892,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0455,
+     "pPlace": 0.1696,
+     "pOdds": 0.0446,
+     "odds": 19,
      "value": null,
      "reasons": [
-      "− valeur au handicap",
       "− dernière course",
-      "+ activité du driver ou du jockey"
+      "+ connaît l'hippodrome",
+      "− taux de victoire en carrière"
      ],
      "nonRunner": false
     },
     {
-     "number": 11,
-     "name": "SOL AND RIVER",
+     "number": 6,
+     "name": "LORELEY DES PLACES",
      "rank": 10,
-     "pWin": 0.0429,
-     "pPlace": 0.158,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.043,
+     "pPlace": 0.1628,
+     "pOdds": 0.0368,
+     "odds": 23,
      "value": null,
      "reasons": [
-      "− activité du driver ou du jockey",
-      "− connaît l'hippodrome",
+      "+ activité du driver ou du jockey",
+      "+ réussite de l'entraîneur",
       "+ dernière course"
      ],
      "nonRunner": false
@@ -3827,10 +3835,10 @@
      "number": 10,
      "name": "TOUZ THE CROWN",
      "rank": 11,
-     "pWin": 0.0397,
-     "pPlace": 0.149,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0185,
+     "pPlace": 0.0863,
+     "pOdds": 0.0197,
+     "odds": 43,
      "value": null,
      "reasons": [
       "+ connaît l'hippodrome",
@@ -3840,18 +3848,18 @@
      "nonRunner": false
     },
     {
-     "number": 2,
-     "name": "CHOUCHOU D'ANJOU",
+     "number": 11,
+     "name": "SOL AND RIVER",
      "rank": 12,
-     "pWin": 0.0367,
-     "pPlace": 0.1403,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0154,
+     "pPlace": 0.075,
+     "pOdds": 0.0157,
+     "odds": 54,
      "value": null,
      "reasons": [
-      "− places récentes",
-      "+ valeur au handicap",
-      "− réussite de l'entraîneur"
+      "− activité du driver ou du jockey",
+      "− connaît l'hippodrome",
+      "+ dernière course"
      ],
      "nonRunner": false
     }
