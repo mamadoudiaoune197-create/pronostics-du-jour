@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-28T19:19:57.072Z",
- "dataUpdatedAt": "2026-12-28T19:19:42.175Z",
+ "generatedAt": "2026-12-28T19:27:41.558Z",
+ "dataUpdatedAt": "2026-12-28T19:27:38.629Z",
  "timezone": "UTC",
  "date": "2026-12-28",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-28",
   "j0": "2026-12-23",
-  "races": 486,
+  "races": 487,
   "coverage": {
    "days": 18,
    "incompleteDays": 1,
@@ -7132,7 +7132,7 @@
    "distance": 1700,
    "quinte": false,
    "startTime": "2026-12-28T19:15:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-28T18:47:31.668Z",
    "publishedBeforeStart": true,
    "passStatus": "anticipe",
@@ -7268,8 +7268,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    3,
+    4,
+    2,
+    1,
+    6
+   ],
+   "winners": [
+    3
+   ]
   },
   {
    "id": "R3C8",
