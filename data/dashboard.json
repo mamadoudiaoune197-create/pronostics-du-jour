@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-29T14:47:56.830Z",
- "dataUpdatedAt": "2026-12-29T14:47:37.602Z",
+ "generatedAt": "2026-12-29T15:07:47.114Z",
+ "dataUpdatedAt": "2026-12-29T15:07:31.765Z",
  "timezone": "UTC",
  "date": "2026-12-29",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-29",
   "j0": "2026-12-23",
-  "races": 500,
+  "races": 501,
   "coverage": {
    "days": 19,
    "incompleteDays": 1,
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 460,
+    "predicted": 461,
     "counted": 423,
-    "waiting": 13,
+    "waiting": 14,
     "abandoned": 0,
     "excluded": 24,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 17,
+    "predicted": 16,
     "counted": 7,
-    "waiting": 10,
+    "waiting": 9,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 456,
+   "badges": 458,
    "winners": 82,
    "placed": 203,
-   "expectedWinnersModel": 88.92,
-   "expectedWinnersOdds": 71.45,
-   "stakes": 456,
+   "expectedWinnersModel": 89.24,
+   "expectedWinnersOdds": 71.68,
+   "stakes": 458,
    "returned": 384.1,
-   "yield": -0.1577
+   "yield": -0.1614
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -2190,7 +2190,7 @@
    "distance": 2700,
    "quinte": false,
    "startTime": "2026-12-29T14:40:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-29T14:27:30.263Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -2346,8 +2346,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    6,
+    3,
+    4,
+    9,
+    2
+   ],
+   "winners": [
+    6
+   ]
   },
   {
    "id": "R4C1",
@@ -2573,11 +2581,11 @@
    "name": "PRIX DE PARAY-LE-MONIAL",
    "distance": 2700,
    "quinte": false,
-   "startTime": "2026-12-29T15:15:00.000Z",
+   "startTime": "2026-12-29T15:18:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-29T14:47:35.885Z",
+   "publishedAt": "2026-12-29T15:07:27.765Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
+   "passStatus": "nominal",
    "oddsSource": "H-30",
    "oddsAt": "2026-12-29T14:45:00.000Z",
    "runners": [
@@ -2788,36 +2796,20 @@
    "quinte": false,
    "startTime": "2026-12-29T15:32:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-29T02:55:43.781Z",
+   "publishedAt": "2026-12-29T15:07:29.767Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-29T15:02:00.000Z",
    "runners": [
-    {
-     "number": 2,
-     "name": "MOONA FAL",
-     "rank": 1,
-     "pWin": 0.1944,
-     "pPlace": 0.4885,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ dernière course",
-      "+ gains par course",
-      "+ réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 13,
      "name": "UPMANIA",
-     "rank": 2,
-     "pWin": 0.1939,
-     "pPlace": 0.4877,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.3623,
+     "pPlace": 0.7285,
+     "pOdds": 0.3385,
+     "odds": 2.5,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -2827,13 +2819,47 @@
      "nonRunner": false
     },
     {
+     "number": 2,
+     "name": "MOONA FAL",
+     "rank": 2,
+     "pWin": 0.1675,
+     "pPlace": 0.4765,
+     "pOdds": 0.1302,
+     "odds": 6.5,
+     "value": {
+      "ratio": 1.2865
+     },
+     "reasons": [
+      "+ dernière course",
+      "+ gains par course",
+      "+ réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 4,
+     "name": "SHOLPANA",
+     "rank": 3,
+     "pWin": 0.0792,
+     "pPlace": 0.2729,
+     "pOdds": 0.0855,
+     "odds": 9.9,
+     "value": null,
+     "reasons": [
+      "+ gains par course",
+      "− œillères",
+      "+ réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 9,
      "name": "CUBAN SUNRISE",
-     "rank": 3,
-     "pWin": 0.1151,
-     "pPlace": 0.3353,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.0724,
+     "pPlace": 0.2539,
+     "pOdds": 0.0604,
+     "odds": 14,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -2845,11 +2871,11 @@
     {
      "number": 8,
      "name": "BANANE FLAMBEE",
-     "rank": 4,
-     "pWin": 0.1137,
-     "pPlace": 0.3324,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0588,
+     "pPlace": 0.2141,
+     "pOdds": 0.047,
+     "odds": 18,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -2859,61 +2885,13 @@
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "SHOLPANA",
-     "rank": 5,
-     "pWin": 0.0726,
-     "pPlace": 0.2327,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ gains par course",
-      "− œillères",
-      "+ réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 15,
-     "name": "MURTOLI",
-     "rank": 6,
-     "pWin": 0.0534,
-     "pPlace": 0.1804,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− gains par course",
-      "+ expérience",
-      "+ musique absente"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 10,
-     "name": "SOFIA ACQUAVIVA",
-     "rank": 7,
-     "pWin": 0.0455,
-     "pPlace": 0.1576,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ gains par course",
-      "− réussite de l'entraîneur",
-      "− courses récentes"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 3,
      "name": "BLUE DIVINE",
-     "rank": 8,
-     "pWin": 0.0399,
-     "pPlace": 0.1409,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0467,
+     "pPlace": 0.1766,
+     "pOdds": 0.0604,
+     "odds": 14,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -2923,45 +2901,13 @@
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "FEEL WELL",
-     "rank": 9,
-     "pWin": 0.0345,
-     "pPlace": 0.1244,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ gains par course",
-      "− expérience",
-      "− valeur au handicap"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 14,
-     "name": "SWEET ROSE",
-     "rank": 10,
-     "pWin": 0.0289,
-     "pPlace": 0.1068,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− réussite de l'entraîneur",
-      "+ gains par course",
-      "− dernière course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 11,
      "name": "REMEMBER ALICE",
-     "rank": 11,
-     "pWin": 0.0288,
-     "pPlace": 0.1064,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0407,
+     "pPlace": 0.1575,
+     "pOdds": 0.0604,
+     "odds": 14,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -2971,13 +2917,61 @@
      "nonRunner": false
     },
     {
+     "number": 5,
+     "name": "FEEL WELL",
+     "rank": 8,
+     "pWin": 0.0376,
+     "pPlace": 0.147,
+     "pOdds": 0.0498,
+     "odds": 17,
+     "value": null,
+     "reasons": [
+      "+ gains par course",
+      "− expérience",
+      "− valeur au handicap"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 15,
+     "name": "MURTOLI",
+     "rank": 9,
+     "pWin": 0.0292,
+     "pPlace": 0.1186,
+     "pOdds": 0.0292,
+     "odds": 29,
+     "value": null,
+     "reasons": [
+      "− gains par course",
+      "+ expérience",
+      "+ musique absente"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 14,
+     "name": "SWEET ROSE",
+     "rank": 10,
+     "pWin": 0.0273,
+     "pPlace": 0.112,
+     "pOdds": 0.0368,
+     "odds": 23,
+     "value": null,
+     "reasons": [
+      "− réussite de l'entraîneur",
+      "+ gains par course",
+      "− dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 7,
      "name": "AROBASE",
-     "rank": 12,
-     "pWin": 0.0248,
-     "pPlace": 0.0937,
-     "pOdds": null,
-     "odds": null,
+     "rank": 11,
+     "pWin": 0.0232,
+     "pPlace": 0.0974,
+     "pOdds": 0.0325,
+     "odds": 26,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -2989,11 +2983,11 @@
     {
      "number": 6,
      "name": "GALYFIQUE",
-     "rank": 13,
-     "pWin": 0.023,
-     "pPlace": 0.0877,
-     "pOdds": null,
-     "odds": null,
+     "rank": 12,
+     "pWin": 0.0192,
+     "pPlace": 0.0825,
+     "pOdds": 0.0264,
+     "odds": 32,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -3003,13 +2997,29 @@
      "nonRunner": false
     },
     {
+     "number": 10,
+     "name": "SOFIA ACQUAVIVA",
+     "rank": 13,
+     "pWin": 0.0176,
+     "pPlace": 0.0765,
+     "pOdds": 0.0169,
+     "odds": 50,
+     "value": null,
+     "reasons": [
+      "+ gains par course",
+      "− réussite de l'entraîneur",
+      "− courses récentes"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 12,
      "name": "ANCESTRAL PASS",
      "rank": 14,
-     "pWin": 0.0168,
-     "pPlace": 0.0666,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0095,
+     "pPlace": 0.0447,
+     "pOdds": 0.0132,
+     "odds": 64,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -3022,10 +3032,10 @@
      "number": 1,
      "name": "COOPER",
      "rank": 15,
-     "pWin": 0.0146,
-     "pPlace": 0.059,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0087,
+     "pPlace": 0.0412,
+     "pOdds": 0.0126,
+     "odds": 67,
      "value": null,
      "reasons": [
       "− gains par course",
