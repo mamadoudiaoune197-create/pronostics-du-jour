@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-29T13:07:57.337Z",
- "dataUpdatedAt": "2026-12-29T13:07:38.949Z",
+ "generatedAt": "2026-12-29T13:27:48.312Z",
+ "dataUpdatedAt": "2026-12-29T13:27:30.436Z",
  "timezone": "UTC",
  "date": "2026-12-29",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-29",
   "j0": "2026-12-23",
-  "races": 495,
+  "races": 496,
   "coverage": {
    "days": 19,
    "incompleteDays": 1,
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 454,
+    "predicted": 455,
     "counted": 423,
-    "waiting": 7,
+    "waiting": 8,
     "abandoned": 0,
     "excluded": 24,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 23,
+    "predicted": 22,
     "counted": 7,
-    "waiting": 16,
+    "waiting": 15,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -1043,7 +1043,7 @@
    "distance": 3300,
    "quinte": false,
    "startTime": "2026-12-29T13:12:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-29T13:07:33.130Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -1243,8 +1243,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    1,
+    14,
+    5,
+    11,
+    7
+   ],
+   "winners": [
+    1
+   ]
   },
   {
    "id": "R1C2",
@@ -1520,52 +1528,20 @@
    "quinte": false,
    "startTime": "2026-12-29T13:47:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-29T02:55:31.824Z",
+   "publishedAt": "2026-12-29T13:27:28.435Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-29T13:17:00.000Z",
    "runners": [
-    {
-     "number": 2,
-     "name": "LERIKA",
-     "rank": 1,
-     "pWin": 0.1489,
-     "pPlace": 0.401,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ victoires récentes",
-      "− réussite du driver ou du jockey",
-      "+ connaît l'hippodrome"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 6,
-     "name": "CITY OF GOLD",
-     "rank": 2,
-     "pWin": 0.1462,
-     "pPlace": 0.3962,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ connaît l'hippodrome",
-      "− dernière course",
-      "+ réussite de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 10,
      "name": "NOVA SCOTIA",
-     "rank": 3,
-     "pWin": 0.1363,
-     "pPlace": 0.3781,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.3829,
+     "pPlace": 0.7303,
+     "pOdds": 0.4008,
+     "odds": 2.1,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -1577,11 +1553,11 @@
     {
      "number": 3,
      "name": "LE ROI LOTH",
-     "rank": 4,
-     "pWin": 0.1333,
-     "pPlace": 0.3726,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.1622,
+     "pPlace": 0.4706,
+     "pOdds": 0.1559,
+     "odds": 5.4,
      "value": null,
      "reasons": [
       "+ connaît l'hippodrome",
@@ -1591,45 +1567,45 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "SHINCO DU FICHEAU",
-     "rank": 5,
-     "pWin": 0.0883,
-     "pPlace": 0.2799,
-     "pOdds": null,
-     "odds": null,
+     "number": 6,
+     "name": "CITY OF GOLD",
+     "rank": 3,
+     "pWin": 0.1038,
+     "pPlace": 0.3525,
+     "pOdds": 0.0925,
+     "odds": 9.1,
      "value": null,
      "reasons": [
-      "− activité du driver ou du jockey",
-      "+ dernière course",
-      "− œillères"
+      "+ connaît l'hippodrome",
+      "− dernière course",
+      "+ réussite de l'entraîneur"
      ],
      "nonRunner": false
     },
     {
-     "number": 5,
-     "name": "ZILIA REBEL",
-     "rank": 6,
-     "pWin": 0.0843,
-     "pPlace": 0.2708,
-     "pOdds": null,
-     "odds": null,
+     "number": 9,
+     "name": "LES FLOTS BLEUS",
+     "rank": 4,
+     "pWin": 0.0759,
+     "pPlace": 0.284,
+     "pOdds": 0.0859,
+     "odds": 9.8,
      "value": null,
      "reasons": [
-      "− gains de l'an dernier",
       "− dernière course",
-      "− réussite du driver ou du jockey"
+      "− œillères",
+      "− hongre"
      ],
      "nonRunner": false
     },
     {
      "number": 4,
      "name": "JAHIDIN",
-     "rank": 7,
-     "pWin": 0.0796,
-     "pPlace": 0.2599,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0746,
+     "pPlace": 0.2804,
+     "pOdds": 0.0765,
+     "odds": 11,
      "value": null,
      "reasons": [
       "− connaît l'hippodrome",
@@ -1641,11 +1617,11 @@
     {
      "number": 1,
      "name": "COW BOY",
-     "rank": 8,
-     "pWin": 0.0726,
-     "pPlace": 0.2431,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0516,
+     "pPlace": 0.2155,
+     "pOdds": 0.0526,
+     "odds": 16,
      "value": null,
      "reasons": [
       "− gains de l'an dernier",
@@ -1655,18 +1631,50 @@
      "nonRunner": false
     },
     {
-     "number": 9,
-     "name": "LES FLOTS BLEUS",
-     "rank": 9,
-     "pWin": 0.0588,
-     "pPlace": 0.2085,
-     "pOdds": null,
-     "odds": null,
+     "number": 8,
+     "name": "SHINCO DU FICHEAU",
+     "rank": 7,
+     "pWin": 0.0466,
+     "pPlace": 0.2002,
+     "pOdds": 0.0443,
+     "odds": 19,
      "value": null,
      "reasons": [
+      "− activité du driver ou du jockey",
+      "+ dernière course",
+      "− œillères"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 2,
+     "name": "LERIKA",
+     "rank": 8,
+     "pWin": 0.0452,
+     "pPlace": 0.1957,
+     "pOdds": 0.0366,
+     "odds": 23,
+     "value": null,
+     "reasons": [
+      "+ victoires récentes",
+      "− réussite du driver ou du jockey",
+      "+ connaît l'hippodrome"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 5,
+     "name": "ZILIA REBEL",
+     "rank": 9,
+     "pWin": 0.044,
+     "pPlace": 0.1918,
+     "pOdds": 0.0421,
+     "odds": 20,
+     "value": null,
+     "reasons": [
+      "− gains de l'an dernier",
       "− dernière course",
-      "− œillères",
-      "− hongre"
+      "− réussite du driver ou du jockey"
      ],
      "nonRunner": false
     },
@@ -1674,10 +1682,10 @@
      "number": 7,
      "name": "LA FLEUR AU FUSIL",
      "rank": 10,
-     "pWin": 0.0518,
-     "pPlace": 0.1898,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0133,
+     "pPlace": 0.0791,
+     "pOdds": 0.0129,
+     "odds": 65,
      "value": null,
      "reasons": [
       "− connaît l'hippodrome",
