@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-29T11:07:47.539Z",
- "dataUpdatedAt": "2026-12-29T11:07:30.457Z",
+ "generatedAt": "2026-12-29T11:27:45.088Z",
+ "dataUpdatedAt": "2026-12-29T11:27:28.802Z",
  "timezone": "UTC",
  "date": "2026-12-29",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 449,
+    "predicted": 450,
     "counted": 423,
-    "waiting": 2,
+    "waiting": 3,
     "abandoned": 0,
     "excluded": 24,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 28,
+    "predicted": 27,
     "counted": 7,
-    "waiting": 21,
+    "waiting": 20,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -140,7 +140,7 @@
    "distance": 3700,
    "quinte": false,
    "startTime": "2026-12-29T10:55:00.000Z",
-   "status": "provisoire",
+   "status": "definitive",
    "publishedAt": "2026-12-29T10:47:28.667Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -264,7 +264,8 @@
     4,
     5,
     6,
-    2
+    2,
+    8
    ],
    "winners": [
     4
@@ -430,21 +431,39 @@
    "quinte": false,
    "startTime": "2026-12-29T11:55:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-29T02:55:21.777Z",
+   "publishedAt": "2026-12-29T11:27:26.801Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-29T11:25:00.000Z",
    "runners": [
+    {
+     "number": 3,
+     "name": "ANOLANTE",
+     "rank": 1,
+     "pWin": 0.2052,
+     "pPlace": 0.5174,
+     "pOdds": 0.2243,
+     "odds": 3.8,
+     "value": null,
+     "reasons": [
+      "− réussite de l'entraîneur",
+      "+ activité du driver ou du jockey",
+      "− activité de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
     {
      "number": 1,
      "name": "NATUNA",
-     "rank": 1,
-     "pWin": 0.2585,
-     "pPlace": 0.5872,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "rank": 2,
+     "pWin": 0.1783,
+     "pPlace": 0.4759,
+     "pOdds": 0.1445,
+     "odds": 5.9,
+     "value": {
+      "ratio": 1.2339
+     },
      "reasons": [
       "+ valeur au handicap",
       "+ réussite de l'entraîneur",
@@ -453,13 +472,45 @@
      "nonRunner": false
     },
     {
+     "number": 4,
+     "name": "KONNEREE",
+     "rank": 3,
+     "pWin": 0.1315,
+     "pPlace": 0.392,
+     "pOdds": 0.1445,
+     "odds": 5.9,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
+      "− œillères",
+      "+ classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 5,
+     "name": "PRINCESS DINO",
+     "rank": 4,
+     "pWin": 0.1187,
+     "pPlace": 0.3662,
+     "pOdds": 0.1235,
+     "odds": 6.9,
+     "value": null,
+     "reasons": [
+      "− œillères",
+      "− hongre",
+      "+ activité de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 7,
      "name": "NEATIKAT",
-     "rank": 2,
-     "pWin": 0.1688,
-     "pPlace": 0.4589,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.1153,
+     "pPlace": 0.3591,
+     "pOdds": 0.1015,
+     "odds": 8.4,
      "value": null,
      "reasons": [
       "+ places récentes",
@@ -471,91 +522,27 @@
     {
      "number": 6,
      "name": "TELMORION",
-     "rank": 3,
-     "pWin": 0.1111,
-     "pPlace": 0.3493,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− œillères",
-      "+ activité du driver ou du jockey",
-      "+ hongre"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 3,
-     "name": "ANOLANTE",
-     "rank": 4,
-     "pWin": 0.1005,
-     "pPlace": 0.3262,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− réussite de l'entraîneur",
-      "+ activité du driver ou du jockey",
-      "− activité de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 5,
-     "name": "PRINCESS DINO",
-     "rank": 5,
-     "pWin": 0.0977,
-     "pPlace": 0.3197,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− œillères",
-      "− hongre",
-      "+ activité de l'entraîneur"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 4,
-     "name": "KONNEREE",
      "rank": 6,
-     "pWin": 0.0848,
-     "pPlace": 0.2897,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1118,
+     "pPlace": 0.3518,
+     "pOdds": 0.1107,
+     "odds": 7.7,
      "value": null,
      "reasons": [
-      "− activité du driver ou du jockey",
       "− œillères",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "SUPREME LIGHT",
-     "rank": 7,
-     "pWin": 0.0731,
-     "pPlace": 0.2607,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "− réussite de l'entraîneur",
-      "− hongre"
+      "+ activité du driver ou du jockey",
+      "+ réussite du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 9,
      "name": "TORINO DES ISLES",
-     "rank": 8,
-     "pWin": 0.0663,
-     "pPlace": 0.2431,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0809,
+     "pPlace": 0.281,
+     "pOdds": 0.0907,
+     "odds": 9.4,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -565,13 +552,29 @@
      "nonRunner": false
     },
     {
+     "number": 2,
+     "name": "SUPREME LIGHT",
+     "rank": 8,
+     "pWin": 0.0462,
+     "pPlace": 0.1875,
+     "pOdds": 0.0474,
+     "odds": 18,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "− réussite de l'entraîneur",
+      "− hongre"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 10,
      "name": "SAY HAY",
      "rank": 9,
-     "pWin": 0.0391,
-     "pPlace": 0.1652,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0121,
+     "pPlace": 0.0691,
+     "pOdds": 0.0129,
+     "odds": 66,
      "value": null,
      "reasons": [
       "− valeur au handicap",
