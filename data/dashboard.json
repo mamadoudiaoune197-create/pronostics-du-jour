@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-29T17:27:43.813Z",
- "dataUpdatedAt": "2026-12-29T17:27:30.170Z",
+ "generatedAt": "2026-12-29T17:47:49.185Z",
+ "dataUpdatedAt": "2026-12-29T17:47:46.089Z",
  "timezone": "UTC",
  "date": "2026-12-29",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-29",
   "j0": "2026-12-23",
-  "races": 509,
+  "races": 510,
   "coverage": {
    "days": 19,
    "incompleteDays": 1,
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 463,
+   "badges": 464,
    "winners": 82,
-   "placed": 203,
-   "expectedWinnersModel": 90.1,
-   "expectedWinnersOdds": 72.37,
-   "stakes": 463,
+   "placed": 204,
+   "expectedWinnersModel": 90.21,
+   "expectedWinnersOdds": 72.45,
+   "stakes": 464,
    "returned": 384.1,
-   "yield": -0.1704
+   "yield": -0.1722
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -4289,7 +4289,7 @@
    "distance": 1500,
    "quinte": false,
    "startTime": "2026-12-29T17:22:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-29T17:07:29.931Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -4507,8 +4507,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    12,
+    3,
+    13,
+    9,
+    1
+   ],
+   "winners": [
+    12
+   ]
   },
   {
    "id": "R4C6",
@@ -4519,11 +4527,11 @@
    "name": "PRIX DE JUNO BEACH",
    "distance": 1500,
    "quinte": false,
-   "startTime": "2026-12-29T17:55:00.000Z",
+   "startTime": "2026-12-29T17:57:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-29T17:27:27.849Z",
+   "publishedAt": "2026-12-29T17:47:44.103Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
+   "passStatus": "nominal",
    "oddsSource": "H-30",
    "oddsAt": "2026-12-29T17:25:00.000Z",
    "runners": [
