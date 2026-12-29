@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-29T10:47:32.453Z",
- "dataUpdatedAt": "2026-12-29T10:47:28.667Z",
+ "generatedAt": "2026-12-29T11:07:47.539Z",
+ "dataUpdatedAt": "2026-12-29T11:07:30.457Z",
  "timezone": "UTC",
  "date": "2026-12-29",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -16,9 +16,9 @@
  "statistics": {
   "scope": "v1",
   "since": "2026-12-11",
-  "until": "2026-12-28",
+  "until": "2026-12-29",
   "j0": "2026-12-23",
-  "races": 490,
+  "races": 491,
   "coverage": {
    "days": 19,
    "incompleteDays": 1,
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 448,
+    "predicted": 449,
     "counted": 423,
-    "waiting": 1,
+    "waiting": 2,
     "abandoned": 0,
     "excluded": 24,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 29,
+    "predicted": 28,
     "counted": 7,
-    "waiting": 22,
+    "waiting": 21,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -140,7 +140,7 @@
    "distance": 3700,
    "quinte": false,
    "startTime": "2026-12-29T10:55:00.000Z",
-   "status": "a_venir",
+   "status": "provisoire",
    "publishedAt": "2026-12-29T10:47:28.667Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -260,8 +260,15 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    4,
+    5,
+    6,
+    2
+   ],
+   "winners": [
+    4
+   ]
   },
   {
    "id": "R3C2",
@@ -272,22 +279,22 @@
    "name": "PRIX DU CAP FERRAT",
    "distance": 3400,
    "quinte": false,
-   "startTime": "2026-12-29T11:23:00.000Z",
+   "startTime": "2026-12-29T11:25:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-29T02:55:19.591Z",
+   "publishedAt": "2026-12-29T11:07:28.453Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-29T10:53:00.000Z",
    "runners": [
     {
      "number": 1,
      "name": "GOOD ORPEN",
      "rank": 1,
-     "pWin": 0.2498,
-     "pPlace": 0.5934,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.3561,
+     "pPlace": 0.7297,
+     "pOdds": 0.335,
+     "odds": 2.5,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -300,10 +307,10 @@
      "number": 4,
      "name": "MIRAGE DES PICTONS",
      "rank": 2,
-     "pWin": 0.1627,
-     "pPlace": 0.4645,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.2076,
+     "pPlace": 0.567,
+     "pOdds": 0.2094,
+     "odds": 4,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -316,10 +323,10 @@
      "number": 8,
      "name": "MIGHTYWOOD",
      "rank": 3,
-     "pWin": 0.1585,
-     "pPlace": 0.457,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.109,
+     "pPlace": 0.3836,
+     "pOdds": 0.1034,
+     "odds": 8.1,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -332,10 +339,10 @@
      "number": 2,
      "name": "CAETANA",
      "rank": 4,
-     "pWin": 0.1352,
-     "pPlace": 0.4131,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1021,
+     "pPlace": 0.3673,
+     "pOdds": 0.1009,
+     "odds": 8.3,
      "value": null,
      "reasons": [
       "+ valeur au handicap",
@@ -348,10 +355,10 @@
      "number": 3,
      "name": "FUJI HANA",
      "rank": 5,
-     "pWin": 0.1124,
-     "pPlace": 0.3658,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0822,
+     "pPlace": 0.3169,
+     "pOdds": 0.0838,
+     "odds": 10,
      "value": null,
      "reasons": [
       "+ gains de l'an dernier",
@@ -364,10 +371,10 @@
      "number": 5,
      "name": "ALAZENA",
      "rank": 6,
-     "pWin": 0.0781,
-     "pPlace": 0.2848,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0683,
+     "pPlace": 0.2787,
+     "pOdds": 0.0761,
+     "odds": 11,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -377,34 +384,34 @@
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "SOIREE BRESILIENNE",
-     "rank": 7,
-     "pWin": 0.0617,
-     "pPlace": 0.2409,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− réussite du driver ou du jockey",
-      "− dernière course",
-      "− hongre"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 6,
      "name": "EMINENCE GRISE",
-     "rank": 8,
-     "pWin": 0.0414,
-     "pPlace": 0.1804,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0495,
+     "pPlace": 0.2214,
+     "pOdds": 0.0644,
+     "odds": 13,
      "value": null,
      "reasons": [
       "− gains par course",
       "− œillères",
       "− dernière course"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 7,
+     "name": "SOIREE BRESILIENNE",
+     "rank": 8,
+     "pWin": 0.0252,
+     "pPlace": 0.1354,
+     "pOdds": 0.027,
+     "odds": 31,
+     "value": null,
+     "reasons": [
+      "− réussite du driver ou du jockey",
+      "− dernière course",
+      "− hongre"
      ],
      "nonRunner": false
     }
