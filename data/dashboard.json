@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-29T17:47:49.185Z",
- "dataUpdatedAt": "2026-12-29T17:47:46.089Z",
+ "generatedAt": "2026-12-29T18:07:51.392Z",
+ "dataUpdatedAt": "2026-12-29T18:07:29.252Z",
  "timezone": "UTC",
  "date": "2026-12-29",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 468,
+    "predicted": 469,
     "counted": 423,
-    "waiting": 21,
+    "waiting": 22,
     "abandoned": 0,
     "excluded": 24,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 9,
+    "predicted": 8,
     "counted": 7,
-    "waiting": 2,
+    "waiting": 1,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -4742,21 +4742,23 @@
    "quinte": false,
    "startTime": "2026-12-29T18:27:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-29T02:55:59.818Z",
+   "publishedAt": "2026-12-29T18:07:29.252Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-29T17:57:00.000Z",
    "runners": [
     {
      "number": 1,
      "name": "FIRST CREATION",
      "rank": 1,
-     "pWin": 0.1905,
-     "pPlace": 0.4778,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "pWin": 0.228,
+     "pPlace": 0.5436,
+     "pOdds": 0.1915,
+     "odds": 4.4,
+     "value": {
+      "ratio": 1.1906
+     },
      "reasons": [
       "+ réussite du driver ou du jockey",
       "+ valeur au handicap",
@@ -4765,29 +4767,13 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "L'OR MONSEIGNOR",
-     "rank": 2,
-     "pWin": 0.1289,
-     "pPlace": 0.362,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− repos depuis la dernière course",
-      "+ dernière course",
-      "+ places récentes"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 6,
      "name": "LAZHER",
-     "rank": 3,
-     "pWin": 0.1271,
-     "pPlace": 0.3582,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.1186,
+     "pPlace": 0.3455,
+     "pOdds": 0.1053,
+     "odds": 8,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -4797,29 +4783,13 @@
      "nonRunner": false
     },
     {
-     "number": 3,
-     "name": "MARACAMAYA",
-     "rank": 4,
-     "pWin": 0.0879,
-     "pPlace": 0.2689,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ valeur au handicap",
-      "− dernière course",
-      "+ expérience"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 4,
      "name": "KEEN LADY",
-     "rank": 5,
-     "pWin": 0.0872,
-     "pPlace": 0.2672,
-     "pOdds": null,
-     "odds": null,
+     "rank": 3,
+     "pWin": 0.1173,
+     "pPlace": 0.3427,
+     "pOdds": 0.1258,
+     "odds": 6.7,
      "value": null,
      "reasons": [
       "+ réussite de l'entraîneur",
@@ -4829,29 +4799,31 @@
      "nonRunner": false
     },
     {
-     "number": 2,
-     "name": "BECQUANIENTE",
-     "rank": 6,
-     "pWin": 0.0756,
-     "pPlace": 0.2379,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
+     "number": 8,
+     "name": "L'OR MONSEIGNOR",
+     "rank": 4,
+     "pWin": 0.0998,
+     "pPlace": 0.3023,
+     "pOdds": 0.0843,
+     "odds": 10,
+     "value": {
+      "ratio": 1.1839
+     },
      "reasons": [
-      "+ valeur au handicap",
-      "− poids porté",
-      "+ réussite de l'entraîneur"
+      "− repos depuis la dernière course",
+      "+ dernière course",
+      "+ places récentes"
      ],
      "nonRunner": false
     },
     {
      "number": 7,
      "name": "MILORD DU LEMO",
-     "rank": 7,
-     "pWin": 0.0661,
-     "pPlace": 0.2133,
-     "pOdds": null,
-     "odds": null,
+     "rank": 5,
+     "pWin": 0.0902,
+     "pPlace": 0.2791,
+     "pOdds": 0.1053,
+     "odds": 8,
      "value": null,
      "reasons": [
       "− réussite de l'entraîneur",
@@ -4861,13 +4833,29 @@
      "nonRunner": false
     },
     {
+     "number": 2,
+     "name": "BECQUANIENTE",
+     "rank": 6,
+     "pWin": 0.08,
+     "pPlace": 0.2534,
+     "pOdds": 0.0843,
+     "odds": 10,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "− poids porté",
+      "+ réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 10,
      "name": "LUNATICOS",
-     "rank": 8,
-     "pWin": 0.0646,
-     "pPlace": 0.2092,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0692,
+     "pPlace": 0.2254,
+     "pOdds": 0.0766,
+     "odds": 11,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -4879,11 +4867,11 @@
     {
      "number": 5,
      "name": "RUE DAGUERRE",
-     "rank": 9,
-     "pWin": 0.0562,
-     "pPlace": 0.1864,
-     "pOdds": null,
-     "odds": null,
+     "rank": 8,
+     "pWin": 0.0508,
+     "pPlace": 0.1742,
+     "pOdds": 0.0562,
+     "odds": 15,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -4895,11 +4883,11 @@
     {
      "number": 13,
      "name": "KIROZ",
-     "rank": 10,
-     "pWin": 0.0478,
-     "pPlace": 0.1625,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0475,
+     "pPlace": 0.1647,
+     "pOdds": 0.0562,
+     "odds": 15,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -4909,13 +4897,29 @@
      "nonRunner": false
     },
     {
+     "number": 3,
+     "name": "MARACAMAYA",
+     "rank": 10,
+     "pWin": 0.0418,
+     "pPlace": 0.1478,
+     "pOdds": 0.0351,
+     "odds": 24,
+     "value": null,
+     "reasons": [
+      "+ valeur au handicap",
+      "− dernière course",
+      "+ expérience"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 9,
      "name": "ANTAIOS",
      "rank": 11,
-     "pWin": 0.0298,
-     "pPlace": 0.1084,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0258,
+     "pPlace": 0.0977,
+     "pOdds": 0.0337,
+     "odds": 25,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -4925,34 +4929,34 @@
      "nonRunner": false
     },
     {
-     "number": 11,
-     "name": "LUCIOLE ROQUE",
-     "rank": 12,
-     "pWin": 0.0195,
-     "pPlace": 0.0752,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ expérience",
-      "− dernière course",
-      "− réussite du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 12,
      "name": "VALIABAD",
-     "rank": 13,
-     "pWin": 0.0188,
-     "pPlace": 0.0729,
-     "pOdds": null,
-     "odds": null,
+     "rank": 12,
+     "pWin": 0.0214,
+     "pPlace": 0.083,
+     "pOdds": 0.0337,
+     "odds": 25,
      "value": null,
      "reasons": [
       "− valeur au handicap",
       "− classements récents",
       "+ poids porté"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 11,
+     "name": "LUCIOLE ROQUE",
+     "rank": 13,
+     "pWin": 0.0094,
+     "pPlace": 0.0405,
+     "pOdds": 0.012,
+     "odds": 70,
+     "value": null,
+     "reasons": [
+      "+ expérience",
+      "− dernière course",
+      "− réussite du driver ou du jockey"
      ],
      "nonRunner": false
     }
