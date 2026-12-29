@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-29T14:27:50.931Z",
- "dataUpdatedAt": "2026-12-29T14:27:34.546Z",
+ "generatedAt": "2026-12-29T14:47:56.830Z",
+ "dataUpdatedAt": "2026-12-29T14:47:37.602Z",
  "timezone": "UTC",
  "date": "2026-12-29",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-29",
   "j0": "2026-12-23",
-  "races": 499,
+  "races": 500,
   "coverage": {
    "days": 19,
    "incompleteDays": 1,
@@ -50,9 +50,9 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 459,
+    "predicted": 460,
     "counted": 423,
-    "waiting": 12,
+    "waiting": 13,
     "abandoned": 0,
     "excluded": 24,
     "subcodes": null
@@ -72,9 +72,9 @@
     }
    },
    "fundamentalOnly": {
-    "predicted": 18,
+    "predicted": 17,
     "counted": 7,
-    "waiting": 11,
+    "waiting": 10,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 453,
+   "badges": 456,
    "winners": 82,
-   "placed": 202,
-   "expectedWinnersModel": 88.53,
-   "expectedWinnersOdds": 71.13,
-   "stakes": 453,
+   "placed": 203,
+   "expectedWinnersModel": 88.92,
+   "expectedWinnersOdds": 71.45,
+   "stakes": 456,
    "returned": 384.1,
-   "yield": -0.1521
+   "yield": -0.1577
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -1995,7 +1995,7 @@
    "distance": 4000,
    "quinte": false,
    "startTime": "2026-12-29T14:22:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-29T14:07:33.071Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -2169,8 +2169,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    8,
+    9,
+    2,
+    7,
+    6
+   ],
+   "winners": [
+    8
+   ]
   },
   {
    "id": "R1C4",
@@ -2350,11 +2358,11 @@
    "name": "PRIX DE MARTAINVILLE",
    "distance": 1900,
    "quinte": false,
-   "startTime": "2026-12-29T14:57:00.000Z",
+   "startTime": "2026-12-29T14:59:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-29T14:27:32.548Z",
+   "publishedAt": "2026-12-29T14:47:33.880Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
+   "passStatus": "nominal",
    "oddsSource": "H-30",
    "oddsAt": "2026-12-29T14:27:00.000Z",
    "runners": [
@@ -2567,57 +2575,57 @@
    "quinte": false,
    "startTime": "2026-12-29T15:15:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-29T02:55:41.645Z",
+   "publishedAt": "2026-12-29T14:47:35.885Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-29T14:45:00.000Z",
    "runners": [
+    {
+     "number": 6,
+     "name": "NADAL D'OLIVERIE",
+     "rank": 1,
+     "pWin": 0.2874,
+     "pPlace": 0.611,
+     "pOdds": 0.2807,
+     "odds": 3,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ réussite du driver ou du jockey",
+      "− mâle"
+     ],
+     "nonRunner": false
+    },
     {
      "number": 3,
      "name": "NEW LOOK DU GERS",
-     "rank": 1,
-     "pWin": 0.1931,
-     "pPlace": 0.4488,
-     "pOdds": null,
-     "odds": null,
+     "rank": 2,
+     "pWin": 0.2475,
+     "pPlace": 0.5653,
+     "pOdds": 0.2159,
+     "odds": 3.9,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
       "+ réussite de l'entraîneur",
-      "+ mâle"
+      "+ activité du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "NADAL D'OLIVERIE",
-     "rank": 2,
-     "pWin": 0.1329,
-     "pPlace": 0.3524,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ réussite du driver ou du jockey",
-      "− mâle"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 5,
-     "name": "NOBODY KNOWS",
+     "number": 13,
+     "name": "NIRVANA D'EURVAD",
      "rank": 3,
-     "pWin": 0.1251,
-     "pPlace": 0.3384,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.1056,
+     "pPlace": 0.336,
+     "pOdds": 0.1203,
+     "odds": 7,
      "value": null,
      "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ réussite du driver ou du jockey",
-      "− mâle"
+      "− activité du driver ou du jockey",
+      "+ classements récents",
+      "+ taux de victoire en carrière"
      ],
      "nonRunner": false
     },
@@ -2625,10 +2633,10 @@
      "number": 7,
      "name": "NINJA D'AIMTE",
      "rank": 4,
-     "pWin": 0.1079,
-     "pPlace": 0.3063,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0748,
+     "pPlace": 0.2666,
+     "pOdds": 0.0702,
+     "odds": 12,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -2638,13 +2646,29 @@
      "nonRunner": false
     },
     {
+     "number": 12,
+     "name": "NARTEN DANOVER",
+     "rank": 5,
+     "pWin": 0.058,
+     "pPlace": 0.2238,
+     "pOdds": 0.0648,
+     "odds": 13,
+     "value": null,
+     "reasons": [
+      "− mâle",
+      "+ réussite du driver ou du jockey",
+      "+ gains par course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 8,
      "name": "NATIONAL HERO",
-     "rank": 5,
-     "pWin": 0.0797,
-     "pPlace": 0.2482,
-     "pOdds": null,
-     "odds": null,
+     "rank": 6,
+     "pWin": 0.0561,
+     "pPlace": 0.2187,
+     "pOdds": 0.0561,
+     "odds": 15,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -2656,11 +2680,11 @@
     {
      "number": 1,
      "name": "NEWDEAL SAUTREUIL",
-     "rank": 6,
-     "pWin": 0.0757,
-     "pPlace": 0.2394,
-     "pOdds": null,
-     "odds": null,
+     "rank": 7,
+     "pWin": 0.0521,
+     "pPlace": 0.2076,
+     "pOdds": 0.0526,
+     "odds": 16,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -2670,45 +2694,13 @@
      "nonRunner": false
     },
     {
-     "number": 13,
-     "name": "NIRVANA D'EURVAD",
-     "rank": 7,
-     "pWin": 0.0589,
-     "pPlace": 0.2007,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "+ taux de victoire en carrière",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 12,
-     "name": "NARTEN DANOVER",
-     "rank": 8,
-     "pWin": 0.0547,
-     "pPlace": 0.1902,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− mâle",
-      "− activité du driver ou du jockey",
-      "+ gains par course"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 9,
      "name": "NELSON CHARENTAIS",
-     "rank": 9,
-     "pWin": 0.0419,
-     "pPlace": 0.1574,
-     "pOdds": null,
-     "odds": null,
+     "rank": 8,
+     "pWin": 0.0423,
+     "pPlace": 0.1794,
+     "pOdds": 0.0495,
+     "odds": 17,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -2720,16 +2712,32 @@
     {
      "number": 11,
      "name": "NICE PARIS",
-     "rank": 10,
-     "pWin": 0.0394,
-     "pPlace": 0.1505,
-     "pOdds": null,
-     "odds": null,
+     "rank": 9,
+     "pWin": 0.0342,
+     "pPlace": 0.1546,
+     "pOdds": 0.0401,
+     "odds": 21,
      "value": null,
      "reasons": [
       "− classements récents",
+      "− taux de victoire en carrière",
+      "− gains par course"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 4,
+     "name": "NO LIMIT DREAM",
+     "rank": 10,
+     "pWin": 0.0276,
+     "pPlace": 0.1331,
+     "pOdds": 0.0324,
+     "odds": 26,
+     "value": null,
+     "reasons": [
+      "− activité du driver ou du jockey",
       "+ mâle",
-      "− taux de victoire en carrière"
+      "+ classements récents"
      ],
      "nonRunner": false
     },
@@ -2737,10 +2745,10 @@
      "number": 2,
      "name": "NEWTON DE LOIRON",
      "rank": 11,
-     "pWin": 0.0384,
-     "pPlace": 0.1477,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0075,
+     "pPlace": 0.0536,
+     "pOdds": 0.0079,
+     "odds": 106,
      "value": null,
      "reasons": [
       "+ mâle",
@@ -2750,29 +2758,13 @@
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "NO LIMIT DREAM",
-     "rank": 12,
-     "pWin": 0.0374,
-     "pPlace": 0.145,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "− réussite du driver ou du jockey",
-      "+ mâle"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 10,
      "name": "NO SECRET",
-     "rank": 13,
-     "pWin": 0.0149,
-     "pPlace": 0.0751,
-     "pOdds": null,
-     "odds": null,
+     "rank": 12,
+     "pWin": 0.0068,
+     "pPlace": 0.0503,
+     "pOdds": 0.0094,
+     "odds": 90,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
