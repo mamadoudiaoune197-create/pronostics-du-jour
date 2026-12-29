@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-29T16:47:34.874Z",
- "dataUpdatedAt": "2026-12-29T16:47:30.414Z",
+ "generatedAt": "2026-12-29T17:07:49.866Z",
+ "dataUpdatedAt": "2026-12-29T17:07:31.932Z",
  "timezone": "UTC",
  "date": "2026-12-29",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-29",
   "j0": "2026-12-23",
-  "races": 507,
+  "races": 508,
   "coverage": {
    "days": 19,
    "incompleteDays": 1,
@@ -50,23 +50,23 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 466,
+    "predicted": 467,
     "counted": 423,
-    "waiting": 19,
+    "waiting": 20,
     "abandoned": 0,
     "excluded": 24,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 38,
+    "predicted": 37,
     "counted": 36,
-    "waiting": 1,
+    "waiting": 0,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
      "passage_matin": 13,
      "ref_absente": 0,
-     "ref_trop_ancienne": 11,
+     "ref_trop_ancienne": 10,
      "ref_incomplete": 0,
      "non_documente": 14
     }
@@ -3847,7 +3847,7 @@
    "distance": 1500,
    "quinte": false,
    "startTime": "2026-12-29T16:46:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-29T16:27:28.301Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -4047,8 +4047,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    6,
+    8,
+    4,
+    7,
+    1
+   ],
+   "winners": [
+    6
+   ]
   },
   {
    "id": "R1C8",
@@ -4272,22 +4280,22 @@
    "name": "PRIX D'UTAH BEACH",
    "distance": 1500,
    "quinte": false,
-   "startTime": "2026-12-29T17:20:00.000Z",
+   "startTime": "2026-12-29T17:22:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-29T16:47:30.414Z",
+   "publishedAt": "2026-12-29T17:07:29.931Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-29T16:45:05.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-29T16:50:00.000Z",
    "runners": [
     {
      "number": 7,
      "name": "OUT OF THE BLUE",
      "rank": 1,
-     "pWin": 0.1295,
-     "pPlace": 0.3566,
-     "pOdds": 0.1143,
-     "odds": 7.4,
+     "pWin": 0.1325,
+     "pPlace": 0.3629,
+     "pOdds": 0.1175,
+     "odds": 7.2,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -4300,10 +4308,10 @@
      "number": 9,
      "name": "REKHALE",
      "rank": 2,
-     "pWin": 0.1267,
-     "pPlace": 0.3507,
-     "pOdds": 0.1158,
-     "odds": 7.3,
+     "pWin": 0.124,
+     "pPlace": 0.3453,
+     "pOdds": 0.1128,
+     "odds": 7.5,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -4316,11 +4324,13 @@
      "number": 3,
      "name": "SIGNOR GALLI",
      "rank": 3,
-     "pWin": 0.1142,
-     "pPlace": 0.324,
-     "pOdds": 0.0845,
+     "pWin": 0.1143,
+     "pPlace": 0.3243,
+     "pOdds": 0.0846,
      "odds": 10,
-     "value": null,
+     "value": {
+      "ratio": 1.3511
+     },
      "reasons": [
       "+ valeur au handicap",
       "− poids porté",
@@ -4332,9 +4342,9 @@
      "number": 1,
      "name": "SPRING HEART",
      "rank": 4,
-     "pWin": 0.1021,
-     "pPlace": 0.297,
-     "pOdds": 0.107,
+     "pWin": 0.1022,
+     "pPlace": 0.2973,
+     "pOdds": 0.1071,
      "odds": 7.9,
      "value": null,
      "reasons": [
@@ -4348,10 +4358,10 @@
      "number": 13,
      "name": "HIGH VIOLET",
      "rank": 5,
-     "pWin": 0.0952,
-     "pPlace": 0.2811,
-     "pOdds": 0.1208,
-     "odds": 7,
+     "pWin": 0.0964,
+     "pPlace": 0.2839,
+     "pOdds": 0.1227,
+     "odds": 6.9,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -4364,10 +4374,10 @@
      "number": 11,
      "name": "MONARCH HUNZA",
      "rank": 6,
-     "pWin": 0.0877,
-     "pPlace": 0.2632,
-     "pOdds": 0.0995,
-     "odds": 8.5,
+     "pWin": 0.087,
+     "pPlace": 0.2615,
+     "pOdds": 0.0984,
+     "odds": 8.6,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -4381,7 +4391,7 @@
      "name": "FASTER",
      "rank": 7,
      "pWin": 0.0718,
-     "pPlace": 0.2237,
+     "pPlace": 0.2239,
      "pOdds": 0.0769,
      "odds": 11,
      "value": null,
@@ -4397,8 +4407,8 @@
      "name": "KNOSSINGTON",
      "rank": 8,
      "pWin": 0.0675,
-     "pPlace": 0.2126,
-     "pOdds": 0.065,
+     "pPlace": 0.2128,
+     "pOdds": 0.0651,
      "odds": 13,
      "value": null,
      "reasons": [
@@ -4409,29 +4419,13 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "GRIGNETTE",
-     "rank": 9,
-     "pWin": 0.0616,
-     "pPlace": 0.197,
-     "pOdds": 0.065,
-     "odds": 13,
-     "value": null,
-     "reasons": [
-      "− classements récents",
-      "+ taux de victoire en carrière",
-      "+ cinq dernières courses"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 12,
      "name": "PAINT IT BLACK",
-     "rank": 10,
-     "pWin": 0.058,
-     "pPlace": 0.1874,
-     "pOdds": 0.0604,
-     "odds": 14,
+     "rank": 9,
+     "pWin": 0.0616,
+     "pPlace": 0.1972,
+     "pOdds": 0.0651,
+     "odds": 13,
      "value": null,
      "reasons": [
       "− valeur au handicap",
@@ -4441,13 +4435,29 @@
      "nonRunner": false
     },
     {
+     "number": 6,
+     "name": "GRIGNETTE",
+     "rank": 10,
+     "pWin": 0.058,
+     "pPlace": 0.1876,
+     "pOdds": 0.0605,
+     "odds": 14,
+     "value": null,
+     "reasons": [
+      "− classements récents",
+      "+ taux de victoire en carrière",
+      "+ cinq dernières courses"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 10,
      "name": "GRAN HABANO",
      "rank": 11,
-     "pWin": 0.0333,
-     "pPlace": 0.117,
-     "pOdds": 0.0384,
-     "odds": 22,
+     "pWin": 0.0321,
+     "pPlace": 0.1135,
+     "pOdds": 0.0368,
+     "odds": 23,
      "value": null,
      "reasons": [
       "− dernière course",
@@ -4460,8 +4470,8 @@
      "number": 5,
      "name": "ITAEWON",
      "rank": 12,
-     "pWin": 0.0306,
-     "pPlace": 0.1089,
+     "pWin": 0.0307,
+     "pPlace": 0.109,
      "pOdds": 0.0282,
      "odds": 30,
      "value": null,
@@ -4477,7 +4487,7 @@
      "name": "BEST LOOKING",
      "rank": 13,
      "pWin": 0.0218,
-     "pPlace": 0.0809,
+     "pPlace": 0.081,
      "pOdds": 0.0242,
      "odds": 35,
      "value": null,
