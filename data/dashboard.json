@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-29T14:07:54.069Z",
- "dataUpdatedAt": "2026-12-29T14:07:37.254Z",
+ "generatedAt": "2026-12-29T14:27:50.931Z",
+ "dataUpdatedAt": "2026-12-29T14:27:34.546Z",
  "timezone": "UTC",
  "date": "2026-12-29",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-29",
   "j0": "2026-12-23",
-  "races": 498,
+  "races": 499,
   "coverage": {
    "days": 19,
    "incompleteDays": 1,
@@ -50,31 +50,31 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 457,
+    "predicted": 459,
     "counted": 423,
-    "waiting": 10,
+    "waiting": 12,
     "abandoned": 0,
     "excluded": 24,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 38,
+    "predicted": 37,
     "counted": 36,
-    "waiting": 1,
+    "waiting": 0,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
      "passage_matin": 13,
      "ref_absente": 0,
-     "ref_trop_ancienne": 11,
+     "ref_trop_ancienne": 10,
      "ref_incomplete": 0,
      "non_documente": 14
     }
    },
    "fundamentalOnly": {
-    "predicted": 19,
+    "predicted": 18,
     "counted": 7,
-    "waiting": 12,
+    "waiting": 11,
     "abandoned": 0,
     "excluded": 0,
     "subcodes": null
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 452,
-   "winners": 81,
-   "placed": 201,
-   "expectedWinnersModel": 88.31,
-   "expectedWinnersOdds": 70.94,
-   "stakes": 452,
-   "returned": 379.3,
-   "yield": -0.1608
+   "badges": 453,
+   "winners": 82,
+   "placed": 202,
+   "expectedWinnersModel": 88.53,
+   "expectedWinnersOdds": 71.13,
+   "stakes": 453,
+   "returned": 384.1,
+   "yield": -0.1521
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -1724,7 +1724,7 @@
    "distance": 2100,
    "quinte": false,
    "startTime": "2026-12-29T14:05:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-29T13:47:27.632Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -1974,8 +1974,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    2,
+    5,
+    13,
+    16,
+    8
+   ],
+   "winners": [
+    2
+   ]
   },
   {
    "id": "R3C7",
@@ -2175,21 +2183,23 @@
    "quinte": false,
    "startTime": "2026-12-29T14:40:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-29T14:07:35.071Z",
+   "publishedAt": "2026-12-29T14:27:30.263Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-29T14:00:53.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-29T14:10:00.000Z",
    "runners": [
     {
      "number": 7,
      "name": "MONSTER SPEED",
      "rank": 1,
-     "pWin": 0.186,
-     "pPlace": 0.4773,
-     "pOdds": 0.1513,
+     "pWin": 0.1853,
+     "pPlace": 0.4762,
+     "pOdds": 0.1505,
      "odds": 5.6,
-     "value": null,
+     "value": {
+      "ratio": 1.2312
+     },
      "reasons": [
       "+ activité du driver ou du jockey",
       "+ réussite du driver ou du jockey",
@@ -2201,9 +2211,9 @@
      "number": 6,
      "name": "MODJO CHEF",
      "rank": 2,
-     "pWin": 0.1728,
-     "pPlace": 0.4565,
-     "pOdds": 0.2733,
+     "pWin": 0.1721,
+     "pPlace": 0.4554,
+     "pOdds": 0.2718,
      "odds": 3.1,
      "value": null,
      "reasons": [
@@ -2217,11 +2227,13 @@
      "number": 8,
      "name": "MAITRE PAJELO",
      "rank": 3,
-     "pWin": 0.1272,
-     "pPlace": 0.3758,
-     "pOdds": 0.077,
+     "pWin": 0.1267,
+     "pPlace": 0.3749,
+     "pOdds": 0.0766,
      "odds": 11,
-     "value": null,
+     "value": {
+      "ratio": 1.654
+     },
      "reasons": [
       "+ victoires récentes",
       "+ taux de victoire en carrière",
@@ -2233,10 +2245,10 @@
      "number": 5,
      "name": "MOJI DE VANDEL",
      "rank": 4,
-     "pWin": 0.1158,
-     "pPlace": 0.3534,
-     "pOdds": 0.1228,
-     "odds": 6.9,
+     "pWin": 0.1179,
+     "pPlace": 0.3577,
+     "pOdds": 0.1258,
+     "odds": 6.7,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -2249,10 +2261,10 @@
      "number": 4,
      "name": "MALO RENKA",
      "rank": 5,
-     "pWin": 0.1143,
-     "pPlace": 0.3503,
-     "pOdds": 0.1059,
-     "odds": 8,
+     "pWin": 0.1149,
+     "pPlace": 0.3516,
+     "pOdds": 0.1067,
+     "odds": 7.9,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -2265,10 +2277,10 @@
      "number": 9,
      "name": "MUST D'HERMES",
      "rank": 6,
-     "pWin": 0.097,
-     "pPlace": 0.3136,
-     "pOdds": 0.0921,
-     "odds": 9.2,
+     "pWin": 0.0974,
+     "pPlace": 0.3146,
+     "pOdds": 0.0926,
+     "odds": 9.1,
      "value": null,
      "reasons": [
       "+ activité du driver ou du jockey",
@@ -2281,9 +2293,9 @@
      "number": 3,
      "name": "MAKE FOR JUMP",
      "rank": 7,
-     "pWin": 0.0897,
-     "pPlace": 0.2974,
-     "pOdds": 0.0847,
+     "pWin": 0.0893,
+     "pPlace": 0.2967,
+     "pOdds": 0.0843,
      "odds": 10,
      "value": null,
      "reasons": [
@@ -2297,9 +2309,9 @@
      "number": 2,
      "name": "MICHIGAN BLUE",
      "rank": 8,
-     "pWin": 0.0732,
-     "pPlace": 0.2585,
-     "pOdds": 0.0706,
+     "pWin": 0.0729,
+     "pPlace": 0.2578,
+     "pOdds": 0.0702,
      "odds": 12,
      "value": null,
      "reasons": [
@@ -2313,10 +2325,10 @@
      "number": 1,
      "name": "MAXOU DIGEO",
      "rank": 9,
-     "pWin": 0.024,
-     "pPlace": 0.1171,
-     "pOdds": 0.0223,
-     "odds": 38,
+     "pWin": 0.0235,
+     "pPlace": 0.1152,
+     "pOdds": 0.0216,
+     "odds": 39,
      "value": null,
      "reasons": [
       "− réussite de l'entraîneur",
@@ -2340,36 +2352,20 @@
    "quinte": false,
    "startTime": "2026-12-29T14:57:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-29T02:55:39.790Z",
+   "publishedAt": "2026-12-29T14:27:32.548Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": null,
-   "oddsAt": null,
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-29T14:27:00.000Z",
    "runners": [
-    {
-     "number": 4,
-     "name": "TASHARRAFNA",
-     "rank": 1,
-     "pWin": 0.2348,
-     "pPlace": 0.5573,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ gains par course",
-      "+ dernière course",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
     {
      "number": 3,
      "name": "JE VAIS A RIO",
-     "rank": 2,
-     "pWin": 0.168,
-     "pPlace": 0.4488,
-     "pOdds": null,
-     "odds": null,
+     "rank": 1,
+     "pWin": 0.2664,
+     "pPlace": 0.6321,
+     "pOdds": 0.2568,
+     "odds": 3.3,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -2379,13 +2375,47 @@
      "nonRunner": false
     },
     {
+     "number": 4,
+     "name": "TASHARRAFNA",
+     "rank": 2,
+     "pWin": 0.2633,
+     "pPlace": 0.6282,
+     "pOdds": 0.2119,
+     "odds": 4,
+     "value": {
+      "ratio": 1.2426
+     },
+     "reasons": [
+      "+ gains par course",
+      "+ dernière course",
+      "+ classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 6,
+     "name": "REBEL",
+     "rank": 3,
+     "pWin": 0.0846,
+     "pPlace": 0.2881,
+     "pOdds": 0.1211,
+     "odds": 7,
+     "value": null,
+     "reasons": [
+      "− gains par course",
+      "+ réussite de l'entraîneur",
+      "− réussite du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 11,
      "name": "GEMOZAC",
-     "rank": 3,
-     "pWin": 0.1013,
-     "pPlace": 0.3086,
-     "pOdds": null,
-     "odds": null,
+     "rank": 4,
+     "pWin": 0.0815,
+     "pPlace": 0.2798,
+     "pOdds": 0.077,
+     "odds": 11,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -2395,29 +2425,13 @@
      "nonRunner": false
     },
     {
-     "number": 12,
-     "name": "RUMOURS",
-     "rank": 4,
-     "pWin": 0.0904,
-     "pPlace": 0.2822,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "+ gains par course",
-      "+ dernière course",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 7,
      "name": "DWIGHT",
      "rank": 5,
-     "pWin": 0.0796,
-     "pPlace": 0.2549,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0645,
+     "pPlace": 0.2314,
+     "pOdds": 0.0652,
+     "odds": 13,
      "value": null,
      "reasons": [
       "+ gains par course",
@@ -2427,18 +2441,18 @@
      "nonRunner": false
     },
     {
-     "number": 14,
-     "name": "GARDI GUEDJ",
+     "number": 12,
+     "name": "RUMOURS",
      "rank": 6,
-     "pWin": 0.0689,
-     "pPlace": 0.2265,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0479,
+     "pPlace": 0.181,
+     "pOdds": 0.0424,
+     "odds": 20,
      "value": null,
      "reasons": [
-      "− gains par course",
-      "+ musique absente",
-      "− inédit"
+      "+ gains par course",
+      "+ dernière course",
+      "− mâle"
      ],
      "nonRunner": false
     },
@@ -2446,10 +2460,10 @@
      "number": 13,
      "name": "ESPELUY",
      "rank": 7,
-     "pWin": 0.0676,
-     "pPlace": 0.223,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0463,
+     "pPlace": 0.1758,
+     "pOdds": 0.0471,
+     "odds": 18,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -2459,29 +2473,13 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "REBEL",
+     "number": 8,
+     "name": "UN CHOCOLAT",
      "rank": 8,
-     "pWin": 0.0459,
-     "pPlace": 0.1616,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− gains par course",
-      "+ réussite de l'entraîneur",
-      "− courses au-dessus de sa cote"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 9,
-     "name": "KRAV MAGA",
-     "rank": 9,
-     "pWin": 0.0403,
-     "pPlace": 0.1446,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0458,
+     "pPlace": 0.1741,
+     "pOdds": 0.0652,
+     "odds": 13,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -2491,13 +2489,29 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "UN CHOCOLAT",
+     "number": 14,
+     "name": "GARDI GUEDJ",
+     "rank": 9,
+     "pWin": 0.0412,
+     "pPlace": 0.1593,
+     "pOdds": 0.0404,
+     "odds": 21,
+     "value": null,
+     "reasons": [
+      "− gains par course",
+      "+ musique absente",
+      "− inédit"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 9,
+     "name": "KRAV MAGA",
      "rank": 10,
-     "pWin": 0.0348,
-     "pPlace": 0.1276,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0277,
+     "pPlace": 0.1136,
+     "pOdds": 0.0326,
+     "odds": 26,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -2510,10 +2524,10 @@
      "number": 2,
      "name": "LEMUSICIEN",
      "rank": 11,
-     "pWin": 0.0254,
-     "pPlace": 0.0974,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0155,
+     "pPlace": 0.0688,
+     "pOdds": 0.0202,
+     "odds": 42,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -2526,31 +2540,15 @@
      "number": 10,
      "name": "BIG MOVE",
      "rank": 12,
-     "pWin": 0.0243,
-     "pPlace": 0.0935,
-     "pOdds": null,
-     "odds": null,
+     "pWin": 0.0153,
+     "pPlace": 0.0678,
+     "pOdds": 0.0202,
+     "odds": 42,
      "value": null,
      "reasons": [
+      "− classements récents",
       "+ mâle",
-      "− classements récents",
       "− gains par course"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 5,
-     "name": "MITIARO",
-     "rank": 13,
-     "pWin": 0.0185,
-     "pPlace": 0.074,
-     "pOdds": null,
-     "odds": null,
-     "value": null,
-     "reasons": [
-      "− classements récents",
-      "− gains par course",
-      "− dernière course"
      ],
      "nonRunner": false
     }
