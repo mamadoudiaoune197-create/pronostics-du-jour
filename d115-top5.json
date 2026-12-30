@@ -4,11 +4,11 @@
   "statut": "publie",
   "j0": "2026-12-23",
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T12:07:50.366Z",
+  "generatedAt": "2026-12-30T12:27:50.738Z",
   "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526",
   "source": {
     "nom": "API turfinfo du PMU",
-    "dateAcces": "2026-12-30T12:07:50.366Z",
+    "dateAcces": "2026-12-30T12:27:50.738Z",
     "statut": "accessible",
     "restrictions": "Collecte via le client du dépôt; robots.txt respecté, deux secondes au minimum entre requêtes."
   },
@@ -361,6 +361,58 @@
         "pTop5": 0.449249
       },
       "publieLe": "2026-12-30T12:07:50.366Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-30",
+      "reunion": 1,
+      "course": 1,
+      "hippodrome": "DEAUVILLE",
+      "heureDepart": "2026-12-30T12:55:00.000Z",
+      "discipline": "PLAT",
+      "nom": "Plat",
+      "fiabilite": "Périmètre principal (Attelé / Plat)",
+      "top5": [
+        12,
+        7,
+        8,
+        16,
+        10
+      ],
+      "tau020": {
+        "K": 8,
+        "numeros": [
+          12,
+          7,
+          8,
+          16,
+          10,
+          4,
+          3,
+          14
+        ],
+        "ajoutesAuTop5": [
+          4,
+          3,
+          14
+        ],
+        "pTop3": 0.34674,
+        "pTop5": 0.107475
+      },
+      "lambda0003": {
+        "K": 5,
+        "numeros": [
+          12,
+          7,
+          8,
+          16,
+          10
+        ],
+        "ajoutesAuTop5": [],
+        "pTop3": 0.100106,
+        "pTop5": 0.004251
+      },
+      "publieLe": "2026-12-30T12:27:50.473Z",
       "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
     }
   ]
