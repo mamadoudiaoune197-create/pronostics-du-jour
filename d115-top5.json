@@ -4,11 +4,11 @@
   "statut": "publie",
   "j0": "2026-12-23",
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T10:27:42.483Z",
+  "generatedAt": "2026-12-30T11:07:40.246Z",
   "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526",
   "source": {
     "nom": "API turfinfo du PMU",
-    "dateAcces": "2026-12-30T10:27:42.483Z",
+    "dateAcces": "2026-12-30T11:07:40.246Z",
     "statut": "accessible",
     "restrictions": "Collecte via le client du dépôt; robots.txt respecté, deux secondes au minimum entre requêtes."
   },
@@ -131,6 +131,65 @@
         "pTop5": 0.004479
       },
       "publieLe": "2026-12-30T10:27:42.482Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-30",
+      "reunion": 3,
+      "course": 3,
+      "hippodrome": "PONTCHATEAU",
+      "heureDepart": "2026-12-30T11:23:00.000Z",
+      "discipline": "ATTELE",
+      "nom": "Attelé",
+      "fiabilite": "Périmètre principal (Attelé / Plat)",
+      "top5": [
+        10,
+        15,
+        13,
+        11,
+        6
+      ],
+      "tau020": {
+        "K": 8,
+        "numeros": [
+          10,
+          15,
+          13,
+          11,
+          6,
+          3,
+          9,
+          16
+        ],
+        "ajoutesAuTop5": [
+          3,
+          9,
+          16
+        ],
+        "pTop3": 0.554966,
+        "pTop5": 0.224497
+      },
+      "lambda0003": {
+        "K": 8,
+        "numeros": [
+          10,
+          15,
+          13,
+          11,
+          6,
+          3,
+          9,
+          16
+        ],
+        "ajoutesAuTop5": [
+          3,
+          9,
+          16
+        ],
+        "pTop3": 0.554966,
+        "pTop5": 0.224497
+      },
+      "publieLe": "2026-12-30T11:07:40.246Z",
       "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
     }
   ]
