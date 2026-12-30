@@ -4,11 +4,11 @@
   "statut": "publie",
   "j0": "2026-12-23",
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T14:07:56.374Z",
+  "generatedAt": "2026-12-30T14:27:54.861Z",
   "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526",
   "source": {
     "nom": "API turfinfo du PMU",
-    "dateAcces": "2026-12-30T14:07:56.374Z",
+    "dateAcces": "2026-12-30T14:27:54.861Z",
     "statut": "accessible",
     "restrictions": "Collecte via le client du dépôt; robots.txt respecté, deux secondes au minimum entre requêtes."
   },
@@ -1020,6 +1020,124 @@
         "pTop5": 0.133671
       },
       "publieLe": "2026-12-30T14:07:54.375Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-30",
+      "reunion": 1,
+      "course": 4,
+      "hippodrome": "DEAUVILLE",
+      "heureDepart": "2026-12-30T14:42:00.000Z",
+      "discipline": "PLAT",
+      "nom": "Plat",
+      "fiabilite": "Périmètre principal (Attelé / Plat)",
+      "top5": [
+        9,
+        8,
+        10,
+        2,
+        1
+      ],
+      "tau020": {
+        "K": 8,
+        "numeros": [
+          9,
+          8,
+          10,
+          2,
+          1,
+          3,
+          6,
+          4
+        ],
+        "ajoutesAuTop5": [
+          3,
+          6,
+          4
+        ],
+        "pTop3": 0.622836,
+        "pTop5": 0.349968
+      },
+      "lambda0003": {
+        "K": 8,
+        "numeros": [
+          9,
+          8,
+          10,
+          2,
+          1,
+          3,
+          6,
+          4
+        ],
+        "ajoutesAuTop5": [
+          3,
+          6,
+          4
+        ],
+        "pTop3": 0.622836,
+        "pTop5": 0.349968
+      },
+      "publieLe": "2026-12-30T14:27:54.754Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-30",
+      "reunion": 4,
+      "course": 4,
+      "hippodrome": "VINCENNES",
+      "heureDepart": "2026-12-30T14:57:00.000Z",
+      "discipline": "ATTELE",
+      "nom": "Attelé",
+      "fiabilite": "Périmètre principal (Attelé / Plat)",
+      "top5": [
+        14,
+        13,
+        11,
+        8,
+        2
+      ],
+      "tau020": {
+        "K": 8,
+        "numeros": [
+          14,
+          13,
+          11,
+          8,
+          2,
+          5,
+          9,
+          10
+        ],
+        "ajoutesAuTop5": [
+          5,
+          9,
+          10
+        ],
+        "pTop3": 0.614768,
+        "pTop5": 0.276287
+      },
+      "lambda0003": {
+        "K": 8,
+        "numeros": [
+          14,
+          13,
+          11,
+          8,
+          2,
+          5,
+          9,
+          10
+        ],
+        "ajoutesAuTop5": [
+          5,
+          9,
+          10
+        ],
+        "pTop3": 0.614768,
+        "pTop5": 0.276287
+      },
+      "publieLe": "2026-12-30T14:27:54.860Z",
       "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
     }
   ]
