@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-30T16:47:46.767Z",
- "dataUpdatedAt": "2026-12-30T16:47:31.621Z",
+ "generatedAt": "2026-12-30T16:57:46.457Z",
+ "dataUpdatedAt": "2026-12-30T16:57:29.767Z",
  "timezone": "UTC",
  "date": "2026-12-30",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-30",
   "j0": "2026-12-23",
-  "races": 540,
+  "races": 541,
   "coverage": {
    "days": 20,
    "incompleteDays": 1,
@@ -50,23 +50,23 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 499,
+    "predicted": 500,
     "counted": 446,
-    "waiting": 29,
+    "waiting": 30,
     "abandoned": 0,
     "excluded": 24,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 38,
+    "predicted": 37,
     "counted": 36,
-    "waiting": 1,
+    "waiting": 0,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
      "passage_matin": 13,
      "ref_absente": 0,
-     "ref_trop_ancienne": 11,
+     "ref_trop_ancienne": 10,
      "ref_incomplete": 0,
      "non_documente": 14
     }
@@ -6672,7 +6672,7 @@
    "distance": 2850,
    "quinte": false,
    "startTime": "2026-12-30T16:42:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-30T16:24:44.443Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -6808,8 +6808,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    6,
+    3,
+    8,
+    9,
+    5
+   ],
+   "winners": [
+    6
+   ]
   },
   {
    "id": "R1C8",
@@ -7053,19 +7061,19 @@
    "quinte": false,
    "startTime": "2026-12-30T17:20:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-30T16:47:29.417Z",
+   "publishedAt": "2026-12-30T16:57:27.766Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-30T16:45:54.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-30T16:50:00.000Z",
    "runners": [
     {
      "number": 6,
      "name": "LUKAS D'OLIVERIE",
      "rank": 1,
-     "pWin": 0.2186,
-     "pPlace": 0.5145,
-     "pOdds": 0.2478,
+     "pWin": 0.2207,
+     "pPlace": 0.5174,
+     "pOdds": 0.2505,
      "odds": 3.4,
      "value": null,
      "reasons": [
@@ -7079,11 +7087,13 @@
      "number": 7,
      "name": "LEGACY JIEL",
      "rank": 2,
-     "pWin": 0.1852,
-     "pPlace": 0.466,
-     "pOdds": 0.159,
-     "odds": 5.3,
-     "value": null,
+     "pWin": 0.1843,
+     "pPlace": 0.4647,
+     "pOdds": 0.1577,
+     "odds": 5.4,
+     "value": {
+      "ratio": 1.1687
+     },
      "reasons": [
       "+ activité du driver ou du jockey",
       "+ réussite du driver ou du jockey",
@@ -7095,10 +7105,10 @@
      "number": 11,
      "name": "KATLINE MOUROTAISE",
      "rank": 3,
-     "pWin": 0.1177,
-     "pPlace": 0.3482,
-     "pOdds": 0.1257,
-     "odds": 6.7,
+     "pWin": 0.1175,
+     "pPlace": 0.3479,
+     "pOdds": 0.1253,
+     "odds": 6.8,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -7111,9 +7121,9 @@
      "number": 9,
      "name": "KAMIKAZE",
      "rank": 4,
-     "pWin": 0.0956,
-     "pPlace": 0.3024,
-     "pOdds": 0.1123,
+     "pWin": 0.0965,
+     "pPlace": 0.3044,
+     "pOdds": 0.1136,
      "odds": 7.5,
      "value": null,
      "reasons": [
@@ -7127,11 +7137,13 @@
      "number": 5,
      "name": "KRISTO STAR",
      "rank": 5,
-     "pWin": 0.0953,
-     "pPlace": 0.3017,
-     "pOdds": 0.0702,
+     "pWin": 0.0962,
+     "pPlace": 0.3037,
+     "pOdds": 0.071,
      "odds": 12,
-     "value": null,
+     "value": {
+      "ratio": 1.3549
+     },
      "reasons": [
       "+ déferré des quatre pieds",
       "+ réussite du driver ou du jockey",
@@ -7144,9 +7156,9 @@
      "name": "LUCAS DE TOURNAI",
      "rank": 6,
      "pWin": 0.0948,
-     "pPlace": 0.3006,
-     "pOdds": 0.1053,
-     "odds": 8,
+     "pPlace": 0.3007,
+     "pOdds": 0.1052,
+     "odds": 8.1,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -7159,10 +7171,10 @@
      "number": 3,
      "name": "KALICO JACK",
      "rank": 7,
-     "pWin": 0.072,
-     "pPlace": 0.2482,
-     "pOdds": 0.0527,
-     "odds": 16,
+     "pWin": 0.0694,
+     "pPlace": 0.242,
+     "pOdds": 0.0501,
+     "odds": 17,
      "value": null,
      "reasons": [
       "+ victoires récentes",
@@ -7175,10 +7187,10 @@
      "number": 4,
      "name": "LUCAS",
      "rank": 8,
-     "pWin": 0.0462,
-     "pPlace": 0.1812,
-     "pOdds": 0.0527,
-     "odds": 16,
+     "pWin": 0.0446,
+     "pPlace": 0.1766,
+     "pOdds": 0.0501,
+     "odds": 17,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -7191,10 +7203,10 @@
      "number": 10,
      "name": "LORD DE LOIRON",
      "rank": 9,
-     "pWin": 0.0401,
-     "pPlace": 0.1636,
-     "pOdds": 0.0337,
-     "odds": 25,
+     "pWin": 0.0393,
+     "pPlace": 0.1613,
+     "pOdds": 0.0328,
+     "odds": 26,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -7207,10 +7219,10 @@
      "number": 2,
      "name": "KRACDARCHE",
      "rank": 10,
-     "pWin": 0.0256,
-     "pPlace": 0.1184,
-     "pOdds": 0.0263,
-     "odds": 32,
+     "pWin": 0.0278,
+     "pPlace": 0.1258,
+     "pOdds": 0.0294,
+     "odds": 29,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -7223,9 +7235,9 @@
      "number": 8,
      "name": "KIMBO BERRY",
      "rank": 11,
-     "pWin": 0.0088,
-     "pPlace": 0.0551,
-     "pOdds": 0.0143,
+     "pWin": 0.0089,
+     "pPlace": 0.0555,
+     "pOdds": 0.0144,
      "odds": 59,
      "value": null,
      "reasons": [
