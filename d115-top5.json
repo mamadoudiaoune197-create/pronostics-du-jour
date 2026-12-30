@@ -4,11 +4,11 @@
   "statut": "publie",
   "j0": "2026-12-23",
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T12:48:05.226Z",
+  "generatedAt": "2026-12-30T13:07:54.370Z",
   "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526",
   "source": {
     "nom": "API turfinfo du PMU",
-    "dateAcces": "2026-12-30T12:48:05.226Z",
+    "dateAcces": "2026-12-30T13:07:54.370Z",
     "statut": "accessible",
     "restrictions": "Collecte via le client du dépôt; robots.txt respecté, deux secondes au minimum entre requêtes."
   },
@@ -582,6 +582,177 @@
         "pTop5": 0.495584
       },
       "publieLe": "2026-12-30T12:48:05.225Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-30",
+      "reunion": 1,
+      "course": 2,
+      "hippodrome": "DEAUVILLE",
+      "heureDepart": "2026-12-30T13:30:00.000Z",
+      "discipline": "PLAT",
+      "nom": "Plat",
+      "fiabilite": "Périmètre principal (Attelé / Plat)",
+      "top5": [
+        7,
+        9,
+        1,
+        2,
+        6
+      ],
+      "tau020": {
+        "K": 6,
+        "numeros": [
+          7,
+          9,
+          1,
+          2,
+          6,
+          8
+        ],
+        "ajoutesAuTop5": [
+          8
+        ],
+        "pTop3": 0.575999,
+        "pTop5": 0.237299
+      },
+      "lambda0003": {
+        "K": 8,
+        "numeros": [
+          7,
+          9,
+          1,
+          2,
+          6,
+          8,
+          3,
+          13
+        ],
+        "ajoutesAuTop5": [
+          8,
+          3,
+          13
+        ],
+        "pTop3": 0.783139,
+        "pTop5": 0.535201
+      },
+      "publieLe": "2026-12-30T13:07:52.265Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-30",
+      "reunion": 3,
+      "course": 7,
+      "hippodrome": "PONTCHATEAU",
+      "heureDepart": "2026-12-30T13:31:00.000Z",
+      "discipline": "ATTELE",
+      "nom": "Attelé",
+      "fiabilite": "Périmètre principal (Attelé / Plat)",
+      "top5": [
+        3,
+        12,
+        13,
+        1,
+        7
+      ],
+      "tau020": {
+        "K": 8,
+        "numeros": [
+          3,
+          12,
+          13,
+          1,
+          7,
+          9,
+          8,
+          4
+        ],
+        "ajoutesAuTop5": [
+          9,
+          8,
+          4
+        ],
+        "pTop3": 0.625537,
+        "pTop5": 0.255006
+      },
+      "lambda0003": {
+        "K": 8,
+        "numeros": [
+          3,
+          12,
+          13,
+          1,
+          7,
+          9,
+          8,
+          4
+        ],
+        "ajoutesAuTop5": [
+          9,
+          8,
+          4
+        ],
+        "pTop3": 0.625537,
+        "pTop5": 0.255006
+      },
+      "publieLe": "2026-12-30T13:07:52.372Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-30",
+      "reunion": 6,
+      "course": 3,
+      "hippodrome": "CAGNES/MER",
+      "heureDepart": "2026-12-30T13:35:00.000Z",
+      "discipline": "ATTELE",
+      "nom": "Attelé",
+      "fiabilite": "Périmètre principal (Attelé / Plat)",
+      "top5": [
+        6,
+        3,
+        1,
+        2,
+        7
+      ],
+      "tau020": {
+        "K": 8,
+        "numeros": [
+          6,
+          3,
+          1,
+          2,
+          7,
+          11,
+          5,
+          9
+        ],
+        "ajoutesAuTop5": [
+          11,
+          5,
+          9
+        ],
+        "pTop3": 0.53503,
+        "pTop5": 0.197804
+      },
+      "lambda0003": {
+        "K": 7,
+        "numeros": [
+          6,
+          3,
+          1,
+          2,
+          7,
+          11,
+          5
+        ],
+        "ajoutesAuTop5": [
+          11,
+          5
+        ],
+        "pTop3": 0.430582,
+        "pTop5": 0.114897
+      },
+      "publieLe": "2026-12-30T13:07:54.370Z",
       "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
     }
   ]
