@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-30T16:25:02.163Z",
- "dataUpdatedAt": "2026-12-30T16:24:46.445Z",
+ "generatedAt": "2026-12-30T16:27:39.627Z",
+ "dataUpdatedAt": "2026-12-30T16:27:34.115Z",
  "timezone": "UTC",
  "date": "2026-12-30",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -64,9 +64,9 @@
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 15,
+     "passage_matin": 14,
      "ref_absente": 0,
-     "ref_trop_ancienne": 10,
+     "ref_trop_ancienne": 11,
      "ref_incomplete": 0,
      "non_documente": 14
     }
@@ -6814,20 +6814,20 @@
    "quinte": false,
    "startTime": "2026-12-30T17:00:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-30T08:33:53.026Z",
+   "publishedAt": "2026-12-30T16:27:34.115Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
+   "passStatus": "anticipe",
    "oddsSource": "latest_available",
-   "oddsAt": "2026-12-30T08:30:57.000Z",
+   "oddsAt": "2026-12-30T16:15:57.000Z",
    "runners": [
     {
      "number": 11,
      "name": "DARI RIVER",
      "rank": 1,
-     "pWin": 0.2061,
-     "pPlace": 0.5056,
-     "pOdds": 0.2018,
-     "odds": 4.2,
+     "pWin": 0.2155,
+     "pPlace": 0.5193,
+     "pOdds": 0.2146,
+     "odds": 3.9,
      "value": null,
      "reasons": [
       "+ réussite de l'entraîneur",
@@ -6840,10 +6840,10 @@
      "number": 1,
      "name": "EFFIRA",
      "rank": 2,
-     "pWin": 0.1338,
-     "pPlace": 0.3742,
-     "pOdds": 0.1325,
-     "odds": 6.4,
+     "pWin": 0.1512,
+     "pPlace": 0.4084,
+     "pOdds": 0.155,
+     "odds": 5.4,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -6853,13 +6853,29 @@
      "nonRunner": false
     },
     {
+     "number": 7,
+     "name": "CORONADO",
+     "rank": 3,
+     "pWin": 0.0918,
+     "pPlace": 0.2795,
+     "pOdds": 0.0837,
+     "odds": 10,
+     "value": null,
+     "reasons": [
+      "− victoires récentes",
+      "+ places récentes",
+      "+ classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 3,
      "name": "MARQUES",
-     "rank": 3,
-     "pWin": 0.1127,
-     "pPlace": 0.3287,
-     "pOdds": 0.0974,
-     "odds": 8.7,
+     "rank": 4,
+     "pWin": 0.0855,
+     "pPlace": 0.264,
+     "pOdds": 0.0697,
+     "odds": 12,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -6871,11 +6887,11 @@
     {
      "number": 6,
      "name": "GOWAY",
-     "rank": 4,
-     "pWin": 0.1026,
-     "pPlace": 0.3057,
-     "pOdds": 0.0974,
-     "odds": 8.7,
+     "rank": 5,
+     "pWin": 0.073,
+     "pPlace": 0.2323,
+     "pOdds": 0.0644,
+     "odds": 13,
      "value": null,
      "reasons": [
       "+ dernière course",
@@ -6885,45 +6901,13 @@
      "nonRunner": false
     },
     {
-     "number": 14,
-     "name": "PRINCESSE BLONDE",
-     "rank": 5,
-     "pWin": 0.0843,
-     "pPlace": 0.2614,
-     "pOdds": 0.0963,
-     "odds": 8.8,
-     "value": null,
-     "reasons": [
-      "− dernière course",
-      "+ classements récents",
-      "− valeur au handicap"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 5,
-     "name": "BABY HARTWOOD",
-     "rank": 6,
-     "pWin": 0.0682,
-     "pPlace": 0.2201,
-     "pOdds": 0.0874,
-     "odds": 9.7,
-     "value": null,
-     "reasons": [
-      "− dernière course",
-      "− classements récents",
-      "+ hongre"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 8,
      "name": "DRIMYS",
-     "rank": 7,
-     "pWin": 0.0611,
-     "pPlace": 0.201,
-     "pOdds": 0.0565,
-     "odds": 15,
+     "rank": 6,
+     "pWin": 0.0676,
+     "pPlace": 0.218,
+     "pOdds": 0.0644,
+     "odds": 13,
      "value": null,
      "reasons": [
       "− réussite de l'entraîneur",
@@ -6933,45 +6917,13 @@
      "nonRunner": false
     },
     {
-     "number": 7,
-     "name": "CORONADO",
-     "rank": 8,
-     "pWin": 0.0607,
-     "pPlace": 0.1999,
-     "pOdds": 0.0499,
-     "odds": 17,
-     "value": null,
-     "reasons": [
-      "− victoires récentes",
-      "+ places récentes",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 10,
-     "name": "CEDRUS",
-     "rank": 9,
-     "pWin": 0.0569,
-     "pPlace": 0.1894,
-     "pOdds": 0.0706,
-     "odds": 12,
-     "value": null,
-     "reasons": [
-      "− classements récents",
-      "+ hongre",
-      "− cote de ses dernières courses"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 12,
      "name": "BALAKOVNA",
-     "rank": 10,
-     "pWin": 0.0445,
-     "pPlace": 0.1541,
-     "pOdds": 0.0385,
-     "odds": 22,
+     "rank": 7,
+     "pWin": 0.0598,
+     "pPlace": 0.1971,
+     "pOdds": 0.0558,
+     "odds": 15,
      "value": null,
      "reasons": [
       "+ classements récents",
@@ -6981,29 +6933,61 @@
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "HAVE DANCER",
-     "rank": 11,
-     "pWin": 0.0306,
-     "pPlace": 0.1117,
-     "pOdds": 0.0326,
-     "odds": 26,
+     "number": 14,
+     "name": "PRINCESSE BLONDE",
+     "rank": 8,
+     "pWin": 0.0539,
+     "pPlace": 0.1806,
+     "pOdds": 0.0558,
+     "odds": 15,
      "value": null,
      "reasons": [
-      "+ mâle",
+      "− dernière course",
+      "+ classements récents",
+      "− valeur au handicap"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 10,
+     "name": "CEDRUS",
+     "rank": 9,
+     "pWin": 0.0525,
+     "pPlace": 0.1767,
+     "pOdds": 0.0644,
+     "odds": 13,
+     "value": null,
+     "reasons": [
       "− classements récents",
-      "+ valeur au handicap"
+      "+ hongre",
+      "− cote de ses dernières courses"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 5,
+     "name": "BABY HARTWOOD",
+     "rank": 10,
+     "pWin": 0.0499,
+     "pPlace": 0.1693,
+     "pOdds": 0.0598,
+     "odds": 14,
+     "value": null,
+     "reasons": [
+      "− dernière course",
+      "− classements récents",
+      "+ hongre"
      ],
      "nonRunner": false
     },
     {
      "number": 9,
      "name": "SIMANCAS",
-     "rank": 12,
-     "pWin": 0.0275,
-     "pPlace": 0.102,
-     "pOdds": 0.0273,
-     "odds": 31,
+     "rank": 11,
+     "pWin": 0.0463,
+     "pPlace": 0.1589,
+     "pOdds": 0.0523,
+     "odds": 16,
      "value": null,
      "reasons": [
       "+ réussite de l'entraîneur",
@@ -7013,13 +6997,29 @@
      "nonRunner": false
     },
     {
+     "number": 4,
+     "name": "HAVE DANCER",
+     "rank": 12,
+     "pWin": 0.0321,
+     "pPlace": 0.1163,
+     "pOdds": 0.0349,
+     "odds": 24,
+     "value": null,
+     "reasons": [
+      "+ mâle",
+      "− classements récents",
+      "+ valeur au handicap"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 13,
      "name": "MOHYRA",
      "rank": 13,
-     "pWin": 0.0111,
-     "pPlace": 0.0461,
-     "pOdds": 0.0116,
-     "odds": 73,
+     "pWin": 0.0208,
+     "pPlace": 0.0797,
+     "pOdds": 0.0254,
+     "odds": 33,
      "value": null,
      "reasons": [
       "+ expérience",
