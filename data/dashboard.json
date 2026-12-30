@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-30T11:07:40.314Z",
- "dataUpdatedAt": "2026-12-30T11:07:25.732Z",
+ "generatedAt": "2026-12-30T11:27:39.003Z",
+ "dataUpdatedAt": "2026-12-30T11:27:26.594Z",
  "timezone": "UTC",
  "date": "2026-12-30",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -50,21 +50,21 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 473,
+    "predicted": 474,
     "counted": 446,
-    "waiting": 3,
+    "waiting": 4,
     "abandoned": 0,
     "excluded": 24,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 61,
+    "predicted": 60,
     "counted": 36,
-    "waiting": 24,
+    "waiting": 23,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 37,
+     "passage_matin": 36,
      "ref_absente": 0,
      "ref_trop_ancienne": 10,
      "ref_incomplete": 0,
@@ -1058,56 +1058,26 @@
    "quinte": false,
    "startTime": "2026-12-30T11:55:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-30T08:33:03.042Z",
+   "publishedAt": "2026-12-30T11:27:24.355Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-30T08:30:50.000Z",
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-30T11:25:00.000Z",
    "runners": [
     {
      "number": 6,
      "name": "NAYATIKI",
      "rank": 1,
-     "pWin": 0.5589,
-     "pPlace": 0.8479,
-     "pOdds": 0.4636,
-     "odds": 1.8,
-     "value": null,
+     "pWin": 0.6069,
+     "pPlace": 0.8839,
+     "pOdds": 0.5192,
+     "odds": 1.6,
+     "value": {
+      "ratio": 1.1689
+     },
      "reasons": [
       "+ gains par course",
       "+ classements récents",
-      "+ mâle"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 3,
-     "name": "NEVADA RIVER",
-     "rank": 2,
-     "pWin": 0.0851,
-     "pPlace": 0.3353,
-     "pOdds": 0.086,
-     "odds": 9.7,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ classements récents",
-      "+ mâle"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 5,
-     "name": "NERVOSO DE L'AUMOY",
-     "rank": 3,
-     "pWin": 0.0762,
-     "pPlace": 0.3119,
-     "pOdds": 0.0843,
-     "odds": 9.9,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ gains par course",
       "+ mâle"
      ],
      "nonRunner": false
@@ -1115,11 +1085,11 @@
     {
      "number": 12,
      "name": "NEVER EVER",
-     "rank": 4,
-     "pWin": 0.0653,
-     "pPlace": 0.2813,
-     "pOdds": 0.0695,
-     "odds": 12,
+     "rank": 2,
+     "pWin": 0.0916,
+     "pPlace": 0.3796,
+     "pOdds": 0.1026,
+     "odds": 8.1,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -1129,13 +1099,29 @@
      "nonRunner": false
     },
     {
+     "number": 3,
+     "name": "NEVADA RIVER",
+     "rank": 3,
+     "pWin": 0.0679,
+     "pPlace": 0.3128,
+     "pOdds": 0.0692,
+     "odds": 12,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ classements récents",
+      "+ mâle"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 11,
      "name": "NATASHA DES BAUX",
-     "rank": 5,
-     "pWin": 0.0543,
-     "pPlace": 0.2484,
-     "pOdds": 0.0695,
-     "odds": 12,
+     "rank": 4,
+     "pWin": 0.0632,
+     "pPlace": 0.2985,
+     "pOdds": 0.0839,
+     "odds": 9.9,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -1145,45 +1131,29 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "NOLA LADY",
-     "rank": 6,
-     "pWin": 0.0321,
-     "pPlace": 0.1734,
-     "pOdds": 0.0464,
+     "number": 5,
+     "name": "NERVOSO DE L'AUMOY",
+     "rank": 5,
+     "pWin": 0.0425,
+     "pPlace": 0.2288,
+     "pOdds": 0.0462,
      "odds": 18,
      "value": null,
      "reasons": [
-      "− mâle",
-      "+ vitesse inconnue",
-      "− activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 4,
-     "name": "NUMBER ONE D'OBRET",
-     "rank": 7,
-     "pWin": 0.03,
-     "pPlace": 0.1652,
-     "pOdds": 0.0309,
-     "odds": 27,
-     "value": null,
-     "reasons": [
       "+ activité du driver ou du jockey",
-      "+ mâle",
-      "− réussite de l'entraîneur"
+      "+ gains par course",
+      "+ mâle"
      ],
      "nonRunner": false
     },
     {
      "number": 7,
      "name": "NALA DE VAU",
-     "rank": 8,
-     "pWin": 0.0258,
-     "pPlace": 0.1489,
-     "pOdds": 0.0348,
-     "odds": 24,
+     "rank": 6,
+     "pWin": 0.0346,
+     "pPlace": 0.199,
+     "pOdds": 0.0489,
+     "odds": 17,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -1193,13 +1163,45 @@
      "nonRunner": false
     },
     {
+     "number": 4,
+     "name": "NUMBER ONE D'OBRET",
+     "rank": 7,
+     "pWin": 0.0242,
+     "pPlace": 0.1558,
+     "pOdds": 0.0252,
+     "odds": 33,
+     "value": null,
+     "reasons": [
+      "+ activité du driver ou du jockey",
+      "+ mâle",
+      "− réussite de l'entraîneur"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 8,
+     "name": "NOLA LADY",
+     "rank": 8,
+     "pWin": 0.0214,
+     "pPlace": 0.1434,
+     "pOdds": 0.0308,
+     "odds": 27,
+     "value": null,
+     "reasons": [
+      "− mâle",
+      "+ vitesse inconnue",
+      "− activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 10,
      "name": "NOBLESSE DES ARCS",
      "rank": 9,
-     "pWin": 0.0255,
-     "pPlace": 0.1479,
-     "pOdds": 0.0363,
-     "odds": 23,
+     "pWin": 0.0177,
+     "pPlace": 0.126,
+     "pOdds": 0.0252,
+     "odds": 33,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -1212,10 +1214,10 @@
      "number": 2,
      "name": "NETFLIX DU LOISIR",
      "rank": 10,
-     "pWin": 0.0164,
-     "pPlace": 0.1088,
-     "pOdds": 0.0253,
-     "odds": 33,
+     "pWin": 0.011,
+     "pPlace": 0.091,
+     "pOdds": 0.017,
+     "odds": 49,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -1228,10 +1230,10 @@
      "number": 9,
      "name": "NOUBA ROCQ PIERJI",
      "rank": 11,
-     "pWin": 0.0148,
-     "pPlace": 0.1014,
-     "pOdds": 0.0232,
-     "odds": 36,
+     "pWin": 0.0102,
+     "pPlace": 0.0863,
+     "pOdds": 0.016,
+     "odds": 52,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -1244,10 +1246,10 @@
      "number": 13,
      "name": "NETTOYEUSE",
      "rank": 12,
-     "pWin": 0.01,
-     "pPlace": 0.0775,
-     "pOdds": 0.0164,
-     "odds": 51,
+     "pWin": 0.0061,
+     "pPlace": 0.0609,
+     "pOdds": 0.0099,
+     "odds": 84,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -1260,10 +1262,10 @@
      "number": 1,
      "name": "NANA DE PLOMB",
      "rank": 13,
-     "pWin": 0.0056,
-     "pPlace": 0.0521,
-     "pOdds": 0.0139,
-     "odds": 60,
+     "pWin": 0.0026,
+     "pPlace": 0.0338,
+     "pOdds": 0.0061,
+     "odds": 136,
      "value": null,
      "reasons": [
       "− gains par course",
