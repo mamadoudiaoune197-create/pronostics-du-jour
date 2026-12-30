@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-30T09:27:42.684Z",
- "dataUpdatedAt": "2026-12-30T08:33:55.026Z",
+ "generatedAt": "2026-12-30T09:47:35.598Z",
+ "dataUpdatedAt": "2026-12-30T09:47:23.315Z",
  "timezone": "UTC",
  "date": "2026-12-30",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -50,21 +50,21 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 470,
+    "predicted": 471,
     "counted": 446,
-    "waiting": 0,
+    "waiting": 1,
     "abandoned": 0,
     "excluded": 24,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 64,
+    "predicted": 63,
     "counted": 36,
-    "waiting": 27,
+    "waiting": 26,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 40,
+     "passage_matin": 39,
      "ref_absente": 0,
      "ref_trop_ancienne": 10,
      "ref_incomplete": 0,
@@ -141,19 +141,19 @@
    "quinte": false,
    "startTime": "2026-12-30T10:19:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-30T08:32:48.332Z",
+   "publishedAt": "2026-12-30T09:47:23.315Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-30T08:30:31.000Z",
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-30T09:45:01.000Z",
    "runners": [
     {
      "number": 17,
      "name": "MYSTIC MAN",
      "rank": 1,
-     "pWin": 0.319,
-     "pPlace": 0.6026,
-     "pOdds": 0.2796,
+     "pWin": 0.3196,
+     "pPlace": 0.609,
+     "pOdds": 0.2814,
      "odds": 3,
      "value": null,
      "reasons": [
@@ -164,18 +164,18 @@
      "nonRunner": false
     },
     {
-     "number": 4,
-     "name": "MAYFAIR",
+     "number": 8,
+     "name": "MEGANE DE VALMONT",
      "rank": 2,
-     "pWin": 0.0948,
-     "pPlace": 0.2806,
-     "pOdds": 0.0839,
-     "odds": 10,
+     "pWin": 0.1104,
+     "pPlace": 0.3164,
+     "pOdds": 0.1189,
+     "odds": 7.1,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
       "+ activité du driver ou du jockey",
-      "+ mâle"
+      "− déferré partiellement"
      ],
      "nonRunner": false
     },
@@ -183,10 +183,10 @@
      "number": 16,
      "name": "MA ROSE DE SARTHE",
      "rank": 3,
-     "pWin": 0.0894,
-     "pPlace": 0.2695,
-     "pOdds": 0.0847,
-     "odds": 9.9,
+     "pWin": 0.1056,
+     "pPlace": 0.307,
+     "pOdds": 0.1017,
+     "odds": 8.3,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -199,10 +199,10 @@
      "number": 7,
      "name": "MALFAITEUR",
      "rank": 4,
-     "pWin": 0.0877,
-     "pPlace": 0.2658,
-     "pOdds": 0.0839,
-     "odds": 10,
+     "pWin": 0.099,
+     "pPlace": 0.2936,
+     "pOdds": 0.0959,
+     "odds": 8.8,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -212,45 +212,29 @@
      "nonRunner": false
     },
     {
-     "number": 8,
-     "name": "MEGANE DE VALMONT",
+     "number": 4,
+     "name": "MAYFAIR",
      "rank": 5,
-     "pWin": 0.0801,
-     "pPlace": 0.2494,
-     "pOdds": 0.0839,
-     "odds": 10,
+     "pWin": 0.0744,
+     "pPlace": 0.2406,
+     "pOdds": 0.0649,
+     "odds": 13,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
       "+ activité du driver ou du jockey",
-      "− déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 5,
-     "name": "MOONKNIGHT GARETTE",
-     "rank": 6,
-     "pWin": 0.0653,
-     "pPlace": 0.2159,
-     "pOdds": 0.0699,
-     "odds": 12,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "+ taux de victoire en carrière",
-      "+ gains par course"
+      "+ mâle"
      ],
      "nonRunner": false
     },
     {
      "number": 13,
      "name": "MARACANA BEACH",
-     "rank": 7,
-     "pWin": 0.0576,
-     "pPlace": 0.1975,
-     "pOdds": 0.0699,
-     "odds": 12,
+     "rank": 6,
+     "pWin": 0.0684,
+     "pPlace": 0.2269,
+     "pOdds": 0.0844,
+     "odds": 10,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -260,13 +244,29 @@
      "nonRunner": false
     },
     {
+     "number": 5,
+     "name": "MOONKNIGHT GARETTE",
+     "rank": 7,
+     "pWin": 0.05,
+     "pPlace": 0.1816,
+     "pOdds": 0.0528,
+     "odds": 16,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "+ taux de victoire en carrière",
+      "+ gains par course"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 15,
      "name": "MY HOPE FLIGNY",
      "rank": 8,
-     "pWin": 0.0415,
-     "pPlace": 0.1561,
-     "pOdds": 0.0441,
-     "odds": 19,
+     "pWin": 0.0363,
+     "pPlace": 0.1442,
+     "pOdds": 0.0384,
+     "odds": 22,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -279,10 +279,10 @@
      "number": 3,
      "name": "MAE SCOTT",
      "rank": 9,
-     "pWin": 0.0393,
-     "pPlace": 0.15,
-     "pOdds": 0.0524,
-     "odds": 16,
+     "pWin": 0.0305,
+     "pPlace": 0.1274,
+     "pOdds": 0.0402,
+     "odds": 21,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
@@ -292,18 +292,18 @@
      "nonRunner": false
     },
     {
-     "number": 18,
-     "name": "MAJOR DE LA BASLE",
+     "number": 14,
+     "name": "MISS LOVE BERRY",
      "rank": 10,
-     "pWin": 0.0291,
-     "pPlace": 0.1209,
-     "pOdds": 0.0349,
-     "odds": 24,
+     "pWin": 0.0286,
+     "pPlace": 0.1217,
+     "pOdds": 0.0291,
+     "odds": 29,
      "value": null,
      "reasons": [
-      "+ activité du driver ou du jockey",
-      "− déferré des quatre pieds",
-      "− classements récents"
+      "+ déferré partiellement",
+      "− activité du driver ou du jockey",
+      "− déferré des quatre pieds"
      ],
      "nonRunner": false
     },
@@ -311,10 +311,10 @@
      "number": 10,
      "name": "MAYFLOWER AR MOR",
      "rank": 11,
-     "pWin": 0.0271,
-     "pPlace": 0.1148,
-     "pOdds": 0.03,
-     "odds": 28,
+     "pWin": 0.019,
+     "pPlace": 0.0908,
+     "pOdds": 0.0206,
+     "odds": 41,
      "value": null,
      "reasons": [
       "+ réussite du driver ou du jockey",
@@ -324,29 +324,45 @@
      "nonRunner": false
     },
     {
-     "number": 14,
-     "name": "MISS LOVE BERRY",
+     "number": 18,
+     "name": "MAJOR DE LA BASLE",
      "rank": 12,
-     "pWin": 0.0233,
-     "pPlace": 0.1032,
-     "pOdds": 0.0233,
-     "odds": 36,
+     "pWin": 0.0185,
+     "pPlace": 0.0891,
+     "pOdds": 0.0216,
+     "odds": 39,
      "value": null,
      "reasons": [
-      "+ déferré partiellement",
+      "+ activité du driver ou du jockey",
+      "− déferré des quatre pieds",
+      "− classements récents"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 12,
+     "name": "MAIWENN D'AVEL",
+     "rank": 13,
+     "pWin": 0.0099,
+     "pPlace": 0.0572,
+     "pOdds": 0.01,
+     "odds": 84,
+     "value": null,
+     "reasons": [
       "− activité du driver ou du jockey",
-      "− déferré des quatre pieds"
+      "+ gains par course",
+      "+ classements récents"
      ],
      "nonRunner": false
     },
     {
      "number": 1,
      "name": "MA BRO",
-     "rank": 13,
-     "pWin": 0.0113,
-     "pPlace": 0.0612,
-     "pOdds": 0.0152,
-     "odds": 55,
+     "rank": 14,
+     "pWin": 0.0086,
+     "pPlace": 0.0515,
+     "pOdds": 0.0114,
+     "odds": 74,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -358,11 +374,11 @@
     {
      "number": 6,
      "name": "MATY ROYALE",
-     "rank": 14,
-     "pWin": 0.0108,
-     "pPlace": 0.0592,
-     "pOdds": 0.0152,
-     "odds": 55,
+     "rank": 15,
+     "pWin": 0.0083,
+     "pPlace": 0.0503,
+     "pOdds": 0.0116,
+     "odds": 73,
      "value": null,
      "reasons": [
       "− gains par course",
@@ -372,29 +388,13 @@
      "nonRunner": false
     },
     {
-     "number": 12,
-     "name": "MAIWENN D'AVEL",
-     "rank": 15,
-     "pWin": 0.0086,
-     "pPlace": 0.0505,
-     "pOdds": 0.0086,
-     "odds": 98,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "+ gains par course",
-      "+ classements récents"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 9,
      "name": "MAHANA DU CHATELET",
      "rank": 16,
-     "pWin": 0.0081,
-     "pPlace": 0.0483,
-     "pOdds": 0.01,
-     "odds": 84,
+     "pWin": 0.0077,
+     "pPlace": 0.0479,
+     "pOdds": 0.0096,
+     "odds": 88,
      "value": null,
      "reasons": [
       "− classements récents",
@@ -407,10 +407,10 @@
      "number": 2,
      "name": "MISS MOON",
      "rank": 17,
-     "pWin": 0.0036,
-     "pPlace": 0.0277,
-     "pOdds": 0.0059,
-     "odds": 141,
+     "pWin": 0.0026,
+     "pPlace": 0.0225,
+     "pOdds": 0.0042,
+     "odds": 202,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -423,10 +423,10 @@
      "number": 11,
      "name": "MAGIC DE BELLA",
      "rank": 18,
-     "pWin": 0.0035,
-     "pPlace": 0.0268,
-     "pOdds": 0.0045,
-     "odds": 185,
+     "pWin": 0.0026,
+     "pPlace": 0.0224,
+     "pOdds": 0.0033,
+     "odds": 255,
      "value": null,
      "reasons": [
       "− réussite du driver ou du jockey",
