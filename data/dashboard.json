@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-30T14:47:49.678Z",
- "dataUpdatedAt": "2026-12-30T14:47:34.915Z",
+ "generatedAt": "2026-12-30T15:07:55.689Z",
+ "dataUpdatedAt": "2026-12-30T15:07:35.203Z",
  "timezone": "UTC",
  "date": "2026-12-30",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-30",
   "j0": "2026-12-23",
-  "races": 531,
+  "races": 532,
   "coverage": {
    "days": 20,
    "incompleteDays": 1,
@@ -50,21 +50,21 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 492,
+    "predicted": 494,
     "counted": 446,
-    "waiting": 22,
+    "waiting": 24,
     "abandoned": 0,
     "excluded": 24,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 45,
+    "predicted": 43,
     "counted": 36,
-    "waiting": 8,
+    "waiting": 6,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 21,
+     "passage_matin": 19,
      "ref_absente": 0,
      "ref_trop_ancienne": 10,
      "ref_incomplete": 0,
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 486,
+   "badges": 487,
    "winners": 87,
    "placed": 212,
-   "expectedWinnersModel": 95.62,
-   "expectedWinnersOdds": 76.9,
-   "stakes": 486,
+   "expectedWinnersModel": 95.77,
+   "expectedWinnersOdds": 77.02,
+   "stakes": 487,
    "returned": 408,
-   "yield": -0.1605
+   "yield": -0.1622
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -4634,7 +4634,7 @@
    "distance": 1400,
    "quinte": false,
    "startTime": "2026-12-30T14:42:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-30T14:27:27.650Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -4813,8 +4813,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    9,
+    5,
+    6,
+    8,
+    4
+   ],
+   "winners": [
+    9
+   ]
   },
   {
    "id": "R4C4",
@@ -5305,11 +5313,11 @@
    "name": "PRIX DE LA PIERRE AUX FEES",
    "distance": 1500,
    "quinte": false,
-   "startTime": "2026-12-30T15:15:00.000Z",
+   "startTime": "2026-12-30T15:16:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-30T14:47:29.006Z",
+   "publishedAt": "2026-12-30T15:07:27.204Z",
    "publishedBeforeStart": true,
-   "passStatus": "anticipe",
+   "passStatus": "nominal",
    "oddsSource": "H-30",
    "oddsAt": "2026-12-30T14:45:00.000Z",
    "runners": [
@@ -5538,20 +5546,20 @@
    "quinte": false,
    "startTime": "2026-12-30T15:32:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-30T08:33:41.023Z",
+   "publishedAt": "2026-12-30T15:07:29.366Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-30T08:30:58.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-30T15:02:00.000Z",
    "runners": [
     {
      "number": 8,
      "name": "MALICA MADRIK",
      "rank": 1,
-     "pWin": 0.268,
-     "pPlace": 0.6176,
-     "pOdds": 0.3398,
-     "odds": 2.5,
+     "pWin": 0.2267,
+     "pPlace": 0.5627,
+     "pOdds": 0.2734,
+     "odds": 3.1,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -5561,30 +5569,16 @@
      "nonRunner": false
     },
     {
-     "number": 6,
-     "name": "MA PIECE D'OR",
-     "rank": 2,
-     "pWin": 0.2311,
-     "pPlace": 0.5722,
-     "pOdds": 0.1931,
-     "odds": 4.4,
-     "value": null,
-     "reasons": [
-      "+ activité du driver ou du jockey",
-      "+ réussite du driver ou du jockey",
-      "+ déferré partiellement"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 5,
      "name": "MARVELA DU DUDY",
-     "rank": 3,
-     "pWin": 0.1763,
-     "pPlace": 0.4914,
-     "pOdds": 0.0999,
-     "odds": 8.5,
-     "value": null,
+     "rank": 2,
+     "pWin": 0.222,
+     "pPlace": 0.5564,
+     "pOdds": 0.1367,
+     "odds": 6.2,
+     "value": {
+      "ratio": 1.624
+     },
      "reasons": [
       "+ activité du driver ou du jockey",
       "+ réussite du driver ou du jockey",
@@ -5595,11 +5589,11 @@
     {
      "number": 7,
      "name": "MACOE",
-     "rank": 4,
-     "pWin": 0.0998,
-     "pPlace": 0.3433,
-     "pOdds": 0.1089,
-     "odds": 7.8,
+     "rank": 3,
+     "pWin": 0.1736,
+     "pPlace": 0.4836,
+     "pOdds": 0.229,
+     "odds": 3.7,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -5609,61 +5603,31 @@
      "nonRunner": false
     },
     {
-     "number": 1,
-     "name": "MALAGA TURGOT",
-     "rank": 5,
-     "pWin": 0.0814,
-     "pPlace": 0.2995,
-     "pOdds": 0.0923,
-     "odds": 9.2,
-     "value": null,
+     "number": 6,
+     "name": "MA PIECE D'OR",
+     "rank": 4,
+     "pWin": 0.1734,
+     "pPlace": 0.4831,
+     "pOdds": 0.1324,
+     "odds": 6.4,
+     "value": {
+      "ratio": 1.3097
+     },
      "reasons": [
-      "+ déferré partiellement",
-      "+ réussite de l'entraîneur",
-      "− activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 3,
-     "name": "MA BIMBO",
-     "rank": 6,
-     "pWin": 0.0425,
-     "pPlace": 0.1909,
-     "pOdds": 0.0607,
-     "odds": 14,
-     "value": null,
-     "reasons": [
-      "− même driver ou jockey",
-      "− déferré des quatre pieds",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 4,
-     "name": "MUTINE DE L'ITON",
-     "rank": 7,
-     "pWin": 0.0368,
-     "pPlace": 0.1724,
-     "pOdds": 0.0369,
-     "odds": 23,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− même driver ou jockey",
-      "− déferré partiellement"
+      "+ activité du driver ou du jockey",
+      "+ réussite du driver ou du jockey",
+      "+ déferré partiellement"
      ],
      "nonRunner": false
     },
     {
      "number": 2,
      "name": "MAGALIE DU DOLLAR",
-     "rank": 8,
-     "pWin": 0.0354,
-     "pPlace": 0.1679,
-     "pOdds": 0.0369,
-     "odds": 23,
+     "rank": 5,
+     "pWin": 0.054,
+     "pPlace": 0.2238,
+     "pOdds": 0.0652,
+     "odds": 13,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
@@ -5673,18 +5637,66 @@
      "nonRunner": false
     },
     {
+     "number": 1,
+     "name": "MALAGA TURGOT",
+     "rank": 6,
+     "pWin": 0.0489,
+     "pPlace": 0.2087,
+     "pOdds": 0.0471,
+     "odds": 18,
+     "value": null,
+     "reasons": [
+      "+ déferré partiellement",
+      "+ réussite de l'entraîneur",
+      "− activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 9,
      "name": "MOMINETTE",
-     "rank": 9,
-     "pWin": 0.0287,
-     "pPlace": 0.1447,
-     "pOdds": 0.0315,
-     "odds": 27,
+     "rank": 7,
+     "pWin": 0.0387,
+     "pPlace": 0.177,
+     "pOdds": 0.0471,
+     "odds": 18,
      "value": null,
      "reasons": [
       "+ déferré partiellement",
       "− réussite de l'entraîneur",
       "− déferré des quatre pieds"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 4,
+     "name": "MUTINE DE L'ITON",
+     "rank": 8,
+     "pWin": 0.0354,
+     "pPlace": 0.1663,
+     "pOdds": 0.0353,
+     "odds": 24,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "− même driver ou jockey",
+      "− déferré partiellement"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 3,
+     "name": "MA BIMBO",
+     "rank": 9,
+     "pWin": 0.0273,
+     "pPlace": 0.1384,
+     "pOdds": 0.0339,
+     "odds": 25,
+     "value": null,
+     "reasons": [
+      "− même driver ou jockey",
+      "− déferré des quatre pieds",
+      "+ activité du driver ou du jockey"
      ],
      "nonRunner": false
     }
@@ -5703,23 +5715,41 @@
    "quinte": false,
    "startTime": "2026-12-30T15:35:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-30T08:33:43.033Z",
+   "publishedAt": "2026-12-30T15:07:31.205Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-30T08:30:19.000Z",
+   "passStatus": "anticipe",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-30T15:05:00.000Z",
    "runners": [
     {
      "number": 11,
      "name": "KOBALT APPLE",
      "rank": 1,
-     "pWin": 0.3088,
-     "pPlace": 0.6241,
-     "pOdds": 0.2409,
-     "odds": 3.5,
+     "pWin": 0.4665,
+     "pPlace": 0.7941,
+     "pOdds": 0.4175,
+     "odds": 2,
      "value": null,
      "reasons": [
+      "+ réussite du driver ou du jockey",
       "+ déferré des quatre pieds",
+      "+ activité du driver ou du jockey"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 2,
+     "name": "KLIMT MERITE",
+     "rank": 2,
+     "pWin": 0.1087,
+     "pPlace": 0.3823,
+     "pOdds": 0.0835,
+     "odds": 10,
+     "value": {
+      "ratio": 1.3018
+     },
+     "reasons": [
+      "+ déferré partiellement",
       "+ réussite du driver ou du jockey",
       "+ activité du driver ou du jockey"
      ],
@@ -5728,32 +5758,16 @@
     {
      "number": 5,
      "name": "KA DEUX TONIQUE",
-     "rank": 2,
-     "pWin": 0.159,
-     "pPlace": 0.4288,
-     "pOdds": 0.196,
-     "odds": 4.3,
-     "value": null,
-     "reasons": [
-      "+ taux de victoire en carrière",
-      "− déferré des quatre pieds",
-      "− activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 2,
-     "name": "KLIMT MERITE",
      "rank": 3,
-     "pWin": 0.1012,
-     "pPlace": 0.3198,
-     "pOdds": 0.0703,
-     "odds": 12,
+     "pWin": 0.0991,
+     "pPlace": 0.3604,
+     "pOdds": 0.1305,
+     "odds": 6.4,
      "value": null,
      "reasons": [
-      "+ déferré partiellement",
-      "+ réussite du driver ou du jockey",
-      "− déferré des quatre pieds"
+      "− déferré des quatre pieds",
+      "+ taux de victoire en carrière",
+      "− activité du driver ou du jockey"
      ],
      "nonRunner": false
     },
@@ -5761,122 +5775,60 @@
      "number": 1,
      "name": "INO PURPLE",
      "rank": 4,
-     "pWin": 0.0976,
-     "pPlace": 0.3121,
-     "pOdds": 0.0766,
-     "odds": 11,
-     "value": null,
+     "pWin": 0.0968,
+     "pPlace": 0.3549,
+     "pOdds": 0.0835,
+     "odds": 10,
+     "value": {
+      "ratio": 1.1593
+     },
      "reasons": [
       "+ déferré des quatre pieds",
-      "− âge",
-      "+ activité du driver ou du jockey"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 8,
-     "name": "KISS ME DU RUEL",
-     "rank": 5,
-     "pWin": 0.0816,
-     "pPlace": 0.2767,
-     "pOdds": 0.0916,
-     "odds": 9.2,
-     "value": null,
-     "reasons": [
       "+ activité du driver ou du jockey",
-      "− déferré des quatre pieds",
-      "+ réussite du driver ou du jockey"
+      "− âge"
      ],
      "nonRunner": false
     },
     {
      "number": 6,
      "name": "KEL PRESTANCE",
-     "rank": 6,
-     "pWin": 0.0772,
-     "pPlace": 0.2662,
-     "pOdds": 0.0648,
+     "rank": 5,
+     "pWin": 0.0696,
+     "pPlace": 0.2858,
+     "pOdds": 0.0642,
      "odds": 13,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
-      "− réussite du driver ou du jockey",
-      "− gains de l'an dernier"
+      "+ activité du driver ou du jockey",
+      "− réussite du driver ou du jockey"
      ],
      "nonRunner": false
     },
     {
      "number": 4,
      "name": "JULIA DOCTOR",
-     "rank": 7,
-     "pWin": 0.0559,
-     "pPlace": 0.2131,
-     "pOdds": 0.0766,
-     "odds": 11,
+     "rank": 6,
+     "pWin": 0.0658,
+     "pPlace": 0.2751,
+     "pOdds": 0.1006,
+     "odds": 8.3,
      "value": null,
      "reasons": [
-      "− activité du driver ou du jockey",
       "− déferré des quatre pieds",
+      "− activité du driver ou du jockey",
       "+ taux de victoire en carrière"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 7,
-     "name": "IPSOS MARANCOURT",
-     "rank": 8,
-     "pWin": 0.045,
-     "pPlace": 0.1829,
-     "pOdds": 0.086,
-     "odds": 9.8,
-     "value": null,
-     "reasons": [
-      "− activité du driver ou du jockey",
-      "− déferré des quatre pieds",
-      "− âge"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 9,
-     "name": "JEU DE PARME",
-     "rank": 9,
-     "pWin": 0.0377,
-     "pPlace": 0.1616,
-     "pOdds": 0.0562,
-     "odds": 15,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "− réussite du driver ou du jockey",
-      "− taux de victoire en carrière"
-     ],
-     "nonRunner": false
-    },
-    {
-     "number": 12,
-     "name": "KALINA VENDEENNE",
-     "rank": 10,
-     "pWin": 0.0161,
-     "pPlace": 0.0889,
-     "pOdds": 0.0206,
-     "odds": 41,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− activité du driver ou du jockey",
-      "− place à la corde"
      ],
      "nonRunner": false
     },
     {
      "number": 3,
      "name": "JUST PAT",
-     "rank": 11,
-     "pWin": 0.013,
-     "pPlace": 0.0766,
-     "pOdds": 0.0102,
-     "odds": 83,
+     "rank": 7,
+     "pWin": 0.0445,
+     "pPlace": 0.2112,
+     "pOdds": 0.0418,
+     "odds": 20,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -5886,13 +5838,61 @@
      "nonRunner": false
     },
     {
+     "number": 12,
+     "name": "KALINA VENDEENNE",
+     "rank": 8,
+     "pWin": 0.0221,
+     "pPlace": 0.1304,
+     "pOdds": 0.0321,
+     "odds": 26,
+     "value": null,
+     "reasons": [
+      "+ déferré des quatre pieds",
+      "− activité du driver ou du jockey",
+      "− place à la corde"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 7,
+     "name": "IPSOS MARANCOURT",
+     "rank": 9,
+     "pWin": 0.0131,
+     "pPlace": 0.0908,
+     "pOdds": 0.0253,
+     "odds": 33,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "− activité du driver ou du jockey",
+      "− âge"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 9,
+     "name": "JEU DE PARME",
+     "rank": 10,
+     "pWin": 0.0099,
+     "pPlace": 0.0751,
+     "pOdds": 0.0149,
+     "odds": 56,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "− réussite du driver ou du jockey",
+      "− taux de victoire en carrière"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 10,
      "name": "JAM DES LANDES",
-     "rank": 12,
-     "pWin": 0.0069,
-     "pPlace": 0.0493,
-     "pOdds": 0.0102,
-     "odds": 83,
+     "rank": 11,
+     "pWin": 0.0039,
+     "pPlace": 0.0398,
+     "pOdds": 0.0061,
+     "odds": 137,
      "value": null,
      "reasons": [
       "− activité du driver ou du jockey",
