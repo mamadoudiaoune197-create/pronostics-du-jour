@@ -4,11 +4,11 @@
   "statut": "publie",
   "j0": "2026-12-23",
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T12:27:50.738Z",
+  "generatedAt": "2026-12-30T12:48:05.226Z",
   "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526",
   "source": {
     "nom": "API turfinfo du PMU",
-    "dateAcces": "2026-12-30T12:27:50.738Z",
+    "dateAcces": "2026-12-30T12:48:05.226Z",
     "statut": "accessible",
     "restrictions": "Collecte via le client du dépôt; robots.txt respecté, deux secondes au minimum entre requêtes."
   },
@@ -413,6 +413,175 @@
         "pTop5": 0.004251
       },
       "publieLe": "2026-12-30T12:27:50.473Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-30",
+      "reunion": 3,
+      "course": 6,
+      "hippodrome": "PONTCHATEAU",
+      "heureDepart": "2026-12-30T12:59:00.000Z",
+      "discipline": "MONTE",
+      "nom": "Monté",
+      "fiabilite": "Hors périmètre principal (Monté / Obstacle)",
+      "top5": [
+        9,
+        11,
+        13,
+        15,
+        14
+      ],
+      "tau020": {
+        "K": 8,
+        "numeros": [
+          9,
+          11,
+          13,
+          15,
+          14,
+          16,
+          5,
+          4
+        ],
+        "ajoutesAuTop5": [
+          16,
+          5,
+          4
+        ],
+        "pTop3": 0.496812,
+        "pTop5": 0.170474
+      },
+      "lambda0003": {
+        "K": 7,
+        "numeros": [
+          9,
+          11,
+          13,
+          15,
+          14,
+          16,
+          5
+        ],
+        "ajoutesAuTop5": [
+          16,
+          5
+        ],
+        "pTop3": 0.364983,
+        "pTop5": 0.084613
+      },
+      "publieLe": "2026-12-30T12:48:03.055Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-30",
+      "reunion": 6,
+      "course": 2,
+      "hippodrome": "CAGNES/MER",
+      "heureDepart": "2026-12-30T13:05:00.000Z",
+      "discipline": "ATTELE",
+      "nom": "Attelé",
+      "fiabilite": "Périmètre principal (Attelé / Plat)",
+      "top5": [
+        3,
+        10,
+        15,
+        6,
+        9
+      ],
+      "tau020": {
+        "K": 8,
+        "numeros": [
+          3,
+          10,
+          15,
+          6,
+          9,
+          13,
+          12,
+          14
+        ],
+        "ajoutesAuTop5": [
+          13,
+          12,
+          14
+        ],
+        "pTop3": 0.437628,
+        "pTop5": 0.138494
+      },
+      "lambda0003": {
+        "K": 6,
+        "numeros": [
+          3,
+          10,
+          15,
+          6,
+          9,
+          13
+        ],
+        "ajoutesAuTop5": [
+          13
+        ],
+        "pTop3": 0.236658,
+        "pTop5": 0.02933
+      },
+      "publieLe": "2026-12-30T12:48:03.218Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-30",
+      "reunion": 4,
+      "course": 1,
+      "hippodrome": "VINCENNES",
+      "heureDepart": "2026-12-30T13:12:00.000Z",
+      "discipline": "ATTELE",
+      "nom": "Attelé",
+      "fiabilite": "Périmètre principal (Attelé / Plat)",
+      "top5": [
+        7,
+        10,
+        12,
+        5,
+        11
+      ],
+      "tau020": {
+        "K": 7,
+        "numeros": [
+          7,
+          10,
+          12,
+          5,
+          11,
+          8,
+          9
+        ],
+        "ajoutesAuTop5": [
+          8,
+          9
+        ],
+        "pTop3": 0.607956,
+        "pTop5": 0.280376
+      },
+      "lambda0003": {
+        "K": 8,
+        "numeros": [
+          7,
+          10,
+          12,
+          5,
+          11,
+          8,
+          9,
+          2
+        ],
+        "ajoutesAuTop5": [
+          8,
+          9,
+          2
+        ],
+        "pTop3": 0.758144,
+        "pTop5": 0.495584
+      },
+      "publieLe": "2026-12-30T12:48:05.225Z",
       "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
     }
   ]
