@@ -4,11 +4,11 @@
   "statut": "publie",
   "j0": "2026-12-23",
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T13:27:56.709Z",
+  "generatedAt": "2026-12-30T13:48:02.931Z",
   "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526",
   "source": {
     "nom": "API turfinfo du PMU",
-    "dateAcces": "2026-12-30T13:27:56.709Z",
+    "dateAcces": "2026-12-30T13:48:02.931Z",
     "statut": "accessible",
     "restrictions": "Collecte via le client du dépôt; robots.txt respecté, deux secondes au minimum entre requêtes."
   },
@@ -810,6 +810,108 @@
         "pTop5": 0.362695
       },
       "publieLe": "2026-12-30T13:27:56.709Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-30",
+      "reunion": 1,
+      "course": 3,
+      "hippodrome": "DEAUVILLE",
+      "heureDepart": "2026-12-30T14:05:00.000Z",
+      "discipline": "PLAT",
+      "nom": "Plat",
+      "fiabilite": "Périmètre principal (Attelé / Plat)",
+      "top5": [
+        1,
+        8,
+        3,
+        6,
+        2
+      ],
+      "tau020": {
+        "K": 5,
+        "numeros": [
+          1,
+          8,
+          3,
+          6,
+          2
+        ],
+        "ajoutesAuTop5": [],
+        "pTop3": 0.55909,
+        "pTop5": 0.162792
+      },
+      "lambda0003": {
+        "K": 5,
+        "numeros": [
+          1,
+          8,
+          3,
+          6,
+          2
+        ],
+        "ajoutesAuTop5": [],
+        "pTop3": 0.55909,
+        "pTop5": 0.162792
+      },
+      "publieLe": "2026-12-30T13:48:00.814Z",
+      "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
+    },
+    {
+      "date": "2026-12-30",
+      "reunion": 6,
+      "course": 4,
+      "hippodrome": "CAGNES/MER",
+      "heureDepart": "2026-12-30T14:05:00.000Z",
+      "discipline": "ATTELE",
+      "nom": "Attelé",
+      "fiabilite": "Périmètre principal (Attelé / Plat)",
+      "top5": [
+        10,
+        9,
+        8,
+        5,
+        1
+      ],
+      "tau020": {
+        "K": 7,
+        "numeros": [
+          10,
+          9,
+          8,
+          5,
+          1,
+          7,
+          6
+        ],
+        "ajoutesAuTop5": [
+          7,
+          6
+        ],
+        "pTop3": 0.710422,
+        "pTop5": 0.399039
+      },
+      "lambda0003": {
+        "K": 8,
+        "numeros": [
+          10,
+          9,
+          8,
+          5,
+          1,
+          7,
+          6,
+          4
+        ],
+        "ajoutesAuTop5": [
+          7,
+          6,
+          4
+        ],
+        "pTop3": 0.840989,
+        "pTop5": 0.649693
+      },
+      "publieLe": "2026-12-30T13:48:01.117Z",
       "modeleSha256": "166f31dd65be2acb3b16889595ba9d4a2191923bbe7483a877f07bead942f526"
     }
   ]
