@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-30T13:07:54.506Z",
- "dataUpdatedAt": "2026-12-30T13:07:35.940Z",
+ "generatedAt": "2026-12-30T13:27:56.848Z",
+ "dataUpdatedAt": "2026-12-30T13:27:40.554Z",
  "timezone": "UTC",
  "date": "2026-12-30",
  "notice": "Pronostics statistiques (modèle v1 figé, D103) : probabilités, pas des certitudes ; ce n'est pas un conseil de pari.",
@@ -18,7 +18,7 @@
   "since": "2026-12-11",
   "until": "2026-12-30",
   "j0": "2026-12-23",
-  "races": 519,
+  "races": 523,
   "coverage": {
    "days": 20,
    "incompleteDays": 1,
@@ -50,21 +50,21 @@
   },
   "strata": {
    "recentRef": {
-    "predicted": 483,
+    "predicted": 484,
     "counted": 446,
-    "waiting": 13,
+    "waiting": 14,
     "abandoned": 0,
     "excluded": 24,
     "subcodes": null
    },
    "fallbackDirect": {
-    "predicted": 52,
+    "predicted": 51,
     "counted": 36,
-    "waiting": 15,
+    "waiting": 14,
     "abandoned": 0,
     "excluded": 1,
     "subcodes": {
-     "passage_matin": 28,
+     "passage_matin": 27,
      "ref_absente": 0,
      "ref_trop_ancienne": 10,
      "ref_incomplete": 0,
@@ -110,14 +110,14 @@
   "value": {
    "thresholdP": 0.08,
    "thresholdRatio": 1.15,
-   "badges": 472,
-   "winners": 84,
-   "placed": 207,
-   "expectedWinnersModel": 92.5,
-   "expectedWinnersOdds": 74.44,
-   "stakes": 472,
-   "returned": 391.8,
-   "yield": -0.1699
+   "badges": 477,
+   "winners": 85,
+   "placed": 208,
+   "expectedWinnersModel": 93.91,
+   "expectedWinnersOdds": 75.54,
+   "stakes": 477,
+   "returned": 393.5,
+   "yield": -0.1751
   },
   "testVerdict": {
    "period": "2026-01-01/2026-11-30",
@@ -1844,7 +1844,7 @@
    "distance": 1900,
    "quinte": true,
    "startTime": "2026-12-30T12:57:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-30T12:47:32.028Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -2110,8 +2110,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    4,
+    7,
+    12,
+    14,
+    16
+   ],
+   "winners": [
+    4
+   ]
   },
   {
    "id": "R3C6",
@@ -2123,7 +2131,7 @@
    "distance": 2800,
    "quinte": false,
    "startTime": "2026-12-30T12:59:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-30T12:47:34.007Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -2373,8 +2381,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    9,
+    13,
+    11,
+    16,
+    14
+   ],
+   "winners": [
+    9
+   ]
   },
   {
    "id": "R6C2",
@@ -2386,7 +2402,7 @@
    "distance": 2925,
    "quinte": false,
    "startTime": "2026-12-30T13:05:00.000Z",
-   "status": "a_venir",
+   "status": "definitive",
    "publishedAt": "2026-12-30T12:47:35.749Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -2638,8 +2654,16 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    14,
+    4,
+    5,
+    13,
+    3
+   ],
+   "winners": [
+    14
+   ]
   },
   {
    "id": "R4C1",
@@ -2651,7 +2675,7 @@
    "distance": 2850,
    "quinte": false,
    "startTime": "2026-12-30T13:12:00.000Z",
-   "status": "a_venir",
+   "status": "provisoire",
    "publishedAt": "2026-12-30T12:47:37.743Z",
    "publishedBeforeStart": true,
    "passStatus": "nominal",
@@ -2853,8 +2877,15 @@
      "nonRunner": false
     }
    ],
-   "arrival": null,
-   "winners": null
+   "arrival": [
+    2,
+    5,
+    1,
+    8
+   ],
+   "winners": [
+    2
+   ]
   },
   {
    "id": "R1C2",
@@ -3622,21 +3653,23 @@
    "quinte": false,
    "startTime": "2026-12-30T13:47:00.000Z",
    "status": "a_venir",
-   "publishedAt": "2026-12-30T08:33:23.014Z",
+   "publishedAt": "2026-12-30T13:27:32.383Z",
    "publishedBeforeStart": true,
-   "passStatus": "matin",
-   "oddsSource": "latest_available",
-   "oddsAt": "2026-12-30T08:30:19.000Z",
+   "passStatus": "nominal",
+   "oddsSource": "H-30",
+   "oddsAt": "2026-12-30T13:17:00.000Z",
    "runners": [
     {
      "number": 7,
      "name": "LEADER DE JOUDES",
      "rank": 1,
-     "pWin": 0.3558,
-     "pPlace": 0.6792,
-     "pOdds": 0.3018,
-     "odds": 2.8,
-     "value": null,
+     "pWin": 0.329,
+     "pPlace": 0.6566,
+     "pOdds": 0.2832,
+     "odds": 3,
+     "value": {
+      "ratio": 1.1617
+     },
      "reasons": [
       "+ activité du driver ou du jockey",
       "+ taux de victoire en carrière",
@@ -3645,18 +3678,18 @@
      "nonRunner": false
     },
     {
-     "number": 1,
-     "name": "LYRA POTERIE",
+     "number": 9,
+     "name": "LOOK MESLOIS",
      "rank": 2,
-     "pWin": 0.1807,
-     "pPlace": 0.4751,
-     "pOdds": 0.2112,
+     "pWin": 0.2106,
+     "pPlace": 0.5208,
+     "pOdds": 0.2124,
      "odds": 4,
      "value": null,
      "reasons": [
-      "− déferré des quatre pieds",
-      "+ déferré partiellement",
-      "+ place à la corde"
+      "+ déferré des quatre pieds",
+      "− classements récents",
+      "+ courses au-dessus de sa cote"
      ],
      "nonRunner": false
     },
@@ -3664,10 +3697,10 @@
      "number": 11,
      "name": "LEON DE SOURCE",
      "rank": 3,
-     "pWin": 0.0989,
-     "pPlace": 0.3237,
-     "pOdds": 0.0939,
-     "odds": 9,
+     "pWin": 0.1028,
+     "pPlace": 0.3333,
+     "pOdds": 0.0999,
+     "odds": 8.5,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -3677,13 +3710,29 @@
      "nonRunner": false
     },
     {
+     "number": 1,
+     "name": "LYRA POTERIE",
+     "rank": 4,
+     "pWin": 0.0945,
+     "pPlace": 0.315,
+     "pOdds": 0.1075,
+     "odds": 7.9,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "+ déferré partiellement",
+      "+ place à la corde"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 2,
      "name": "LAURENE DE BAILLY",
-     "rank": 4,
-     "pWin": 0.072,
-     "pPlace": 0.2613,
-     "pOdds": 0.0908,
-     "odds": 9.3,
+     "rank": 5,
+     "pWin": 0.0764,
+     "pPlace": 0.2729,
+     "pOdds": 0.0988,
+     "odds": 8.6,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -3695,11 +3744,11 @@
     {
      "number": 5,
      "name": "LOVER SIXTY ONE",
-     "rank": 5,
-     "pWin": 0.0668,
-     "pPlace": 0.2483,
-     "pOdds": 0.0604,
-     "odds": 14,
+     "rank": 6,
+     "pWin": 0.0415,
+     "pPlace": 0.179,
+     "pOdds": 0.0369,
+     "odds": 23,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -3709,29 +3758,13 @@
      "nonRunner": false
     },
     {
-     "number": 9,
-     "name": "LOOK MESLOIS",
-     "rank": 6,
-     "pWin": 0.0664,
-     "pPlace": 0.2472,
-     "pOdds": 0.0604,
-     "odds": 14,
-     "value": null,
-     "reasons": [
-      "+ déferré des quatre pieds",
-      "− classements récents",
-      "+ courses au-dessus de sa cote"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 6,
      "name": "LAIKA DES MARES",
      "rank": 7,
-     "pWin": 0.041,
-     "pPlace": 0.1768,
-     "pOdds": 0.0497,
-     "odds": 17,
+     "pWin": 0.0383,
+     "pPlace": 0.1693,
+     "pOdds": 0.0472,
+     "odds": 18,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
@@ -3741,29 +3774,13 @@
      "nonRunner": false
     },
     {
-     "number": 12,
-     "name": "LIGHTNING JIEL",
-     "rank": 8,
-     "pWin": 0.0322,
-     "pPlace": 0.1493,
-     "pOdds": 0.0497,
-     "odds": 17,
-     "value": null,
-     "reasons": [
-      "− déferré des quatre pieds",
-      "− activité du driver ou du jockey",
-      "− place à la corde"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 3,
      "name": "L'ARTISTE ZEN",
-     "rank": 9,
-     "pWin": 0.0309,
-     "pPlace": 0.1451,
-     "pOdds": 0.0256,
-     "odds": 33,
+     "rank": 8,
+     "pWin": 0.0355,
+     "pPlace": 0.1606,
+     "pOdds": 0.0303,
+     "odds": 28,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -3773,29 +3790,13 @@
      "nonRunner": false
     },
     {
-     "number": 13,
-     "name": "LORIE DE LA PRADE",
-     "rank": 10,
-     "pWin": 0.0291,
-     "pPlace": 0.1389,
-     "pOdds": 0.0325,
-     "odds": 26,
-     "value": null,
-     "reasons": [
-      "− repos depuis la dernière course",
-      "+ déferré des quatre pieds",
-      "− place à la corde"
-     ],
-     "nonRunner": false
-    },
-    {
      "number": 8,
      "name": "LORENZO BERRY",
-     "rank": 11,
-     "pWin": 0.0192,
-     "pPlace": 0.1039,
-     "pOdds": 0.0156,
-     "odds": 54,
+     "rank": 9,
+     "pWin": 0.0234,
+     "pPlace": 0.1199,
+     "pOdds": 0.0198,
+     "odds": 43,
      "value": null,
      "reasons": [
       "+ déferré des quatre pieds",
@@ -3805,13 +3806,45 @@
      "nonRunner": false
     },
     {
+     "number": 12,
+     "name": "LIGHTNING JIEL",
+     "rank": 10,
+     "pWin": 0.0222,
+     "pPlace": 0.1154,
+     "pOdds": 0.034,
+     "odds": 25,
+     "value": null,
+     "reasons": [
+      "− déferré des quatre pieds",
+      "− activité du driver ou du jockey",
+      "− place à la corde"
+     ],
+     "nonRunner": false
+    },
+    {
+     "number": 13,
+     "name": "LORIE DE LA PRADE",
+     "rank": 11,
+     "pWin": 0.0153,
+     "pPlace": 0.089,
+     "pOdds": 0.0167,
+     "odds": 51,
+     "value": null,
+     "reasons": [
+      "− repos depuis la dernière course",
+      "+ déferré des quatre pieds",
+      "− place à la corde"
+     ],
+     "nonRunner": false
+    },
+    {
      "number": 10,
      "name": "LUSSABEAU",
      "rank": 12,
-     "pWin": 0.007,
-     "pPlace": 0.0513,
-     "pOdds": 0.0084,
-     "odds": 100,
+     "pWin": 0.0104,
+     "pPlace": 0.0681,
+     "pOdds": 0.0133,
+     "odds": 64,
      "value": null,
      "reasons": [
       "− déferré des quatre pieds",
